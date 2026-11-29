@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合已使用 WorkBuddy 并希望将其模型额度接入 Claude Code、Cursor、Cherry Studio 等客户端的开发者，也适合在 DeepSeek Harness 中想直接调用 WorkBuddy 模型的用户。",
+ "date": "2026-11-29",
+ "features": [
+  "将 WorkBuddy 模型转换为 OpenAI、Anthropic 和 OpenAI Responses 兼容接口",
+  "支持桌面端登录凭据或 dsh 插件浏览器授权两种凭据来源",
+  "提供中英双语网页控制台，含状态、启停、账号管理、用量分析和对话测试",
+  "提供 DeepSeek Harness 原生插件，安装后模型直接出现在 dsh 模型选择器",
+  "支持视频生成和图片生成的本地 API，包括标准 /v1/images/generations 接口",
+  "零依赖 Node.js 实现，仅监听 127.0.0.1，凭据加密保存"
+ ],
+ "intro": "这个项目在本机运行一个轻量桥接服务，把 WorkBuddy 桌面端已登录的模型（DeepSeek、GLM、Kimi、MiniMax 等）转换成 OpenAI、Anthropic 和 OpenAI Responses 三套兼容接口。任何支持自定义 Base URL 的客户端，比如 Claude Code、Codex、opencode、Cursor、Trae、Cherry Studio、LobeChat 等，都可以直接连接使用。\n\n凭据可以来自已登录的 WorkBuddy 桌面端，也可以通过 dsh 插件在浏览器完成一次授权，没装桌面端也能用。项目附带一个中英双语的网页控制台，用于查看状态、启停服务、管理账号、分析用量、体检模型和测试对话。\n\n服务零依赖，仅监听 127.0.0.1，适合希望把 WorkBuddy 的模型额度复用到自己常用 AI 客户端的用户。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 dsh 设置 → 插件 → 添加插件，填入 github:Ianzhyh/workbuddy-to-dsh 并安装",
+  "安装后进入设置 → WorkBuddy → 「账号」→「开始登录」，在浏览器完成授权",
+  "回到模型选择器选择一个模型即可开始对话",
+  "如需接入其他客户端，在控制台查看本地 Base URL 并填入支持自定义 Base URL 的客户端"
+ ],
+ "summary": "这个项目解决的是把 WorkBuddy 桌面端已登录的模型额度复用到其他 AI 客户端的问题。它在本机启动一个桥接服务，把 WorkBuddy 的模型转成 OpenAI、Anthropic 和 Responses 兼容接口，让 Claude Code、Cursor、Cherry Studio 等支持自定义 Base URL 的客户端直接连接。凭据可来自桌面端或 dsh 插件授权，并附带网页控制台用于管理和监控。",
+ "tagline": "把 WorkBuddy 桌面端模型变成本地 OpenAI/Anthropic 兼容接口"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要集成图像生成能力的开发者，以及想了解 Nano Banana Pro API 用法的技术人员。",
+ "date": "2026-11-29",
+ "features": [
+  "提供 gemini-3-pro-image-preview 模型的异步图像生成接口",
+  "支持多种宽高比（如 1:1、16:9、9:16）和 1K/2K/4K 分辨率",
+  "支持通过 image_urls 传入参考图进行图像编辑",
+  "提供 curl、Python、JavaScript 的完整提交-轮询-读取示例",
+  "包含错误码说明和幂等键重试机制"
+ ],
+ "intro": "这个项目是 Nano Banana Pro 图像生成 API 的开发者资料库，提供模型 ID、定价、宽高比、分辨率档位等参数说明，以及 curl、Python、JavaScript 的调用示例。\n\nAPI 采用异步任务模式：提交生成请求后返回 task_id，再轮询任务状态直到完成或失败，结果包含计费金额和有效期 24 小时的图片链接。支持文生图、基于参考图的编辑，以及 1K/2K/4K 分辨率输出。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "设置环境变量 NANO_BANANA_API_KEY 为你的 API 密钥",
+  "使用 POST /v1/images/generations 提交生成任务，传入 model、prompt 等参数",
+  "从响应中获取 data.id 作为 task_id",
+  "轮询 GET /v1/tasks/{task_id} 直到状态为 completed 或 failed",
+  "读取任务结果中的 cost 和 result.images[].url"
+ ],
+ "summary": "这个项目整理了 Nano Banana Pro 图像生成 API 的调用方式，包括模型 ID、参数、定价和错误处理。它适合需要将文生图或图像编辑功能集成到应用中的开发者，通过异步提交任务并轮询结果来获取图片。README 提供了 Python、JavaScript 等语言的完整示例，方便快速上手。",
+ "tagline": "Nano Banana Pro 图像生成 API 的开发者文档与示例库"
+}

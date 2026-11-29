@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合 AI 图像生成的研究者、设计师和提示词工程师，用于快速应用一致的视觉风格。",
+ "date": "2026-11-29",
+ "features": [
+  "提供参数化的 style.json 模板，支持变量替换",
+  "每个风格包含 16:9 和 9:16 预览图",
+  "兼容 Nano Banana Pro、GPT Image、Midjourney",
+  "每周更新新增风格条目",
+  "包含风格保真锚点和负面提示词等字段"
+ ],
+ "intro": "AI Visual Prompt Cookbook 是一个结构化的风格定义数据集，以自包含的 JSON 提示词模板形式分发，兼容 Nano Banana Pro、GPT Image 和 Midjourney。每个条目包含一个参数化的 style.json 文件、预览图和文档化的变量，使得单个风格定义可以一致地应用于不同的主题和构图。\n\n数据集以扁平目录组织，每个风格包包含 style.json 和两张固定比例的预览图（16:9 和 9:16）。style.json 定义了 prompt_template、environment_variables、examples 等字段，渲染提示词在生成时动态组合，避免存储冗余。该数据集每周更新，新增风格条目。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "访问项目主页或 GitHub 仓库浏览风格目录",
+  "选择风格，下载对应的 style.json 文件",
+  "根据 environment_variables 定义替换模板中的变量",
+  "将生成的提示词输入到支持的 AI 图像生成工具中"
+ ],
+ "summary": "AI Visual Prompt Cookbook 是一个结构化的风格提示词数据集，提供可复用的 JSON 模板，帮助用户在 AI 图像生成中保持视觉风格的一致性。每个模板包含参数化提示词和预览图，兼容多种主流图像生成模型。适合需要快速应用特定视觉风格的设计师、研究者或提示词工程师，尤其适用于海报、编辑设计等场景。",
+ "tagline": "可复用的 JSON 风格提示词模板库，用于 AI 图像生成"
+}

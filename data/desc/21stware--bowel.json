@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要跨平台使用 mihomo 规则分流，并希望把代理与开发环境、命令行和 agent 工作流结合起来的开发者与进阶用户。",
+ "date": "2026-11-29",
+ "features": [
+  "按用途划分路由组，可手动或按速度选择出口节点",
+  "支持订阅链接、节点链接、二维码及完整 Clash/mihomo 配置导入",
+  "提供 CLI、TUI 和 daemon 三种无界面使用方式",
+  "内置 MCP server，供 agent 读取状态并在授权后修改设置",
+  "网关模式可将一台 Mac 或 Linux 电脑作为局域网网关",
+  "一键配置 Docker、终端、Git 代理并测速切换开发镜像源"
+ ],
+ "intro": "bowel 是一个基于 mihomo（Clash Meta）的代理客户端，覆盖 macOS、Windows、Linux 和 Android。桌面端界面用 Go 编写并由 GPU 直接渲染，不依赖 Electron 或 WebView；Android 端用 Flutter 构建，界面卡片与皮肤与桌面端一致。\n\n除了常规的订阅导入、规则分流和 TUN 模式，它还面向开发者机器做了不少集成：一键配置 Docker、终端和 Git 的代理，测速并切换 npm、pip、Go、Cargo 镜像源，局域网、Tailscale 和公司 VPN 自动直连。此外提供命令行、TUI、无窗口 daemon 以及网关模式，并内置 MCP server 供 Claude Code 等 agent 读取状态、排查连接。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS 使用 Homebrew 安装：brew install --cask 21stware/tap/bowel",
+  "Windows 在 PowerShell 中执行：irm https://github.com/21stware/bowel/releases/latest/download/install.ps1 | iex",
+  "Debian/Ubuntu/Fedora 执行：curl -fsSL https://21stware.github.io/packages/install.sh | sh",
+  "无界面的服务器或 NAS 可使用 Docker 镜像 ghcr.io/21stware/bowel",
+  "在 Claude Code 中注册 MCP：claude mcp add --scope user bowel -- /Applications/bowel.app/Contents/MacOS/bowel mcp"
+ ],
+ "summary": "bowel 是一个基于 mihomo 的跨平台代理客户端，桌面端用 Go 编写并直接由 GPU 渲染，不依赖 Electron 或 WebView。它支持订阅与完整 Clash 配置导入、按用途分组的规则路由、TUN 和网关模式，还提供命令行、TUI、daemon 以及内置 MCP server，适合希望在桌面、移动端和开发环境中统一管理代理的用户。",
+ "tagline": "原生 mihomo 客户端，支持多平台与 MCP"
+}

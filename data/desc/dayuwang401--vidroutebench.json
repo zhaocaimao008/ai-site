@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合研究文生视频模型路由、成本效率优化或多目标优化的研究人员和开发者，也适合希望在不使用 GPU 的情况下快速验证路由算法的工程师。",
+ "date": "2026-11-29",
+ "features": [
+  "覆盖 16 个模型×配置 arm，成本跨度 121 倍",
+  "提供 1,625 个分组提示词和 26,928 个带标注片段",
+  "支持预算约束路由、冷启动和多效用场景评估",
+  "无需 GPU，所有视频已预生成并评分",
+  "提供可复现论文结果的脚本和示例代码",
+  "包含加密测试集和独立种子协议，避免评估偏差"
+ ],
+ "intro": "VidRouteBench 是一个面向文生视频模型路由的基准测试工具。它覆盖 7 个开源模型家族的 16 种模型×采样配置组合（称为 arm），成本跨度达 121 倍，并提供 1,625 个分组提示词和 26,928 个带标注的片段，用于衡量路由方法在预算约束下的表现。\n\n该基准包含三个核心任务：预算约束路由、冷启动（新 arm 仅用少量探针提示词标注）和多效用场景。所有视频已预生成并评分，无需 GPU，在 CPU 上即可快速开发和评估路由算法。项目还提供了一个发现：对弱模型多次采样并挑选最佳结果，可能优于单次调用强模型。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/dayuwang401/VidRouteBench && cd VidRouteBench",
+  "python -m venv .venv && . .venv/bin/activate",
+  "pip install -r requirements.txt",
+  "cd harness && python run.py --method profile --cv 5 --no-log",
+  "cd .. && python reproduce/reproduce_v1.py"
+ ],
+ "summary": "VidRouteBench 是一个用于评估文生视频模型路由方法的基准。它汇集了 16 种模型×采样配置组合，成本差异达 121 倍，并提供带标注的提示词-片段数据。项目支持预算约束路由、冷启动和多效用场景三类任务，所有视频已预生成评分，无需 GPU 即可在 CPU 上快速开发和测试路由算法。适合研究模型选择与成本效率优化的开发者。",
+ "tagline": "文生视频模型路由基准，支持预算约束与冷启动评估"
+}

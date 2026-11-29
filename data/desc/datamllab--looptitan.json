@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合研究循环式 Transformer、混合专家模型与参数共享机制的研究人员和开发者，以及需要可复现实验基础设施的 AI 工程师。",
+ "date": "2026-11-29",
+ "features": [
+  "统一 PyTorch 模型配置，覆盖循环位置、访问次数、共享策略等多种设计",
+  "训练前在 CPU 上估算参数量、FLOPs 与 KV cache，支持预算对齐比较",
+  "与 Transformers Qwen3-MoE 在 logits、梯度、优化器步骤和缓存上对齐验证",
+  "提供 17 个模型及论文配套代码，支持复现研究",
+  "所有研究与运行以公开 GitHub issue 记录，包含失败路径"
+ ],
+ "intro": "LoopTitan 是面向循环式混合专家（MoE）语言模型的 PyTorch 基础设施，配套论文《LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?》发布，包含 17 个模型。项目将循环位置、访问次数、共享方式等设计决策抽象为统一模型配置的字段，便于对比不同循环结构。\n\n项目强调训练前的预算对齐：可在 CPU 上通过命令计算唯一参数量、训练 FLOPs 和 KV cache，并判断两种配置是否在 5% 以内匹配。模型输出已与官方 Transformers Qwen3-MoE 在 logits、梯度和缓存上对齐验证。所有研究与运行记录均以公开 GitHub issue 形式保留，包括失败路径。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/datamllab/LoopTitan && cd LoopTitan",
+  "uv sync --frozen",
+  "uv run --frozen python scripts/lineage.py",
+  "uv run --frozen python -m pytest -q",
+  "uv run --frozen python scripts/compare_recipes.py compare recipes/phase1/m3-adamw.json recipes/phase1/m4-adamw.json --seq-len 4096"
+ ],
+ "summary": "LoopTitan 是一个用于循环式混合专家（MoE）语言模型研究的 PyTorch 基础设施。它把循环位置、访问次数、参数共享等设计选择统一为模型配置字段，让不同循环结构可以在同一套代码下对比。项目支持训练前在 CPU 上估算参数量、FLOPs 和 KV cache，并已与 Qwen3-MoE 实现对齐验证。适合研究循环 Transformer、MoE 与参数共享机制的研究者复现和扩展实验。",
+ "tagline": "循环式混合专家语言模型的开放 PyTorch 基础设施"
+}

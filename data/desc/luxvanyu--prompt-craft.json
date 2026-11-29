@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合 AI 绘画提示词写作者、需要精确控制构图的创作者，以及希望系统化提升提示词质量的开发者。",
+ "date": "2026-11-29",
+ "features": [
+  "基于 174 张出图实验和 10958 条真实提示词的规则库",
+  "七维决策与反默认清单，引导从想法到提示词的转化",
+  "十三道关自检脚本 lint.py，检查结构、数值、矛盾等",
+  "反推参考图流程，默认输出 Layout 并支持框对齐核验",
+  "多引擎转译脚本 translate.py，支持 MOSS/NAI/Anima/Krea 2",
+  "切块看图与二十问盲读工具，辅助细节观察与诊断"
+ ],
+ "intro": "提示词工坊（prompt-craft）是一套基于实测数据的提示词写作方法，旨在帮助用户将「想画的东西」转化为可编译的提示词，并在出图后诊断问题所在。规则来自 174 张出图实验和 10958 条真实提示词，而非主观审美偏好。项目提供完整的文档结构、自检工具和跨引擎转译脚本，支持 MOSS、NAI、Anima、Krea 2 等模型。\n\n项目包含 main 完整版和 lite 轻量版，通过 SKILL.md 入口引导七维决策、反默认清单和模型翻译。references 目录下细分了审美内核、反推流程、症状诊断、词表查询等模块，scripts 目录提供切块看图、布局预览、十三道关自检、编译转译等实用脚本。\n\n上手时需按顺序执行预览、调整、自检、编译/转译，避免布局错误。三条铁律强调一图一主张、明度先于色彩、阴影最亮处必须暗于亮部最暗处，帮助用户规避常见陷阱。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "按 entry.md 的 00–10 填槽位，产出 draft.json",
+  "python scripts/preview.py draft.json --out layout.png  # 预览布局",
+  "python scripts/lint.py draft.json  # 十三道关自检",
+  "python scripts/compile_prompt.py draft.json --output out.txt  # 编译成 MOSS 格式",
+  "python scripts/translate.py draft.json --target all  # 或一键转译到其他引擎"
+ ],
+ "summary": "提示词工坊是一套基于实验数据的提示词写作方法，帮助用户把模糊的绘画想法转化为可编译的提示词，并在出图后定位问题。它提供七维决策、反推参考图、十三道关自检和跨引擎转译等工具，适合需要精确控制构图与风格的 AI 绘画创作者，以及希望系统化提升提示词质量的开发者。",
+ "tagline": "从想法到可编译提示词的实验驱动写作方法"
+}

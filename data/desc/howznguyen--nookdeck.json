@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望用旧手机或平板扩展电脑操作方式的用户，以及需要远程查看 AI 编码工具状态、控制智能家居的开发者。",
+ "date": "2026-11-29",
+ "features": [
+  "在手机浏览器中使用，无需安装 App，不依赖账号或云服务",
+  "拖拽式网格布局，支持多种磁贴样式、颜色、图标和主题包",
+  "应用启动、按键组合、文本输入、Shell 命令、宏与截图等快捷操作",
+  "CPU、内存、网络等系统监控，以及 Claude、Codex 配额和会话显示",
+  "可选 hooks 支持在手机上回答 Claude Code 的权限提示与选择题",
+  "Home Assistant 控制、Webhook 自动化、插件商店和 MCP server"
+ ],
+ "intro": "Nookdeck 是一个运行在电脑上的小型 agent，通过 Wi-Fi 向手机浏览器提供触屏控制面板，把旧手机或平板变成类似 Stream Deck 的快捷控制台。手机端无需安装 App，也不依赖账号或云服务，iPhone、iPad 和 Android 设备都能用。\n\n面板由固定网格的方形磁贴组成，可在 http://localhost:7420/manage/ 的拖拽管理页中布局。功能涵盖应用与网址快捷启动、按键组合、文本输入、Shell 命令、宏、媒体与音量键、截图，以及 CPU、内存、网络等系统监控。它还提供 Claude、Codex 等 AI 编码工具的配额与会话显示，并可通过可选 hooks 在手机上回答 Claude Code 的权限提示和选择题。\n\n此外支持 Home Assistant 设备控制、Now Playing、时钟、天气、音板、通知、Webhook 自动化、插件商店和主题包。项目提供 MCP server，可让 AI 助手代为排布布局。macOS 为主要目标平台，Windows 和 Linux 处于实验阶段。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载 Nookdeck.dmg（Mac）或 Nookdeck-Setup.exe（Windows）并安装",
+  "Mac 上打开 dmg 将 Nookdeck 拖入 Applications 后启动；Windows 运行安装程序",
+  "在菜单栏或系统托盘点击 Nookdeck，选择 Pair a phone… 获取二维码和 PIN",
+  "确保手机与电脑在同一 Wi-Fi，用手机浏览器扫码配对",
+  "访问 http://localhost:7420/manage/ 拖拽配置面板布局"
+ ],
+ "summary": "Nookdeck 让旧手机或平板通过浏览器变成电脑的触屏控制面板，电脑端运行一个小型 agent 即可，无需在手机装 App，也不依赖账号或云端。它适合想用实体按键式界面快速启动应用、执行命令、查看系统状态，或在手机上处理 Claude Code 权限提示、控制 Home Assistant 设备的场景。",
+ "tagline": "把旧手机变成电脑的触屏控制面板"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要现代 Web 界面、Anima 模型深度支持以及可编程 API 的 AI 图像创作者和开发者。也适合在消费级 GPU 或 Apple Silicon 上运行 Stable Diffusion 工作流的用户。",
+ "date": "2026-11-29",
+ "features": [
+  "无 Gradio 的 React 19 单页界面，支持明暗主题、手机布局和键盘操作",
+  "持久化任务队列与 REST API，支持优先级和线性多阶段管线",
+  "Anima 2B / 2.9B / 3.8B 深度集成，含 LoRA、ControlNet-LLLite 和预设基线",
+  "非节点的可组合工作流：Recipes 与线性管线，支持上游阶段缓存复用",
+  "图库面板、资产谱系、参数对比和画布内嵌暂存等创作管理工具",
+  "可选 worker 进程隔离与多 GPU 池（预览功能），支持 Apple Silicon MLX"
+ ],
+ "intro": "Forge Neo Remi 是 Stable Diffusion WebUI Forge Neo 的下游发行版，专注于 Anima 模型系列，同时支持 SDXL、Flux 等现代 DiT 模型。它用 FastAPI + React 19 单页应用替代了传统的 Gradio 界面，提供更快的响应速度和更现代的交互体验。\n\n项目内置持久化任务队列和 REST API，支持非节点的可组合工作流（Recipes 和线性多阶段管线），并针对 8–24 GB 消费级 GPU 和 Apple Silicon 统一内存做了优化。Anima 集成覆盖 2B / 2.9B / 3.8B 模型，包含 LoRA、ControlNet-LLLite 重映射和预设安全基线。\n\n需要注意的是，这是一个独立的下游分支，并非 Forge Neo 官方版本。为旧 Gradio UI 编写的第三方扩展需要移植到 remi.ui 才能使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone --branch remi https://github.com/beautifulrem/forge-neo-remi.git forge-neo-remi",
+  "进入目录：cd forge-neo-remi",
+  "Linux/macOS 运行 ./webui.sh，Windows 运行 webui-user.bat",
+  "首次启动会自动安装依赖并构建前端，完成后访问 http://127.0.0.1:7860/",
+  "将模型文件放入对应的 models/ 子目录，在 Generate 页选择 Anima Remi Presets 开始生成"
+ ],
+ "summary": "Forge Neo Remi 是一个面向 Anima 模型系列的 Stable Diffusion WebUI 发行版，用 React 单页应用替代 Gradio，提供更快的界面和持久化任务队列。它适合希望在消费级 GPU 或 Apple Silicon 上使用 Anima、SDXL、Flux 等模型进行图像生成的用户，并支持 LoRA、ControlNet 和可组合的非节点工作流。",
+ "tagline": "基于 Forge Neo 的 Anima 优先 AI 图像生成工作台"
+}

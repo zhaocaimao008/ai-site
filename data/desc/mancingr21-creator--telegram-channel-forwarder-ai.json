@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要管理 Telegram 频道内容、希望用 AI 辅助改写和审核再转发的 Windows 用户。",
+ "date": "2026-11-29",
+ "features": [
+  "实时监控并转发 Telegram 频道的新帖子，支持公开、私有和受限频道",
+  "使用 Gemini 进行 AI 改写，可调整语气、总结长文或翻译内容",
+  "自动清理 @提及、外部链接、标签和推广尾注",
+  "通过审核机器人预览、编辑或跳过待发布内容",
+  "所有 API 密钥和会话凭证仅保存在本地",
+  "提供 CustomTkinter 桌面界面和引导式设置向导"
+ ],
+ "intro": "Telegram Channel Forwarder AI 是一个面向 Windows 的社区驱动工具，用于监控 Telegram 频道的新帖子，并将内容转发到目标频道。它内置 AI 改写功能，可以调整语气、总结长文或翻译成其他语言，还能清理 @提及、外部链接、标签和推广尾注。\n\n工具提供审核机器人，通过内联键盘让你在发布前预览、编辑或跳过改写后的帖子。所有配置和密钥都保存在本地，不会上传到外部服务器。界面基于 CustomTkinter，包含实时日志和引导式设置向导。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确保系统为 Windows 10/11，并安装 PowerShell 5.1 或 7+",
+  "访问项目主页，点击 PowerShell 设置按钮下载脚本",
+  "在配置文件中填写 telegram_api_id、telegram_api_hash、bot_token、destination_channel 和 ai_provider_key 等必填项",
+  "保存配置并重启程序，即可开始转发"
+ ],
+ "summary": "Telegram Channel Forwarder AI 是一个 Windows 桌面工具，用于监控 Telegram 频道的新帖子并转发到目标频道。它通过 AI 改写调整语气、总结或翻译内容，并清理多余元素，还提供审核机器人让发布前可预览和编辑。适合需要管理频道内容、希望用 AI 辅助改写和审核的 Windows 用户。",
+ "tagline": "Windows 上的 Telegram 频道转发工具，支持 AI 改写与审核"
+}

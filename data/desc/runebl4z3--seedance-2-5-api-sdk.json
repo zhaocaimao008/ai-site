@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要以编程方式调用 Seedance 视频生成能力的 Python 开发者，以及希望快速集成文生视频、图生视频或视频编辑流程的团队。",
+ "date": "2026-11-29",
+ "features": [
+  "统一客户端覆盖文生视频、图生视频、首尾帧、参考生视频、视频编辑和视频延长六种工作流",
+  "支持原生 4K 分辨率与最长 30 秒片段，分辨率通过 resolution 参数选择",
+  "提供 Spicy 低审核路由，通过 spicy=True 或 -spicy- 路由标识启用",
+  "omni_reference 单次请求最多接受 30 张图片、10 个视频和 10 个音频作为参考",
+  "支持可复现 seed、本地文件上传和多种宽高比",
+  "Flash 系列方法签名与旗舰版一致，最高 720p，适合快速生成"
+ ],
+ "intro": "这是一个面向字节跳动 Seedance 与 Flash 视频模型的 Python 客户端，把文生视频、图生视频、首尾帧、参考生视频、视频编辑和视频延长等流程统一到一套提交-轮询接口下。开发者只需创建一个客户端，调用对应方法拿到 request_id，再通过 wait_for_completion 或 get_result 获取结果。\n\nSDK 支持原生 4K 和最长 30 秒片段，分辨率以参数形式选择，不改变提示词或媒体参数；同时提供 Spicy 低审核路由、可复现 seed、本地文件上传以及多种宽高比。Flash 系列方法签名与旗舰版一致，但最高 720p，适合更快周转。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 SDK 并设置环境变量 SEEDANCE_API_KEY（或初始化时传入 api_key）",
+  "创建客户端：from seedance_api import SeedanceAPI; api = SeedanceAPI()",
+  "调用生成方法，例如 api.text_to_video(prompt=\"...\", aspect_ratio=\"16:9\", duration=5, seed=42)",
+  "使用 api.wait_for_completion(job[\"request_id\"]) 轮询并获取结果，输出视频在 result[\"output\"][\"video\"]"
+ ],
+ "summary": "这个项目是字节 Seedance 与 Flash 视频模型的 Python SDK，把文生视频、图生视频、首尾帧、参考生视频、视频编辑和视频延长统一成提交-轮询接口。适合需要以编程方式生成或编辑视频的开发者，支持 4K、30 秒片段、低审核路由和可复现 seed，Flash 系列则提供最高 720p 的快速选项。",
+ "tagline": "字节 Seedance 视频模型的 Python SDK"
+}

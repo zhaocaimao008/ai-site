@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望快速生成交互式视觉解释的开发者、教育工作者和普通用户，尤其适用于算法、系统、物理设备等主题的讲解。",
+ "date": "2026-11-29",
+ "features": [
+  "将一行提示转化为交互式 3D 剖视图或触觉式讲解",
+  "生成独立的离线 HTML 文件，支持明暗主题和实时遥测",
+  "内置离线 Kokoro 语音解说和 What-If 变体",
+  "提供 Tune 滑块和模型验证的“Now You Try”挑战",
+  "在无头 Chrome 中验证，并由两个独立审查者签署确认",
+  "支持 Claude Code、Codex 和 Antigravity 等智能体"
+ ],
+ "intro": "Visualize 是一个 Agent Skill，能把一行请求转化为分步的视觉解释。它生成一个独立的离线 HTML 文件，包含交互式 3D 环绕或触觉式 2D 仪表、明暗主题、实时等宽字体遥测、离线 Kokoro 语音解说、What-If 变体、Tune 滑块，以及一个经过模型验证的“Now You Try”挑战。\n\n项目支持 Claude Code、Codex 和 Antigravity 等兼容 Agent Skills 的智能体。它使用两个确定性的、颜色锁定的渲染引擎，由统一的无边框导演外壳自动路由每个提示。生成的页面在无头 Chrome 中验证，并由两个独立的、全新上下文的审查者签署确认。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库到智能体的 skills 文件夹并安装依赖：git clone https://github.com/Aaryan1524/Visualize.git ~/.claude/skills/visualize && cd ~/.claude/skills/visualize && npm install",
+  "打开新会话，输入请求：/visualize explain how a V6 engine works",
+  "在 Codex 中，输入：$visualize explain how a V6 engine works"
+ ],
+ "summary": "Visualize 是一个 Agent Skill，能把一句话请求变成可交互的 3D 剖视图或触觉式讲解。它生成独立的离线 HTML 页面，包含语音解说、明暗主题和实时遥测，并经过模型验证和独立审查。适合需要快速制作算法、系统或物理设备交互式解释的开发者与教育者。",
+ "tagline": "将一句话提示变成可交互的3D或触觉式讲解"
+}

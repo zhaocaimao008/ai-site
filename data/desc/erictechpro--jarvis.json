@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望用语音操作电脑、并已有本地笔记体系的开发者和进阶用户。",
+ "date": "2026-11-29",
+ "features": [
+  "按住快捷键语音对话，回答以语音输出",
+  "读取屏幕内容，在界面上指认、圈画或点击",
+  "以本地笔记文件夹作为记忆和上下文来源",
+  "支持 Gemini、Claude、ChatGPT 及本地模型",
+  "提供可配置的安全开关与只读保护"
+ ],
+ "intro": "Jarvis 是一个跨平台的桌面 AI 助手，支持 macOS、Windows 和 Linux。按住快捷键说话后，它会读取你的笔记作为上下文，用语音回答，并能在屏幕上指出、圈画或点击目标，也可以调用工具完成操作。\n\n它把本地笔记文件夹当作“第二大脑”，每次对话都从 AGENTS.md 开始，按约定读取 _context、引用 _raw、把结果写入 _research。模型方面支持 Gemini、Claude、ChatGPT 以及 Ollama、LM Studio 等本地模型。\n\n安全默认值偏保守：文件编辑、命令执行和应用控制默认关闭，风险步骤会先询问，_raw 目录只读，且不收集遥测数据。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux 运行：curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh | bash",
+  "Windows PowerShell 运行：curl.exe -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.ps1 | powershell -NoProfile -ExecutionPolicy Bypass -Command -",
+  "或从源码构建：git clone https://github.com/EricTechPro/jarvis.git && cd jarvis/showcase/tauri && (cd sidecar && npm ci && npm test) && ./build.sh",
+  "准备 Rust、Node.js 22+ 和 Tauri 依赖",
+  "按住 ⌃ + ⌥ 开始说话"
+ ],
+ "summary": "Jarvis 是一个桌面端语音 AI 助手，让你按住快捷键说话，它读取屏幕和本地笔记后给出语音回答，还能在屏幕上指认、圈画或点击。它把笔记文件夹当作长期记忆，支持 Gemini、Claude、ChatGPT 和本地模型，适合希望用语音辅助操作电脑、并已有笔记习惯的用户。",
+ "tagline": "能看屏幕、会指会画的桌面语音助手"
+}

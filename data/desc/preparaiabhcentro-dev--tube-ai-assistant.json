@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望自动化运营无露脸 YouTube 频道的创作者，以及想了解 AI 视频生产流水线的开发者。",
+ "date": "2026-11-29",
+ "features": [
+  "端到端自动化：从主题到定时上传，全程无需人工干预",
+  "LLM 脚本撰写与 Edge TTS 自然旁白生成",
+  "自动从 Pexels 获取素材，或通过 Replicate、fal.ai 等生成 AI 片段",
+  "FFmpeg 自动剪辑合成，包含背景音乐和转场",
+  "AI 生成缩略图并自动叠加文字",
+  "Telegram 机器人控制：支持自然语言指令、状态查询、队列管理"
+ ],
+ "intro": "Tube AI Assistant 是一个通过 Telegram 机器人控制的全自动视频生产工具。用户只需发送一个主题，它就能依次完成 LLM 撰写脚本、Edge TTS 生成旁白、从 Pexels 获取素材、FFmpeg 剪辑合成、AI 生成缩略图，并定时上传到 YouTube。整个流程支持断点续跑，中断后可从上次完成的步骤继续。\n\n项目强调社区驱动和可替换性：每个环节的提供商（如 LLM、图像生成、素材源）都可以更换，且默认使用 OpenRouter、Pexels、Edge TTS、Pollinations.ai 等服务的免费或可访问层级，降低使用成本。用户可以通过自然语言或命令与机器人交互，控制发布节奏、调整主题队列、查看分析数据。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确保系统为 Windows 10/11 (x64)，已安装 PowerShell 5.1+ 并连接互联网",
+  "运行 PowerShell 安装脚本（README 中提供的安装按钮链接）",
+  "首次启动时按照内置向导完成配置：选择 AI 服务、图像提供商、素材源、填写 Telegram Bot Token 和频道信息",
+  "通过 Telegram 向机器人发送主题或使用 /forzaora <topic> 命令立即开始生成视频"
+ ],
+ "summary": "Tube AI Assistant 是一个通过 Telegram 机器人控制的全自动视频生产工具，适合希望批量制作无露脸 YouTube 视频的创作者。它把脚本撰写、语音合成、素材获取、剪辑、缩略图生成和定时上传串成一条流水线，用户只需发送主题即可等待成品。项目默认使用免费或可访问层级的服务，并支持断点续跑和自然语言控制。",
+ "tagline": "Telegram 机器人驱动的视频自动生产流水线"
+}

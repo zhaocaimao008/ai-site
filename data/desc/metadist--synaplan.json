@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望自托管 AI 助手、注重数据隐私和成本控制的团队与开发者，也适合需要将 AI 集成到多个工作渠道的企业。",
+ "date": "2026-11-29",
+ "features": [
+  "基于自有文档构建知识库，支持 RAG",
+  "混合使用本地与云端 AI 模型，每条回答显示成本",
+  "多渠道接入：网站、WhatsApp、邮件、Outlook、Nextcloud 等",
+  "智能规划器按需分配模型，控制成本",
+  "支持人工审批流程，确保关键操作安全",
+  "提供 MCP 接口，可连接 Claude Code 等客户端"
+ ],
+ "intro": "Synaplan 是一个开源的 AI 平台，让你在自己的服务器或云端搭建智能助手。它基于你自己的文档构建知识库，并支持本地模型（如 Ollama）与云端模型（OpenAI、Anthropic、Google 等）混合使用，每条回答都会显示所用模型和成本。\n\n助手可以部署在网站、WhatsApp、电子邮件、Outlook、Nextcloud 和 ownCloud 等多个渠道，实现统一的知识和模型管理。平台还提供规划器，只在关键任务上使用昂贵模型，并支持人工审批邮件或工单发送。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确保已安装 Docker 和 Compose v2，且内存至少 8 GB",
+  "克隆仓库：git clone https://github.com/metadist/synaplan.git",
+  "进入目录并启动：cd synaplan && make up",
+  "打开 http://localhost:5173，使用 admin@synaplan.com / admin123 登录",
+  "首次启动会下载镜像，约需 5–15 分钟；之后可添加自己的 API 密钥或使用本地模型"
+ ],
+ "summary": "Synaplan 是一个开源自托管的 AI 平台，帮助你将自有文档变成知识库，并让同一个助手在网站、WhatsApp、邮件、Outlook 和 Nextcloud 等渠道回答问题。它支持本地与云端模型混合使用，每条回答都显示成本，适合需要数据隐私和成本可控的团队。",
+ "tagline": "开源 AI 平台：统一管理知识、模型与多渠道对话"
+}
