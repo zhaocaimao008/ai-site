@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速跑起 SDXL 本地出图、又不想折腾环境配置的用户和开发者。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton，免去手动配置依赖",
+  "支持 GGUF 与 FP8 量化，适配 8GB 至 24GB 显存",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 API 服务",
+  "便携目录统一存放模型、LoRA 与工作流 JSON"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的预配置发行包，把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，目标是省去手动配置 Python 环境和编译 C++ wheel 的步骤，解压后即可启动。\n\n项目提供本地 WebUI 和 API 服务，默认监听 127.0.0.1:7860，并支持 GGUF 与 FP8 低显存量化，针对 8GB 到 24GB 的 NVIDIA RTX 显卡做内存卸载优化。模型、LoRA 和工作流 JSON 统一放在一个便携目录中管理。\n\n需要注意，README 中的下载与安装入口指向仓库内的 guides/install.md，并未给出可直接执行的安装命令；仓库结构也只列出少量文件，实际功能需以该指南为准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开仓库中的 guides/install.md 发布与下载页面",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "这个项目把 SDXL 本地推理所需的环境打包成 Windows 便携发行版，内置 CUDA、Triton 和量化运行时，省去手动配置 Python 与编译依赖的麻烦。它提供本地 WebUI 和 API 服务，支持低显存量化，适合想在 Windows 上直接跑图、不愿折腾环境的用户。",
+ "tagline": "Windows 上开箱即用的 SDXL 本地推理整合包"
+}

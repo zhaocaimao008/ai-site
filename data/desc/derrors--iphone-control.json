@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Linux 或 macOS 上自动化真实 iPhone 的开发者，以及希望让 Claude Code、Codex 等 MCP 客户端直接操作手机的用户。",
+ "date": "2026-11-30",
+ "features": [
+  "截屏与区域缩放、点击、滑动、长按、文本输入（含中文）和硬件按键操作",
+  "读取 UI 元素树，按文本点击元素，启动和关闭应用，打开 URL，等待文本出现",
+  "动作可在界面稳定后返回结果屏幕，iphone_batch 单次调用最多执行 20 个步骤",
+  "断线、重插和手机重启后自动恢复，WebDriverAgent 卡住或临近过期时自动重启并重新签名",
+  "AI 任务可随时暂停、接管或停止，支付、删除、发送等操作需人工确认",
+  "doctor 诊断命令逐层检查 USB 到上层链路，并给出修复建议"
+ ],
+ "intro": "iphone-control 是一个用 Rust 编写的工具，目标是在 Linux 或 macOS 上通过 USB 控制真实的 iPhone 或 iPad，并把这些操作以 MCP 工具的形式暴露给 AI agent。它不依赖 Xcode，也不需要付费开发者账号或越狱，整个项目以单个 Rust 二进制形式分发。\n\n项目分为三层：核心是常驻守护进程，负责持有设备并提供 MCP 工具，支持断线重连、设备重启恢复，以及暂停、接管和确认 AI 任务；访问层支持本机通过 stdio 连接，也支持远程通过 HTTP MCP 连接；可选的控制页面可以在浏览器中查看实时屏幕并手动操作。\n\n设备控制按 iOS 版本分两条路径：iOS 27 及以上使用系统辅助功能读取屏幕、HID 执行点击滑动、CoreDevice 启动应用，无需在手机上安装任何东西；iOS 17 至 26 则通过 WebDriverAgent 实现，需要用免费 Apple ID 签名，并在 7 天描述文件过期前重新签名。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备一台 iOS 27 及以上（推荐）或 iOS 17 及以上的 iPhone 或 iPad，用数据线连接，并准备 macOS 11+ 或 Linux 机器",
+  "在 macOS 或 Linux 上执行 README 提供的一键安装脚本：curl -fsSLo iphone-control-install.sh https://github.com/Derrors/iphone-control/releases/latest/download/insta",
+  "在本机通过 stdio 将 iphone-control mcp 接入 Claude Code、Codex 或其他 MCP 客户端",
+  "需要远程访问时，启动 viewer 服务并通过 HTTP MCP（/mcp）或 mcp --url 连接另一台机器上的手机",
+  "遇到问题时运行 doctor 命令，按提示逐层排查 USB 与设备连接"
+ ],
+ "summary": "这个项目让 AI agent 能够操作插在 Linux 或 macOS 上的真实 iPhone 或 iPad，并把截屏、点击、输入、启动应用等能力封装成 MCP 工具。它适合需要在没有 Mac 和 Xcode 的环境里做 iOS 自动化，或希望让 Claude Code 等客户端直接控制手机的场景，同时提供人工接管和确认机制。",
+ "tagline": "让 AI agent 通过 MCP 操控 USB 连接的 iPhone"
+}

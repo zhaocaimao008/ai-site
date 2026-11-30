@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上本地运行 AI 图像生成、又不想折腾 Python 依赖和编译环境的用户与开发者。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 低显存量化，面向 8GB 至 24GB 的 NVIDIA RTX 显卡",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API 端点",
+  "模型、LoRA 与工作流 JSON 统一存放在便携目录中"
+ ],
+ "intro": "Fooocus AI 是一个面向 Windows 10/11（x64）的预配置本地推理发行版，打包了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目标是免去手动配置 Python 环境和编译 C++ wheel 的步骤，解压后即可启动。\n\n项目提供本地 WebUI 与 API 服务，默认监听 127.0.0.1:7860 并自动打开浏览器；模型、LoRA 和工作流 JSON 集中放在同一个便携目录中。README 还给出了 config/settings.json 的默认配置示例，包含量化方式、注意力后端和服务器端口等字段。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "Fooocus AI 把 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成 Windows 10/11 x64 的便携发行版，省去手动配置 Python 环境和编译依赖的步骤。启动后同时提供本地 WebUI 和 API 服务，模型与 LoRA 集中存放，适合想在 Windows 上本地跑 AI 图像生成、又不想折腾环境的用户。",
+ "tagline": "Windows 本地 AI 图像生成便携 WebUI 运行环境"
+}

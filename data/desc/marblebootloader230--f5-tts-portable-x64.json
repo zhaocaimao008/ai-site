@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 本地运行 F5-TTS 语音合成、不想折腾 Python 环境和 CUDA 编译的开发者与普通用户。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton，Windows x64 环境开箱即用",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI 和 OpenAI 兼容 API 服务",
+  "便携式模型与 LoRA 目录，集中管理检查点和工作流"
+ ],
+ "intro": "F5-TTS 是一个面向 Windows 10/11（x64）的预配置发行版，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，无需手动编译 C++ wheel 或处理全局 Python 环境冲突。\n\n项目提供 GGUF 与 FP8 低显存量化方案，针对 8GB、12GB、16GB 和 24GB 的 NVIDIA RTX 显卡进行内存卸载优化，并集成 FlashAttention-2 与 SageAttention 加速内核。启动后会同时运行本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 端点，模型、LoRA 与工作流 JSON 都放在同一个便携目录中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 F5-TTS Setup & Download Portal（v3.2.7）页面",
+  "选择安装方式：使用页面上的 Windows 10/11 快速安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "在 config/settings.json 中检查本地配置",
+  "运行应用程序，启动后访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "F5-TTS 的 Windows 便携发行版把 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包在一起，省去手动配置 Python 环境和编译依赖的步骤。它适合想在本地跑语音合成、显存从 8GB 到 24GB 的 Windows 用户，启动后可直接使用 WebUI 和 OpenAI 兼容 API。",
+ "tagline": "Windows 上开箱即用的 F5-TTS 本地语音合成环境"
+}

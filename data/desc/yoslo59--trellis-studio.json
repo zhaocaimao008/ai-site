@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合需要本地生成 3D 资产的游戏开发者、3D 艺术家和技术美术，也适合希望用 API 自动化资产管线的团队。",
+ "date": "2026-11-30",
+ "features": [
+  "本地 TRELLIS.2 图像转 3D 生成，支持纹理与几何调整",
+  "UniRig 骨骼绑定与蒙皮权重预测，支持人形和生物动画预设",
+  "PBR 材质查看与编辑，支持粗糙度、金属度调节",
+  "批量队列处理，最多 30 张图片，支持失败重试",
+  "资产库管理：搜索、筛选、标签、文件夹、回收站",
+  "导出到 Blender、Unity、Unreal Engine，支持 LOD 与游戏准备",
+  "提供 REST API 和 MCP 工具，支持自动化流程"
+ ],
+ "intro": "TRELLIS Studio 是一个基于 Microsoft TRELLIS.2 和 UniRig 的本地 3D 资产创作工具。它可以将参考图片生成带纹理的 3D 模型，并支持材质与几何调整、人形与生物骨骼绑定、动画预览，以及导出到 Blender、Unity 或 Unreal Engine。项目提供 Windows 安装包和 Linux 源码安装方式，所有生成与处理都在本地完成。\n\n工作区涵盖创建、队列、集合管理、审查、动画、准备、历史、展示、传输和自动化。你可以批量生成图片、管理资产库、检查 PBR 材质与拓扑，还能通过 REST API 或 MCP 工具进行自动化操作。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 Windows Setup 并校验 SHA256SUMS.txt",
+  "运行安装程序，选择 Desktop 或 Server 模式",
+  "在 Workshop 中导入 GLB 试用查看器",
+  "在 Setup 中选择 TRELLIS.2 image-to-3D 并点击 Check this PC 验证硬件",
+  "Linux 用户可克隆仓库后运行 ./install-studio.sh，再用 ./start-studio.sh 启动"
+ ],
+ "summary": "TRELLIS Studio 是一个在本地把参考图片转成带纹理 3D 模型的工具，基于 TRELLIS.2 和 UniRig，能完成生成、材质调整、骨骼绑定和动画预览，并导出到 Blender、Unity 或 Unreal。它适合需要离线处理 3D 资产、管理生成队列和资产库的游戏开发者与 3D 创作者，也提供 API 和 MCP 供自动化集成。",
+ "tagline": "本地运行的图像转3D资产工作室，支持绑定与动画"
+}

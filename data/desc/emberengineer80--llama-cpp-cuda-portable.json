@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上直接运行 GGUF 模型、不想自行编译 CUDA 依赖的开发者与本地推理用户。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 量化，针对 8GB~24GB 显存的 RTX 显卡做内存卸载",
+  "集成 FlashAttention-2 与 SageAttention 注意力内核",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API",
+  "模型、LoRA 与工作流 JSON 集中在单一便携目录"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 llama.cpp 预配置发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目标是省去手动编译 C++ wheel 和配置全局 Python 环境的麻烦。\n\n项目提供本地 WebUI 与 OpenAI 兼容 API 服务，默认监听 127.0.0.1:7860，并把模型、LoRA 和工作流 JSON 统一放在一个便携目录中。README 还给出了针对 8GB 至 24GB 显存 RTX 显卡的低显存量化与内存卸载方案。\n\n需要注意的是，README 中的下载入口指向第三方站点而非 GitHub Releases，安装步骤也依赖该页面的命令，使用前建议先核实来源与文件安全性。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 下载页面",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 llama.cpp 在 Windows 上运行所需的 CUDA 12.8、Triton 和量化运行时打包成便携发行版，免去手动编译依赖和环境冲突。它提供本地 WebUI 与 OpenAI 兼容 API，并针对不同显存的 RTX 显卡给出 GGUF/FP8 量化与内存卸载方案，适合想在 Windows 上直接跑本地模型的用户。下载入口在第三方站点，使用前需自行核实。",
+ "tagline": "Windows 上开箱即用的 llama.cpp CUDA 便携推理包"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速跑起 Stable Diffusion 出图、又不想折腾环境配置的开发者和普通用户。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8、Triton 与 FlashAttention-2，无需手动编译依赖",
+  "支持 GGUF 与 FP8 量化，适配 8GB 至 24GB 显存的 RTX 显卡",
+  "提供 SageAttention 等加速注意力内核",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "模型、LoRA 和工作流 JSON 统一放在便携目录中管理"
+ ],
+ "intro": "这个仓库面向 Windows 10/11（x64）用户，提供一套预配置的 Stable Diffusion Forge 运行环境，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目标是免去手动配置 Python 环境和编译 C++ wheel 的步骤。\n\n它支持 GGUF 与 FP8 低显存量化，针对 8GB 到 24GB 的 NVIDIA RTX 显卡做内存卸载优化，并可通过 SageAttention 等注意力内核加速生成。启动后会同时提供本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点，模型、LoRA 与工作流文件集中放在一个便携目录中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Release Portal 下载页面",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "运行程序，浏览器访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 Stable Diffusion Forge 在 Windows 10/11 上运行所需的环境打包好，包含 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化支持，省去手动配置 Python 与编译依赖的麻烦。它适合显存有限的 NVIDIA RTX 用户在本机出图，启动后可直接使用浏览器 WebUI 和 API 服务。",
+ "tagline": "Windows 上开箱即用的 Stable Diffusion Forge 便携推理环境"
+}

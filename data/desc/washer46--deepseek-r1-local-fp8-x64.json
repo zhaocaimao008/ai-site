@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "希望在 Windows 上本地运行 DeepSeek R1、又不想自行配置 CUDA 与 Python 依赖的开发者与进阶用户。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 低显存量化，面向 8GB 至 24GB 的 NVIDIA RTX 显卡",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API",
+  "便携式模型、LoRA 与工作流目录管理"
+ ],
+ "intro": "这个项目面向 Windows 10/11 x64 用户，提供一套预配置的本地推理发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n它同时启动浏览器交互界面（127.0.0.1:7860）和 OpenAI 兼容 API 端点，模型权重、LoRA 与工作流 JSON 都放在同一个便携目录中。README 还给出了 config/settings.json 的默认配置示例，包括量化方式与注意力后端等字段。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查并修改 config/settings.json 中的本地配置",
+  "运行应用程序，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目为 Windows 10/11 x64 用户提供一套预配置的本地推理发行包，内置 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时，省去手动配置 Python 环境和编译依赖的步骤。启动后会同时提供浏览器交互界面和 OpenAI 兼容 API，适合想在本地显卡上运行 DeepSeek R1、又不想折腾环境的开发者。",
+ "tagline": "Windows 本地运行 DeepSeek R1 的便携式 WebUI 与推理环境"
+}

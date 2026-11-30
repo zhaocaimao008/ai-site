@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速体验 LivePortrait、不想折腾 Python 依赖和编译环境的开发者与创作者。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB~24GB 显存的 RTX 显卡",
+  "集成 FlashAttention-2 与 SageAttention 加速内核",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 API 服务",
+  "模型、LoRA 与工作流 JSON 集中在便携目录管理"
+ ],
+ "intro": "这个仓库提供的是面向 Windows 10/11 x64 的 LivePortrait 便携发行版说明，版本为 v3.5.5。它把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，目标是免去配置全局 Python 环境和手动编译 C++ wheel 的步骤，直接启动使用。\n\n按 README 描述，项目附带本地 WebUI 和 API 服务，默认监听 127.0.0.1:7860，并提供针对 8GB 到 24GB 显存 NVIDIA RTX 显卡的量化与内存卸载选项。模型、LoRA 和工作流 JSON 统一放在一个便携目录中。\n\n需要注意，README 中的下载与安装入口指向第三方外部站点，仓库本身主要包含 README、配置文件和少量源码，使用前应自行核实来源与安全性。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中给出的 Release Portal 下载页面",
+  "选择在线安装命令，或下载离线 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的配置",
+  "启动应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "这个项目面向想在 Windows 上直接运行 LivePortrait 的用户，把 CUDA、Triton、注意力加速内核和量化运行时打包成便携发行版，省去配置 Python 环境和编译依赖的麻烦。它提供本地 WebUI 与 API 服务，并针对不同显存的 RTX 显卡给出量化与内存卸载选项，适合需要快速搭建本地人像动画推理环境的场景。",
+ "tagline": "Windows 本地运行的 LivePortrait 便携 WebUI 与推理环境"
+}

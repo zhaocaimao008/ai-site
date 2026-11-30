@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合已经在使用 Hermes Agent、希望为其加上语音交互能力的开发者，以及想在 Desktop 或消息应用里用语音与 agent 对话的用户。",
+ "date": "2026-11-30",
+ "features": [
+  "语音合成支持情绪与语气标签，覆盖 80 多种语言",
+  "可搜索社区语音库、克隆声音或按文字描述设计音色",
+  "语音转写支持说话人区分、时间戳和 SRT 字幕",
+  "CLI 与 Desktop 语音回复按句流式输出",
+  "通过 /fish 系列命令在聊天中完成配置、切换音色和查看余额"
+ ],
+ "intro": "这是 Fish Audio 官方为 Hermes Agent 开发的插件，让 Hermes 具备说话和听写能力。安装后，Hermes 在 CLI、Desktop 以及它支持的各消息应用中都能用 Fish Audio 的语音模型进行语音回复、朗读和语音转写。\n\n插件支持 Fish Audio 的 S3、S2 等模型，可用 [excited]、[whispering] 这类标签控制情绪和语气，也支持多说话人对话与自定义发音。语音库可搜索社区音色，也能克隆或通过文字描述设计新声音。语音转写方面，语音消息使用 transcribe-1-pro，实时听写则走原生 realtime 通道。\n\n配置通过聊天命令完成，/fish setup 会列出还缺什么，/fish preview 可试听效果。插件需要 Fish Audio API key，新账号可先用免费模型。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行 hermes plugins install fishaudio/fish-audio-hermes --enable --yes-deps 安装插件",
+  "在 https://fish.audio/app/api-keys 获取 API key，然后执行 hermes fish login 保存",
+  "在任意聊天中发送 /fish setup，按提示完成剩余配置",
+  "发送 /fish preview 试听语音效果"
+ ],
+ "summary": "这个插件把 Fish Audio 的语音合成与转写能力接入 Hermes Agent，让 agent 能在命令行、桌面端和消息应用里开口说话、听懂语音。它支持带情绪标签的语音、社区音色搜索、声音克隆与文字设计音色，也提供带说话人区分的转写和实时听写。适合想给 Hermes 加上语音交互的开发者，配置主要通过聊天里的 /fish 命令完成。",
+ "tagline": "为 Hermes Agent 接入 Fish Audio 语音能力的官方插件"
+}

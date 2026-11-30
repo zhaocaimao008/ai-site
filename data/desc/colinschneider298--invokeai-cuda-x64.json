@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上直接运行 InvokeAI 进行图像生成、又不想折腾环境依赖的开发者与创作者，尤其是使用 NVIDIA RTX 显卡的用户。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 低显存量化及内存卸载",
+  "集成 FlashAttention-2 与 SageAttention 加速内核",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "便携式模型、LoRA 与工作流目录管理"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 InvokeAI 预配置发行包，把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，省去手动配置 Python 环境和编译 C++ wheel 的步骤。\n\n项目提供 GGUF 与 FP8 低显存量化方案，针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡做内存卸载优化，并附带 FlashAttention-2 与 SageAttention 加速内核。启动后会同时运行本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 服务，模型、LoRA 与工作流 JSON 统一放在便携目录中管理。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal（docs/SETUP.md）",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载离线 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "这个项目把 InvokeAI 在 Windows 10/11 x64 上运行所需的 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时预先打包好，避免手动配置 Python 环境和编译依赖。启动后同时提供本地 WebUI 与兼容 OpenAI 的 API 服务，模型和 LoRA 放在便携目录中管理。适合想在 NVIDIA RTX 显卡上直接跑图像生成、又不愿折腾环境的用户。",
+ "tagline": "Windows 上开箱即用的 InvokeAI CUDA 便携包"
+}

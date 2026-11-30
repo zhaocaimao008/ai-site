@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要批量制作竖屏短视频的内容创作者、营销人员，以及希望通过 AI agent 自动化视频生成的开发者。",
+ "date": "2026-11-30",
+ "features": [
+  "100+ 种视觉风格，每种风格由文本描述定义，AI 为内容现场编码场景",
+  "支持英文（Kokoro）和越南语（VieNeu）本地配音，内置 6 种音乐风格和约 30 种音效",
+  "一次选择最多 12 种风格，用同一段内容批量生成多个视频",
+  "提供 MCP server、CLI 和 REST 接口，可接入 Claude、Codex 等 AI agent",
+  "支持 3 秒到 10 分钟的视频时长，长视频自动拆分为多个场景",
+  "支持导入真人出镜素材进行剪辑（beta），自动转写、去停顿、加字幕和缩放"
+ ],
+ "intro": "LumReels 是一个把文字内容转成 1080×1920 竖屏视频的工具。它不依赖素材库或拖拽模板，而是让 AI 根据每种视觉风格的文字描述，为你的内容现场编写 HTML/SVG/WebGL 场景，再渲染成带音乐、音效和英文或越南语配音的 MP4。\n\n项目内置 100 多种风格，每种风格只是一个文本文件，定义配色、字体、布局和节奏。你可以一次选择最多 12 种风格，用同一段内容批量生成多个视频。它还提供 MCP、CLI 和 REST 接口，方便 Claude、Codex 等 AI agent 直接创建、预览和渲染视频。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node 22+、ffmpeg 和 Google Chrome",
+  "git clone https://github.com/lumtekvn/lumreels.git && cd lumreels",
+  "npm install",
+  "npm start，打开 http://127.0.0.1:4400",
+  "选择风格、输入内容、设置时长和音频，点击 Create video"
+ ],
+ "summary": "LumReels 解决的是竖屏短视频制作中模板固定、素材受限的问题。它让 AI 按文字描述的风格为你的内容编写 HTML/SVG/WebGL 场景，再渲染成带音乐和配音的 9:16 MP4。适合需要批量产出多风格短视频的创作者，也适合通过 MCP、CLI 或 REST 让 AI agent 自动生成视频的开发者。",
+ "tagline": "用 AI 编码场景，把文字生成 9:16 竖屏视频"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要向 AI 智能体描述界面问题、演示流程的开发者，以及用录屏做 bug 报告、产品评审和异步沟通的团队。",
+ "date": "2026-11-30",
+ "features": [
+  "录制屏幕、摄像头和语音，并可在页面上绘制标注",
+  "将录制内容转换为含转写、关键片段和截图的 AREC 纯文本文件",
+  "通过 Claude Code 插件 /watch 观看 YouTube、Loom 链接或本地视频",
+  "支持 Codex、Cursor 等智能体读取 AREC 文件",
+  "本地转写，可选 Apple speech、Parakeet、Whisper 或本机模型",
+  "录制时同步上传，停止后即可获得免登录观看的分享链接"
+ ],
+ "intro": "Clipy 是一个开源的 AI 原生屏幕录制工具。录制屏幕、摄像头和语音后，它会把内容整理成人和 AI 智能体都能使用的形式：一个无需注册即可观看的分享链接，以及包含转写文本、关键片段和对应截图的 AREC 文件。\n\nAREC 是一种开放的纯文本格式，智能体可以直接读取其中的转写、点击、关键时间点和截图。把链接或文件路径交给 Claude Code、Codex、Cursor 等工具，它们就能理解你演示的内容。桌面应用和 CLI 都在本地完成转写与 AREC 生成，也可以选用本机运行的模型，让数据不离开设备。\n\n项目还提供 Claude Code 插件，可以 /watch 任意 YouTube、Loom 链接或本地视频，或安装录制插件后直接在对话中展示屏幕。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Claude Code 中执行 /plugin marketplace add clipy-recorder/clipy",
+  "执行 /plugin install watch@clipy，然后用 /watch <视频链接或文件> 提问",
+  "或安装 CLI：npm i -g @clipy/cli",
+  "执行 clipy agents install codex（或 cursor、claude）",
+  "执行 clipy context import \"https://www.youtube.com/watch?v=<id>\" 生成 recording.arec"
+ ],
+ "summary": "Clipy 是一款开源屏幕录制工具，录制屏幕和语音后，会生成包含转写文本、关键片段与截图的 AREC 文件，让 Claude Code、Codex、Cursor 等智能体能够读取你演示的内容。它适合用来做 bug 报告、产品评审、设计反馈等需要“演示而非描述”的场景，转写和文件生成可在本地完成。",
+ "tagline": "把屏幕录制转成 AI 智能体可读的 AREC 文件"
+}

@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合希望利用编码智能体自动化视频制作的开发者、内容创作者和团队，尤其是需要快速生成产品演示、教程或发布说明视频的用户。",
+ "date": "2026-11-30",
+ "features": [
+  "通过编码智能体自动生成完整视频，包括脚本、配音、画面和渲染",
+  "集成多种开源 AI 模型：Qwen3-TTS 语音合成、FLUX.2 图像生成、ACE-Step 音乐生成等",
+  "提供模板（sprint 回顾、产品演示、发布说明、教程等）和技能（Remotion、语音、音乐、3D 等）",
+  "支持品牌配置，将颜色、字体和声音应用到每个视频",
+  "包含语音、音乐、图像、字幕、响度检查、竖屏剪辑和发布到 YouTube 等工具",
+  "可选 Blender 支持，通过 JSON 文件控制 3D 场景和动画"
+ ],
+ "intro": "Agent Video Toolkit 是一个让编码智能体（如 Claude Code、Codex、OpenCode）在项目文件夹中协作制作视频的工具包。你只需告诉智能体想要的视频类型，它就能生成脚本、配音、画面并完成渲染，产出可直接使用的 MP4 文件。\n\n工具包主要依赖开源 AI 模型（如 Qwen3-TTS、FLUX.2、ACE-Step），部署在你自己的云 GPU 账户上运行，成本极低。它提供了模板、技能和工具，覆盖从语音合成、音乐生成、图像生成到视频剪辑、字幕、响度检查和发布的全流程。\n\n项目还包含品牌配置功能，可将你的颜色、字体和声音应用到每个视频中。所有示例视频均在该工作区内生成，展示了从 sprint 回顾到产品演示等多种场景。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/digitalsamba/agent-video-toolkit.git",
+  "cd agent-video-toolkit",
+  "uv sync",
+  "claude",
+  "在 Claude Code 中运行 /setup 配置云 GPU、存储和语音",
+  "运行 /video 创建第一个视频"
+ ],
+ "summary": "Agent Video Toolkit 是一个让编码智能体在项目文件夹中协作制作视频的工具包。你只需描述想要的视频，智能体就能生成脚本、配音、画面并渲染出 MP4 文件。它主要依赖开源 AI 模型，部署在自己的云 GPU 账户上运行，成本很低。适合需要快速制作产品演示、教程、发布说明等解释类视频的开发者与内容创作者。",
+ "tagline": "用编码智能体自动生成视频：脚本、配音、画面与渲染"
+}

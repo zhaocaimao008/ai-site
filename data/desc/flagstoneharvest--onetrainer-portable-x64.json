@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速搭建本地 AI 训练或推理环境、不想处理复杂依赖的开发者与爱好者。",
+ "date": "2026-11-30",
+ "features": [
+  "预集成 CUDA 12.8 与 Triton，开箱即用",
+  "支持 GGUF 与 FP8 低显存量化，优化内存卸载",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API",
+  "便携式模型与 LoRA 目录管理"
+ ],
+ "intro": "OneTrainer 是一个面向 Windows 10/11 x64 的预配置便携式发行版，集成了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时。它无需全局 Python 环境或手动编译 C++ wheel，解压即可运行。\n\n项目提供本地 WebUI 和 OpenAI 兼容 API 服务，支持模型与 LoRA 的便携目录管理，并针对 8GB 至 24GB 显存的 NVIDIA RTX 显卡做了内存卸载优化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Release Portal 链接",
+  "选择安装方式：使用门户页面的即时安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用程序启动 WebUI 和 API 服务"
+ ],
+ "summary": "OneTrainer 是一个 Windows 10/11 x64 的便携式 AI 训练与推理环境，预置 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，省去配置 Python 环境和编译依赖的麻烦。它适合想在本地快速运行模型训练或推理、并使用 WebUI 或 OpenAI 兼容 API 的开发者。",
+ "tagline": "Windows 便携式 AI 训练与推理环境"
+}

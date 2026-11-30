@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 本地快速运行 GPT-SoVITS 语音推理、不想手动配置 CUDA 和 Python 依赖的开发者与普通用户。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8 与 Triton，开箱即用的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 到 24GB 的 NVIDIA RTX 显卡",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力内核",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务",
+  "便携式模型与 LoRA 目录，集中管理 checkpoint、LoRA 和工作流 JSON"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 GPT-SoVITS 预配置发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不用自己编译 C++ wheel。\n\n项目提供一键启动的本地 WebUI 和 API 服务，默认监听 127.0.0.1:7860，同时开放 OpenAI 兼容接口。模型、LoRA 和工作流 JSON 都放在同一个便携目录中，方便整理和迁移。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 GPT-SoVITS Setup & Download Portal（v2.5.6）",
+  "选择安装方式：使用门户页给出的 Windows 10/11 快速安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "在 config/settings.json 中检查本地配置",
+  "运行应用程序，启动 WebUI 与 API 服务"
+ ],
+ "summary": "这个项目把 GPT-SoVITS 语音推理所需的 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化环境打包成 Windows 10/11 x64 便携发行版，省去手动配置 Python 依赖和编译 C++ wheel 的步骤。它适合想在本地 NVIDIA 显卡上快速跑起语音生成 WebUI 与 OpenAI 兼容 API 的开发者，模型和 LoRA 集中放在一个文件夹里便于管理。",
+ "tagline": "Windows 本地 GPT-SoVITS 语音推理便携包"
+}

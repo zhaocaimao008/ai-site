@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "希望在 Windows 上本地运行 CogVideoX 视频生成、又不想折腾环境配置的开发者和创作者。",
+ "date": "2026-11-30",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 运行环境，免去依赖冲突与手动编译",
+  "支持 GGUF 与 FP8 量化，针对 8GB 至 24GB 显存的 RTX 显卡做内存优化",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "模型、LoRA 与工作流 JSON 集中存放在便携目录",
+  "通过 config/settings.json 配置量化方式、注意力后端与端口"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 CogVideoX 本地推理整合包，预置了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目的是省去手动配置 Python 环境和编译 C++ wheel 的步骤。\n\n项目提供 GGUF 与 FP8 低显存量化方案，针对 8GB、12GB、16GB、24GB 的 NVIDIA RTX 显卡做了内存卸载优化，并附带一键启动的本地 WebUI 与 OpenAI 兼容 API 服务，默认监听 127.0.0.1:7860。模型、LoRA 和工作流 JSON 统一放在便携目录中管理。\n\n需要注意，README 中的下载与安装入口指向仓库内的 docs/QUICKSTART.md，实际安装包与发布信息需以该页面为准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 CogVideoX Setup & Download Portal（docs/QUICKSTART.md）",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查并修改 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 CogVideoX 视频生成模型打包成 Windows 10/11 x64 的便携运行环境，内置 CUDA 12.8、Triton 和 FlashAttention-2，并提供 GGUF、FP8 量化以适配不同显存的 RTX 显卡。启动后可同时使用本地 WebUI 和 OpenAI 兼容 API，适合想在 Windows 上本地跑视频生成、但不愿手动配置依赖的开发者与创作者。",
+ "tagline": "Windows 本地运行 CogVideoX 视频生成的便携整合包"
+}
