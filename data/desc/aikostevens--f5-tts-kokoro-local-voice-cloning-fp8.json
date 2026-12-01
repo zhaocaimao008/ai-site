@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 本地运行 F5-TTS 和 Kokoro 进行语音克隆、又不想折腾环境配置的开发者和创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "预打包 CUDA 12.8 与 Triton，Windows x64 开箱即用",
+  "GGUF 与 FP8 量化，支持 8GB 至 24GB 显存的 RTX 显卡",
+  "FlashAttention-2 与 SageAttention 加速推理",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API",
+  "便携式模型与 LoRA 目录，集中管理检查点和工作流"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的预配置语音克隆发行包，把 F5-TTS 和 Kokoro 两个 TTS 模型与 CUDA 12.8、Triton、FlashAttention-2 等运行时打包在一起，省去手动配置 Python 环境和编译 C++ 轮子的步骤。\n\n项目提供本地 WebUI 和 OpenAI 兼容 API 服务，启动后可在浏览器中操作。通过 GGUF 与 FP8 量化降低显存占用，适配 8GB 到 24GB 的 NVIDIA RTX 显卡，并支持 FlashAttention-2 与 SageAttention 加速。\n\n模型、LoRA 和工作流 JSON 集中放在便携目录中，方便迁移和管理。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 下载页面",
+  "选择在线安装命令或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 F5-TTS 和 Kokoro 两个语音克隆模型与 CUDA、Triton 等运行时打包成 Windows 便携发行版，省去手动配置 Python 环境和编译依赖的麻烦。它提供本地 WebUI 和 OpenAI 兼容 API，并通过 GGUF/FP8 量化降低显存占用，适合想在本地 RTX 显卡上做语音克隆和 TTS 生成的开发者与创作者。",
+ "tagline": "Windows 本地语音克隆 GUI，集成 F5-TTS 与 Kokoro"
+}

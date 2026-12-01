@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速运行 Stable Diffusion WebUI 的 AI 绘画用户和开发者，尤其是使用 NVIDIA RTX 显卡、不想折腾环境配置的人群。",
+ "date": "2026-12-01",
+ "features": [
+  "GGUF 与 FP8 低显存量化，优化 8GB 至 24GB 显存显卡的内存使用",
+  "一键启动本地 WebUI 和 OpenAI 兼容 API 服务器",
+  "预集成 CUDA 12.8 与 Triton，无需手动解决依赖冲突",
+  "便携式模型与 LoRA 目录，集中管理检查点和工作流文件",
+  "FlashAttention-2 与 SageAttention 加速注意力内核"
+ ],
+ "intro": "Automatic1111 是一个面向 Windows 10/11 x64 的预配置便携发行版，集成了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，旨在让用户无需手动配置 Python 环境或编译 C++ 扩展即可直接启动。\n\n该项目提供一键启动的本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 端点，并针对 8GB 至 24GB 显存的 NVIDIA RTX 显卡进行了内存卸载优化。模型、LoRA 和工作流 JSON 可集中存放在便携文件夹中，便于管理。\n\n根据 README，该版本还包含 SageAttention 加速内核，可提升生成吞吐量。项目以 MIT 协议开源，仓库中包含安装指南和默认配置文件。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Automatic1111 Setup & Download Portal (v1.6.1) 链接",
+  "选择安装方式：使用门户页面提供的 Windows 10/11 快速安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的本地设置",
+  "运行应用程序启动 WebUI 和 API 服务"
+ ],
+ "summary": "这个项目为 Windows 用户提供了一个预配置的 Stable Diffusion WebUI 便携包，内置 CUDA、Triton 和量化运行时，省去手动安装 Python 依赖和编译扩展的麻烦。它适合想在本地快速跑图、使用 GGUF/FP8 低显存量化或需要 OpenAI 兼容 API 的开发者与绘画爱好者。",
+ "tagline": "Windows 便携版 Stable Diffusion WebUI 整合包"
+}

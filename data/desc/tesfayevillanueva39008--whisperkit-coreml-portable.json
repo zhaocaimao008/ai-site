@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速搭建本地推理环境、又不想手动配置 CUDA 与 Python 依赖的开发者；但需先核实项目来源与真实性。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时",
+  "面向 8GB 至 24GB 显存的 NVIDIA RTX 显卡做低显存优化",
+  "模型、LoRA 与工作流 JSON 集中存放在便携目录",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API",
+  "通过 config/settings.json 配置后端、量化方式与端口"
+ ],
+ "intro": "这个仓库以 whisperkit-coreml 为名，提供一套面向 Windows 10/11 x64 的预配置运行环境，README 称其内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，无需处理全局 Python 环境冲突或手动编译 C++ wheel。\n\n按 README 描述，它支持在 8GB 到 24GB 显存的 NVIDIA RTX 显卡上做低显存量化与内存卸载，模型、LoRA 和工作流 JSON 集中放在一个便携目录中，并提供本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 服务。\n\n需要注意，仓库内容以安装引导页和配置示例为主，实际功能说明较为笼统，且名称中的 WhisperKit 通常指 Apple 平台的语音识别框架，与 README 描述的 CUDA 推理环境并不一致，使用前建议先核实来源与内容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Setup & Download Portal（guides/install.md）",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的配置",
+  "运行应用，访问 127.0.0.1:7860 使用本地 WebUI"
+ ],
+ "summary": "这个项目以 whisperkit-coreml 为名，提供 Windows 10/11 x64 的预配置推理环境，README 称其打包了 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，可在 NVIDIA RTX 显卡上低显存运行模型，并附带本地 WebUI 与 OpenAI 兼容 API。适合不想手动配置 CUDA 和 Python 依赖的 Windows 用户，但项目名称与实际描述存在不一致，使用前应核实来源。",
+ "tagline": "Windows 上的 WhisperKit CoreML 便携运行环境"
+}

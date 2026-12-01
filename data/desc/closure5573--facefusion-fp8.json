@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速体验 FaceFusion 的开发者与普通用户，尤其是拥有 NVIDIA RTX 显卡、不想手动配置 Python 和 CUDA 环境的人群。",
+ "date": "2026-12-01",
+ "features": [
+  "GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 NVIDIA RTX GPU",
+  "预置 CUDA 12.8 与 Triton，Windows x64 环境开箱即用",
+  "便携式模型与 LoRA 目录，集中管理检查点和工作流 JSON",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力内核",
+  "一键启动本地 WebUI 和兼容 OpenAI 的 API 服务器"
+ ],
+ "intro": "FaceFusion 是一个面向 Windows 10/11 的预配置便携发行版，集成了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时。它旨在让用户无需处理全局 Python 环境冲突或手动编译 C++ wheel，即可直接启动使用。\n\n该项目针对不同显存的 NVIDIA RTX GPU（8GB 至 24GB）提供了内存卸载优化，并附带便携的模型与 LoRA 目录管理。它还支持一键启动本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 FaceFusion Setup & Download Portal (v3.1.8) 链接",
+  "选择安装方式：使用门户页面提供的即时安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "在 config/settings.json 中检查本地设置",
+  "运行应用程序，启动后访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "FaceFusion 是一个 Windows 10/11 的预配置便携发行版，集成了 CUDA 12.8、Triton 和 GGUF/FP8 量化运行时，让用户无需手动配置 Python 环境或编译依赖即可直接运行。它针对不同显存的 NVIDIA RTX GPU 提供内存优化，并支持一键启动本地 WebUI 和 API 服务。适合希望在 Windows 上快速使用 FaceFusion 进行人脸相关处理的开发者和普通用户。",
+ "tagline": "Windows 上的 FaceFusion 便携整合包，支持 CUDA 与 FP8 量化"
+}

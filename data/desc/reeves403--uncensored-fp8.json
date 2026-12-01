@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "希望在 Windows 上免配置运行本地大模型或 Stable Diffusion 类工作流的开发者与进阶用户，尤其是显存有限的 RTX 显卡用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预打包 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时",
+  "面向 8GB 至 24GB 显存的低显存量化与内存卸载优化",
+  "便携式模型、LoRA 与工作流目录管理",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API",
+  "通过 config/settings.json 配置后端、量化方式与端口"
+ ],
+ "intro": "Local Studio 是一个面向 Windows 10/11 x64 的预配置本地 AI 运行环境，打包了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n项目提供 GGUF 与 FP8 低显存量化方案，针对 8GB、12GB、16GB、24GB 的 NVIDIA RTX 显卡做内存卸载优化；模型、LoRA 和工作流 JSON 统一放在一个便携目录中。启动后会同时开启浏览器 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。\n\n需要注意，README 中的下载与安装入口指向仓库内的 docs/QUICKSTART.md，并未给出可直接执行的安装命令；仓库结构显示主要代码为 src/inference_runner.py。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开仓库内的 docs/QUICKSTART.md 发布与下载页面",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的配置（如端口、量化方式）",
+  "运行应用，浏览器访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "Local Studio 把 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成一个 Windows 便携环境，省去配置 Python 依赖和编译 wheel 的步骤。它针对不同显存的 RTX 显卡做低显存优化，启动后同时提供本地 WebUI 和 OpenAI 兼容 API，适合想在 Windows 上直接跑本地模型与生成工作流的用户。",
+ "tagline": "Windows 便携式本地 AI 推理工作室"
+}

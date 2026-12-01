@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速搭建 Stable Diffusion 类图像生成环境、又不想手动配置 Python 与 CUDA 依赖的用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 与 SageAttention 运行环境",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 RTX 显卡",
+  "模型、LoRA 与工作流集中存放在便携目录中",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "通过 config/defaults.json 调整后端、量化方式与端口等参数"
+ ],
+ "intro": "Pony 是一个面向 Windows 10/11 x64 的预配置便携式发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不用自己编译 C++ wheel。\n\n它把模型、LoRA 和工作流 JSON 放在同一个便携目录里，并针对 8GB、12GB、16GB、24GB 显存的 NVIDIA RTX 显卡做了低显存量化与内存卸载优化。启动后会同时提供本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。\n\n需要注意的是，README 中的安装入口指向 docs/PACKAGE.md 的发布页面，仓库本身只包含配置文件和少量脚本，实际使用前应先确认该页面的内容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中链接的 Release 页面（docs/PACKAGE.md）",
+  "选择安装方式：复制一行 Windows 安装命令，或下载 .zip 离线包",
+  "按需修改 config/defaults.json 中的参数",
+  "启动后访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "Pony 是一个面向 Windows 10/11 x64 的便携式 AI 图像生成发行包，预置 CUDA 12.8、Triton 和 FlashAttention-2 等运行时，省去手动配置 Python 环境和编译依赖的步骤。它支持 GGUF 与 FP8 量化，针对不同显存的 RTX 显卡做内存优化，并同时提供本地 WebUI 和 OpenAI 兼容 API，适合想快速在 Windows 上跑图像生成工作流的用户。",
+ "tagline": "Windows 上开箱即用的 Pony 便携式 AI 图像生成环境"
+}

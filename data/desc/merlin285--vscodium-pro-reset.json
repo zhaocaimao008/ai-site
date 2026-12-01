@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速搭建本地 AI 推理环境、不想处理 Python 依赖冲突的开发者或普通用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton，无需手动编译依赖",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 RTX 显卡",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI 和 OpenAI 兼容 API 服务",
+  "便携式模型与 LoRA 目录管理，保持工作流文件集中"
+ ],
+ "intro": "这个项目名为 VSCodium，但实际内容与 VSCodium 编辑器无关，而是一个面向 Windows 10/11 x64 的便携式 AI 推理环境。它预置了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，用户无需配置全局 Python 环境或手动编译 C++ wheel 即可启动。\n\n项目提供便携的模型与 LoRA 目录管理，并支持一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务。针对显存有限的 NVIDIA RTX 显卡（8GB 到 24GB），它提供了 GGUF 与 FP8 低显存量化方案，并利用 FlashAttention-2 和 SageAttention 加速注意力计算。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目提供的 Release 下载页面",
+  "选择在线安装命令或下载离线 zip 压缩包并解压到本地文件夹",
+  "根据需要修改 config/settings.json 中的配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI 或调用 API"
+ ],
+ "summary": "这是一个面向 Windows 10/11 x64 的便携式 AI 推理环境，预置 CUDA、Triton 和量化运行时，省去手动配置 Python 依赖的麻烦。它适合想在本地快速运行模型、使用 WebUI 或 OpenAI 兼容 API 的用户，尤其对显存有限的 RTX 显卡提供了 GGUF 与 FP8 量化支持。",
+ "tagline": "Windows 上开箱即用的本地 AI 推理便携包"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上本地运行 Udio AI、又不想折腾 CUDA 和 Python 环境的开发者与创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API 服务",
+  "内置 CUDA 12.8 与 Triton，免去手动配置 Python 依赖",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB/12GB/16GB/24GB 显卡",
+  "便携式模型与 LoRA 目录，集中存放 checkpoint 和工作流 JSON"
+ ],
+ "intro": "Udio AI 是一个面向 Windows 10/11 x64 的预配置发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目标是让用户无需处理全局 Python 环境冲突或手动编译 C++ wheel 就能直接启动。\n\n项目提供一键启动的本地 WebUI 和 OpenAI 兼容 API 服务，默认监听 127.0.0.1:7860，并针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡做了显存卸载优化。模型、LoRA 和工作流 JSON 统一放在便携目录中管理。\n\n需要注意的是，README 中的下载与安装入口指向仓库内的 guides/install.md，并未给出具体的安装命令或可验证的发布包地址。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 链接（guides/install.md）",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载离线 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "这个项目把 Udio AI 在 Windows 上运行所需的 CUDA、Triton、注意力加速和量化运行时打包成一个便携发行包，省去手动配置 Python 环境和编译依赖的步骤。它提供本地 WebUI 和 OpenAI 兼容 API，并针对不同显存的 RTX 显卡做量化优化，适合想在 Windows 本地跑 AI 生成工作流、但不想折腾环境的用户。",
+ "tagline": "Windows 上的 Udio AI 便携式 CUDA 推理环境"
+}

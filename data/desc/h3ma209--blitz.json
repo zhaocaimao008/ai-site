@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要轻量、快速且注重隐私的 API 开发者，以及希望将 API 测试集成到 AI 工作流或 CI/CD 中的团队。",
+ "date": "2026-12-01",
+ "features": [
+  "支持 REST、GraphQL、gRPC、WebSocket、SSE、Socket.IO 和 MQTT 协议调试",
+  "内置 53 个工具的 MCP 服务器，可与 AI 代理集成",
+  "100% 离线、本地优先，无需账号，数据存储在本地",
+  "通过 Git 进行集合同步和团队协作，支持内联差异对比",
+  "提供原生桌面 GUI 和轻量级 CLI，启动快、内存占用低",
+  "支持环境变量、密钥管理（macOS Keychain）和集合运行器"
+ ],
+ "intro": "Blitz 是一个用纯 Rust 编写的轻量级开源 API 开发与测试客户端，支持 REST、GraphQL、gRPC、WebSocket、SSE、Socket.IO 和 MQTT 等多种协议。它完全离线运行，无需账号登录，数据保存在本地，并通过 Git 进行团队协作。\n\nBlitz 内置一个包含 53 个工具的 MCP 服务器，允许 Cursor、Claude 等 AI 代理直接操作集合、发送请求、同步 OpenAPI 和运行性能测试。同时提供原生桌面 GUI 和命令行工具，启动迅速，资源占用低。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux: 运行 curl -fsSL https://raw.githubusercontent.com/h3ma209/Blitz/master/install.sh | bash",
+  "Windows PowerShell: 运行 irm https://raw.githubusercontent.com/h3ma209/Blitz/master/install.ps1 | iex",
+  "或从 Releases 页面下载预编译二进制文件",
+  "启动 GUI 或使用 CLI 运行集合（如 blitz run）"
+ ],
+ "summary": "Blitz 是一个用 Rust 编写的本地优先 API 客户端，解决开发者需要轻量、离线且支持多协议调试工具的问题。它支持 REST、GraphQL、gRPC 等常见协议，内置 MCP 服务器方便 AI 代理操作，并通过 Git 实现团队协作。适合注重隐私、希望减少资源占用或集成 AI 工作流的开发者。",
+ "tagline": "纯 Rust 构建的本地优先 AI 原生 API 客户端"
+}

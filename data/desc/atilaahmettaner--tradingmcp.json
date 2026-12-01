@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望借助 AI 助手进行市场分析和技术面研究的开发者、交易员和金融爱好者。",
+ "date": "2026-12-01",
+ "features": [
+  "实时市场数据获取，覆盖股票、加密货币、外汇和期货",
+  "多时间框架技术分析，包括趋势对齐和指标计算",
+  "内置筛选器，可查找涨幅榜等市场机会",
+  "策略回测功能，例如 RSI 策略在 BTC 日线图上的回测",
+  "情绪分析，辅助判断市场情绪",
+  "39 个工具集成，支持 Claude、ChatGPT、Cursor 等 MCP 客户端"
+ ],
+ "intro": "TradingMCP 是一个开源 MCP 服务器，为 Claude、ChatGPT、Cursor 等 AI 客户端提供实时市场数据、技术指标、筛选器和回测功能，覆盖股票、加密货币、外汇和期货。项目包含 39 个工具，支持多时间框架技术分析、情绪分析等。\n\n用户可以选择自托管（免费）或使用托管版本 TradingMCP。自托管需要 Python 环境，托管版通过添加连接器 URL 即可使用。项目强调不依赖 TradingView 账户，数据来自公开端点，且不执行交易，仅作为信息分析工具。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Python 包：pip install tradingview-mcp-server",
+  "在 MCP 客户端（如 Claude Desktop）中配置服务器",
+  "或使用托管版本：在 Claude、Cursor 或 Grok 中添加连接器 URL https://mcp.tradingmcp.ai/mcp 并登录",
+  "在 AI 对话中直接提问，例如：Show today's top crypto gainers on Binance"
+ ],
+ "summary": "TradingMCP 是一个 MCP 服务器，让 AI 助手能够获取股票、加密货币、外汇和期货的实时市场数据，并进行技术指标计算、多时间框架分析和策略回测。它适合希望用自然语言在 Claude、ChatGPT 等工具中快速完成市场研究的开发者与交易者，支持自托管或使用托管服务。",
+ "tagline": "为 AI 助手提供市场数据与技术分析的 MCP 服务器"
+}

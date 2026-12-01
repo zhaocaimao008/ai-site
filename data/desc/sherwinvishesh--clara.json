@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 AI 编码代理的软件开发团队，以及希望将项目管理与代码仓库紧密结合的开发者。",
+ "date": "2026-12-01",
+ "features": [
+  "看板以 Markdown 文件形式存储在仓库中，通过 git 进行版本管理",
+  "提供命令行工具和本地网页看板，代理通过 MCP 协议访问",
+  "每个工单在独立的 git worktree 中由代理处理，需人工审核合并",
+  "自动生成对话总结、冲刺计划、回顾等笔记，形成项目知识图谱",
+  "支持多种编码代理（Claude Code、Codex、Cursor 等）和自定义适配器",
+  "可从 Jira、Linear、GitHub issues 等工具导入数据"
+ ],
+ "intro": "Clara 是一个面向使用编码代理的软件团队的项目管理工具。它把看板以 Markdown 文件的形式存放在代码仓库的 .clara/ 目录中，无需服务器、数据库或账号。团队成员可以通过命令行或网页看板操作，而 AI 代理则通过 MCP 协议访问同一个看板，领取工单并在独立的 git worktree 中工作。\n\n除了看板，Clara 还维护一个“第二大脑”：一个由代理持续更新的项目 wiki，将笔记、工单、冲刺、人员、标签以及它们引用的代码文件链接成一张图。每次对话结束、冲刺开始或结束时，系统会自动生成相应的笔记，帮助后续对话快速获取上下文。\n\nClara 强调安全护栏：代理不能自行将工作标记为完成，必须经过人工审核；仓库配置中指定的命令需要用户明确信任后才能执行。它支持多种编码代理（如 Claude Code、Codex、Cursor 等），并提供了从 Jira、Linear 等工具导入数据的功能。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx clara-ipm demo  # 运行演示，无需配置",
+  "npm install --save-dev clara-ipm  # 在项目中安装",
+  "npx clara init  # 初始化 .clara/ 目录",
+  "npx clara add \"Send sign-in links\" --points 3  # 添加工单",
+  "npx clara serve  # 启动本地网页看板"
+ ],
+ "summary": "Clara 是一个将项目管理看板以 Markdown 文件形式存放在代码仓库中的工具，专为使用 AI 编码代理的团队设计。它通过命令行、网页看板和 MCP 协议让人类与代理协作处理工单，代理在独立的 git worktree 中工作，并需人工审核。同时，Clara 自动生成项目笔记，形成可链接的知识图谱，帮助团队保留上下文。",
+ "tagline": "面向编码代理的 Markdown 看板项目管理工具"
+}

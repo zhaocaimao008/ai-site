@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速跑起本地模型推理、又不想折腾 Python 环境和 CUDA 依赖的开发者与进阶用户。",
+ "date": "2026-12-01",
+ "features": [
+  "内置 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时，免手动编译",
+  "便携式模型与 LoRA 目录，checkpoint、LoRA、工作流 JSON 集中管理",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API",
+  "面向 8GB/12GB/16GB/24GB 显存的低显存量化与内存卸载",
+  "SageAttention 等加速注意力内核"
+ ],
+ "intro": "LDSR 是一个面向 Windows 10/11（x64）的预配置本地推理发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，解压后即可运行，不需要处理全局 Python 环境冲突，也不用自己编译 C++ wheel。\n\n项目提供便携的模型与 LoRA 目录，把 checkpoint、LoRA 和工作流 JSON 集中放在一个文件夹里；启动后会同时开启浏览器 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡，它提供 GGUF 与 FP8 低显存量化方案，并借助 FlashAttention-2 与 SageAttention 加速注意力计算。\n\nREADME 中的安装入口指向仓库内的 guides/setup-guide.md，提供在线安装命令和离线 zip 两种方式，配置集中在 config/settings.json。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开仓库内的 guides/setup-guide.md 发布与下载页面",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载离线 .zip 解压到本地目录",
+  "在 config/settings.json 中确认本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "LDSR 把 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成 Windows 10/11 x64 的便携发行版，省去配置 Python 环境和编译依赖的步骤。它适合想在本地快速启动模型推理、需要 WebUI 或 OpenAI 兼容 API 的用户，并针对不同显存容量的 RTX 显卡提供量化与内存卸载选项。",
+ "tagline": "Windows 上开箱即用的 CUDA 本地推理便携包"
+}

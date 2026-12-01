@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速运行 GPT-2 相关模型、不想折腾环境配置的开发者与普通用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton，无需手动配置 Python 环境",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 到 24GB 显存",
+  "一键启动本地 WebUI 和 OpenAI 兼容 API 服务",
+  "便携式模型与 LoRA 目录管理"
+ ],
+ "intro": "gpt2-webui 是一个面向 Windows 10/11 x64 的便携式 AI 推理环境，预置了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，旨在避免全局 Python 环境冲突和手动编译 C++ wheel 的麻烦。\n\n项目提供一键启动的本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 端点，并支持将模型、LoRA 和工作流 JSON 集中存放在便携目录中。根据 README，它针对 8GB 至 24GB 显存的 NVIDIA RTX 显卡做了低显存量化优化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 gpt2 Setup & Download Portal (v2.3.8) 链接",
+  "选择安装方式：使用门户页面的即时安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查并修改 config/settings.json 中的本地配置",
+  "运行应用程序，启动后访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "gpt2-webui 是一个为 Windows 10/11 x64 设计的便携式 AI 推理环境，预置 CUDA、Triton 和量化运行时，省去手动配置 Python 依赖的步骤。它提供本地 WebUI 和 OpenAI 兼容 API，并针对不同显存的 NVIDIA 显卡做了低显存优化，适合想快速在 Windows 上运行 GPT-2 相关模型、不愿折腾环境的开发者与普通用户。",
+ "tagline": "Windows 上开箱即用的 GPT-2 推理 WebUI 与 API 服务"
+}

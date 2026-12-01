@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上本地运行文生图、又不想折腾 CUDA 和 Python 环境的开发者与创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "内置 CUDA 12.8 与 Triton，免去手动配置 Python 依赖",
+  "支持 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "提供 GGUF 与 FP8 低显存量化，面向 8GB 至 24GB 的 NVIDIA RTX 显卡",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "模型、LoRA 与工作流 JSON 集中存放在便携目录"
+ ],
+ "intro": "T2I 是一个面向 Windows 10/11 x64 的预配置本地文生图发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n项目提供一键启动的本地 WebUI 和兼容 OpenAI 的 API 服务，默认监听 127.0.0.1:7860。模型、LoRA 和工作流 JSON 统一放在便携目录中，方便迁移和整理。README 还给出了 config/settings.json 的默认配置示例，其中包含 CUDA 后端、量化方式和注意力实现等参数。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 T2I Setup & Download Portal（v3.4.1）页面",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "T2I 把本地文生图所需的 CUDA、Triton、注意力加速和量化运行时打包成 Windows x64 便携发行版，省去配置 Python 环境和编译依赖的步骤。它提供本地 WebUI 和 API 服务，支持 GGUF/FP8 量化以适配不同显存的 RTX 显卡，适合想在 Windows 上直接跑图、又不想折腾环境的用户。",
+ "tagline": "Windows 上开箱即用的本地文生图便携环境"
+}

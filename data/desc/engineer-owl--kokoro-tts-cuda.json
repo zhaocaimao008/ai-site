@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速体验 Kokoro TTS 的开发者与普通用户，尤其是拥有 NVIDIA RTX 显卡、不想折腾环境配置的人群。",
+ "date": "2026-12-01",
+ "features": [
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务",
+  "预置 CUDA 12.8 与 Triton，避免依赖冲突",
+  "集成 FlashAttention-2 和 SageAttention 加速注意力计算",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 RTX 显卡",
+  "便携式模型与 LoRA 目录，统一管理检查点和工作流 JSON"
+ ],
+ "intro": "Kokoro TTS 是一个面向 Windows 10/11 x64 的预配置便携发行版，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，无需手动配置全局 Python 环境或编译 C++ 扩展即可启动。\n\n项目提供一键启动的本地 WebUI 和 OpenAI 兼容 API 服务，并针对不同显存的 NVIDIA RTX 显卡做了内存优化，支持 8GB 到 24GB 的 GPU。模型和 LoRA 文件集中存放在便携目录中，方便管理。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Release Portal 下载页面",
+  "选择安装方式：使用页面提供的 Windows 一键安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用程序启动 WebUI 和 API 服务"
+ ],
+ "summary": "Kokoro TTS 是一个为 Windows 10/11 x64 准备的预配置便携包，内置 CUDA 12.8、Triton 和量化运行时，省去手动配置 Python 环境和编译依赖的麻烦。它提供一键启动的本地 WebUI 和 OpenAI 兼容 API，并针对不同显存的 NVIDIA 显卡做了内存优化，适合想快速在本地运行 Kokoro TTS 的开发者与普通用户。",
+ "tagline": "Windows 上开箱即用的 Kokoro TTS 便携包"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望快速制作科普或解说类 3D 动画短片的开发者、内容创作者，以及使用 Claude Code、Codex 等编码代理进行自动化视频生产的用户。",
+ "date": "2026-12-01",
+ "features": [
+  "好奇心驱动的脚本生成，包含钩子、开放循环和明确收尾",
+  "多角度角色设定表，保持 3D 角色一致性",
+  "使用 nano-banana-2 生成风格化关键帧，flux-dev 作为备选",
+  "通过 Veo 3.1 图像转视频模型为每个关键帧生成运动片段",
+  "使用 minimax-speech-2.6-turbo 合成旁白音频",
+  "本地 ffmpeg 完成冲击变焦、转场、音频混合和字幕添加"
+ ],
+ "intro": "Zack D Films AI Video Generator 是一个面向 AI 编码代理的生产流水线，能够将一个主题或问题转化为风格化的 3D 动画解说短片。它通过 MuAPI 平台调用图像生成、视频生成和语音合成模型，并结合本地 Python 脚本与 ffmpeg 完成剪辑与合成。\n\n整个流程围绕一个 beats.json 项目文件展开，涵盖趋势调研、脚本分镜、角色设定、关键帧渲染、运动生成、旁白合成和最终剪辑等步骤。在分镜和视觉方向确定前设有审批环节，方便人工介入。最终输出为竖屏 9:16 的 final.mp4。\n\n该项目设计为代理技能，可配合 Claude Code、Codex、Cursor 等编码代理使用，代理通过阅读 SKILL.md 来执行自动化流程。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 ffmpeg 并创建 Python 虚拟环境：brew install ffmpeg（macOS），python3 -m venv .venv，source .venv/bin/activate，pip install requests pillow",
+  "在 muapi.ai 创建 API 密钥并设置环境变量：export MUAPI_API_KEY=\"sk-...\"",
+  "将仓库提供给编码代理，让其阅读 SKILL.md，然后提出视频需求，例如：“Create a 30-second Zack D Films-style video about why mosquitoes drink blood.”",
+  "或手动运行各阶段脚本：python3 scripts/trend_research.py \"mosquitoes\"，python3 scripts/script_generator.py out/mosquitoes --topic \"How Mosquitoes Drink Your Blood\"，然后依次运行 character_sheets.py、keyframes.py、clips.py、audio.py、assemble.py",
+  "最终视频输出到 out/mosquitoes/final.mp4"
+ ],
+ "summary": "这个项目是一个面向 AI 编码代理的视频生产流水线，能将一个主题自动转化为 Zack D Films 风格的 3D 动画解说短片。它覆盖从脚本分镜、角色设定、关键帧生成、运动合成到旁白与剪辑的全流程，适合需要快速制作科普或解说类竖屏短片的场景。",
+ "tagline": "用AI代理将主题自动生成3D动画解说短片"
+}

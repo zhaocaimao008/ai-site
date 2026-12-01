@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Windows 上使用 NVIDIA 显卡、希望免配置运行 TAESD 解码与相关图像重建流程的用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "便携式模型、LoRA 与工作流目录管理",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "集成 FlashAttention-2 与 SageAttention 加速内核",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存"
+ ],
+ "intro": "TAESD Decoder 是一个面向 Windows 10/11 x64 的预配置发行包，把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，省去手动编译 C++ wheel 和处理全局 Python 环境冲突的步骤。\n\n项目提供便携的模型与 LoRA 目录，可将 checkpoint、LoRA 和工作流 JSON 集中存放；启动后同时开启本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 服务。针对显存有限的 NVIDIA RTX 显卡，提供 GGUF 与 FP8 低显存量化方案。\n\n需要注意，README 中的下载入口指向仓库内的 guides/install.md，并未给出公开的发布包地址；仓库结构也只列出少量文件，实际可用性需自行核实。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Release Portal 链接（guides/install.md）",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查并修改 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "这个项目把 TAESD 解码所需的 CUDA、Triton、FlashAttention-2 和量化运行时预先打包成 Windows 便携发行版，免去手动编译依赖和环境冲突的麻烦。启动后会同时提供本地 WebUI 和 OpenAI 兼容 API，并支持 GGUF、FP8 低显存量化，适合在 Windows 上使用 NVIDIA 显卡、想快速跑起 TAESD 相关图像重建流程的用户。",
+ "tagline": "Windows 上的 TAESD 解码器 CUDA 便携整合包"
+}

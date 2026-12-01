@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合想在 Windows 上本地运行 SDXL 局部重绘、又不愿折腾 Python 与 CUDA 环境的开发者和创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "一键启动本地 WebUI 与兼容 OpenAI 的 API 服务",
+  "内置 CUDA 12.8、Triton 与 FlashAttention-2/SageAttention 加速",
+  "GGUF 与 FP8 量化，适配 8GB 至 24GB 显存的 RTX 显卡",
+  "便携目录统一管理 checkpoint、LoRA 与工作流 JSON",
+  "提供 config/settings.json 默认配置，可调整端口与量化方式"
+ ],
+ "intro": "这个项目提供 stable-diffusion-xl-1.0-inpainting-0.1 在 Windows 10/11 x64 上的预配置便携发行版，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不用自己编译 C++ wheel。\n\n它同时启动浏览器 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点，支持 FlashAttention-2 与 SageAttention 加速，并通过 GGUF/FP8 低显存量化适配 8GB 到 24GB 的 NVIDIA RTX 显卡。模型、LoRA 和工作流 JSON 都放在同一个便携目录里。\n\n需要注意，README 中的下载与安装入口指向 docs/SETUP.md，仓库本身只包含配置文件、静态资源和推理脚本，实际使用前应先查看该文档。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Setup & Download Portal（docs/SETUP.md）",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地设置",
+  "运行应用，浏览器将打开 127.0.0.1:7860 的 WebUI"
+ ],
+ "summary": "这个项目把 SDXL 局部重绘模型打包成 Windows 10/11 x64 的便携发行版，内置 CUDA、Triton 和量化运行时，省去配置 Python 环境和编译依赖的步骤。它同时提供浏览器 WebUI 和 API 服务，并通过 GGUF/FP8 量化适配不同显存的 RTX 显卡，适合想在本地做图像局部重绘、又不想折腾环境的用户。",
+ "tagline": "Windows 上开箱即用的 SDXL 局部重绘便携包"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速运行 OpenManus、不想手动配置 CUDA 和 Python 依赖的开发者与 AI 工具使用者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton，Windows x64 环境开箱即用",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力内核",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 NVIDIA RTX GPU",
+  "便携式模型与 LoRA 目录，集中管理检查点和工作流 JSON",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 OpenManus 预配置发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目的是让用户无需处理全局 Python 环境冲突或手动编译 C++ wheel 就能直接启动。\n\n项目提供便携式模型与 LoRA 目录，把检查点、LoRA 和工作流 JSON 集中在一个文件夹中；同时支持一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务。README 还给出了默认配置文件 config/settings.json 的示例内容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中链接的 OpenManus Setup & Download Portal（v1.7.5）",
+  "选择安装方式：使用门户页面提供的 Windows 10/11 快速安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "查看并修改 config/settings.json 中的本地配置",
+  "运行应用程序启动服务"
+ ],
+ "summary": "这个项目把 OpenManus 在 Windows 10/11 x64 上运行所需的环境打包成预配置发行版，内置 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，省去手动配置 Python 依赖和编译 wheel 的步骤。它适合想在本地快速启动 OpenManus WebUI 或 API 服务、又不想折腾环境的用户。",
+ "tagline": "Windows 上开箱即用的 OpenManus 便携运行环境"
+}

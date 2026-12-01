@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合经常在 ChatGPT、DeepSeek 等 AI 工具中复用资料、提示词和项目素材的开发者与普通用户。",
+ "date": "2026-12-01",
+ "features": [
+  "从 Chrome、Edge、Firefox、Safari 导入书签，也可添加链接、本地文件和提示词/规则笔记",
+  "Chrome 扩展保存当前页面链接、可读内容和封面，保存前可编辑",
+  "网格/列表视图浏览，支持搜索、收藏、标签，按日期或使用频率排序",
+  "用标签把相关引用分组为上下文集，跨项目复用",
+  "通过 MCP 和 Skill 让 AI 检索、保存引用并建议标签变更",
+  "桌面应用提供悬浮文件夹，可拖拽引用到任意 AI 应用"
+ ],
+ "intro": "StashDock 是一个本地运行的可视化上下文库，用来集中保存链接、文件和提示词/规则，方便在 AI 对话中随时取用。它把散落在书签、文件夹和聊天记录里的素材整理成卡片，支持搜索、标签和收藏，减少每次对话前翻找资料的时间。\n\n项目提供 Windows/macOS 桌面应用、ChatGPT 侧边栏插件、DeepSeek Harness 插件和 Chrome 扩展，各端可独立使用，装在同一台电脑上时共享同一个本地库。它还通过 MCP 和 Skill 让 AI 能检索、保存和整理库内引用，并支持在应用前预览标签变更。所有引用默认存储在本地，由用户决定把哪些内容交给 AI。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载 Windows 安装包或 macOS DMG 并安装",
+  "按需下载 ChatGPT 插件，或从 Chrome 应用商店安装扩展",
+  "首次启动时按系统提示允许运行（Windows 选 More info → Run anyway；macOS 在隐私与安全性中选 Open Anyway）",
+  "打开桌面应用或 AI 插件完成初始化，之后即可用 Chrome 扩展保存页面"
+ ],
+ "summary": "StashDock 解决的是 AI 对话前资料分散、难以快速取用的问题。它把网页链接、本地文件和提示词/规则集中到一个本地可视化库中，用卡片、搜索和标签管理，并通过桌面应用、ChatGPT 插件、DeepSeek Harness 插件和 Chrome 扩展带入对话。适合需要跨项目复用素材、提示词和参考资料的 AI 使用者。",
+ "tagline": "为 AI 对话准备本地可视化上下文库"
+}

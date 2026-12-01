@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合想在 Windows 上快速本地运行 SDXL Refiner、又不想折腾 Python 环境和 CUDA 依赖的开发者与 AI 绘画用户。",
+ "date": "2026-12-01",
+ "features": [
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API 服务",
+  "支持 GGUF 与 FP8 量化，针对 8GB/12GB/16GB/24GB 显存优化",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "预置 CUDA 12.8 与 Triton，免去手动编译依赖",
+  "便携式模型与 LoRA 目录，集中管理 checkpoint 和工作流 JSON"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的预配置发行包，围绕 stable-diffusion-xl-refiner-1.0 模型打包了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目的是省去手动配置 Python 环境和编译 C++ wheel 的步骤。\n\n项目提供本地 WebUI 和兼容 OpenAI 的 API 服务，默认监听 127.0.0.1:7860。针对显存有限的 NVIDIA RTX 显卡，它支持 GGUF 与 FP8 低显存量化及内存卸载，并集成 FlashAttention-2 与 SageAttention 加速注意力计算。\n\n模型文件、LoRA 和工作流 JSON 都放在同一个便携目录中，配置集中在 config/settings.json，适合希望快速在本地跑起 SDXL Refiner 的用户。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查并修改 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860 进入 WebUI"
+ ],
+ "summary": "这个项目把 stable-diffusion-xl-refiner-1.0 模型与 CUDA、Triton、FlashAttention-2、GGUF/FP8 量化运行时一起打包成 Windows 便携发行版，省去手动配置 Python 环境和编译依赖的麻烦。它提供本地 WebUI 和 API 服务，并针对不同显存的 RTX 显卡做内存优化，适合想在 Windows 上快速本地运行 SDXL Refiner 的用户。",
+ "tagline": "Windows 上开箱即用的 SDXL Refiner 本地推理包"
+}

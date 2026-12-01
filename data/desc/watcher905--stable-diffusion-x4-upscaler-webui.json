@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速使用 Stable Diffusion X4 Upscaler 进行图像放大、又不想处理复杂依赖的开发者或普通用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预集成 CUDA 12.8、Triton、FlashAttention-2 和 SageAttention，减少环境配置步骤",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 NVIDIA RTX GPU",
+  "提供一键启动的本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 端点",
+  "便携式模型与 LoRA 目录管理，方便整理检查点和工作流 JSON 文件",
+  "包含默认配置文件 config/settings.json，可调整服务器主机、端口等参数"
+ ],
+ "intro": "该项目提供一个预配置的 Windows 10/11 (x64) 便携包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，旨在让用户无需手动配置 Python 环境或编译 C++ 扩展即可运行 Stable Diffusion X4 Upscaler。\n\n它集成了本地 WebUI 和 OpenAI 兼容的 API 服务，默认监听 127.0.0.1:7860，并支持将模型、LoRA 和工作流文件集中存放在便携目录中。根据 README，项目还针对不同显存的 NVIDIA RTX GPU 提供了内存优化选项。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Release Portal 链接（指向 docs/QUICKSTART.md）",
+  "选择安装方式：使用门户页面提供的 Windows 即时安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查并修改 config/settings.json 中的本地设置",
+  "运行应用程序启动 WebUI 和 API 服务"
+ ],
+ "summary": "这个项目为 Windows 用户提供了一个开箱即用的 Stable Diffusion X4 图像放大工具包，内置 CUDA、Triton 和量化运行时，省去手动配置环境的麻烦。它适合想在本地快速运行放大模型、并通过 WebUI 或 API 调用的开发者与普通用户，尤其适合使用 NVIDIA RTX 显卡、希望利用低显存量化选项的场景。",
+ "tagline": "Windows 便携版 Stable Diffusion X4 图像放大工具"
+}

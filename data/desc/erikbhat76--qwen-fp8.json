@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速跑起 Qwen 本地推理、又不想折腾 Python 环境和 CUDA 编译的开发者与 AI 爱好者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，免去手动配置依赖",
+  "便携式模型与 LoRA 目录，集中管理 checkpoint、LoRA 和工作流 JSON",
+  "针对 8GB、12GB、16GB、24GB 显存的 NVIDIA RTX 显卡做低显存量化与内存卸载优化",
+  "一键启动本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 服务",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力内核"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 Qwen 本地运行环境打包项目，预置了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目的是省去手动配置 Python 环境和编译 C++ wheel 的麻烦。\n\n项目以便携目录的形式组织模型、LoRA 和工作流 JSON，并针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡做了内存卸载优化。启动后会同时提供浏览器 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点。\n\nREADME 中给出的安装方式主要是通过发布页获取安装命令或离线 zip 包，解压后修改 config/settings.json 并运行。需要注意的是，README 里的下载入口指向仓库内的文档页，实际发布渠道需自行核实。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Qwen Setup & Download Portal 页面",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载离线 zip 包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI 或调用 API"
+ ],
+ "summary": "这个项目把 Qwen 在 Windows 上运行所需的 CUDA、Triton、量化运行时和 WebUI 打包成一个便携目录，省去手动配环境和编译依赖的步骤。它面向使用 NVIDIA RTX 显卡、想在本地快速跑起 Qwen 推理并调用 API 的开发者，尤其适合显存有限、需要 GGUF/FP8 量化的场景。",
+ "tagline": "Windows 上开箱即用的 Qwen 本地推理便携包"
+}

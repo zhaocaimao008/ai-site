@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code 进行开发的个人或团队，尤其是希望为多个项目统一、精简地配置 Claude Code 行为和安全规则的开发者。",
+ "date": "2026-12-01",
+ "features": [
+  "一键审计仓库并生成精简的 CLAUDE.md（目标 80 行以内，硬上限 200 行）",
+  "创建按文件路径生效的 .claude/rules/ 规则文件",
+  "配置 .claude/settings.json 的 allow、ask、deny 权限规则和钩子",
+  "提供全局、按仓库、符号链接三种安装方式，支持 --dry-run 预览",
+  "包含 Node/TypeScript 和 Python 的配置模板及验证脚本",
+  "内置安全规则和故障排查指南，避免常见配置错误"
+ ],
+ "intro": "claude-ready 是一个 Claude Code 手动技能（/claude-ready），用于审计仓库并搭建精简的 CLAUDE.md、按路径生效的 .claude/rules/ 规则，以及 .claude/settings.json 中的权限和钩子。它只处理每个项目都要重复的初始配置，不重复 Claude Code 已有的工作流。\n\n安装后，在仓库中运行 /claude-ready，首次执行只读检查 git 状态、项目清单和现有 Claude 配置，然后输出差距报告并询问 3 到 5 个问题。确认后，它只写入你要求的内容，并合并到现有文件而非覆盖。\n\n项目提供全局、按仓库、符号链接三种安装方式，以及模板、验证脚本和故障排查文档。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/shifulegend/claude-ready.git && cd claude-ready",
+  "选择安装范围：全局安装运行 bash scripts/install.sh --global；按仓库安装运行 bash scripts/install.sh --repo \"/path/to/your-repo\"",
+  "在目标仓库中启动 Claude Code：cd \"/path/to/your-repo\" && claude",
+  "运行 /skills 确认 claude-ready 出现，然后输入 /claude-ready 并回车",
+  "回答设置问题，审查 git diff 后提交生成的配置文件"
+ ],
+ "summary": "claude-ready 是一个 Claude Code 技能，用于解决每个新项目都要重复配置 CLAUDE.md、规则和权限的问题。它通过一次只读审计，了解仓库结构和现有配置，再根据你的回答生成精简的 CLAUDE.md、按路径生效的规则文件以及 settings.json 中的权限和钩子。适合希望统一管理多个项目 Claude Code 配置的开发者，避免手动编写和重复劳动。",
+ "tagline": "一键审计仓库并生成精简 Claude Code 配置"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上直接运行 TRELLIS 3D、不想手动配置 CUDA 和 Python 依赖的用户，尤其是显存有限的 RTX 显卡使用者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB~24GB 显存显卡",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI 与兼容 OpenAI 的 API 服务",
+  "模型、LoRA 与工作流 JSON 集中放在便携目录中管理"
+ ],
+ "intro": "这个仓库提供的是 TRELLIS 3D 在 Windows 10/11（x86_64）上的预配置发行版，打包了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目的是让用户不必处理全局 Python 环境冲突，也不用自己编译 C++ wheel。\n\n仓库内容以说明文档、配置文件和推理入口脚本为主，README 中给出了系统要求、默认配置和启动方式。按 README 描述，它可启动本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点，并针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡做了显存卸载优化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目为 TRELLIS 3D 提供 Windows 10/11 上的预配置运行环境，把 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包在一起，省去手动配置 Python 依赖和编译 C++ 扩展的步骤。它适合想在本地 RTX 显卡上直接跑 3D 生成、并需要 WebUI 或 API 接口的用户。",
+ "tagline": "面向 Windows 的 TRELLIS 3D 便携式 CUDA 运行环境"
+}

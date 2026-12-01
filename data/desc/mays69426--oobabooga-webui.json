@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上免配置环境、直接本地运行大模型的开发者和爱好者，尤其是使用 NVIDIA RTX 显卡、显存有限的用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预打包 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时",
+  "针对 8GB/12GB/16GB/24GB 显存的 NVIDIA RTX 显卡做低显存优化",
+  "便携目录集中管理模型、LoRA 与工作流 JSON",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API",
+  "通过 config/settings.json 配置后端、量化方式与端口"
+ ],
+ "intro": "这个仓库提供的是 Oobabooga 的 Windows 10/11 x64 便携发行版（标注版本 v3.4.4），把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时预先打包好，声称无需处理全局 Python 环境冲突，也不用自己编译 C++ wheel。\n\n它面向本地跑大模型的场景，提供 GGUF 与 FP8 低显存量化，针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡做内存卸载优化，并用便携目录统一存放 checkpoint、LoRA 和工作流 JSON。启动后会同时开启浏览器界面（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。\n\n需要注意，README 中的下载入口指向仓库内的 docs/SETUP.md，而不是官方发布页；仓库结构也只有 README、配置文件和少量源码，使用前建议先确认来源与内容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Oobabooga Setup & Download Portal（指向 docs/SETUP.md）",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载离线 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的配置",
+  "运行应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "这个项目打包了 Oobabooga 的 Windows 便携发行版，把 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时预先装好，省去配置 Python 环境和编译依赖的步骤。适合在 Windows 上用 NVIDIA 显卡本地运行大模型的用户，尤其是显存有限、需要低显存量化的人。启动后可同时使用浏览器界面和 OpenAI 兼容 API。",
+ "tagline": "面向 Windows 的便携式本地大模型推理 WebUI 发行包"
+}

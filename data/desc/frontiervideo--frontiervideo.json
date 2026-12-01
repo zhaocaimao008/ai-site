@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合研究或评测编程智能体、代码生成视频（code2video）方向的研究者与开发者，也适合想了解智能体如何完成端到端视频制作流程的读者。",
+ "date": "2026-12-01",
+ "features": [
+  "以 100 个任务覆盖五种视频制作形式，分 Reconstruction 与 Creation 两条赛道",
+  "要求智能体编写代码、渲染、检查并迭代修改，交付视频与可编辑源工程",
+  "提供 8 个完整可运行的开发集任务，含输入、任务提示、验证器、评测数据和参考解",
+  "每个任务限时 6 小时，支持复现评分",
+  "提供在线排行榜与技术报告，对比多种 model–harness 配置"
+ ],
+ "intro": "FrontierVideo 是一个面向编程智能体（coding agent）的视频制作基准。它要求智能体根据制作简报或参考影片编写代码、渲染草稿、检查结果并反复修改，最终交付一段成片以及生成该成片的可编辑源工程。评测同时考察观众看到的画面，以及资产使用、物体运动和事件时序等制作过程。\n\n基准包含 100 个任务，分为 Reconstruction 与 Creation 两条赛道、五种形式：Visual Recreation、Footage Editing、Motion Fusion、3D Camerawork 和 Script Realization。每个任务给智能体 6 小时尝试时间，目前公开了 8 个可运行的开发集任务，其余任务保持隐藏。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "访问项目官网 frontiervideo.github.io 浏览任务画廊与排行榜",
+  "阅读 docs/RELEASE_SCOPE.md 了解开发集公开范围",
+  "从 tasks/ 目录选择开发集任务，查看其输入、任务提示与验证器",
+  "按 Harbor 任务格式运行任务，并用验证器复现评分"
+ ],
+ "summary": "FrontierVideo 是一个评测编程智能体能否完成专业视频制作的基准。它让智能体根据制作简报或参考影片写代码、渲染并反复修改，最终交付成片和可编辑源工程，覆盖复现与创作两类任务。适合研究代码生成视频与智能体端到端工作流的开发者参考。",
+ "tagline": "评测编程智能体完成专业视频制作的基准"
+}

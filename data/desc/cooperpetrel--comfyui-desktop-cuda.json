@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速运行 ComfyUI、不想折腾 Python 环境和 CUDA 编译的 AI 图像生成用户与开发者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，开箱即用",
+  "针对 8GB、12GB、16GB、24GB 显存的 NVIDIA RTX GPU 优化内存卸载",
+  "便携式模型与 LoRA 目录，集中管理 checkpoint、LoRA 和工作流 JSON",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力内核"
+ ],
+ "intro": "ComfyUI Desktop 是一个面向 Windows 10/11 x64 的预配置 ComfyUI 发行版，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n项目提供便携式模型与 LoRA 目录，checkpoint、LoRA 和工作流 JSON 可以集中放在一个文件夹里。启动后会同时开启浏览器交互界面（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡做了内存卸载优化，并集成 FlashAttention-2 与 SageAttention 加速注意力内核。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 ComfyUI Desktop Setup & Download Portal（v2.9.5）",
+  "选择安装方式：使用门户页面提供的 Windows 10/11 快速安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用程序启动 ComfyUI Desktop"
+ ],
+ "summary": "ComfyUI Desktop 是一个 Windows 10/11 x64 的预配置 ComfyUI 发行版，内置 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，省去手动配置 Python 环境和编译依赖的步骤。它适合想在本地快速跑通 ComfyUI 图像生成、又不想折腾环境冲突的 Windows 用户，尤其面向使用 NVIDIA RTX 显卡、需要低显存量化推理的场景。",
+ "tagline": "Windows 便携版 ComfyUI 桌面环境，预置 CUDA 与量化运行时"
+}

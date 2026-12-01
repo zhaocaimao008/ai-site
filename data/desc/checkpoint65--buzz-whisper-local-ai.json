@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上直接运行本地 AI 模型、又不想折腾 Python 依赖和编译环境的开发者与进阶用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "支持 GGUF 与 FP8 低显存量化",
+  "便携式模型、LoRA 与工作流目录管理",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务"
+ ],
+ "intro": "Buzz Whisper 是一个面向 Windows 10/11（x86_64）的预配置本地 AI 运行环境，打包了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目标是免去手动配置 Python 环境和编译 C++ wheel 的步骤。\n\n项目提供便携式模型与 LoRA 目录，可将 checkpoint、LoRA 和工作流 JSON 集中存放；启动后会同时开启浏览器 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点。README 还提到针对 8GB 至 24GB 显存的 NVIDIA RTX 显卡做了显存卸载优化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择在线安装命令或下载独立 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "Buzz Whisper 把 CUDA、Triton、FlashAttention-2 和量化运行时打包成一个 Windows 便携环境，省去手动配置 Python 依赖和编译 wheel 的麻烦。它面向需要在本地跑模型的用户，提供 WebUI 和 OpenAI 兼容 API，并支持 GGUF/FP8 量化以适配不同显存的 RTX 显卡。",
+ "tagline": "面向 Windows 的本地 AI 推理便携环境"
+}

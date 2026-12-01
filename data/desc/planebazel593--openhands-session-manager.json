@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速运行 OpenHands、不想手动配置 CUDA 和 Python 环境的开发者与 AI 工具使用者。",
+ "date": "2026-12-01",
+ "features": [
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务器",
+  "捆绑 CUDA 12.8、Triton、FlashAttention-2 和 SageAttention",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存",
+  "便携式模型与 LoRA 目录管理",
+  "预配置 Windows x64 环境，避免依赖冲突"
+ ],
+ "intro": "该项目提供 OpenHands 在 Windows 10/11 x64 上的预配置便携发行版，捆绑 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，无需手动编译 C++ wheel 或处理全局 Python 环境冲突。\n\n启动后可同时获得本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 端点，并支持 FlashAttention-2 与 SageAttention 加速注意力内核。模型、LoRA 和工作流 JSON 可集中存放在单一便携目录中，针对 8GB 至 24GB 显存的 NVIDIA RTX GPU 提供低显存量化与内存卸载优化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择即时安装命令或下载离线 .zip 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用程序，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 OpenHands 打包成 Windows 10/11 上可直接运行的便携版本，内置 CUDA、Triton 和量化运行时，省去手动配置 Python 与编译依赖的步骤。启动后提供本地 WebUI 和 OpenAI 兼容 API，并针对不同显存的 NVIDIA 显卡做了低显存优化，适合想在 Windows 上快速试用或部署 OpenHands 的用户。",
+ "tagline": "Windows 便携版 OpenHands 本地运行环境"
+}

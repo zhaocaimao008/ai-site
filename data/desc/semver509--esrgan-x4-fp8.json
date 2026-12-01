@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上直接使用 ESRGAN x4 做图像超分、又不想折腾 Python 与 CUDA 环境的开发者和用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时，免去手动编译依赖",
+  "便携式模型与 LoRA 目录，集中存放 checkpoint、LoRA 和工作流 JSON",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API 服务",
+  "提供 SageAttention 加速注意力内核",
+  "针对 8GB、12GB、16GB、24GB 显存的 NVIDIA RTX 显卡做量化显存优化"
+ ],
+ "intro": "ESRGAN x4 是一个面向 Windows 10/11 x64 的预配置发行包，把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，省去手动配置 Python 环境和编译 C++ wheel 的步骤。\n\n项目以便携目录的形式组织模型、LoRA 和工作流 JSON，启动后会同时开启本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。README 还提到 FlashAttention-2 与 SageAttention 加速内核，以及针对 8GB 到 24GB 显存 NVIDIA RTX 显卡的量化显存卸载方案。\n\n需要注意的是，README 中的下载入口指向仓库内的 docs/DOWNLOAD.md，实际安装方式需以该页面为准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 ESRGAN x4 Setup & Download Portal（docs/DOWNLOAD.md）",
+  "选择安装方式：使用页面上的 Windows 10/11 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用程序，启动后访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 ESRGAN x4 超分模型所需的 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成 Windows x64 便携发行版，省去手动配置 Python 环境和编译依赖的麻烦。启动后同时提供本地 WebUI 和 OpenAI 兼容 API，适合想在 Windows 上直接做图像超分、又不想折腾环境的开发者和普通用户。",
+ "tagline": "Windows 上开箱即用的 ESRGAN x4 超分便携环境"
+}

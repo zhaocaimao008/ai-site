@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速运行 Stable Cascade Stage C、不想处理 Python 环境和 CUDA 依赖冲突的开发者与 AI 绘画用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时，免去手动编译依赖",
+  "针对 8GB 至 24GB 显存的 NVIDIA RTX GPU 提供显存卸载优化",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务",
+  "便携式模型与 LoRA 目录，集中管理 checkpoint、LoRA 和工作流 JSON",
+  "通过 config/settings.json 配置量化方式、注意力后端和服务器参数"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的预配置便携发行版，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目标是在不手动编译 C++ wheel、不冲突全局 Python 环境的情况下直接启动 Stable Cascade Stage C 推理。\n\n项目提供本地 WebUI 和 OpenAI 兼容 API 服务，默认监听 127.0.0.1:7860，并支持将 checkpoint、LoRA 和工作流 JSON 集中放在一个便携目录中。README 还给出了 config/settings.json 的默认配置示例，包括量化方式、注意力后端和服务器端口。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Setup & Download Portal 页面",
+  "选择在线安装命令或下载离线 .zip 压缩包并解压到本地文件夹",
+  "检查并修改 config/settings.json 中的本地配置",
+  "运行应用程序，浏览器将自动打开 127.0.0.1:7860 的 WebUI"
+ ],
+ "summary": "这个项目把 Stable Cascade Stage C 推理所需的 CUDA、Triton、FlashAttention-2 和量化运行时打包成 Windows 便携发行版，省去手动配置 Python 环境和编译依赖的步骤。它提供本地 WebUI 与 OpenAI 兼容 API，适合在 Windows 上快速试用 Stable Cascade 或需要便携部署推理服务的场景。",
+ "tagline": "Windows 上开箱即用的 Stable Cascade Stage C 便携推理环境"
+}

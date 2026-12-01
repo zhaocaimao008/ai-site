@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "希望在 Windows 上快速跑起 Stable Diffusion 类图像生成、又不想折腾 Python 与 CUDA 环境的开发者和创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "内置 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时，免去手动配置依赖",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务",
+  "支持 FlashAttention-2 与 SageAttention 加速内核",
+  "针对 8GB/12GB/16GB/24GB 显存的 NVIDIA RTX 显卡做量化与显存卸载优化",
+  "模型、LoRA 与工作流 JSON 集中存放在单一便携目录"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 SwarmUI 预配置发行版，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目的是省去手动配置 Python 环境和编译 C++ wheel 的步骤。\n\n启动后会同时提供本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 端点，并支持 FlashAttention-2 与 SageAttention 加速，以及针对 8GB 到 24GB 显存 NVIDIA RTX 显卡的量化与显存卸载。模型、LoRA 和工作流 JSON 统一放在便携目录中管理。\n\n需要注意，README 中的下载入口指向仓库内的 docs/QUICKSTART.md，并未给出可直接执行的安装命令，使用前建议先核对该页面内容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中链接的 docs/QUICKSTART.md 下载与安装入口",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载独立 .zip 压缩包解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "启动应用，浏览器访问 127.0.0.1:7860 进入 WebUI"
+ ],
+ "summary": "这个项目把 SwarmUI 打包成 Windows 10/11 x64 的便携发行版，预装 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，省去手动配置 Python 环境和编译依赖的麻烦。启动后同时提供本地 WebUI 和 OpenAI 兼容 API，并对不同显存的 RTX 显卡做了量化与显存优化，适合想在 Windows 上直接跑图像生成、不愿折腾环境的用户。",
+ "tagline": "Windows 上开箱即用的 SwarmUI CUDA 便携整合包"
+}

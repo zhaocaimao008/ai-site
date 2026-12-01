@@ -1,0 +1,21 @@
+{
+ "ai_related": true,
+ "audience": "面向希望在 Windows 上免配置运行本地模型的用户，但鉴于仓库内容与描述不符，建议先核实实际代码与发布来源。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 等运行时",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "支持 GGUF/FP8 量化以适配不同显存容量",
+  "通过 config/manifest.json 配置服务参数",
+  "模型、LoRA 与工作流集中存放于便携目录"
+ ],
+ "intro": "这个仓库自称提供 Windows 10/11 x64 的 ChatGPT Desktop 便携发行版，预置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，声称无需配置全局 Python 环境或手动编译 C++ wheel 即可启动。\n\nREADME 描述的功能包括一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务、面向 8GB 到 24GB 显存的量化卸载，以及集中存放模型、LoRA 和工作流 JSON 的便携目录。\n\n需要注意：仓库内容与名称并不匹配。源码树中只有一个 src/module_5874.py，安装说明指向 docs/MANUAL.md 中的“Release Page”，README 里没有给出任何可验证的安装命令或实际代码。关键词堆砌了多语言下载词，整体更像引流页面而非可用的开源项目，使用前请谨慎核实。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 docs/MANUAL.md 中的 Release Page",
+  "选择 Package Bootstrapper 或下载 .zip 离线包",
+  "按需修改 config/manifest.json 中的参数"
+ ],
+ "summary": "该仓库声称提供 Windows 10/11 x64 的 ChatGPT Desktop 便携发行版，预置 CUDA、Triton 与量化运行时，可一键启动本地 WebUI 和 OpenAI 兼容 API，并按显存容量做 GGUF/FP8 卸载。适合想在 Windows 上免配置跑本地模型的用户。但仓库实际只有一个 Python 文件，安装步骤指向外部页面，内容与描述明显不符，使用前需谨慎核实。",
+ "tagline": "Windows x64 本地大模型运行环境打包"
+}

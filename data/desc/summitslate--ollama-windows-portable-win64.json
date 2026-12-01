@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Windows 10/11 上以便携方式运行 Ollama 的开发者或普通用户。",
+ "date": "2026-12-01",
+ "features": [
+  "便携式配置管理：设置、预设和缓存保存在本地目录",
+  "原生 64 位 Windows 构建，适配 Windows 10/11 x64",
+  "离线运行，无后台服务或强制遥测",
+  "捆绑 Visual C++ 运行时依赖，开箱即用",
+  "高 DPI 多显示器界面缩放",
+  "提供默认配置文件 settings/config.json 供调整"
+ ],
+ "intro": "这是一个面向 Windows 10/11 x64 的 Ollama 便携式工作区发行版，将 Ollama 相关设置、预设和缓存集中存放在本地目录，便于快速部署和清理。项目提供原生 64 位构建，并附带 Visual C++ 运行时库，支持离线运行。\n\nREADME 中给出了版本矩阵、默认配置文件和目录结构，但未说明具体的模型管理或推理功能细节。使用方式为从发布页面选择安装模式（引导程序或离线压缩包），然后按需调整 settings/config.json 中的参数。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的发布页面链接",
+  "选择安装模式：复制一行包命令，或下载 .zip 离线压缩包",
+  "按需调整 settings/config.json 中的参数"
+ ],
+ "summary": "这个项目提供 Ollama 在 Windows 10/11 x64 上的便携式工作区发行版，把配置、预设和缓存集中放在本地目录，适合希望快速部署、离线使用并保持系统整洁的用户。README 说明了安装方式与默认配置，但未展开模型推理等具体功能细节。",
+ "tagline": "Ollama 的 Windows 便携版工作区"
+}

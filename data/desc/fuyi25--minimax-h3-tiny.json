@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望降低 MiniMax H3 模型部署成本的研究者和开发者，以及使用 ComfyUI 进行视频生成的创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "将 MiniMax H3 从 33B 剪枝到 17B 和 14B，支持视频与音频联合生成",
+  "提供无需训练的 17B 剪枝检查点，以及少步蒸馏和 OKD 恢复的检查点",
+  "支持 ComfyUI，提供单文件权重和自定义节点",
+  "包含剪枝代码和推理代码，支持 50 步和少步采样",
+  "支持参考图生视频、首尾帧生视频和纯文本生视频工作流"
+ ],
+ "intro": "H3-Tiny 是对 MiniMax H3 Ref2VA 模型进行结构化剪枝的项目，将原始 33B 参数压缩到 17B 和 14B，同时保持视频与音频联合生成能力。项目提供了剪枝代码和推理代码，并发布了多个检查点，包括无需训练即可使用的 17B 剪枝版本、少步蒸馏版本以及通过 OKD 恢复的 14B 版本。\n\n剪枝方法包括 AdaLN 低秩近似、移除部分 Transformer 块以及 FFN 通道收窄。所有检查点均支持 ComfyUI，提供单文件权重，方便在 ComfyUI 中直接加载使用。项目还提供了 Python 推理脚本和 diffusers 管道接口。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装依赖：pip install -e .",
+  "准备官方 MiniMax H3 检查点（diffusers 格式）用于文本编码器、VAE 和处理器",
+  "运行推理脚本：python scripts/infer.py --weights ckpt/MiniMax-H3-Tiny-17B-FewStep-Ref2VA-v0.1 --base-model /models/MiniMax-H3 --prompt \"<Picture 1> ...\" --references ref1.png --num-frames 124 --out outputs/",
+  "ComfyUI 用户：将单文件权重放入 ComfyUI/models/diffusion_models/，并从 Comfy-Org/MiniMax-H3 获取文本编码器和 VAE"
+ ],
+ "summary": "H3-Tiny 通过结构化剪枝将 MiniMax H3 视频音频生成模型从 33B 压缩到 17B 和 14B，降低了显存需求和部署门槛。项目提供了无需训练的剪枝检查点、少步蒸馏版本以及 ComfyUI 支持，适合想在有限硬件上运行视频生成模型的开发者和创作者。",
+ "tagline": "MiniMax H3 视频音频生成模型的结构化剪枝版本"
+}

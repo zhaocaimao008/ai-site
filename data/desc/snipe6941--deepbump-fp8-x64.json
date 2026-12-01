@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上免配置运行本地 AI 工作流、且显卡显存有限的开发者和进阶用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境，免去依赖冲突",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务",
+  "模型、LoRA 与工作流 JSON 集中在单一便携目录中管理",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "支持 GGUF 与 FP8 低显存量化，面向 8GB~24GB 显存的 RTX 显卡"
+ ],
+ "intro": "Deepbump 是一个面向 Windows 10/11 x64 的预配置便携式发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n项目提供一键启动的本地 WebUI 与 OpenAI 兼容 API 服务，默认监听 127.0.0.1:7860 并自动打开浏览器；模型、LoRA 和工作流 JSON 统一放在便携目录中管理。借助 FlashAttention-2 与 SageAttention 加速注意力计算，并通过 GGUF/FP8 低显存量化，适配 8GB 到 24GB 显存的 NVIDIA RTX 显卡。\n\nREADME 给出的使用方式是在发布页选择引导安装包或下载离线 zip，再按需修改 config/defaults.json 中的参数。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中链接的 Deepbump v2.9.8 Release & Package Page（Windows x64）",
+  "选择安装方式：复制发布页上的一行 Windows 安装命令，或下载离线 .zip 压缩包",
+  "按需修改 config/defaults.json 中的参数",
+  "启动后访问本地 WebUI 127.0.0.1:7860，或调用 OpenAI 兼容 API"
+ ],
+ "summary": "Deepbump 把 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成 Windows x64 便携发行版，省去配置 Python 环境和编译依赖的步骤。它适合在 Windows 10/11 上用 NVIDIA RTX 显卡跑本地 AI 工作流的用户，尤其是显存 8GB 到 24GB、需要低显存量化方案的场景，可通过本地 WebUI 或 OpenAI 兼容 API 使用。",
+ "tagline": "Windows x64 上开箱即用的 CUDA/FP8 本地 AI 便携包"
+}

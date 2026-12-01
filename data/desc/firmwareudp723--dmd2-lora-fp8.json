@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速运行 DMD2 LoRA 与 Stable Diffusion 工作流、又不想手动配置 CUDA 和 Python 依赖的用户。",
+ "date": "2026-12-01",
+ "features": [
+  "内置 CUDA 12.8、Triton、FlashAttention-2 与 GGUF/FP8 量化运行时",
+  "针对 8GB 至 24GB 显存的 NVIDIA RTX 显卡做低显存优化",
+  "提供 FlashAttention-2 与 SageAttention 加速内核",
+  "便携式模型与 LoRA 目录，集中管理 checkpoint、LoRA 和工作流 JSON",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务"
+ ],
+ "intro": "DMD2 LoRA 是一个面向 Windows 10/11 x64 的预配置便携式发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n项目提供 GGUF 与 FP8 低显存量化方案，针对 8GB、12GB、16GB、24GB 的 NVIDIA RTX 显卡做内存卸载优化，并附带 FlashAttention-2 与 SageAttention 加速内核。模型、LoRA 和工作流 JSON 统一放在便携目录中，可一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面（guides/install.md）",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，启动后访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 DMD2 LoRA 在 Windows 上运行所需的 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化环境打包成便携发行版，省去手动配置 Python 依赖和编译 C++ wheel 的步骤。它针对不同显存的 NVIDIA RTX 显卡做低显存优化，并附带本地 WebUI 与 OpenAI 兼容 API，适合想直接上手 DMD2 LoRA 和 Stable Diffusion 工作流的用户。",
+ "tagline": "面向 Windows 的 DMD2 LoRA 便携式 CUDA/FP8 推理环境"
+}

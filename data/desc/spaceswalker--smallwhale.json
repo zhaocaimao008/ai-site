@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想在 QQ 上搭建有长期记忆、说话自然的 AI 陪伴角色，并愿意自行安装 AstrBot、NapCat 和配置模型的开发者或进阶用户。",
+ "date": "2026-12-01",
+ "features": [
+  "基于日记的长期记忆：每日第一人称日记、周报、人物卡片和称呼偏好",
+  "日记注入 system prompt，回答“昨晚做了什么”这类问题时依据书面记录",
+  "两层语言过滤，在生成前后去除机器人套话",
+  "主动消息：有话时发一句，每天最多几次",
+  "私聊和群聊支持，人格由用户自行编写",
+  "PowerShell 守护脚本和固定端口，一键按顺序启动整套服务"
+ ],
+ "intro": "小鲸是一个在 QQ 上运行的 AI 陪伴角色工程，基于 AstrBot 聊天运行时和 NapCat 的 OneBot v11 桥接，核心是作者自行设计的插件层：长期记忆、两层语言过滤和若干 QQ 侧小插件。\n\n它把记忆当作独立子系统处理：每天根据当天真实对话写一篇第一人称日记，日记直接注入 system prompt，而不是依赖向量检索；记录里没有的内容，模型会回答“不记得”而不是编造。语言过滤在生成前后各做一层，去掉机器人常见的套话。\n\n项目还提供固定端口、一键启动脚本和守护脚本，让整条链路能自动拉起和恢复。作者标注为早期测试版本，计划 2027 年中发布首个稳定版，配置和插件行为仍可能变化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Python 3.10+ 和 QQ（QQNT）",
+  "按 docs/astrbot.md 自行安装 AstrBot，再把 astrbot/plugins/* 复制到 AstrBot/data/plugins/",
+  "按 docs/napcat.md 获取 OneBot v11 桥接 NapCat，将反向 WebSocket 指向 ws://127.0.0.1:6199/ws",
+  "自行编写人格并粘贴到 AstrBot 的人格页面，同时参考 astrbot/persona/banned-phrases.md 的禁用短语列表",
+  "按 docs/autostart.md 配置守护脚本，并用 start-stack.ps1 -DryRun 检查配置"
+ ],
+ "summary": "小鲸是一个在 QQ 上运行的 AI 陪伴角色工程，基于 AstrBot 和 NapCat 搭建，重点解决机器人记不住事、说话像机器的问题。它每天根据真实对话写第一人称日记并注入系统提示，记录里没有的内容会直接说不记得；再用两层语言过滤去掉套话。适合想自己部署一个有长期记忆、语气自然的 QQ 陪伴角色的开发者参考和上手。",
+ "tagline": "带长期记忆、说话像人的 QQ AI 陪伴工程"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速跑起本地推理、又不想折腾 CUDA 和依赖编译的开发者与 AI 爱好者。",
+ "date": "2026-12-01",
+ "features": [
+  "内置 CUDA 12.8、Triton、FlashAttention-2 与 SageAttention 加速内核",
+  "支持 GGUF 与 FP8 低显存量化，面向 8GB 至 24GB 的 NVIDIA RTX 显卡",
+  "一键启动本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点",
+  "便携式模型与 LoRA 目录，checkpoint、LoRA 和工作流 JSON 集中存放",
+  "自带 Visual C++ 运行库，无需全局 Python 环境"
+ ],
+ "intro": "Flowframes 是一个面向 Windows 10/11 x64 的预配置推理发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时。它的目标是省去手动配置 Python 环境和编译 C++ wheel 的步骤，解压后即可启动。\n\n项目提供本地 WebUI 和兼容 OpenAI 的 API 服务，默认监听 127.0.0.1:7860。模型、LoRA 和工作流 JSON 都放在同一个便携目录中，方便迁移和整理。README 还给出了 config/settings.json 的默认配置示例，其中包含量化方式、注意力后端和服务器端口等字段。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "启动应用，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "Flowframes 把 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成一个 Windows 便携发行版，省去手动配置 Python 环境和编译依赖的麻烦。它同时提供本地 WebUI 和兼容 OpenAI 的 API 服务，适合想在 Windows 上快速运行本地模型推理、又不想折腾环境的开发者。",
+ "tagline": "Windows 上开箱即用的 CUDA/FP8 推理环境"
+}

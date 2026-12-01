@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上本地运行 Langflow、又不想手动配置 CUDA 和 Python 依赖的开发者与 AI 应用搭建者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton 与 FlashAttention-2 运行环境",
+  "支持 GGUF / FP8 量化，并针对不同显存容量的 RTX 显卡做内存卸载",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API",
+  "模型、LoRA 与工作流 JSON 集中存放在便携目录",
+  "通过 config/settings.json 配置后端、量化方式与端口"
+ ],
+ "intro": "这个仓库提供的是 Langflow 在 Windows 10/11（x86_64）上的预配置便携发行版，版本标注为 v2.7.7。它把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，目的是让用户不必处理全局 Python 环境冲突，也不用自己编译 C++ wheel，就能直接启动。\n\n启动后会同时提供浏览器中的可视化工作台（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。仓库还说明支持针对 8GB、12GB、16GB、24GB 显存的 NVIDIA RTX 显卡做显存卸载优化，并把模型、LoRA 和工作流 JSON 统一放在一个便携目录中。\n\n需要注意的是，README 中的安装入口指向 docs/SETUP.md，正文没有给出具体的下载地址或安装命令，实际使用前应先查看该文档。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal（docs/SETUP.md）",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载离线 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 Langflow 打包成 Windows 10/11 上的便携发行版，内置 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时，省去手动配置 Python 环境与编译依赖的步骤。启动后可同时使用浏览器工作台和 OpenAI 兼容 API，适合想在本地 NVIDIA 显卡上搭建和调试 LLM 工作流的用户。",
+ "tagline": "面向 Windows 的 Langflow 本地便携运行包"
+}

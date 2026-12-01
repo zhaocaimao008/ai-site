@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Gemini 网页版或 Google AI Studio 中使用本地 MCP 工具进行编程辅助的开发者，尤其是已使用 WebCodex 的用户。",
+ "date": "2026-12-01",
+ "features": [
+  "连接本地 MCP 服务器，让 Gemini 网页版和 AI Studio 调用本地工具",
+  "支持自动执行、自动插入和自动发送，实现多轮工具调用闭环",
+  "针对 WebCodex 适配文件编辑与命令执行，可读写本地项目",
+  "可选 RTK 输出压缩，减少长输出消耗的 token",
+  "修复原版自动发送卡住、历史对话重复执行等问题",
+  "提供预构建 Chrome 扩展包，无需从源码构建即可安装"
+ ],
+ "intro": "MCP SuperAssistant G 是一款社区增强版 Chrome 扩展，基于原版 MCP SuperAssistant v0.7.3 修改。它把 Gemini 网页版和 Google AI Studio 变成能操作本地项目的编程代理：通过连接本地 MCP 工具（如 WebCodex），模型可以在网页对话中读取和修改本地代码、执行构建与测试命令，并自动回传多轮工具结果，形成“思考—调用工具—看结果—继续迭代”的闭环。\n\n相比原版，项目修复了多工具并发合批、自动发送卡住、历史对话误回放等问题，精简了工具说明以节省 token，并针对 WebCodex 与 RTK 输出压缩做了适配。扩展提供预构建包，可在 Chrome 开发者模式下加载使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载最新 mcp-superassistant-g-vX.Y.Z-chrome.zip 并解压到固定文件夹",
+  "打开 chrome://extensions/，开启开发者模式，点击“加载已解压的扩展程序”，选择包含 manifest.json 的目录",
+  "准备 mcp-config.json，在所在目录运行 npx -y @srbhptl39/mcp-superassistant-proxy@0.1.9 --config ./mcp-config.json --outputTransport sse --port 3006",
+  "在扩展侧栏连接设置选 SSE，Server URI 填 http://localhost:3006/sse，点击 Connect",
+  "在 Gemini 或 AI Studio 聊天页打开 MCP 菜单，点 Insert 加入 MCP Instructions，发送测试请求并手动点 Run 验证"
+ ],
+ "summary": "这个项目是一个 Chrome 扩展，让 Gemini 网页版和 Google AI Studio 能通过 MCP 协议连接本地工具，从而读取和修改本地代码、执行命令，并自动完成多轮工具调用。它适合想在网页 AI 对话里直接操作本地项目的开发者，尤其是配合 WebCodex 使用的人群。",
+ "tagline": "让 Gemini 网页版通过 MCP 直接读写本地代码"
+}

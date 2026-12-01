@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速搭建本地 AI 图像生成环境、又不想折腾 Python 依赖和 CUDA 编译的开发者与创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "内置 CUDA 12.8、Triton、FlashAttention-2 与 SageAttention 加速内核",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 RTX 显卡",
+  "模型、LoRA 与工作流 JSON 集中存放在便携目录中",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API",
+  "通过 config/settings.json 集中配置量化方式、注意力后端与端口"
+ ],
+ "intro": "Anima Workflows 是一个面向 Windows 10/11 x64 的预配置便携式 AI 生成环境，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n项目提供 GGUF 与 FP8 低显存量化方案，针对 8GB、12GB、16GB、24GB 的 NVIDIA RTX 显卡做了内存卸载优化；模型、LoRA 和工作流 JSON 统一放在一个便携目录中管理。启动后会同时开启本地 WebUI（127.0.0.1:7860）和兼容 OpenAI 的 API 端点。\n\nREADME 中的下载入口指向 docs/DOWNLOAD.md，安装方式分为在线安装命令和离线 zip 压缩包两种，配置项集中在 config/settings.json。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Setup & Download Portal（docs/DOWNLOAD.md）",
+  "选择在线安装命令，或下载离线 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的量化、注意力后端与端口配置",
+  "运行应用，浏览器会自动打开 127.0.0.1:7860 的本地 WebUI"
+ ],
+ "summary": "Anima Workflows 把 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成一个 Windows 便携环境，省去配置 Python 依赖和编译 C++ 扩展的步骤。它面向显存有限的 RTX 用户，提供低显存量化方案，并在本地同时启动 WebUI 和 OpenAI 兼容 API，适合想快速在 Windows 上跑本地图像生成的人。",
+ "tagline": "Windows 上开箱即用的 AI 图像生成便携环境"
+}

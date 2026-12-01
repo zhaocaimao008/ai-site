@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速试用 Fish Speech 语音合成、又不想折腾 Python 与 CUDA 环境的开发者或创作者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 与 SageAttention 运行时，免去手动配置环境",
+  "提供 GGUF 与 FP8 量化选项，面向 8GB/12GB/16GB/24GB 显存的 RTX 显卡做显存优化",
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API 服务",
+  "模型、LoRA 和工作流 JSON 集中放在单一便携目录中管理",
+  "通过 config/settings.json 配置后端、量化方式和服务器端口"
+ ],
+ "intro": "这个仓库提供的是 Fish Speech 在 Windows 10/11（x86_64）上的预配置发行包，版本标注为 v3.1.9。它把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，目的是让用户不必处理全局 Python 环境冲突，也不用自己编译 C++ wheel，解压后即可启动。\n\n仓库内容以说明文档和配置为主，包括 guides/install.md、config/settings.json 和 src/inference_runner.py。README 声称支持一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 服务，并针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡做了低显存量化优化。\n\n需要注意的是，README 中的下载入口指向仓库内的 guides/install.md，并未给出可直接核验的官方发布地址；安装步骤也写得比较笼统，实际使用前建议先确认来源可靠性。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中链接的 guides/install.md 发布页面",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 Fish Speech 语音合成模型打包成 Windows 10/11 的便携发行版，内置 CUDA、Triton 和量化运行时，省去配置 Python 环境和编译依赖的步骤。它面向想在本地快速跑语音合成、又需要低显存适配的 Windows 用户，提供 WebUI 和 API 两种使用方式。不过下载入口指向仓库内的说明页，使用前需自行确认来源。",
+ "tagline": "Windows 上开箱即用的 Fish Speech 语音合成便携包"
+}

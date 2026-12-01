@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code 或其他编码智能体写代码、希望在上线前增加审查与 QA 环节的开发者。",
+ "date": "2026-12-01",
+ "features": [
+  "/review 读取 diff，找出能通过 CI 但会在生产环境出问题的 bug，并自动修复明显问题",
+  "/qa 在真实浏览器中测试站点、API、CLI 等，复现 bug、修复原因并补充回归测试",
+  "/office-hours 对需求框架提出质疑，并写出后续技能读取的设计文档",
+  "/gstack-ship 运行测试、审查和文档检查，然后打开带有检查记录的 PR",
+  "破坏性命令守卫，在 Claude Code 中默认开启，拦截或警告危险 shell 命令",
+  "公开自测评估结果，删除在对照测试中无收益的技能"
+ ],
+ "intro": "gstack 是一套面向 Claude Code 等编码智能体的技能集合，用斜杠命令把代码审查、QA、计划评审和发布串成一条流程。它针对的问题是：智能体生成的代码能通过 CI，却可能在线上出问题。gstack 让智能体在提交前先读 diff 找阻塞性 bug、在真实浏览器里复现并修复问题，并在 PR 中附上检查证据。\n\n项目还提供一个破坏性命令守卫，在 Claude Code 中默认开启，遇到危险 shell 命令会先警告或拦截。作者公开了自测评估结果，包括失败项，并会删除在对照测试中没有可测量收益的技能。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Claude Code、Git 和 Bun v1.4.2+（Windows 还需 Node.js）",
+  "运行：git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup",
+  "在项目的 CLAUDE.md 中加入浏览规则：Use /browse from gstack for all web browsing. Never use mcp__claude-in-chrome__* tools.",
+  "从 /office-hours 开始，再依次尝试 /review、/qa 和 /gstack-ship"
+ ],
+ "summary": "gstack 面向用 Claude Code 等编码智能体写代码的开发者，解决智能体生成的代码能过 CI 却可能在线上出问题的情况。它通过一组斜杠命令，在提交前做代码审查、真实浏览器 QA 和计划评审，并让 PR 附带检查证据；同时提供默认开启的破坏性命令守卫。适合希望在智能体工作流中加入审查与发布环节的团队。",
+ "tagline": "让 AI 智能体写出的代码可被信任的审查与发布工具集"
+}

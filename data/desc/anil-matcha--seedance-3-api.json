@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "想通过 API 在应用中集成 Seedance 3.0 视频生成的 Python 开发者，以及需要了解 MuAPI 调用流程和 Spicy 档位现状的技术人员。",
+ "date": "2026-12-01",
+ "features": [
+  "文本生成视频（seedance-3-text-to-video）",
+  "图片生成视频（seedance-3-image-to-video），需额外传入 image_url",
+  "参考生成视频（seedance-3-reference-to-video），支持 images_list、videos_list、audios_list",
+  "异步提交与轮询结果的工作流，示例代码可直接运行",
+  "说明如何获取 MuAPI API key 及 Spicy 档位的当前可用情况"
+ ],
+ "intro": "这个项目是 Seedance 3.0（字节跳动 Seedance 视频模型）的 API 使用指南与 Python 示例，实际调用通过 MuAPI 平台完成。README 说明 Seedance 3.0 已可通过 MuAPI 使用，需要先在 muapi.ai 创建 API key，并以 x-api-key 请求头传入。\n\n项目覆盖三种生成方式：文本生成视频、图片生成视频，以及用图片、视频、音频作为参考的参考生成视频。所有任务都采用异步提交再轮询的流程：先 POST 提交任务拿到 request_id，再轮询结果接口直到状态变为 completed 或 failed，最后从 outputs 中取结果 URL。\n\nREADME 还提到 Spicy（放宽审核）档位，但明确表示 Seedance 3.0 的 Spicy 版本尚未提供，目前可用的放宽审核版本是 Seedance 2.5 Spicy 和 Seedance 2 Spicy。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/Anil-matcha/Seedance-3-API.git && cd Seedance-3-API",
+  "在 muapi.ai/access-keys 创建 API key，并设置环境变量 MUAPI_API_KEY",
+  "向 https://api.muapi.ai/api/v1/seedance-3-text-to-video 提交任务，请求头带 x-api-key，获取 request_id",
+  "轮询 /predictions/{request_id}/result 直到状态为 completed 或 failed，从 outputs 取结果 URL",
+  "图片生成视频改为请求 seedance-3-image-to-video 并传入 image_url；参考生成视频使用 seedance-3-reference-to-video 及 images_list、videos_list、audios_list"
+ ],
+ "summary": "这个项目面向想用代码生成 AI 视频的开发者，提供通过 MuAPI 调用 Seedance 3.0 的 Python 示例和说明。它覆盖文本生成视频、图片生成视频和带图片/视频/音频参考的生成方式，采用提交任务再轮询结果的异步流程。适合需要在脚本或应用中接入视频生成能力、并想了解 API key 获取与 Spicy 档位现状的人。",
+ "tagline": "通过 MuAPI 调用 Seedance 3.0 视频生成 API 的 Python 指南"
+}

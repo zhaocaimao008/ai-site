@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上直接运行 ChatTTS、不想折腾 Python 环境和编译依赖的用户，尤其是显存有限的 NVIDIA 显卡使用者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "支持 GGUF 与 FP8 低显存量化，面向 8GB 至 24GB 显存的 RTX 显卡",
+  "集成 FlashAttention-2 与 SageAttention 加速内核",
+  "一键启动本地 WebUI 和 OpenAI 兼容 API 服务",
+  "便携式模型与 LoRA 目录，集中存放 checkpoint 和工作流 JSON"
+ ],
+ "intro": "这个仓库提供的是 ChatTTS 在 Windows 10/11（x86_64）上的预配置发行版，版本号为 v3.0.9。它把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时打包在一起，目的是让用户不必处理全局 Python 环境冲突，也不用自己编译 C++ wheel，就能直接启动。\n\n项目附带便携的模型与 LoRA 目录，checkpoint、LoRA 和工作流 JSON 都放在同一个文件夹里；同时提供本地 WebUI 和 OpenAI 兼容的 API 服务，默认监听 127.0.0.1:7860。README 还给出了 config/settings.json 的默认配置示例，包含量化方式、注意力后端和服务器端口等字段。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 ChatTTS Setup & Download Portal（v3.0.9）页面",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用程序，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "这个项目把 ChatTTS 语音合成模型打包成 Windows 10/11 的预配置发行版，内置 CUDA、Triton 和量化运行时，省去配置 Python 环境和编译依赖的步骤。它支持 GGUF 与 FP8 低显存量化，并提供本地 WebUI 和 OpenAI 兼容 API，适合想在 Windows 上直接运行 ChatTTS 的用户。",
+ "tagline": "Windows 上开箱即用的 ChatTTS 语音合成便携包"
+}

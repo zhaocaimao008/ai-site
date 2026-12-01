@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上直接运行 TAEF1 解码、不想自行配置 CUDA 与 Python 依赖的用户，以及需要本地 API 服务的开发者。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8 与 Triton 的 Windows x64 运行环境",
+  "集成 FlashAttention-2 与 SageAttention 加速注意力计算",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "便携式模型、LoRA 与工作流目录管理",
+  "支持 GGUF 与 FP8 量化，面向 8GB 至 24GB 显存的 RTX 显卡"
+ ],
+ "intro": "TAEF1 Decoder 是一个面向 Windows 10/11 x64 的预配置发行包，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，目的是省去手动配置全局 Python 环境和编译 C++ wheel 的步骤。\n\n项目提供一键启动的本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容的 API 服务，模型、LoRA 与工作流 JSON 都放在同一个便携目录中管理。针对显存有限的 NVIDIA RTX 显卡，提供 GGUF 与 FP8 低显存量化方案。\n\n需要注意，README 中的安装入口指向仓库内的 guides/install.md，并未给出可直接执行的安装命令；仓库结构也只列出 README、LICENSE、banner、install.md、settings.json 和 src/inference_runner.py 等文件。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 链接（guides/install.md）",
+  "选择在线安装命令或下载离线 .zip 压缩包并解压到本地目录",
+  "检查并修改 config/settings.json 中的本地配置",
+  "运行应用，访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "TAEF1 Decoder 是一个面向 Windows 10/11 x64 的预配置发行包，把 CUDA 12.8、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包在一起，免去手动配置 Python 环境与编译依赖的麻烦。它提供本地 WebUI 和 OpenAI 兼容 API，适合想在 Windows 上直接运行 TAEF1 解码、显存有限的 RTX 用户。",
+ "tagline": "Windows 上开箱即用的 TAEF1 解码器便携环境"
+}

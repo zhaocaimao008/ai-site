@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在本地桌面环境中自动化处理文件、Office 文档、浏览器操作和定时任务的开发者与办公用户，也适合希望通过 IM 远程指挥桌面智能体的团队。",
+ "date": "2026-12-01",
+ "features": [
+  "原生 Office 实时编辑：在应用内直接打开和编辑 Word、Excel、PowerPoint 文件，智能体可同步修改。",
+  "浏览器与电脑操作：内置可被智能体驱动的浏览器，支持标签页、保存登录、WebAuthn，并能在 Windows 和 macOS 上自动化桌面 GUI。",
+  "多智能体与委派：创建具有独立人设、模型、技能和工作目录的智能体，支持子智能体与跨智能体委派。",
+  "定时任务与远程 IM 控制：将任意提示词设为重复任务，并通过微信、企业微信、飞书、钉钉、QQ、Telegram、Discord 远程控制。",
+  "扩展生态：安装 Kits、Skills、OAuth MCP 服务器和 DSH 插件，支持本地或远程 MCP 连接。",
+  "模型与记忆：登录后使用内置模型，或自带 OpenAI、Anthropic、Gemini、Ollama 等 API Key；本地 Markdown 文件保存偏好。"
+ ],
+ "intro": "LobsterAI 是网易有道开源的一款桌面 AI 智能体，运行在 macOS 和 Windows 上。它由 DeepSeek Harness (DSH) 驱动，强调本地优先，能读取本地文件、运行工具、操作浏览器、编辑 Office 文档，并把完成的结果直接呈现给用户。\n\n除了在电脑前使用，你还可以通过微信、企业微信、飞书、钉钉、QQ、Telegram 和 Discord 等 IM 渠道远程向桌面智能体下达任务。它内置 SQLite 调度器，支持定时任务，并能将结果自动发送到聊天应用。项目采用 MIT 协议，支持自带 API Key 或使用内置模型，并可通过 Kits、Skills、MCP 服务器和 DSH 插件进行扩展。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从官网下载列表获取 macOS 或 Windows 安装包：https://lobsterai.youdao.com/#/download-list",
+  "安装后启动 LobsterAI，登录以使用内置模型，或在设置中填入自己的 API Key。",
+  "在应用内指定一个本地文件夹，用自然语言描述任务，智能体将读取文件并执行操作。",
+  "如需远程控制，在设置中连接微信、企业微信、飞书等 IM 渠道，即可从手机分配任务。"
+ ],
+ "summary": "LobsterAI 是一个本地优先的桌面 AI 智能体，能直接在你的电脑上读取文件、运行脚本、操作浏览器并编辑 Office 文档，把任务做完而不只是给出回答。它适合需要自动化处理本地数据、生成报表或定时执行重复工作的场景，也支持通过微信、飞书等聊天工具远程下达指令。",
+ "tagline": "开源桌面 AI 智能体，本地执行任务并支持远程控制"
+}

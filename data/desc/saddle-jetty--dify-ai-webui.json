@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上快速体验 Dify AI 本地推理与 WebUI、又不想配置 Python 和 CUDA 环境的开发者与普通用户。",
+ "date": "2026-12-01",
+ "features": [
+  "一键启动本地 WebUI（127.0.0.1:7860）与 OpenAI 兼容 API 服务",
+  "内置 CUDA 12.8、Triton、FlashAttention-2 与 SageAttention 加速内核",
+  "支持 GGUF 与 FP8 量化，面向 8GB 至 24GB 显存的 RTX 显卡",
+  "模型、LoRA 与工作流 JSON 集中存放在便携目录中",
+  "自带 Visual C++ 运行库，无需手动编译依赖"
+ ],
+ "intro": "Dify AI 是一个面向 Windows 10/11 x64 的预配置便携发行版，内置 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，启动时不需要处理全局 Python 环境冲突，也不需要手动编译 C++ wheel。\n\n项目提供一键启动的本地 WebUI 与 OpenAI 兼容 API 服务，默认监听 127.0.0.1:7860；模型、LoRA 和工作流 JSON 统一放在便携目录中管理。针对 8GB 到 24GB 显存的 NVIDIA RTX 显卡，项目提供 GGUF 与 FP8 低显存量化方案。\n\n需要注意的是，README 中的下载入口指向仓库内的 docs/QUICKSTART.md，并未给出实际的安装包地址；使用前建议先确认该文档内容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Dify AI Setup & Download Portal 链接（指向 docs/QUICKSTART.md）",
+  "选择安装方式：使用页面上的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "检查 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860"
+ ],
+ "summary": "这个项目把 Dify AI 的本地运行环境打包成 Windows 10/11 x64 便携发行版，内置 CUDA、Triton 和量化运行时，省去配置 Python 与编译依赖的步骤。启动后可获得本地 WebUI 和 OpenAI 兼容 API，并支持 GGUF/FP8 低显存量化，适合想在 Windows 上直接跑本地模型与工作流的用户。",
+ "tagline": "Windows 上开箱即用的 Dify AI 本地 WebUI 便携包"
+}

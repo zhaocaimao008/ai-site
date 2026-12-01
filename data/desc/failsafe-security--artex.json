@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合安全团队、渗透测试人员和 DevSecOps 工程师，用于对自有或授权系统进行自动化安全测试。",
+ "date": "2026-12-01",
+ "features": [
+  "多智能体自主渗透测试，分解目标并并发探索",
+  "执行真实工具和浏览器自动化（Playwright、Chromium、nmap）",
+  "捕获 HTTP 流量并验证有证据支持的发现",
+  "可选 HTTP OAST 回调和记录交换身份差异对比",
+  "源码构建、本地绑定、全英文界面，无预构建镜像",
+  "通过 make verify 进行可重复验证和审计跟踪"
+ ],
+ "intro": "FailSafe ARTEX 是 ARTEX 的一个源码构建、本地绑定、全英文界面的发行版，由 FailSafe Cyber Frontier Labs 维护。它从经过审计的上游 v0.3.32 源码编译，保留完整攻击性测试能力（Node 22、Playwright、Chromium、nmap 原始 SYN 扫描、MITM 录制代理、自定义 Python 工具和技能），并增加供应链固定、部署加固、全英文 UI/后端、可选 HTTP OAST 回调和记录交换身份差异对比。\n\n项目旨在解决安全团队对多智能体能力的需求，同时避免使用不透明的预构建镜像或仅中文的提示和界面。它通过逐版本审计上游差异、可重复地从源码编译、固定基础镜像和浏览器包，并提供干净的英文体验来实现这一点。\n\n该平台将目标分解，由并发专家工作器探索目标，执行真实工具和浏览器自动化，捕获 HTTP 流量，并验证有证据支持的发现。它适合授权安全测试场景，但并非人类渗透测试员的替代品。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "cp .env.safe.example .env.safe && chmod 600 .env.safe",
+  "编辑 .env.safe，设置强 POSTGRES_PASSWORD（可选设置 LLM API 密钥）",
+  "docker compose --env-file .env.safe -f docker-compose.safe.yml up -d --build",
+  "打开 http://127.0.0.1:8787 并完成首次运行密码设置",
+  "如果未设置 LLM 密钥，在 System → LLM 下配置一个或多个配置文件"
+ ],
+ "summary": "FailSafe ARTEX 是一个多智能体自主渗透测试平台，从审计过的上游源码构建，提供全英文界面和本地部署。它通过并发工作器探索目标、执行真实工具和浏览器自动化、捕获 HTTP 流量并验证漏洞证据，适合安全团队对自有或授权系统进行自动化测试。项目强调供应链安全和可重复构建，避免使用不透明的预构建镜像。",
+ "tagline": "多智能体自主渗透测试平台，可验证真实漏洞"
+}

@@ -1,0 +1,21 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Google Antigravity 的开发者、AI 编程爱好者以及希望扩展 Antigravity 功能的用户，也适合插件作者寻找灵感和参考。",
+ "date": "2026-12-01",
+ "features": [
+  "收录 190+ 个 Antigravity 插件，覆盖 UI Sidecar、MCP App、HUD、CLI 状态栏、技能与工作流等类别",
+  "按功能分类组织，包含桌面 UI、遥测监控、性能优化、浏览器自动化、跨智能体桥接等章节",
+  "每个条目标注安全与权限范围（官方/标准沙箱/扩展范围/客户端补丁/审计警报）",
+  "自动化每小时 PR 验证与每日安全扫描，保障收录质量",
+  "提供网页版目录和英文/简体中文双语 README"
+ ],
+ "intro": "这是一个面向 Google Antigravity（含 agy CLI 与 Antigravity 2.0 桌面/IDE）的插件精选目录，收录了 190 多个开源插件、UI Sidecar、交互式 MCP App、桌面 HUD、CLI 状态栏、多智能体工作流以及官方 Marketplace 扩展。\n\n项目按功能分类整理，涵盖桌面 UI 与辅助面板、遥测与上下文监控、性能与工作流编排、浏览器与计算机使用、跨智能体桥接、官方市场目录、技能套件与插件开发工具等。每个条目附有安全与权限范围标识，帮助用户判断插件的信任级别。\n\n仓库通过自动化流程每小时对 PR 进行验证与安全分诊，每日对收录仓库进行可达性、许可证和提交差异的安全扫描，并提供了网页版目录方便浏览。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "访问网页版目录 https://bitq-m.github.io/awesome-antigravity-plugins/ 浏览插件",
+  "在 README 中按分类查找感兴趣的插件，点击链接进入对应仓库",
+  "参考各插件仓库的安装说明进行安装（具体命令因插件而异）"
+ ],
+ "summary": "这个项目是一个精选列表，专门收集 Google Antigravity 生态中的开源插件、UI 侧边栏、MCP 应用、桌面 HUD 和 CLI 状态栏等扩展。它把分散的插件按功能分类整理，并标注安全等级，方便开发者快速找到适合自己工作流的工具，也适合插件作者参考现有实现。",
+ "tagline": "Google Antigravity 插件与扩展精选列表"
+}

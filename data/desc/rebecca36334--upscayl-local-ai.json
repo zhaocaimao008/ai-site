@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上本地运行 AI 图像放大、又不想折腾 Python 环境和 CUDA 依赖的开发者与进阶用户。",
+ "date": "2026-12-01",
+ "features": [
+  "内置 CUDA 12.8、Triton、FlashAttention-2 与 SageAttention 加速内核",
+  "支持 GGUF 与 FP8 低显存量化，适配 8GB 至 24GB 显存的 RTX 显卡",
+  "一键启动本地 WebUI 与 OpenAI 兼容 API 服务",
+  "便携式模型与 LoRA 目录，集中管理 checkpoint 和工作流 JSON",
+  "通过 config/settings.json 配置后端、量化方式和服务器参数"
+ ],
+ "intro": "Upscayl 是一个面向 Windows 10/11 x64 的本地 AI 运行环境，打包了 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时，解压后即可启动，不需要配置全局 Python 环境或手动编译 C++ wheel。\n\n它提供本地 WebUI 和 OpenAI 兼容 API 服务，默认监听 127.0.0.1:7860，模型、LoRA 和工作流 JSON 都放在同一个便携目录中。README 还给出了针对 8GB 到 24GB 显存 NVIDIA RTX 显卡的量化与内存卸载选项。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的 Release Portal 页面",
+  "选择在线安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的本地配置",
+  "运行应用，浏览器访问 127.0.0.1:7860 使用 WebUI"
+ ],
+ "summary": "Upscayl 把 CUDA、Triton、FlashAttention-2 和 GGUF/FP8 量化运行时打包成 Windows x64 便携环境，省去配置 Python 依赖和编译 C++ wheel 的步骤。启动后可在本地浏览器界面或 OpenAI 兼容 API 中使用，模型与 LoRA 统一放在便携目录，适合想在 Windows 上本地跑 AI 图像放大、又不想折腾环境的用户。",
+ "tagline": "Windows 上的本地 AI 图像放大便携工具"
+}

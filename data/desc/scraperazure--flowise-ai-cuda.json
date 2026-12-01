@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上免配置运行 Flowise AI、且使用 NVIDIA 显卡的开发者与本地部署用户。",
+ "date": "2026-12-01",
+ "features": [
+  "预置 CUDA 12.8、Triton、FlashAttention-2 与 SageAttention 运行时",
+  "一键启动本地 WebUI（127.0.0.1:7860）和 OpenAI 兼容 API 服务",
+  "支持 GGUF 与 FP8 低显存量化，面向 8GB 至 24GB 的 NVIDIA RTX 显卡",
+  "模型、LoRA 与工作流 JSON 统一放在便携目录中管理",
+  "通过 config/settings.json 配置端口、量化方式和 attention 后端"
+ ],
+ "intro": "这个仓库提供的是 Flowise AI 的 Windows 10/11 x64 便携发行版，版本标注为 v2.6.7。它把 CUDA 12.8、Triton、FlashAttention-2 以及 GGUF/FP8 量化运行时预先打包好，声称可以直接启动，不需要处理全局 Python 环境冲突，也不用自己编译 C++ wheel。\n\n启动后会同时提供浏览器端的交互式 studio（127.0.0.1:7860）和 OpenAI 兼容的 API 端点。模型、LoRA 和工作流 JSON 都放在同一个便携目录里，配置集中在 config/settings.json，可以调整端口、量化方式和 attention 后端。\n\n需要注意的是，README 中的下载入口指向仓库内的 guides/setup-guide.md，而不是官方 Flowise 项目，使用前建议先确认来源。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 顶部的 Setup & Download Portal 链接（guides/setup-guide.md）",
+  "选择安装方式：使用页面给出的 Windows 安装命令，或下载独立 .zip 压缩包并解压到本地目录",
+  "按需修改 config/settings.json 中的端口、量化方式等设置",
+  "运行应用，浏览器访问 127.0.0.1:7860 进入 studio"
+ ],
+ "summary": "这个项目把 Flowise AI 打包成 Windows 10/11 的便携发行版，内置 CUDA、Triton 和 GGUF/FP8 量化运行时，省去配置 Python 环境和编译依赖的步骤。启动后可同时使用本地 WebUI 和 OpenAI 兼容 API，模型与工作流集中在同一目录管理，适合在带 NVIDIA 显卡的 Windows 机器上做本地 AI 工作流部署。",
+ "tagline": "Windows 上的 Flowise AI 便携整合包，内置 CUDA 与量化运行时"
+}
