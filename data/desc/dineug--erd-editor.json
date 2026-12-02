@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要设计或维护数据库 schema 的后端开发者、数据建模人员，以及希望在 IDE 或 Obsidian 中直接编辑 ER 图的团队。",
+ "date": "2026-12-02",
+ "features": [
+  "可视化设计表、列、备注和表分组，支持四种关系基数与 Auto Layout",
+  "从 SQL DDL、GraphQL SDL、DBML、AML 导入，导出八种数据库 DDL 和 22 种语言/ORM 代码",
+  "命令面板、Explorer 树、Graph 与 Flow 视图、撤销重做、时间旅行和 diff 对比",
+  "通过 `@dineug/erd-editor-mcp` 让 Claude Code、Codex 等 MCP 客户端实时编辑 schema",
+  "以 `<erd-editor>` 和 `<erd-viewer>` 自定义元素嵌入任意 Web 应用",
+  "erd-editor.io 上的实时协作会话，基于 WebRTC 和 AES-GCM 加密"
+ ],
+ "intro": "ERD Editor 是一个用 TypeScript 编写的数据库模式设计工具，以统一的 `.erd.json` 文件格式贯穿网页、Google Drive、VS Code、JetBrains IDE 和 Obsidian 等多种环境。你可以用图形方式绘制表、列、备注和表分组，设置四种关系基数以及 ON DELETE、ON UPDATE 规则，并借助 Auto Layout 整理布局。\n\n它支持从 SQL DDL、GraphQL SDL、DBML 和 AML 导入，导出八种数据库的 DDL、22 种语言与 ORM 的代码，以及 PNG、SVG 图片。编辑器提供命令面板、Explorer 树、Graph 与 Flow 视图、撤销重做、会话时间旅行和文件差异对比，并内置 25 种语言界面。\n\n项目还提供 MCP server，让 Claude Code、Codex 等编码代理通过工具调用直接修改图上的 schema，代理的编辑会作为协作者实时呈现在画布上，撤销时只回退它自己的改动。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在浏览器打开 erd-editor.io，或安装 VS Code、JetBrains、Obsidian 插件",
+  "在 IDE 中新建空 `.erd.json` 文件并打开；Obsidian 中运行 ERD Editor: Create new diagram",
+  "在项目目录运行 `claude mcp add --transport stdio erd-editor -- npx -y @dineug/erd-editor-mcp` 接入 Claude Code（需 Node.js 22.12+）",
+  "在自有应用中运行 `npm install @dineug/erd-editor`，导入 `@dineug/erd-editor/erd-editor.js` 并创建 `<erd-editor>` 元素"
+ ],
+ "summary": "ERD Editor 是一个数据库模式可视化设计工具，用同一个 `.erd.json` 文件在浏览器、VS Code、JetBrains IDE 和 Obsidian 中编辑 ER 图。它支持导入 SQL、DBML、GraphQL，导出多种数据库 DDL 和代码，并可通过 MCP 让编码代理直接修改图上的 schema，适合需要跨环境维护数据库设计的开发者。",
+ "tagline": "在浏览器、IDE 和 Obsidian 中可视化设计数据库 ER 图"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 AI 编程助手、希望助手在生成代码之外还能做出合理工程判断的开发者。",
+ "date": "2026-12-02",
+ "features": [
+  "提供 107 条工程决策，覆盖 13 个分类",
+  "包含 16 项工程标准，用于约束和验证方案",
+  "以 Agent Skill 形式安装到 Codex、Claude Code、Cursor、Gemini CLI、OpenCode",
+  "支持通过 MCP 在兼容客户端中调用",
+  "知识内容本地保存，可被用户和 agent 直接查看",
+  "附带 shuffle 示例和在线演示，展示决策差异"
+ ],
+ "intro": "SeniorMode 是一个面向 AI 编程助手的工程知识库，包含 107 条工程决策、13 个分类和 16 项工程标准。它把真实项目中的工程判断整理成可被 agent 读取的 skill，让助手在写代码之外，还能识别风险、选择适合项目的方案并验证结果。\n\n项目支持 Codex、Claude Code、Cursor、Gemini CLI、OpenCode 等五种 agent，也可通过 MCP 在兼容客户端中使用。知识内容保存在本地，用户和 agent 都可以直接查看。README 以音乐播放器的 shuffle 功能为例，对比随机排序、Fisher–Yates 和按艺术家间隔排序三种做法，说明工程决策如何影响实际体验。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在项目根目录运行对应 agent 的安装命令（Vercel 安装器需要 Node.js 22.20+）",
+  "安装前检查目标目录，确认不会覆盖已有 skill 或本地修改",
+  "安装后验证 skill 在 agent 中可用",
+  "如需 MCP 支持，另行配置 MCP 服务"
+ ],
+ "summary": "SeniorMode 为 AI 编程助手提供一套工程决策知识，帮助助手在写代码之外识别风险、选择合适方案并验证结果。它适合希望提升 AI 生成代码工程质量的开发者，可安装到多种主流编程 agent 中，知识内容保存在本地，便于查看和审查。",
+ "tagline": "为 AI 编程助手补充工程决策知识"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想在 Android 手机上离线运行开源 TTS 和音色克隆模型的开发者与进阶用户，尤其是使用 Snapdragon 设备的用户。",
+ "date": "2026-12-02",
+ "features": [
+  "按需下载和卸载模型包，应用与推理后端解耦",
+  "完全离线推理，支持 WebGPU/Vulkan/OpenCL 及 Qualcomm QNN/Hexagon NPU 加速",
+  "零样本音色克隆，约 5 秒参考音频加转写文本即可复刻音色",
+  "支持 GPT-SoVITS、Ming-TTS 0.5B、Qwen3-TTS-0.6B、VoxCPM 1.5 等多个模型",
+  "生成音频可直接作为原生 QQ 语音消息发送",
+  "提供 127.0.0.1 本地 HTTP API，可供有声书阅读器、Tasker 等客户端调用"
+ ],
+ "intro": "Voicebox 是一个运行在 Android 手机上的离线语音合成工作站，把多个开源 TTS 与音色克隆模型整合进同一个应用。模型运行时和资源包在应用内按需下载、独立卸载，APK 本身不臃肿，所有推理都在本地完成，不需要云端或桌面 GPU。\n\n它采用模块化后端架构，目前支持 GPT-SoVITS、Ming-TTS 0.5B、Qwen3-TTS-0.6B 和 VoxCPM 1.5 等模型，共享同一套音色库、音频导出、QQ 语音发送和本地 HTTP API。应用针对 Qualcomm Snapdragon 芯片做了 GPU/NPU 加速适配，并支持用约 5 秒参考音频加转写文本进行零样本音色克隆。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载 Voicebox 1.2.5 的 APK 并安装（需要 Android 11+ 的 ARM64 设备）",
+  "打开 Models 页面，按需安装 GPT-SoVITS、Ming-TTS 0.5B、Qwen3-TTS-0.6B 或 VoxCPM 1.5",
+  "打开 Voices 页面，选择官方音色、浏览社区音色，或录制/导入参考音频与转写文本来克隆音色",
+  "打开 Create 页面，选择音色、调整参数、输入文本并生成，然后播放、保存、分享或发送到 QQ"
+ ],
+ "summary": "Voicebox 把多个开源 TTS 和音色克隆模型搬到 Android 手机上离线运行，不需要云端或桌面 GPU。模型包在应用内按需安装，共享音色库和导出功能，支持约 5 秒参考音频的零样本克隆，并针对 Snapdragon 芯片做 GPU/NPU 加速。适合想在手机上本地合成语音、复刻音色或接入本地 API 的用户。",
+ "tagline": "Android 上的离线多模型 TTS 与音色克隆工作站"
+}

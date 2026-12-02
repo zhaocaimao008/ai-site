@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合从事扩散模型、生成式 AI 研究的研究人员和开发者，尤其是对高效 Transformer 架构和混合专家系统感兴趣的人群。",
+ "date": "2026-12-02",
+ "features": [
+  "多头稀疏专家（MoE）：每个 token 在多个路由头中选择少量专家，参数容量可扩展而计算量基本不变。",
+  "权重共享循环：中间层重复执行多次但共享同一组权重，在不增加参数的情况下加深网络。",
+  "动态循环次数：根据噪声水平调整循环次数，低噪声时循环更多，高噪声时循环更少。",
+  "提供 ImageNet 256×256 和文本到图像的预训练权重及在线演示。",
+  "包含 FID 复现脚本和计算量核算工具，便于复现论文结果。"
+ ],
+ "intro": "DyLoMo-DiT 是一种扩散 Transformer（DiT）的改进架构，通过参数复用而非增加参数来提升模型容量。它采用权重共享的循环结构，将中间层重复执行多次，同时引入多头稀疏专家（MoE）机制，让每个 token 选择少量专家，从而在不显著增加计算量的情况下扩大参数规模。\n\n该模型还根据噪声水平动态调整循环次数：低噪声时进行更多次循环，高噪声时减少循环，从而更高效地分配计算资源。在 ImageNet 256×256 生成任务上，相同参数和计算预算下，DyLoMo-DiT 的 FID 比 DiT 降低 11–24%；在文本到图像生成中，其 GenEval 得分超过 FLUX.1，且激活参数不到后者的十分之一。\n\n本仓库提供了推理代码、ImageNet 和文本到图像的预训练权重、FID 复现脚本以及计算量核算工具，方便研究者使用和评估。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/OneBoxCream/DyLoMo-DiT.git",
+  "安装依赖：pip install -r requirements.txt",
+  "下载预训练权重（ImageNet 或文本到图像）并放置到指定目录",
+  "运行推理脚本：python sample_imagenet.py 或 python sample_text_to_image.py"
+ ],
+ "summary": "DyLoMo-DiT 是一个扩散 Transformer 的改进架构，通过权重共享循环和多头稀疏专家机制，在不显著增加计算量的情况下扩大模型参数容量。它根据噪声水平动态调整循环次数，在 ImageNet 和文本到图像生成任务上表现出较高的参数效率。该项目适合研究高效生成模型的研究者使用，提供了推理代码、预训练权重和复现工具。",
+ "tagline": "动态循环专家混合扩散Transformer"
+}

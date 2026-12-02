@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要自托管 WhatsApp CRM 的中小企业、销售团队和开发者，尤其是希望用 AI 辅助客服与销售流程、且能接受一定技术配置的用户。",
+ "date": "2026-12-02",
+ "features": [
+  "WhatsApp 双模式连接：Baileys 扫码（非官方）或 Meta Cloud API 官方接口",
+  "自动回复规则：关键词、非工作时间、欢迎语和 AI 兜底，支持 {nome} 变量",
+  "可配置 Kanban 销售漏斗，与订单、库存和财务同步",
+  "通用商品目录：实物、服务、数字商品、组合与套件，含库存和采购",
+  "财务模块：应收应付、成本中心、合同、项目与 AI 消耗统计",
+  "AI 代理与 Consulta 查询：基于 CRM 数据、知识库和公开 API 回答问题，支持 BYOK"
+ ],
+ "intro": "ZapFlow OS 是一个开源 CRM，把 WhatsApp 聊天、销售漏斗、Pix 支付、日程和 AI 代理整合在一个本地或 VPS 上运行的应用里。它通过 Baileys 扫码或 Meta 官方 API 连接 WhatsApp，支持自动回复、关键词规则和 AI 兜底。\n\n系统包含联系人 360 视图、可配置 Kanban 漏斗、通用商品目录、财务与库存、Google 日历集成以及基于自有 API Key 的 AI 代理（Claude、GPT、Gemini）。所有数据保存在本地 SQLite，适合希望自主掌控客户沟通与销售流程的团队。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Mac/Linux：git clone https://github.com/matheusmongarde/zapflow.git && cd zapflow && ./instalar.sh",
+  "Windows：git clone https://github.com/matheusmongarde/zapflow.git && cd zapflow && powershell -ExecutionPolicy Bypass -File instalar.ps1",
+  "运行 npm start",
+  "打开 http://127.0.0.1:4180 并按引导完成 onboarding"
+ ],
+ "summary": "ZapFlow OS 是一个自托管的 WhatsApp CRM，把聊天、销售漏斗、商品目录、财务、日程和 AI 代理放在同一个本地应用中。它支持扫码或官方 API 连接 WhatsApp，可设置关键词、非工作时间和 AI 自动回复，适合想自主管理客户沟通与销售流程、又不想支付月费的中小团队或开发者。",
+ "tagline": "把 WhatsApp 变成自托管的 CRM 与 AI 客服系统"
+}

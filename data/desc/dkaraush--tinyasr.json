@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在本地或端侧集成语音转文字的 Rust 开发者，以及关注小体积多语言 ASR 模型的应用开发者。",
+ "date": "2026-12-02",
+ "features": [
+  "运行小型 Zipformer2 模型，模型压缩后约 28–36 MiB",
+  "支持 RNN-T 与 TDT transducer，贪心或 beam search 解码",
+  "输出标点、大小写和词级时间戳",
+  "支持流式识别与整段录音的全上下文识别",
+  "内置 Silero VAD 与 end-of-turn 检测",
+  "ARM、x86_64、WASM 上的 SIMD 优化及多线程"
+ ],
+ "intro": "tinyasr 是一个 Rust 语音识别库，目标是让设备端也能运行准确度较高的语音识别，同时模型体积保持在几十 MB 级别。它运行的是新训练的 Zipformer2 模型，支持 RNN-T 和 TDT transducer，解码器可选无状态或 LSTM 混合结构，搜索方式支持贪心与 beam search（默认宽度 4）。\n\n除转写文本外，它还提供标点、大小写和词级时间戳，支持对正在进行的句子反复重解码的流式识别，也支持对完整录音做全上下文识别。库内置 Silero VAD 和 end-of-turn 检测，在 ARM、x86_64 和 WASM 上都有 SIMD 优化，并支持多线程，且没有第三方依赖。\n\n项目附带多语言模型，覆盖英语、俄语、乌克兰语、西班牙语、意大利语、葡萄牙语、乌兹别克语、波斯语、高棉语、阿拉伯语、印尼语、马来语、法语、德语、中文、土耳其语、阿塞拜疆语、印地语、马拉地语和乌尔都语等，并在 FLEURS 和 Common Voice 上给出了 WER 基准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "cargo build --release --features c-api",
+  "构建产物位于 target/release/libtinyasr.a",
+  "头文件位于 include/tinyasr.h"
+ ],
+ "summary": "tinyasr 是一个 Rust 语音识别库，用于在设备端运行小型 Zipformer2 模型，模型下载体积在几十 MB 量级。它支持流式与整段录音识别，输出标点、大小写和词级时间戳，并内置 VAD 与 end-of-turn 检测。适合需要在本地完成多语言语音转文字、又不希望依赖云端服务的应用场景。",
+ "tagline": "用 Rust 在设备端运行小型 Zipformer 语音识别模型"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Antigravity 中接入第三方模型或管理多账号的开发者，以及需要在终端里使用 agy-lab 进行本地实验的用户。",
+ "date": "2026-12-02",
+ "features": [
+  "在 Antigravity 桌面版中原生模型选择器和 Orchestrator 里使用第三方 OpenAI 兼容模型",
+  "保存并切换多个 Google 和 ChatGPT 账号，支持 ChatGPT 订阅登录",
+  "提供独立终端命令 agy-lab，拥有自己的模型配置、凭据和会话",
+  "支持 local 与 google 两种终端模式，Google 模式下模型请求经本机分流代理",
+  "可导出 CLI 云端请求清单和会话错误报告，便于排查",
+  "支持通过手机或浏览器远程接管当前 CLI 会话（google 模式）"
+ ],
+ "intro": "AGY Lab 是一个非官方的本地实验工具，用于在 Antigravity 桌面版和独立终端命令 agy-lab 中接入第三方 OpenAI 兼容模型，并管理多个 Google 和 ChatGPT 账号。它通过独立的应用标识、数据目录和登录回调，在本机生成与官方 Antigravity 并存的 Lab 副本，不修改原版安装。\n\n桌面版支持 macOS（Apple Silicon 与 Intel）、Windows x64 和 Linux x64，可在原生模型选择器和 Orchestrator 中使用第三方模型。终端版 agy-lab 提供自己的模型配置、凭据和会话，支持 local 与 google 两种模式，并可通过 ChatGPT 订阅登录使用订阅模型。\n\n项目明确提示云端会话（Remote Agents）无法使用 Lab 添加的第三方模型，且与 Google、Antigravity 或 OpenAI 无官方关联，使用前需自行确认许可和服务条款。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备受支持版本的官方 Antigravity，下载并完整解压选好的桌面 ZIP 到可写目录",
+  "macOS 双击 Install.command，Windows 双击 Install.cmd，Linux 运行 sh Install.command",
+  "安装完成后打开安装位置中的 Antigravity Lab",
+  "打开 AGY Lab → 账号与模型连接…，选择 API Key 或 ChatGPT 订阅方式添加连接",
+  "选中模型并添加后重启 Lab，即可在模型选择器中使用"
+ ],
+ "summary": "AGY Lab 解决的是在 Antigravity 中接入第三方 OpenAI 兼容模型和管理多账号的需求。它在本机生成独立的 Lab 副本，桌面版可在原生模型选择器和 Orchestrator 中使用第三方模型，终端命令 agy-lab 则提供独立的模型配置和会话。适合想扩展 Antigravity 模型来源或切换多个 Google、ChatGPT 账号的开发者进行本地实验。",
+ "tagline": "为 Antigravity 接入第三方模型与多账号的实验工具"
+}

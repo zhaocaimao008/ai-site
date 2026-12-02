@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在提交前或 CI 中做安全检查的开发者，以及使用 Claude Code、Cursor 等 AI 编码工具、希望审查 Agent 配置安全性的团队。",
+ "date": "2026-12-02",
+ "features": [
+  "覆盖代码漏洞、泄露密钥、基础设施配置、依赖漏洞和 AI Agent 配置五类检查",
+  "每条发现附带所在行、原因和修复建议，输出中密钥自动遮蔽",
+  "支持 JSON 与 SARIF 报告，可接入 GitHub code scanning",
+  "提供 MCP server、Claude Code 插件和 GitHub Action 集成方式",
+  "支持 --offline 离线扫描、按严重级别过滤、忽略规则等配置",
+  "扫描时遵循被扫描目录内的 .gitignore，并跳过 node_modules、build 等目录"
+ ],
+ "intro": "safe-anything 是一个用 Rust 编写的安全审查工具，目标是在漏洞被他人利用之前先找出来。它用一条命令同时检查多个层面：代码中的 SQL 注入、XSS、命令注入、eval、SSRF、路径穿越、不安全反序列化和弱加密；泄露的云与 AI 密钥、token、私钥和 .env 配置错误；Android/iOS 设置、Docker、GitHub Actions、Kubernetes、Terraform、nginx 等基础设施配置；以及锁文件中的依赖漏洞（对照 OSV.dev）。\n\n除常规代码扫描外，它还会检查 MCP server、Claude Code、Codex、Cursor、Gemini、OpenCode 的配置、hooks 和 skills，也就是决定 AI Agent 能做什么的那些文件。每条发现都会给出所在行、原因和修复建议，输出中的密钥会被遮蔽。\n\n工具提供 CLI、MCP server、Claude Code 插件和 GitHub Action 几种使用方式，支持 JSON 与 SARIF 输出，发现高危问题时以退出码 1 结束，可直接用作 pre-commit 或 CI 检查。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "cargo install safe-anything（或使用 npx safe-anything .）",
+  "safe-anything . 扫描当前目录",
+  "safe-anything . --json 或 --sarif 输出机器可读报告",
+  "safe-anything . --offline 在无网络环境下跳过依赖检查",
+  "safe-anything mcp 启动 MCP server"
+ ],
+ "summary": "safe-anything 是一个 Rust 编写的安全扫描工具，用一条命令检查代码中的注入、XSS 等漏洞，泄露的密钥，云与移动端配置，锁文件依赖漏洞，以及 MCP server 和 Claude Code 等 AI Agent 的配置与 hooks。每条发现都给出位置、原因和修复建议，适合在提交前或 CI 中做安全检查，也适合审查 AI 编码工具的权限设置。",
+ "tagline": "一条命令扫描代码、密钥、依赖与 AI Agent 配置的安全问题"
+}

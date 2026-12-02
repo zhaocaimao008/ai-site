@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望用开源方案在本地文件上运行 AI Agent 的个人开发者，以及需要统一管理团队 Agent 能力和模型访问的组织。",
+ "date": "2026-12-02",
+ "features": [
+  "跨平台桌面应用，AI Agent 可直接读写本地文件",
+  "支持 50+ 模型提供商、自带 API key 或 Ollama 本地模型",
+  "通过远程 MCP 在 Codex、Claude Code、Cursor 等 Agent 中复用 skills 和 MCP 连接",
+  "团队可共享 skills 与 MCP 服务器，并支持自托管控制平面",
+  "OpenWork Den 提供组织级模型权限、成员管理和桌面策略配置",
+  "兼容 Claude Cowork 的 skills、插件和 MCP 服务器，可迁移现有配置"
+ ],
+ "intro": "OpenWork 是一个面向 macOS、Windows 和 Linux 的桌面应用，定位为 Claude Cowork 和 Codex 的开源替代品。它基于 OpenCode 构建，让 AI Agent 在用户自己的文件上执行实际任务，而不是停留在对话层面。\n\n模型方面，OpenWork 支持 50 多家提供商，可以自带 API key、通过 ChatGPT 登录，或使用 Ollama 等本地模型。桌面应用采用 MIT 协议，本地使用无需 OpenWork 账号，文件保留在本地，云端为可选功能。\n\n除了桌面端，OpenWork 还提供远程 MCP 服务，可接入 Codex、Claude Code、Cursor 等兼容 Agent，复用同一套 skills、MCP 连接和已连接服务。团队场景下，OpenWork Den 提供组织控制平面，用于发布能力、管理成员访问和配置共享连接。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 openworklabs.com/download 或 GitHub releases 下载并安装桌面应用",
+  "在应用中配置模型：填入 API key、登录 ChatGPT，或连接本地 Ollama",
+  "在任意 MCP 客户端中添加远程服务：codex mcp add openwork --url https://api.openworklabs.com/mcp/agent",
+  "Claude Code 用户可执行：claude mcp add --transport http openwork https://api.openworklabs.com/mcp/agent",
+  "贡献代码：克隆仓库后运行 corepack enable && pnpm install && pnpm dev"
+ ],
+ "summary": "OpenWork 是一个开源桌面应用，让 AI Agent 直接在自己的本地文件上执行任务，可作为 Claude Cowork 的替代方案。它支持多种模型来源，包括自带 API key、ChatGPT 登录和 Ollama 本地模型，并可通过远程 MCP 接入 Codex、Claude Code 等已有 Agent，复用 skills 和 MCP 连接。适合希望本地掌控文件、又需要团队共享 Agent 能力的开发者与组织。",
+ "tagline": "开源桌面 AI Agent，让模型直接操作本地文件"
+}

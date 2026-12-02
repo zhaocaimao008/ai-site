@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合研究长上下文、长期记忆和记忆增强模型的研究者与开发者，以及需要在智能体编程中复用经验的工程团队。",
+ "date": "2026-12-02",
+ "features": [
+  "原生记忆架构：Local Memory Block 与 Hyper Memory Block 并行于骨干注意力",
+  "推理时不访问原始上下文即可利用历史信息，持久状态大小恒定",
+  "提供 Nano、Flash、Pro 三种规模，覆盖不同参数量的骨干模型",
+  "支持 Mixture-of-Storage (MoS) 以扩展记忆容量",
+  "经验引导的智能体编程：将过程经验存入原生记忆供执行时调用",
+  "提供 SGLang 部署与 Python 客户端示例，支持带记忆的对话"
+ ],
+ "intro": "MemT-1.0 是一系列记忆基础模型，目标是把持久、动态演化的记忆变成模型计算的内在组成部分。它通过动态局部记忆和可训练的超记忆，在推理时无需访问原始上下文就能保留和利用历史信息，持久状态大小恒定，在 128K 历史长度下相比全上下文 KV cache 可减少约 66 倍存储。\n\n项目包含 Nano、Flash、Pro 三个规模，分别基于 Qwen3.6-35B-A3B、DeepSeek-V4-Flash 和 NVIDIA-Nemotron-3-Ultra-550B-A55B 骨干。架构上，Native Memory Block 与骨干注意力并行运行，由维护多通道记忆矩阵的 Local Memory Block 和带可训练投影与门控的 Hyper Memory Block 组成。\n\nREADME 还介绍了经验引导的智能体编程框架，将检索到的经验存入原生记忆，执行时通过记忆注意力访问，而无需把经验文本加入任务上下文。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Linux + NVIDIA CUDA、Python 3.11+ 环境中进入 inference 目录：cd inference",
+  "安装服务端依赖：uv pip install '.[server]'",
+  "启动 MemT-1.0-Nano 服务：sh start_memt_nano.sh /models/MemT-1.0-Nano",
+  "在另一终端安装客户端依赖（如需要）：uv pip install '.[client]'",
+  "使用 memt_sglang 的 NativeClient 与 MemTSession 连接 http://127.0.0.1:30000 进行对话"
+ ],
+ "summary": "MemT-1.0 把持久记忆做成模型计算的一部分，推理时不必回看原始上下文就能利用历史信息，持久状态大小恒定，在长历史下显著降低存储。它提供 Nano、Flash、Pro 三种规模，并附带经验引导的智能体编程框架。适合研究长上下文与长期记忆的开发者，以及需要在编码任务中复用过程经验的团队。",
+ "tagline": "让持久记忆成为模型计算内在组成部分的记忆基础模型"
+}

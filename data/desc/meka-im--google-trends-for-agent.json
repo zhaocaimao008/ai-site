@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要为 AI Agent 或脚本接入 Google Trends 数据的开发者，以及做 SEO、关键词调研的分析人员。",
+ "date": "2026-12-02",
+ "features": [
+  "gtfa snapshot：一次调用返回趋势曲线、校准日搜索量和相关查询",
+  "gtfa compare：最多 5 个关键词并排对比，可输出每日搜索量",
+  "gtfa now：查询最多 30 个国家的实时热门搜索",
+  "提供 MCP 服务 gtfa-mcp，可接入 Claude Code、Cursor、Codex 等客户端",
+  "支持通过 HTTPS_PROXY 或 Apify Actor 应对 HTTP 429 限流"
+ ],
+ "intro": "google-trends-for-agent（简称 gtfa）是已归档的 pytrends 库的开源替代品，用 TypeScript 编写，面向 AI Agent、命令行工作流和 MCP 客户端。它调用 Google Trends 的公开网页端点，返回结构稳定的 JSON 结果，而不是原始的 0–100 相对曲线。\n\n项目通过 59 个公开的 Google Ads 锚点，把趋势数据换算成校准后的每日搜索量估算，并附带图表、相关查询和明确的错误码。它提供 CLI（gtfa）和 MCP 服务（gtfa-mcp）两种使用方式，也可作为 DeepSeek Harness 插件或 Apify Actor 运行。\n\n需要注意，这是非官方项目，与 Google 无关联，依赖未公开的网页端点，可能随时失效，也可能与 Google 服务条款冲突，适合轻量交互式分析，不适合大规模抓取。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty",
+  "npm install -g google-trends-for-agent",
+  "在 MCP 客户端配置中添加：command 为 npx，args 为 [\"-y\", \"-p\", \"google-trends-for-agent\", \"gtfa-mcp\"]",
+  "运行 gtfa compare \"cursor,windsurf,codex\" --geo US --calibrate --json 对比多个关键词"
+ ],
+ "summary": "这个项目为 AI Agent 和命令行用户提供 Google Trends 数据查询，替代已归档的 pytrends。它把趋势的相对曲线换算成校准后的每日搜索量估算，并以稳定 JSON 返回，同时提供 CLI 和 MCP 两种接入方式。适合需要让 Agent 自动查询关键词热度、做 SEO 调研或对比多个关键词趋势的场景，也适合从 pytrends 迁移的开发者。",
+ "tagline": "面向 AI Agent 的 Google Trends 查询工具，提供校准后的日搜索量"
+}

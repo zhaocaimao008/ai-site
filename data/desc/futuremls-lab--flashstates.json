@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合部署 Agent 推理服务、使用混合注意力或状态空间模型的推理系统工程师与研究者。",
+ "date": "2026-12-02",
+ "features": [
+  "任意位置状态检查点（ASC），可在 prompt 末尾、长 prefill 中间和请求结束时保存 recurrent checkpoint",
+  "成本感知的混合状态管理，按每块缓存节省的 prefill 量联合准入与淘汰 checkpoint 和 KV block",
+  "可选的 Mooncake store 层，将完成请求的 hybrid state 写入主机内存并按同一优先级整体淘汰",
+  "提供 B200 与 GB300 平台的预构建镜像，覆盖 GLM-5.3-Flash NVFP4、Qwen3.8-Flash-Next FP8、Nemotron 3 Super FP8 和 Kimi-K3.1-Pro",
+  "包含 coding-agent trace 闭环回放基准及生成表格和图表的脚本"
+ ],
+ "intro": "FlashStates 是一个面向 Agent 场景的 LLM 推理优化项目。Coding agent 每一轮都会重发不断增长的上下文，而混合模型（attention 与 linear-attention 或状态空间层混合）的缓存前缀必须连同其 hybrid state 一起复用，包括每个 token 的 attention KV 以及前缀末尾的 recurrent checkpoint。vLLM 只在 KV-cache block 边界保存 checkpoint，并按最近使用淘汰 KV block，导致每轮都要重算上一轮的尾部。\n\nFlashStates 通过任意位置状态检查点（ASC）在任意 token 位置保存 recurrent checkpoint，使下一轮从上一轮结束处精确续算；同时以“每块缓存节省的 prefill 量”为依据，将 checkpoint 与其所需 KV block 一起准入和淘汰，无需按负载调参。项目还提供可选的 Mooncake 主机内存存储层。\n\n仓库包含 FlashStates 修改版的 vLLM 与 Mooncake 子模块、面向 GLM-5.3-Flash、Qwen3.8-Flash-Next、Nemotron 3 Super 和 Kimi-K3.1-Pro 的容器镜像，以及基于公开 coding-agent trace 的闭环回放基准脚本。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "FlashStates 针对 coding agent 多轮请求中上下文不断增长、混合模型缓存难以精确复用的问题，在任意 token 位置保存 recurrent checkpoint，让下一轮从上一轮结束处继续计算，并按节省的 prefill 成本管理 checkpoint 与 KV 缓存。适合在 vLLM 上部署混合模型 Agent 服务的团队参考使用。",
+ "tagline": "为混合模型 Agent 推理提供灵活的状态缓存管理"
+}

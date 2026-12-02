@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code、Codex、Cursor 等支持 Agent Skills 的编码 Agent、希望用代码生成短片或动态图形的开发者与创作者。",
+ "date": "2026-12-02",
+ "features": [
+  "57 行 SKILL.md 定义五步制片工作流",
+  "画面与声音在同一时钟上同步合成",
+  "渲染器由 Agent 用 NumPy、OpenGL/GLSL、ffmpeg 等自行编写",
+  "先出低分辨率工作版再渲染成片，便于中途审阅",
+  "导出前检查解码、时长、音画同步和响度余量"
+ ],
+ "intro": "make-the-film 是一个面向编码 Agent 的 Agent Skill，核心文件 SKILL.md 只有 57 行，规定 Agent 制作短片和动态影像的工作流程。它不提供模板、调色板或风格预设，画面渲染器和音效都由 Agent 自己写代码实现，音画共用同一时间轴，不依赖视频生成模型、Blender 或 Remotion。\n\n流程分五步：先选一个有动作和因果关系的题材，用两句话讲清“因为这样，所以那样”，并尽快渲染出第一帧；再低成本验证最没把握的视觉或转场；然后做出带同步声音的完整时间线工作版；接着逐帧检查首尾帧、衔接处、快速运动和文字，定位并修复问题；最后用测量和目视双重验证导出文件。README 展示的示例短片用 Python、NumPy 和 OpenGL/GLSL shader 实现水墨、像素、体素、黏土定格、体积毛发等风格。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确保终端已安装 Node.js，并准备好 ffmpeg 和 ffprobe",
+  "运行 npx skills add JamesDimachkie/make-the-film 安装技能",
+  "或把 skills/make-the-film/ 复制到 Agent 的 skills 目录",
+  "用一两句自然语言描述想要的短片，让 Agent 加载 make-the-film 开始制作"
+ ],
+ "summary": "make-the-film 是一个给编码 Agent 用的技能包，用来从一句开放描述出发，靠写代码做出带同步声音的短片和动态影像。它不套用模板，渲染器和音效都由 Agent 自行编写，适合想用代码生成动画、又希望保留创作自由度的开发者，在 Claude Code、Cursor 等支持 Agent Skills 的工具中即可使用。",
+ "tagline": "让编码 Agent 从零写代码制作短片"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code、Codex、Cursor 等 AI agent 的营销人员、代理商和自由职业者，尤其是做本地商家营销的人。",
+ "date": "2026-12-02",
+ "features": [
+  "32 个营销 skill，覆盖调研、定位、文案、SEO、广告、邮件等内容",
+  "start-here 读取网站与评论，生成品牌文件并推荐下一步技能",
+  "包含本地商家专项技能，如 Google Business Profile、服务区域页面、本地 SEO 规划",
+  "广告相关技能覆盖 Google/Meta 投放、转化追踪与增量性检验",
+  "每个技能可单独为不同客户建立文件夹",
+  "所有技能均可在无付费工具的情况下使用"
+ ],
+ "intro": "这是一个面向 AI agent 的营销技能集合，共 32 个 skill，覆盖调研、定位、文案、落地页、SEO、AI 搜索、广告、邮件和内容等环节，另有一个针对本地商家营销的深度包。技能来自真实投放与运营实践，每个都能在不购买付费工具的情况下运行，采用 MIT 协议。\n\n技能按客户接触商家的顺序分组：从 start-here 读取业务并生成品牌文件开始，到让商家被搜到、被选中、拿到电话，再到邮件召回和月度复盘；还包含面向代理商和自由职业者的找客户、写提案技能。每个技能可以为不同客户维护独立文件夹。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx skills add boringmarketer/boring-marketing-skills",
+  "/plugin marketplace add boringmarketer/boring-marketing-skills",
+  "/plugin install boring-marketing@boring-marketing-skills",
+  "输入 /start-here 并说明业务名称，首次运行约 3 分钟"
+ ],
+ "summary": "这个项目把营销工作拆成 32 个可被 AI agent 调用的技能，从了解业务、写品牌文件，到做 SEO、投广告、写邮件和月度复盘，都有对应步骤。它适合用 Claude Code、Codex 等 agent 做营销的从业者，尤其是服务本地商家的代理商和自由职业者，可以在不依赖付费工具的情况下按流程推进工作。",
+ "tagline": "给 AI agent 用的 32 个免费营销技能"
+}

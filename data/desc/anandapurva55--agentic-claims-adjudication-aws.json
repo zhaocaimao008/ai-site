@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想了解多智能体系统在受监管业务流程中如何落地的开发者与架构师，也适合保险科技团队参考其 RAG、MCP、记忆与人工审核的设计。",
+ "date": "2026-12-02",
+ "features": [
+  "四个 Strands 智能体分工协作，经 Amazon Bedrock 调用 Claude 与 Amazon Nova 模型",
+  "通过 MCP 查询理赔记录与保单，使用 RAG 检索保单条款",
+  "AgentCore Memory 记录并复用理赔员的历史修正",
+  "规则引擎给出批准、拒绝或转交建议，人工签核后方可生效",
+  "QLoRA 微调 Qwen2.5-3B 的对比实验与评测流程",
+  "React 工作台展示智能体调用图与执行轨迹，CDK 一键部署"
+ ],
+ "intro": "这是一个面向车险理赔场景的全栈示例项目：理赔员需要综合理赔单、维修估价、照片和保单条款做出赔付决定，项目用多个 AI 智能体辅助完成这一流程。四个智能体由 Strands Agents 编排，通过 Amazon Bedrock 调用 Claude 与 Amazon Nova 模型，各自承担固定角色并只使用所需工具。\n\n理赔记录与保单查询走 Model Context Protocol（MCP），保单条款通过 RAG 检索，AgentCore Memory 让智能体记住理赔员过去的修正。最终建议由规则引擎给出，AI 不直接决定赔付金额，且每笔理赔都需人工签核。项目还包含基于 Qwen2.5-3B 的 QLoRA 微调实验、安全防护与红队测试、评测方法以及成本与延迟分析。\n\n前端为 React + TypeScript 工作台，后端为 FastAPI，基础设施用 AWS CDK 部署，并提供无需服务器的在线交互演示。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库并查看 README 的 Quick start 章节",
+  "按文档准备 AWS 环境与依赖（Python 使用 uv 管理）",
+  "使用 CDK 部署后端基础设施",
+  "启动 FastAPI 后端与 React 前端，在本地工作台运行理赔流程"
+ ],
+ "summary": "车险理赔审核需要理赔员对照理赔单、维修估价、照片和保单条款判断赔付，判断失误会损害保险公司或客户利益。这个项目用四个 Strands 智能体在 Amazon Bedrock 上分工处理理赔，结合 MCP 查询、RAG 条款检索和记忆机制辅助理赔员，最终建议由规则引擎给出并必须人工签核。适合研究多智能体在受监管业务中落地的开发者参考。",
+ "tagline": "基于 AWS 多智能体协作的车险理赔审核全栈示例"
+}
