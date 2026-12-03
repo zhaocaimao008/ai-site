@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要在有限显存下运行 64K 到 256K+ 长上下文推理的开发者，以及使用 llama.cpp、SGLang 或 vLLM 进行多用户服务的运维人员。",
+ "date": "2026-12-03",
+ "features": [
+  "将 KV 缓存稀疏卸载到主机 RAM 或 NVMe，GPU 仅保留固定大小工作集",
+  "支持 llama.cpp、SGLang 和 vLLM V1 三种推理引擎集成",
+  "无需重新训练或修改模型权重，兼容原生 FlashAttention / FlashInfer 内核",
+  "提供 int8 量化的 Quest 索引和 wht_int4 量化的 SphereIndex 两种精度预设",
+  "在 Linux + NVIDIA CUDA 上完整验证，并支持 macOS Apple Silicon Metal 后端",
+  "支持多槽并行（-np 1..256）、MTP 投机解码和 RAM/NVMe 前缀缓存"
+ ],
+ "intro": "BasinKV 是一个面向长上下文 LLM 推理的 KV 缓存优化项目，支持 llama.cpp、SGLang 和 vLLM V1 三个引擎。它把每个全注意力头的 GPU 工作集限制在固定大小（默认 2048 tokens），将完整 KV 历史保存在 pinned host RAM 或 NVMe 上，在 GPU 上对逐出的块打分，并在前序层计算时通过 PCIe 预取所需块。\n\n由于常驻 GPU 缓冲区形状固定，引擎自带的注意力内核和完整模型 CUDA 图无需修改即可运行。项目无需重新训练或新权重，兼容 stock FlashAttention / FlashInfer 解码内核。BasinKV 是 Zellige 对 OasisKV 前瞻预取架构的开源实现与扩展，Python 包和 CLI 参数沿用 oasiskv 命名空间以保持 v0.1 兼容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆 llama.cpp 并切换到指定提交：git clone https://github.com/ggml-org/llama.cpp.git /tmp/llama.cpp && git -C /tmp/llama.cpp checkout ca123ba76311290ec6ab041dd2058fed8d9f03d2",
+  "应用 BasinKV 接线补丁：python3 integrations/llamacpp/apply_llamacpp_wiring.py /tmp/llama.cpp",
+  "使用 CMake 编译 CUDA 版本：cmake -S /tmp/llama.cpp -B /tmp/llama.cpp/build-cuda -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=\"86;89\" -DCMAKE_BUILD_TYPE=Release && cmake --build /tmp/llama.cpp/build-cuda --target llama-server llama-bench llama-cli -j",
+  "启动 llama-server 并启用 BasinKV：/tmp/llama.cpp/build-cuda/bin/llama-server -m Qwen3.6-35B-A3B-UD-Q4_K_M.gguf -ngl 99 -c 262144 -b 1024 -ub 1024 -fa on -np 1 --oasiskv --oasiskv-resident 2048 --oasiskv-cap 8 --oasiskv-index quest --oasiskv-alpha 0.25 --oasiskv-kv-quant int8"
+ ],
+ "summary": "BasinKV 解决长上下文推理中 KV 缓存随上下文线性增长导致的显存瓶颈。它把每个注意力头的 GPU 工作集限制在固定大小，将完整 KV 历史放在主机内存或 NVMe 上，并在 GPU 上打分、按需预取。适合在 24GB 到 80GB 显卡上运行 64K 至 256K+ 上下文的本地推理或多用户服务，支持 llama.cpp、SGLang 和 vLLM V1，无需重新训练模型。",
+ "tagline": "为 llama.cpp、SGLang 和 vLLM 提供有界显存稀疏 KV 缓存服务"
+}

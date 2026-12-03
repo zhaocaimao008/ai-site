@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code 等 AI 助手、希望在本地用开源模型制作自然旁白的开发者和内容创作者。需要苹果芯片 Mac 和约 20 分钟录音。",
+ "date": "2026-12-03",
+ "features": [
+  "录音与预处理：空录 5 秒测底噪，清理参考音频，必要时去混响",
+  "分场景录制参考：讲解、聊天、讲故事、中英夹杂等不同讲法",
+  "本地克隆：用 Qwen3-TTS、VoxCPM1.5、LongCat-AudioDiT 逐句生成，每句 4 遍",
+  "AI 回听挑句：先检查念对，再看像不像，最后看与前后句是否协调",
+  "文案调整与后期：改 AI 味句子、变速不变调、重排停顿、拉平响度",
+  "可选音效设计：空谷回响、老式录音机、水下说话等效果"
+ ],
+ "intro": "开口（Kaikou）是一个面向 AI 编程助手（如 Claude Code、Codex）的 skill，目标是把开源声音克隆模型生成的旁白做得更像真人说话。它认为 AI 味不仅来自文案，也来自录音环境、参考讲法、选句和后期处理，因此把从录音到成片的整条流程都纳入管理。\n\n项目在本地运行 Qwen3-TTS、VoxCPM1.5、LongCat-AudioDiT 三个允许商用的开源克隆模型，逐句生成多遍候选，再由另一个 AI 回听挑句，并配合文案修改、停顿重排、响度拉平和可选音效设计。它需要苹果芯片 Mac 和约 20 分钟录音，不调用付费接口。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "把仓库地址发给 AI 助手并说“帮我安装这个 skill”，或手动克隆到 ~/.claude/skills/kaikou",
+  "运行 pip install -r ~/.claude/skills/kaikou/tools/requirements.txt 安装依赖",
+  "运行 python ~/.claude/skills/kaikou/tools/doctor.py 检查环境",
+  "对 AI 说：“用开口，帮我用自己的声音配这段旁白。”"
+ ],
+ "summary": "开口是一个给 AI 编程助手用的 skill，用来把开源声音克隆模型生成的旁白做得更像真人。它覆盖录音预处理、分场景录参考、本地克隆、AI 回听挑句、文案调整和后期处理，适合需要制作自然旁白的内容创作者。项目在苹果芯片 Mac 上本地运行三个允许商用的克隆模型，不调用付费接口。",
+ "tagline": "给 AI 助手用的声音克隆与配音流程 skill"
+}

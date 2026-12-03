@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望用本地模型处理简历、重视筛选可解释性与人工把关的招聘团队和开发者。",
+ "date": "2026-12-03",
+ "features": [
+  "每个评分必须附带简历原文引文，Evidence Verifier 会剔除伪造引文",
+  "Shield agent 防御 prompt injection 与简历灌水，Blind redactor 去除姓名、邮箱、电话和代词",
+  "双评分 agent 故意持不同立场，分歧时由 Adjudicator 裁决",
+  "支持 Ollama 本地开源模型，也可选用 Gemini、Groq，无模型时回退离线规则",
+  "通过 n8n 自动推送 Discord 通知，候选人邮件需招聘者人工批准后才发送",
+  "提供 FastAPI 接口、Docker 部署、MCP server 和模型基准测试脚本"
+ ],
+ "intro": "HirePanel 是一个多智能体简历筛选系统，核心约束是每个评分都必须对应简历中真实存在的引文。多个专职 agent 分别阅读简历并有意产生分歧，再由 Evidence Verifier 丢弃文档中并不存在的“证据”，最终由人工做决定。\n\n系统默认使用 Ollama 在本地运行开源模型（如 qwen2.5:7b），简历不出本机；也支持 Gemini、Groq 等云端模型，完全没有模型时内置离线规则仍可运行。流程包含注入防御、盲化脱敏、解析、双评分、证据校验、分歧裁决、决策策略、偏见审查，并通过 n8n 将结果推送到 Discord、在招聘者批准后向候选人发送邮件。\n\n项目提供 FastAPI 服务、Docker 部署和 MCP server，附带基准脚本用于在真实模型上测量准确率、伪造引文率和 JSON 合法率。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Mac / Linux 执行：git clone https://github.com/punit2911/hirepanel.git && cd hirepanel && bash scripts/run.sh（Windows 用 .\\scripts\\run.bat）",
+  "脚本会安装依赖、询问可选的云端 AI key（可直接回车跳过）、生成密码并启动服务",
+  "打开 http://localhost:8000 并输入脚本打印的密码",
+  "如需本地模型：安装 Ollama，执行 ollama pull qwen2.5:7b，并在 .env 中设置 LLM_PROVIDERS=ollama 和 OLLAMA_MODEL=qwen2.5:7b",
+  "运行 python scripts/check_keys.py 确认输出 ollama: working 后即可开始评分简历"
+ ],
+ "summary": "HirePanel 面向简历初筛场景，用多个智能体分别阅读简历并打分，但要求每个分数都附上简历中的真实引文，由校验环节剔除伪造证据，最终决定权仍交给招聘者。它可在本地通过 Ollama 运行开源模型，避免简历外传，并接入 n8n、Discord 和邮件通知，适合关注筛选可解释性与人工把关的招聘团队。",
+ "tagline": "多智能体简历筛选，每个评分都必须有简历原文引用作证据"
+}

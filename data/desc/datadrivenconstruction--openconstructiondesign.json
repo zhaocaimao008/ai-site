@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合建筑、工程与施工领域想尝试开源 BIM 工具的从业者，以及希望用 AI 或脚本驱动建模流程的开发者。",
+ "date": "2026-12-03",
+ "features": [
+  "通过内置 AI 聊天、MCP 或 JSON brief 描述建筑，生成带预览的模型修改，确认后 Apply",
+  "支持 IFC 2X3、IFC 4 和 IFC 4.3 的导入与导出",
+  "模型与完整变更历史保存在本地单个 SQLite 文件中，可离线使用",
+  "内置 Lua 脚本支持，可扩展或自动化建模流程",
+  "提供 MEP 建筑设备建模能力",
+  "ERP 联动：模型变更后估算随之更新"
+ ],
+ "intro": "OpenConstructionDesign 是一个用 Rust 编写的免费开源 CAD-BIM 编辑器，自带几何内核和文件读取器，支持 Windows、Linux 和浏览器，可离线运行且无需账号。\n\n它最大的特点是让 AI 参与建模：你可以在内置聊天、MCP 或 JSON 任务书里描述建筑，编辑器会生成墙体、房间、门、楼梯和建筑设备的高亮预览，只有按下 Apply 才会真正修改模型。模型和完整变更历史保存在本机一个 SQLite 文件中，并支持 IFC 导入导出。\n\n项目还提供 Lua 脚本、MEP 建筑设备、ERP 估算联动以及命令行工具 ddc，可用于从任务书生成建筑、导出 IFC 等流程。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 Windows zip，解压后运行 ddc-app.exe（无需安装和账号）",
+  "在功能区打开 Ask AI，描述想要的修改，或直接打开一个 IFC 文件",
+  "用示例任务书生成整栋建筑：ddc gen --brief crates/io/contract/examples/brief.de-residential.json --out housing.ddc",
+  "查看模型信息：ddc info housing.ddc",
+  "导出 IFC4：ddc open housing.ddc --export ifc4 housing.ifc"
+ ],
+ "summary": "OpenConstructionDesign 是一个 Rust 编写的开源 CAD-BIM 编辑器，解决的是建筑建模工具闭源、难以自动化和 AI 介入的问题。它允许用户通过聊天、MCP 或 JSON 任务书描述建筑，生成墙体、房间、楼梯等预览，确认后才写入模型，并支持 IFC 导入导出、Lua 脚本和本地离线使用。适合建筑从业者和想用 AI 或脚本驱动建模的开发者。",
+ "tagline": "Rust 编写的开源 CAD-BIM 编辑器，可由 AI 驱动"
+}

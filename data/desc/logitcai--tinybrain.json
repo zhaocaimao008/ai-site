@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想学习大模型从零训练全流程的开发者，以及需要中文小模型进行实验或二次开发的研究者。",
+ "date": "2026-12-03",
+ "features": [
+  "开源 60B token 中文数据集，含下载、清洗、去重、分档的完整代码",
+  "从零训练的中文分词器，适配中文数据配比",
+  "模型结构包含 mHC、Engram、滑动窗口注意力和可选 MoE，优化器为 Muon",
+  "覆盖预训练、退火、SFT、多老师在线蒸馏（MOPD）和强化学习（RLVR、agent RL、RLAIF）全流程",
+  "提供命令行对话、聊天网页和 OpenAI 兼容接口",
+  "内置 C-Eval、CMMLU、GSM8K 评测以及训练速度、显存测试工具"
+ ],
+ "intro": "tinybrain 是一个从零写起的中文小语言模型项目，覆盖数据、分词器、模型结构、预训练到强化学习的完整流程。项目开源了 60B token 的中文数据集 tinybrain dataset，包含从 26 个公开来源下载、清洗、去重并分档的代码。模型结构采用多流残差（mHC）、Engram 查表记忆、滑动窗口注意力和可选的混合专家（MoE），优化器为 Muon。\n\n项目已发布 small（1.67 亿参数）和 medium（4.99 亿参数）两个尺寸的对话权重（RC1 研究预览），均走完预训练、退火、SFT、专家蒸馏和强化学习全流程。分词器、数据配比和评分细则都按中文设计，并专门加入了古文、诗词等语料。\n\nREADME 中明确说明，当前模型语言通顺但事实和算术可靠性有限，适合用于学习模型训练全流程，而非查资料或生产环境。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库并安装依赖：git clone https://github.com/logitcai/tinybrain && cd tinybrain && pip install -e \".[data]\"",
+  "下载示例数据：modelscope download --dataset caiwangzsnm/tinybrain-dataset pretrain_nano.parquet posttrain/sft_small.parquet --local_dir data && mv data/posttrain/* data/",
+  "运行预训练：tinybrain pretrain",
+  "运行 SFT：tinybrain sft",
+  "查看效果：tinybrain chat --demo 或 tinybrain serve 启动聊天网页"
+ ],
+ "summary": "tinybrain 是一个从零实现的中文小语言模型项目，开源了 60B token 中文数据集、分词器、模型结构以及从预训练到强化学习的完整训练代码。它适合想亲手跑通大模型全流程的开发者学习使用，也提供了 small 和 medium 两个尺寸的对话权重供直接体验。需要注意，当前模型的事实和算术可靠性有限，更适合实验而非生产查资料。",
+ "tagline": "从零构建的中文小模型，数据与代码全部开源"
+}

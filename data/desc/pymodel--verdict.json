@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在 Mac 上本地运行决策模型、并通过 API 调用的开发者，以及希望利用 Apple silicon 进行隐私友好推理的用户。",
+ "date": "2026-12-03",
+ "features": [
+  "本地运行 Decider v1.3 模型（Flash 4B 和 27B），支持文本与图像输入",
+  "在 localhost 提供 Decisions API，默认仅限本机访问，可开启网络共享",
+  "首次运行引导下载模型文件，并校验 SHA-256 确保完整性",
+  "菜单栏控制服务器状态、端口、网络访问和重启，无 Dock 图标",
+  "内置补丁版 llama.cpp，支持 v1.3 协议和 Metal 优化",
+  "自动更新（Sparkle）和崩溃报告功能"
+ ],
+ "intro": "Verdict 是一个 macOS 菜单栏应用，用于在 Apple silicon Mac 上本地运行 Perplexity 的 Decider v1.3 模型（Flash 4B 和旗舰 27B），并在 localhost 上提供 Decisions API。默认情况下，服务器仅绑定回环地址，数据不会离开本机；开启网络访问后，可让局域网内其他 Mac 调用。\n\n应用内置了经过补丁的 llama.cpp 服务器，支持 v1.3 所需的非因果注意力和分块读取等特性。首次运行会从 Hugging Face 下载模型文件并校验 SHA-256，支持文本和图像输入，提供 choice、score 和 noul 三种问题类型。菜单栏可控制服务器状态、端口、网络访问和重启，并快速访问配置、模型文件和日志。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载最新版 DMG，校验 SHA-256 后拖拽 Verdict.app 到 Applications 文件夹",
+  "首次启动时，在欢迎窗口中下载 Decider Flash v1.3 模型文件（约 6 GB）",
+  "下载完成后，服务器自动启动，可通过菜单栏查看状态和端口",
+  "使用 API 客户端调用 http://127.0.0.1:<port>/v1/decisions 进行决策请求"
+ ],
+ "summary": "Verdict 是一个 macOS 菜单栏应用，让你在 Apple silicon Mac 上本地运行 Perplexity 的 Decider v1.3 决策模型，并通过 localhost 提供 Decisions API。它适合需要隐私保护、不想依赖云服务的开发者，可用于文本或图像的分类与评分任务。应用内置补丁版 llama.cpp，支持模型下载校验、菜单栏控制和局域网共享。",
+ "tagline": "在 Mac 菜单栏本地运行 Decider 决策模型并提供 API"
+}

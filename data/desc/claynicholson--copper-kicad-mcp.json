@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用 AI 辅助设计真实可制造电路板的硬件开发者、创客和电子爱好者，也适合想通过 MCP 将 KiCad 集成到 AI 工作流的用户。",
+ "date": "2026-12-03",
+ "features": [
+  "通过 MCP 协议连接 AI 应用与 KiCad，支持原理图设计和 PCB 布局布线",
+  "搜索 LCSC/JLCPCB 真实元件，导入符号、封装和 3D 模型",
+  "每次修改后自动运行 KiCad ERC/DRC 并给出修复建议",
+  "支持长度匹配、差分对、铺铜和 Freerouting 自动布线",
+  "生成 JLCPCB、PCBWay、OSH Park 等制造文件（Gerber、钻孔、BOM、贴片）",
+  "提供原理图、图层和光线追踪 3D 渲染反馈给 AI 模型"
+ ],
+ "intro": "Copper 是一个 MCP 服务器，把 AI 应用连接到 KiCad，使 AI 能够设计出真实可下单的电路板。它覆盖原理图、LCSC 元件选型、PCB 布局布线、KiCad 自带的 ERC/DRC 检查、渲染以及 JLCPCB 制造文件生成。\n\nAI 通过引脚名称连接网络，搜索 LCSC/JLCPCB 的真实元件并导入符号、封装和 3D 模型，每次修改后自动重跑 ERC/DRC 并给出修复建议。它还支持分阶段布线、长度匹配、差分对、铺铜和 Freerouting，并能生成 Gerber、钻孔、BOM 和贴片文件。\n\nCopper 提供 31 个工具，兼容任何 MCP 应用和模型，服务器本身不调用语言模型。它需要 KiCad 10，支持 Windows、macOS 和 Linux，安装时会自动查找 KiCad 并连接 AI 应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 KiCad 10",
+  "Windows 用户运行最新 release 中的 Copper-for-KiCad-1.1.1-Setup.exe 并勾选 AI 应用",
+  "Claude Desktop 用户双击 copper-1.1.1.mcpb",
+  "Claude Code 用户执行：claude plugin marketplace add claynicholson/copper-kicad-mcp 和 claude plugin install copper@copper",
+  "其他 MCP 应用（Cursor、VS Code 等）运行：npx -y copper-kicad setup（需 Node.js 18+）"
+ ],
+ "summary": "Copper 是一个 MCP 服务器，让 AI 应用能够操作 KiCad 完成从原理图到 PCB 布局布线的完整设计流程，并输出可下单的制造文件。它适合需要快速将想法变成真实电路板的硬件开发者，尤其适合使用 Claude、Cursor 等 AI 工具并希望自动完成元件选型、ERC/DRC 检查和 Gerber 生成的场景。",
+ "tagline": "让 AI 应用通过 MCP 设计可下单的 KiCad 电路板"
+}

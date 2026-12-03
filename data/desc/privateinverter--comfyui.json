@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在本地运行扩散模型、希望精细控制生成流程的开发者与进阶用户，也适合想通过 API 自动化图像/视频/音频生成的场景。",
+ "date": "2026-12-03",
+ "features": [
+  "节点图编辑：200+ 内置节点，支持拖拽、分组、重路由和子图",
+  "多模型支持：SD 1.5、SDXL、SD3、Flux、Chroma 及视频/音频扩散模型",
+  "本地快速推理：优化注意力、fp8/gguf 量化、torch.compile",
+  "多 GPU 后端：Windows 上支持 CUDA、ROCm 和 DirectML，CPU 回退",
+  "可复现工作流：每个 workflow 保存为包含种子和设置的便携 .json 文件",
+  "API 与生态：REST/WebSocket API，ComfyUI-Manager 可安装 1000+ 社区节点包"
+ ],
+ "intro": "ComfyUI 是一个面向扩散模型的图形编辑器。它用节点画布代替传统表单，把加载模型、编码提示词、采样、解码、保存等步骤拆成可替换、可串联的节点，最终形成可分享和自动化的 workflow 文件。\n\n项目支持 SD 1.5、SDXL、SD3、Flux、Chroma 以及视频和音频扩散模型，提供 200 多个内置节点和 1000 多个社区节点包。推理完全在本地运行，支持 CUDA、ROCm 和 DirectML，并提供 REST 与 WebSocket API 用于自动化。\n\n该仓库提供 Windows 安装包和便携版，便携版无需安装 Python，适合希望完全掌控生成流程、不愿依赖云服务的用户。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 页面下载 Windows 安装包（ComfyUI-Desktop-Setup-0.7.4.exe）或便携版 ZIP（ComfyUI-0.7.4-portable.zip）。",
+  "运行安装包，或将便携版解压到至少有 30 GB 空闲空间的文件夹并运行 ComfyUI.exe。",
+  "首次启动时可选择下载默认模型包（约 2.4 GB），或将模型文件放入 models/checkpoints 等对应目录。",
+  "在节点画布中连接 Load Checkpoint → CLIP Text Encode → KSampler → VAE Decode → Save Image，点击 Queue 生成图像。",
+  "通过 Workflow → Save 导出 JSON 工作流，或使用 POST /prompt 接口提交 workflow_api.json 进行自动化调用。"
+ ],
+ "summary": "ComfyUI 是一个基于节点图的本地扩散模型运行工具，把图像、视频和音频生成流程拆成可替换的节点，让用户自由搭建和复用工作流。它支持多种主流模型，完全在本地推理，并提供 API 和社区节点扩展，适合需要精细控制生成步骤或希望脱离云服务的开发者与进阶用户。",
+ "tagline": "基于节点的本地 AI 生成引擎，支持图像、视频和音频管线。"
+}

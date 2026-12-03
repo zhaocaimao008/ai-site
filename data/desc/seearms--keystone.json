@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合拥有 UniFi Protect 系统、希望增强 AI 功能但不想购买昂贵硬件的用户，以及喜欢自托管和本地 AI 的开发者。",
+ "date": "2026-12-03",
+ "features": [
+  "自然语言搜索录像（Find Anything），支持文本或图片查询",
+  "生成详细的事件描述，将模糊通知转化为具体摘要",
+  "为第三方 ONVIF 摄像头提供原生智能检测（人、车、动物、包裹）",
+  "可选本地人脸识别，在描述中标识已知人员",
+  "支持车牌识别和智能音频检测（如玻璃破碎、警报声）",
+  "与 Protect 原生过滤器和警报管理器集成，支持 Webhook/MQTT"
+ ],
+ "intro": "Keystone 是一个开源软件，旨在替代 Ubiquiti 的 AI Key 和 AI Port 硬件，为 UniFi Protect 提供 AI 功能。它可以在你自己的硬件上运行，使用本地模型实现自然语言搜索、事件描述和第三方摄像头的智能检测。\n\nProtect 会将 Keystone 识别为虚拟 AI Key 和 AI Port，无需修改数据库或破解固件。它支持 UniFi 摄像头（G4 及更新型号）和第三方 ONVIF 摄像头，提供人脸识别、车牌识别、智能音频检测等功能。所有处理默认在局域网内完成，保护隐私。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Linux 主机上安装 Docker Compose 和 Python 3",
+  "创建目录并下载 docker-compose.yml 和 setup-compose.py",
+  "运行 python3 setup-compose.py 并输入 Protect 控制器 IP 和可选的 Ollama 地址",
+  "编辑 config.yaml 调整设置（可选）",
+  "运行 docker compose up -d 启动服务"
+ ],
+ "summary": "Keystone 是一个开源项目，用于替代 Ubiquiti 的 AI Key 和 AI Port 硬件，为 UniFi Protect 提供本地 AI 功能。它支持自然语言搜索录像、生成事件描述、为第三方摄像头提供智能检测，并可选人脸和车牌识别。适合希望在不购买额外硬件的情况下增强 Protect AI 能力的用户，所有处理可在本地完成，保护隐私。",
+ "tagline": "为 UniFi Protect 提供本地 AI 能力的开源替代方案"
+}

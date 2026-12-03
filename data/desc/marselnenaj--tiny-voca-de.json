@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要在本地或资源受限环境中加入德语语音输出的开发者，以及想要轻量、离线德语 TTS 的普通用户。",
+ "date": "2026-12-03",
+ "features": [
+  "两个德语音色（DE-F、DE-M），模型文件合计约 20 MB",
+  "纯 CPU 推理，4 线程约 270 倍实时，单核约 124 倍",
+  "基于对话数据训练，语气偏日常交谈而非朗读",
+  "自动展开数字、日期、时间、单位和常见缩写",
+  "支持任意长度文本，按句合成",
+  "提供命令行工具 tiny-voca-speak，可指定音色和输出文件"
+ ],
+ "intro": "tiny-voca-de 是一个德语文本转语音模型，两个音色合计约 20 MB，参数量 450 万，无需 GPU 和云端即可在 CPU 上运行。它基于 n4ze3m 的英文模型 tiny-voca 改造，把英文音素表换成德语（eSpeak NG de，45 个音素），并在德语语音数据上从头训练。\n\n与常见朗读式 TTS 不同，它的训练数据包含大量对话句，因此语气更接近日常交谈。README 给出的对比显示，在 4 线程 CPU 上从文本到音频约 270 倍实时，单核约 124 倍，典型句子约 14 ms。\n\n项目提供 DE-F 和 DE-M 两个音色，支持命令行合成，可粘贴任意长度文本，按句朗读，并会先把数字、日期、时间和常见缩写展开成德语读法。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/marselnenaj/tiny-voca-de.git",
+  "cd tiny-voca-de && pip install -e .",
+  "gh release download v0.1.1 --dir weights --pattern 'tiny-voca-de.*'（或从 Releases 页面下载）",
+  "tiny-voca-speak --checkpoint weights/tiny-voca-de.pt --voice DE-F --text \"Alles klar, ich mache die Schrift etwas größer. Gefällt dir das so?\" --output hallo.wav"
+ ],
+ "summary": "tiny-voca-de 是一个体积极小的德语语音合成模型，两个音色合计约 20 MB，不需要 GPU 或云端，在普通 CPU 上就能快速把文本转成语音。它用对话语料训练，适合需要离线德语发声的场景，比如语音助手、语音通话或本地应用中的提示播报。项目提供命令行工具，可直接输入文本生成 wav 文件。",
+ "tagline": "20 MB 的德语对话语音合成模型，CPU 上 270 倍实时"
+}

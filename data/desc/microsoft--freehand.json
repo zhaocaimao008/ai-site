@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用前沿模型、希望减少 harness 预设约束的开发者，以及需要在终端或桌面环境中运行编码 agent 的用户。",
+ "date": "2026-12-03",
+ "features": [
+  "约 200 词的运行时描述，不预设任务策略和规则",
+  "仅提供一个 bash 工具，由模型按需构建执行方式",
+  "模型自行编辑和裁剪上下文，并计量上下文、成本与时间",
+  "提供终端交互、headless 模式和浏览器 Web 界面",
+  "可选桌面应用，与终端共享会话和设置"
+ ],
+ "intro": "Freehand 是微软开源的 agent harness，核心思路是把决策权尽量交给模型。它只给模型一段约 200 词的运行时描述、一个 bash 工具，以及可自行编辑的上下文，并附带上下文、成本和时间计量。\n\n与主流 harness 预设大量规则、工具和压缩阈值不同，Freehand 让模型自己决定策略、执行方式和记忆管理。项目方称在前沿模型上，它在多个基准测试中得分最高、成本最低，但明确说明弱模型上传统 harness 仍更合适。\n\n目前为 alpha 阶段，没有沙箱，模型命令以用户权限直接执行，适合在容器或虚拟机中运行不可信代码。支持 macOS 和 Linux，提供终端、Web 和桌面应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 macOS 或 Linux 上运行安装脚本：curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
+  "或从 PyPI 安装：pip install freehand-ai（需 Python 3.10+）",
+  "登录：freehand login（支持 ChatGPT 账号或 API key）",
+  "进入项目目录后启动交互会话：freehand",
+  "也可用 headless 模式执行任务：freehand -p \"fix the failing test\""
+ ],
+ "summary": "Freehand 是一个把决策权交给模型的 agent harness：只给模型一段简短运行时描述、一个 bash 工具和可自行编辑的上下文，并计量上下文、成本与时间。它适合使用前沿模型、希望减少预设规则和工具约束的开发者，可在终端、浏览器或桌面应用中使用。项目目前为 alpha 阶段，没有沙箱，运行不可信代码需放在容器或虚拟机中。",
+ "tagline": "把决策权交给模型的极简 agent harness"
+}

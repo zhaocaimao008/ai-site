@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要为 AI 应用或 RAG 系统添加文档处理能力的开发者，以及希望自托管文档解析服务并保障安全性的团队。",
+ "date": "2026-12-03",
+ "features": [
+  "支持 PDF、Office、HTML、EPUB、ZIP 和图片等多种格式，统一转换为 Markdown 或分块内容",
+  "内置 LibreOffice、pdfium、Chromium 等解析器，通过单一 Docker 服务提供 API",
+  "文档在隔离的 worker 进程中处理，具备 SSRF 防护和图片像素限制，提升安全性",
+  "OCR 可配置为自托管 Qwen VL 模型或 Mistral OCR，支持自动模式",
+  "提供页面渲染、缩略图生成和网页截图功能",
+  "提供 Python 和 TypeScript 类型化 SDK，简化客户端调用"
+ ],
+ "intro": "Papyrus 是一个自托管的文档处理服务，将 AI 应用所需的文档读取、转换和渲染功能封装成统一的 HTTP API。它支持 PDF、Word、PowerPoint、Excel、Outlook、HTML、EPUB、ZIP 和图片等多种格式，输出 Markdown 或适合嵌入模型的分块内容。所有解析器（如 LibreOffice、pdfium、Chromium）都打包在 Docker 镜像内，应用只需通过 HTTP 调用即可，无需集成复杂的解析栈。\n\n该服务注重安全性与隔离性：每个文档在容器内的 worker 进程中处理，崩溃或挂起不会影响主服务；URL 请求经过 SSRF 防护，图片解码前有像素限制。OCR 功能可配置为使用自托管的 Qwen VL 模型（通过 vLLM、Ollama 或 OpenAI 兼容服务器）或 Mistral OCR，支持自动模式仅在文本层不可用时调用模型。\n\n此外，Papyrus 还提供页面渲染、缩略图生成和网页截图功能，适用于构建文档预览界面。项目提供 Python 和 TypeScript SDK，方便集成。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行 Docker 容器：docker run --rm -p 8000:8000 -e PAPYRUS_API_KEY=dev ghcr.io/axelered/papyrus:latest",
+  "使用 curl 读取文件：curl http://127.0.0.1:8000/v1/markdown -H 'Authorization: Bearer dev' -F file=@sample.pdf",
+  "或发送 URL：curl http://127.0.0.1:8000/v1/markdown -H 'Authorization: Bearer dev' -H 'Content-Type: application/json' -d '{\"source\": \"https://axelered.com\"}'",
+  "使用 Python SDK：pip install papyrus-sdk，然后调用 Papyrus 客户端"
+ ],
+ "summary": "Papyrus 是一个自托管的文档处理 API，旨在解决 AI 应用集成多种文档解析器带来的复杂性和安全风险。它将 PDF、Office、图片等格式的读取、转换和渲染统一为 HTTP 接口，输出 Markdown 或分块内容，适合需要处理用户上传文档的 RAG 系统、AI 代理或文档预览场景。服务内置解析器并隔离处理不可信文件，OCR 可选用自托管模型或 Mistral，帮助开发者避免维护解析栈和安全防护。",
+ "tagline": "自托管的文档处理 API，为 AI 应用提供读取、转换与渲染能力"
+}

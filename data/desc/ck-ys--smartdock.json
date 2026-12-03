@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要快速搭建智能体应用并接入自有业务系统的 Java 开发者与团队，也适合需要用户画像分析能力的后台系统。",
+ "date": "2026-12-03",
+ "features": [
+  "多智能体注册与 ReAct 工具循环，支持 AGUI/SSE 流式输出",
+  "工具 SPI 扩展业务能力，写操作需 HITL 确认",
+  "技能以 Markdown 文件定义，支持管理台在线编辑与权限控制",
+  "自动化任务定时用只读工具执行，结果进入通知和会话",
+  "事件源用户画像引擎，支持维度配置、评分与快照回放",
+  "基于 RuoYi-Vue-Plus 的后台基座，含多租户、权限、计费、调度等"
+ ],
+ "intro": "SmartDock 是一个开源的智能体工作台，提供会话、技能、工具、自动化和审计等界面，让 AI 能调用真实工具完成业务操作。引擎按 agentId 注册多智能体，采用 ReAct 工具循环，业务能力通过工具 SPI 接入，写操作需人工确认后执行。\n\n同一底座还包含事件源用户画像引擎，将业务动作转化为事件、指标和快照，供助手查询用户状态。项目基于 Java 21、Spring Boot 3.5、Vue 3.5 和 RuoYi-Vue-Plus 5.6.1 构建，自带多租户、权限、计费、调度等后台能力。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 JDK 21、Maven 3.8+、Node.js ≥ 20.19.0、PostgreSQL 14+ 和 Redis 7",
+  "创建数据库并执行 backend/script/sql/baseline/ 下的 SQL 脚本",
+  "设置环境变量 SMARTDOCK_AI_CONFIG_KEY 和 SMARTDOCK_MCP_HEADERS_KEY",
+  "在 backend 目录执行 mvn clean package -DskipTests，然后运行 java -jar ruoyi-admin/target/ruoyi-admin.jar --server.port=8090",
+  "启动前端，用内置演示账号登录，在「AI 模型配置」录入供应商 Key 后进入智能体工作台"
+ ],
+ "summary": "SmartDock 是一个开源的智能体工作台，解决 AI 助手只能聊天、无法调用真实业务工具的问题。它提供会话、技能、工具调用和自动化界面，写操作需人工确认，业务能力通过工具 SPI 接入。同一底座还带事件源用户画像引擎，可查询用户状态。适合需要快速搭建智能体应用并接入自有系统的开发者。",
+ "tagline": "开源智能体工作台，带用户画像引擎"
+}

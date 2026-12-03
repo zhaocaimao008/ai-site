@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要为 AI 代理提供轻量级 3D 建模能力的开发者，以及希望在无 GPU 环境中进行程序化建模和渲染的工程师。",
+ "date": "2026-12-03",
+ "features": [
+  "声明式 Forma-Pipe 语言，支持语义化选择器和链式操作",
+  "纯 Rust 水密流形 CSG 布尔运算与 BVH 加速",
+  "零 GPU 的 4 视图 studio 渲染和矢量 SVG 工程蓝图",
+  "支持 GLB、OBJ、STL、STEP、3MF 等格式导入导出",
+  "内置 MCP 服务器和 Agent Skills，便于 AI 代理集成",
+  "提供 npm 包 forma-3d，支持 WASM 跨平台运行"
+ ],
+ "intro": "Forma 是一个用纯 Rust 编写的无头 3D 多面体建模引擎，旨在替代无头 Blender 的网格建模、布尔运算和预览工作流，专为 AI 代理优化。它提供 CLI、WASM 和 MCP 服务器三种使用方式，核心是一个紧凑的声明式管道语言 Forma-Pipe，支持语义化选择器（如 vertical、top_rim），避免脆弱的顶点索引操作。\n\n引擎内置严格的水密流形 CSG 布尔运算、事务性快照和零 GPU 的 studio 渲染器，可输出 PNG 预览和 SVG 工程蓝图。支持导入导出 GLB、OBJ、STL、STEP、3MF 等格式，并具备网格简化、倒角、壳体、细分曲面等建模操作。\n\nForma 提供 npm 包 forma-3d，可通过 npx 零安装运行 WASM 版本，也可编译原生二进制。对于 AI 代理，它提供 MCP 服务器和 Agent Skills，方便集成到各类代理工作流中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "使用 npx 零安装运行 WASM 版本：npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF' ... EOF",
+  "或克隆仓库并编译原生二进制：git clone https://github.com/wrong-nebula/forma.git && cd forma && cargo build --release",
+  "运行建模脚本：./target/release/forma eval --strict --out flange.glb --render flange.png --draw flange.svg script.forma",
+  "配置 MCP 服务器：在 MCP 客户端中添加 {\"mcpServers\":{\"forma\":{\"command\":\"npx\",\"args\":[\"-y\",\"-p\",\"forma-3d\",\"forma-3d-mcp\"]}}}"
+ ],
+ "summary": "Forma 是一个用纯 Rust 编写的无头 3D 建模引擎，旨在替代无头 Blender 为 AI 代理提供更轻量、高效的建模能力。它通过声明式管道语言和语义选择器简化操作，内置水密布尔运算和零 GPU 渲染，支持多种格式导入导出。适合需要为 AI 代理集成 3D 建模功能的开发者，或在资源受限环境中进行程序化建模的场景。",
+ "tagline": "纯 Rust 重写的无头 3D 建模引擎，专为 AI 代理设计"
+}

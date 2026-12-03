@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code、Codex、Cursor 等编码 Agent 的开发者，以及希望把 Agent 生成内容变成可编辑、可评论本地文件的团队。",
+ "date": "2026-12-03",
+ "features": [
+  "支持 Slides、Design、Design System、Whiteboard、Sheets、Data、Docs、Motion、Page 共 9 种作品类型",
+  "作品以普通文件夹和文件形式保存在本地，由本地 daemon 提供编辑页面",
+  "可在编辑器中修改内容、添加评论，并通过 Send to agent 把评论回传给 Agent 会话",
+  "支持导出 PDF、PPTX、HTML、PNG、XLSX、CSV、Markdown、Word、MP4、GIF 等格式",
+  "提供 Claude Code、Codex、Cursor、GitHub Copilot、Antigravity 等 Agent 应用的插件",
+  "提供 Node SDK @open-artifact/harness-kit 和 stdio 桥接，便于集成到 Agent 产品"
+ ],
+ "intro": "Open Artifact 是一个本地优先的作品（artifact）格式与编辑器集合。你让编码 Agent 生成幻灯片、UI 设计、设计系统、白板、表格、数据看板、文档或动画短片，Agent 会写出一个由普通文件组成的文件夹，本地守护进程再把它在真实编辑器中打开，供你修改标题、移动便签、留下评论并导出。\n\n项目前身是 baoyu-design，现在被重构为与 Agent 和模型无关的开放格式：一个本地 daemon、一个页面框架、一个 /open-artifact 技能，以及面向各 Agent 应用的插件。所有内容都保存在本机，不需要账号，也不上传，不绑定特定模型或厂商；需要模型写内容时，使用你自己选择并授权的 API key 或本机 Agent 应用。\n\n它支持 9 种作品类型，每种类型都是一个自包含的技能目录，包含 SKILL.md、格式说明和脚本。页面上的“Send to agent”可以把评论送回 Agent 会话，形成人机协作的编辑闭环。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 22.18+",
+  "从 GitHub Release 的 Assets 下载 open-artifact-plugins.zip，解压到固定位置",
+  "在 Claude Code 中把解压后的根目录添加为 marketplace，然后安装 open-artifact@open-artifact",
+  "在 Codex 中执行 codex plugin marketplace add 添加解压根目录，再在 Plugins 中安装 Open Artifact",
+  "在 Cursor 中把解压出的 cursor/ 文件夹复制到 ~/.cursor/plugins/local/open-artifact，然后执行 Developer: Reload Window"
+ ],
+ "summary": "Open Artifact 解决的是编码 Agent 生成内容后难以查看和修改的问题。它让 Agent 把幻灯片、UI 设计、表格、看板、文档等写成普通本地文件，再由本地编辑器打开，供你修改、评论和导出，评论还能送回 Agent 会话。适合希望用 Agent 产出可编辑作品、又不想上传到云端的开发者。",
+ "tagline": "让编码 Agent 生成可编辑、可评论的本地文件型作品"
+}

@@ -1,10 +1,10 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "errors": [],
- "generated": 24,
+ "generated": 21,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1479,
+ "repos": 1439,
  "skipped": [],
- "todo": 24
+ "todo": 21
 }

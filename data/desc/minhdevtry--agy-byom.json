@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Google Antigravity 中使用自有模型或 API Key 的开发者，以及需要接入本地 LLM 或 ChatGPT 订阅账号的用户。",
+ "date": "2026-12-03",
+ "features": [
+  "将 Antigravity 的 Gemini 请求格式转换为 Anthropic、OpenAI Chat Completions 和 Responses API",
+  "支持 OpenAI 兼容服务、Anthropic、OpenRouter、DeepSeek、Ollama、LM Studio、vLLM 等提供商",
+  "通过 Codex OAuth 管理多账号 ChatGPT 订阅池，支持轮换与 429 冷却",
+  "BYOM Studio 侧边栏提供模型、用量、连接和更多四个标签页",
+  "自动探测本地 Ollama、LM Studio、vLLM、llama.cpp 服务并测试工具调用",
+  "提供只读 MCP 遥测接口 byom_status、byom_stats、byom_routes"
+ ],
+ "intro": "agy-byom 是一个用 Go 编写的本地网关和 Antigravity 侧边栏插件，让 Google Antigravity App 2.0、IDE 和 CLI 可以使用自己的 API Key、本地 LLM（Ollama、LM Studio、vLLM、llama.cpp）以及 ChatGPT 订阅账号。自定义模型会出现在原生 Gemini 和 Claude 模型旁边，可用于 Orchestrator、Executor 和 /swarm。\n\n它不修改 Antigravity 二进制文件，所有流量都走本机回环地址 127.0.0.1:24180，凭据保存在本地 0600 权限文件中，卸载时可还原安装时备份的设置。网关负责把 Antigravity 的 Gemini 线格式转换为 Anthropic Messages、OpenAI Chat Completions 和 OpenAI Responses API。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux / macOS 运行：curl -fsSL https://raw.githubusercontent.com/minhdevtry/agy-byom/main/get.sh | bash",
+  "Windows PowerShell 运行：irm https://raw.githubusercontent.com/minhdevtry/agy-byom/main/get.ps1 | iex",
+  "打开 Antigravity 中的 BYOM Studio 面板，进入 Connect",
+  "选择提供商预设，填写 Base URL 和 API Key，点击 Fetch models 和 Test"
+ ],
+ "summary": "agy-byom 解决的是 Google Antigravity 只能使用原生 Gemini 和 Claude 模型的问题。它作为本地网关和侧边栏插件运行，让用户把自己的 API Key、本地 LLM 或 ChatGPT 订阅账号接入 Antigravity，并在模型选择器中与原生模型并列使用。适合想在不修改官方客户端的前提下扩展模型来源的开发者。",
+ "tagline": "在 Google Antigravity 中接入自定义模型与 API Key 的本地网关"
+}
