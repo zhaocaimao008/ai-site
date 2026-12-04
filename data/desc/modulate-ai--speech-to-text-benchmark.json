@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合需要选型语音转文字服务的开发者，以及想了解不同引擎在准确率、延迟和成本上差异的技术人员。",
+ "date": "2026-12-04",
+ "features": [
+  "在 LibriSpeech、VoxPopuli、Common Voice 三个英文数据集上统一评测",
+  "计算 WER、平均/中位延迟和每音频小时美元成本",
+  "支持托管 API 与本地引擎（Moonshine、whisper.cpp）混合运行",
+  "每次调用缓存到 results/call_cache.jsonl，中断后可继续",
+  "一条命令从 results/session.json 重新生成表格和图表",
+  "提供不依赖 API 的 pytest 测试"
+ ],
+ "intro": "这个仓库提供一套可复现的语音转文字基准测试，用同一批音频和同一套评分方式对比多个引擎。参与对比的包括托管服务 Velma Transcribe、Deepgram、AssemblyAI、Google Chirp 3、Microsoft MAI-Transcribe 2，以及本地运行的 Moonshine 和 whisper.cpp。\n\n测试数据来自 LibriSpeech、VoxPopuli 和 Common Voice 三个英文数据集，每个数据集取前 20 个文件。指标包括用 jiwer 计算的 WER、每个文件的墙钟延迟（均值和中位数），以及厂商公布的每音频小时美元价格。\n\n项目结构参考 Picovoice 的 speech-to-text-benchmark：一个命令行入口、每个引擎一个文件、共享评分逻辑，结果和图表直接提交在仓库里。README 也提醒样本量小，一两个词的差异就会让 WER 变动约 0.2 到 0.6 个百分点，数字应视为参考而非排名。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/modulate-ai/speech-to-text-benchmark && cd speech-to-text-benchmark",
+  "python3.11 -m venv .venv && source .venv/bin/activate",
+  "pip install -r requirements.txt",
+  "cp .env.example .env 并填入 VELMA_API_KEY、DEEPGRAM_API_KEY、ASSEMBLYAI_API_KEY、OPENROUTER_API_KEY",
+  "python download_datasets.py --dataset all --num-files 20",
+  "python benchmark.py --engine velma deepgram assemblyai --dataset all --num-files 20 --repeats 3"
+ ],
+ "summary": "这个项目用同一批英文音频和同一套评分方式，对比 Velma、Deepgram、AssemblyAI、Google Chirp 3、Microsoft MAI-Transcribe 2 等托管服务，以及 Moonshine、whisper.cpp 等本地引擎的转写效果。它同时给出 WER、延迟和每音频小时成本，适合开发者在选型语音转文字方案时做参考，也适合想了解不同引擎差异的技术人员。",
+ "tagline": "在相同音频上对比九款语音转文字引擎的 WER、延迟与成本"
+}

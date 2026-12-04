@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在本地显卡上离线运行大模型的开发者，以及需要通过 OpenAI 兼容接口把本地模型接入编码工具的用户。",
+ "date": "2026-12-04",
+ "features": [
+  "在单张 NVIDIA RTX 显卡上本地运行 Qwen3.8-27B，实验性支持 Inkling-2 Mini 与 Gemma 4 31B",
+  "4-bit RotG4 KV cache 量化，并提供多档显存适配的模型文件",
+  "支持 2-GPU 张量并行（TP=2），权重与 KV cache 各分一半",
+  "零终端浏览器 GUI，可对话、分支会话、附加文件、编辑代码",
+  "提供 OpenAI 兼容 API，可接入 Cursor、Cline、Claude Code 等工具",
+  "支持 Windows CUDA 构建，以及 Linux/V100 与 AMD ROCm HIP 源码构建"
+ ],
+ "intro": "YASAKANI 是一个本地 LLM 推理引擎，主打在 Windows 或 Linux 的个人电脑上用单张 NVIDIA RTX 显卡运行 Qwen3.8-27B，并实验性支持 Inkling-2 Mini 和 Gemma 4 31B。项目提供 4-bit RotG4 KV cache 量化、2-GPU 张量并行（TP=2）、NVIDIA V100 原生支持，以及 AMD RDNA 3/4 的 HIP 构建路径。\n\n使用上无需命令行：通过浏览器完成初始化后，即可在网页中对话、分支会话、附加文件、编辑代码，全程离线。引擎同时暴露 OpenAI 兼容 API（http://127.0.0.1:8765/v1），可接入 Cursor、Cline、Roo Code、Claude Code、Continue 等工具。\n\n项目按显存提供多个量化版本模型文件，从 8.42 GB 的轻量版到 15.72 GB 的最高质量版，覆盖 12 GB 至 24 GB 以上的显卡。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows 用户下载 v0.6.1 的 yasakani-quickstart 压缩包并解压",
+  "运行 START.cmd（Linux 下运行 ./START.sh）启动服务",
+  "在浏览器中打开界面完成零终端初始化，选择对应显存的模型文件",
+  "如需接入外部工具，将 API 地址设为 http://127.0.0.1:8765/v1"
+ ],
+ "summary": "YASAKANI 是一个面向个人电脑的本地大模型推理引擎，目标是在单张 RTX 显卡上运行 Qwen3.8-27B 这类较大模型，并通过 4-bit KV cache 量化和多档模型文件适配不同显存。它提供浏览器界面，可离线对话、编辑代码，也暴露 OpenAI 兼容接口，方便接入 Cursor、Cline 等编码工具。适合想在本机私有运行模型、又不想折腾命令行的开发者。",
+ "tagline": "在单张 RTX 显卡上本地运行 Qwen3.8-27B 等大模型的推理引擎"
+}

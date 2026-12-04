@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 ComfyUI 做 AI 视频生成、希望在有限显存下尝试首尾帧视频与同步音频的开发者与创作者。",
+ "date": "2026-12-04",
+ "features": [
+  "支持首帧、尾帧或首尾帧联合约束生成视频",
+  "视频与音频同步生成",
+  "pi-H3 2-step / 4-step Adapter 可切换",
+  "使用 Sol Block Sparse Attention 加速采样",
+  "使用 DWD Decode 降低长视频解码压力",
+  "内置画幅、分辨率、时长和提示词控制"
+ ],
+ "intro": "这是一个面向 ComfyUI 的 MiniMax H3 FL2VA 工作流，可根据提示词和首帧、尾帧生成带同步音频的视频。它通过 pi-H3 Adapter 把采样压缩到 2 步或 4 步，并配合 Sol Block Sparse Attention 与 DWD Decode 降低采样和解码开销。\n\n工作流支持首帧、尾帧或首尾帧联合约束，内置画幅、分辨率、时长和提示词控制，并针对 Windows + RTX 3060 12GB 做过实测。仓库本身只提供工作流 JSON，模型文件需要从 Hugging Face 单独下载。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库或直接下载工作流文件 pi-H3-DWD-3060-2.json",
+  "在 ComfyUI 的 custom_nodes 目录安装 ComfyUI-piFlow：git clone https://github.com/Lakonik/ComfyUI-piFlow.git，然后重启 ComfyUI",
+  "将 pi-H3-DWD-3060-2.json 拖入 ComfyUI 画布，缺失节点用 ComfyUI Manager 安装",
+  "按 README 目录下载 Base model、pi-H3 Adapter、Text encoder 和 Video/Audio VAE 到对应 models 子目录并刷新",
+  "在 First frame 和 Last frame 节点加载图片，设置 steps、aspect_ratio、megapixels、seconds 和 prompt 后运行工作流"
+ ],
+ "summary": "这个项目提供一套 ComfyUI 工作流，用 MiniMax H3 模型根据提示词和首帧、尾帧生成带同步音频的视频。它借助 pi-H3 Adapter 把采样压缩到 2 步或 4 步，并用 Sol 稀疏注意力和 DWD 解码降低显存与解码压力，适合在 Windows 和 RTX 3060 12GB 这类有限显存环境下尝试首尾帧视频生成。",
+ "tagline": "MiniMax H3 首尾帧视频与音频同步生成工作流"
+}

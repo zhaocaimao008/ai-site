@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要为项目制作外壳、支架或安装件的创客和开发者，也适合已使用 Claude Code 等命令行代理、希望用代码方式做参数化设计的用户。",
+ "date": "2026-12-04",
+ "features": [
+  "内置 SOMA AI 聊天代理，支持语音输入和点击式追问",
+  "模型以 CadQuery Python 代码表示，每次改动自动重建",
+  "在 3D 视图上点选、测量、绘制标注并发送给代理",
+  "参数面板、历史时间线、剖切与爆炸视图",
+  "内置 3D 打印、CNC、激光切割等技能规则集，可自定义",
+  "支持 FEM 强度分析、动画渲染和技术图纸导出"
+ ],
+ "intro": "SOMA 是一款桌面 CAD 应用，把建模工作交给 AI 代理：你用自然语言描述需求，代理用 Python 和 CadQuery 写出模型代码，SOMA 在每次改动后自动重建并在 3D 视图中显示结果。你可以查看、测量、在视图上标注问题，再让代理修改代码。\n\n它内置 SOMA AI 聊天代理，也支持 Claude Code、OpenCode、Codex CLI、Gemini CLI 等命令行代理，以及通过 MCP 接入的外部代理。每个模型保存为单个 .soma 文件，包含代码、结果和历史记录，可导出 STEP、STL、3MF、DXF 等格式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 somacad.app/download 或 GitHub releases 下载并安装 SOMA",
+  "启动后点击 New model，从带盖盒子的示例开始",
+  "在右侧登录 SOMA AI，或用 + 按钮启动本机已安装的 CLI 代理",
+  "向代理描述需求，例如“A case for a Raspberry Pi 5 with vents in the lid, printed in PETG”",
+  "在视图中检查、测量并标注问题，满意后从菜单导出 STL 或 3MF"
+ ],
+ "summary": "SOMA 是一款把 AI 代理引入 CAD 流程的桌面应用。你只需用自然语言描述零件需求，代理便用 CadQuery 编写 Python 模型代码，应用实时重建并展示 3D 结果，你可以测量、标注再让代理修改。它适合需要快速制作外壳、支架等零件的创客，也支持接入已有的命令行代理。",
+ "tagline": "与 AI 代理一起用 CadQuery 编写参数化 3D 模型的桌面应用"
+}

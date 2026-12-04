@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上用 HTML 和 AI 代理制作或批量渲染视频的开发者与视频创作者。",
+ "date": "2026-12-04",
+ "features": [
+  "内置桌面 Studio 应用，无需 Node.js，提供安装版和便携版",
+  "批量导出：可排队多个渲染任务并分别设置预设",
+  "额外渲染预设：4K/60fps H.265、ProRes、GIF/WebM",
+  "社区特效库：30+ 即用 HTML/CSS 模板（下三分之一、字幕、转场）",
+  "面向代理的静默模式：稳定退出码和机器可读渲染报告",
+  "项目以 HTML 形式存在，可预览、diff 和版本控制"
+ ],
+ "intro": "HyperFrames Studio Plus 是开源 AI 视频编辑器 HyperFrames 的社区分支。原项目把视频项目当作 HTML 来管理：AI 代理可以像改代码一样编辑它，你在浏览器里预览，渲染器再输出 MP4，因此视频编辑过程可确定性复现、可 diff、可纳入版本控制。\n\n这个分支主要面向 Windows 用户做了打包和增强：每个 release 都附带桌面版 Studio（编辑器加渲染器），无需安装 Node.js；新增批量导出、4K/60fps H.265、ProRes、GIF/WebM 等渲染预设，以及 30 多个 HTML/CSS 特效模板。还提供静默模式，输出稳定退出码和机器可读的渲染报告，方便接入 Claude Code、Codex 等代理流水线。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 页面下载 HyperFrames-Studio-Plus-Setup-x64.exe 并安装",
+  "启动 HyperFrames Studio Plus",
+  "导入素材或打开内置模板，点击 Render 渲染",
+  "便携版：下载 hyperframes-studio-plus-portable-win-x64.zip，解压后运行 HyperFramesStudioPlus.exe"
+ ],
+ "summary": "HyperFrames Studio Plus 是 HyperFrames 的社区分支，把视频项目当作 HTML 管理，AI 代理可像改代码一样编辑，渲染器输出 MP4，适合需要可版本控制、可批量渲染的视频制作场景。该分支为 Windows 提供免 Node.js 的桌面 Studio，并增加批量导出、多种渲染预设和特效模板。",
+ "tagline": "用 HTML 写视频、渲染 MP4 的开源 AI 视频编辑器社区分支"
+}
