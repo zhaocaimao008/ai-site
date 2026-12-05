@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要将自动化任务、AI Agent 或监控告警消息推送到微信的开发者、运维人员和普通用户。",
+ "date": "2026-12-05",
+ "features": [
+  "一条 HTTP 请求推送消息到个人微信，支持企业微信自建应用和群机器人 Webhook",
+  "提供 Docker Compose 自托管部署，包含 PostgreSQL 和发送 Worker",
+  "消息状态机与幂等防重，失败重试和单人限流保护",
+  "Agent 友好的错误契约，返回包含修复建议的结构化错误",
+  "内置控制台、接入向导和发送调试台，简化配置与测试",
+  "支持 Claude Code Hook、Python 脚本、GitHub Actions 等多种接入方式"
+ ],
+ "intro": "WeCom Notify 是一个开源的企业微信推送与个人微信通知网关，可作为 Server酱 / PushPlus 的自托管替代。它通过企业微信官方通道，将 AI Agent、CI/CD、监控告警等系统的消息以一条 HTTP 请求推送到个人微信，无需公众号，个人也可免费注册企业微信使用。\n\n项目提供 Docker 一键部署，内置控制台和接入向导，支持企业微信自建应用与群机器人 Webhook 双通道。消息投递具备幂等、重试和限流保护，错误信息包含可执行的修复建议，方便 Agent 自动处理。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/xuliang2024/wechat-notify-agent.git && cd wechat-notify-agent",
+  "创建 .env 并生成密钥：cp .env.example .env，然后按 README 命令生成 MASTER_KEY 和 DB_PASS 并写入 .env",
+  "启动服务：docker compose up -d",
+  "健康检查：curl -s http://127.0.0.1:8000/healthz",
+  "访问 http://127.0.0.1:8000/console 按向导完成企业微信配置和测试"
+ ],
+ "summary": "WeCom Notify 是一个自托管的企业微信推送网关，解决 AI Agent、CI/CD、监控告警等系统消息无法方便送达个人微信的问题。它通过企业微信官方通道，用一条 HTTP 请求将消息推送到微信，无需公众号，个人可免费使用。项目提供 Docker 部署和控制台，适合需要可靠微信通知的开发者与运维人员。",
+ "tagline": "自托管企业微信推送网关，一条 HTTP 请求直达个人微信"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望把 AI 代理接入现有聊天工具、并自己掌控运行环境和数据的开发者与团队；也适合已有 AI 订阅、想复用额度做自动化任务的个人用户。",
+ "date": "2026-12-05",
+ "features": [
+  "接入 Slack、Discord、Telegram、飞书/Lark、微信等聊天工具，Teams 和 WhatsApp 为预览，QQ 计划中",
+  "支持订阅登录、40+ 服务商 API key、OpenAI 兼容端点和本地模型",
+  "遇到验证码、短信验证码等需要人工的步骤时，发送链接让你在手机上接管",
+  "支持群聊中多个 bot 分工，可由 judge 判断消息该唤醒哪个 bot",
+  "模型额度用尽时说明恢复时间并自动继续，任务中断后可从中断处恢复",
+  "可在锁屏的 Windows PC 上解锁执行任务，完成后重新锁屏"
+ ],
+ "intro": "pi-durable-bot（代号 Pots）是一个 MIT 协议的开源个人 AI 代理。它不提供独立 App，而是把自己接入 Slack、Discord、Telegram、飞书/Lark、微信等聊天工具，你在手机上发一条消息，它就在自己那台电脑上完成任务并回报结果。\n\n模型方面，它可以用你已有的 AI 订阅登录，也可以填 40 多家服务商的 API key、任意 OpenAI 兼容端点，或通过 Ollama、LM Studio、llama.cpp 跑本地模型。项目基于 pi-durable 构建，用 TypeScript 编写，支持 macOS、Linux 和 Windows，数据和每个 bot 的配置都留在你自己的机器上。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认环境：Node.js 24 及以上，支持 macOS、Linux、Windows",
+  "安装 pi-durable-bot（npm 包名为 pi-durable-bot）",
+  "运行 pots login 完成模型账号登录",
+  "让 bot 连接你使用的聊天应用，然后在聊天中给它发任务"
+ ],
+ "summary": "这是一个可自托管的开源个人 AI 代理，不提供独立 App，而是接入 Slack、Discord、Telegram、飞书、微信等你日常使用的聊天工具。你从手机发指令，它在自己的电脑上执行任务并回报；模型可用已有订阅、API key 或本地模型。适合想自己掌控运行环境和数据、又不想切换新应用的用户。",
+ "tagline": "自托管的开源个人 AI 代理，直接跑在你常用的聊天软件里"
+}

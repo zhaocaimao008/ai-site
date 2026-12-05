@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想快速制作音乐卡点视频的内容创作者，以及希望将视频生成流程集成到 AI Agent 中的开发者。",
+ "date": "2026-12-05",
+ "features": [
+  "一条命令从音频生成完整 MV，自动完成歌词搜索、卡点分析和视频渲染",
+  "人声逐字卡点，无人声部分踩拍点，支持无缝循环",
+  "按歌词关键词自动搭配 3D 道具、墙色、氛围和贴纸",
+  "支持手动修改分段方案（plan.json）和浏览器预览",
+  "可选人声分离模型（Demucs）提升卡点精度",
+  "可作为 AI Agent 技能安装使用"
+ ],
+ "intro": "这是一个用 JavaScript 和 three.js 实现的视频生成工具，能把一首歌自动制作成“小球沿墙弹跳下落”的卡点 MV。它通过分析音频中的人声和节拍，让玻璃弹珠在 3D 道具之间弹跳，镜头跟随下落，并自动从网络搜索歌词、按关键词搭配道具和贴纸，最终输出 1080×1920 竖屏 60fps 视频，且首尾帧一致可无缝循环。\n\n项目不需要语音识别或图片生成模型，只要 Python、ffmpeg、Node 和 Chrome/Edge 浏览器即可运行，支持 macOS、Windows 和 Linux。除了命令行直接使用，还提供了 SKILL.md 作为 AI Agent 技能说明书，可被 Claude Code、Codex 等工具调用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装依赖：Python 3.9+、ffmpeg、Node.js 18+、Chrome 或 Edge 浏览器",
+  "克隆项目并安装：git clone https://github.com/GordenSun/marble-drop-mv.git && cd marble-drop-mv && python3 -m pip install numpy Pillow && cd scripts && npm install && cd ..",
+  "运行体检：python3 scripts/doctor.py",
+  "制作视频：python3 scripts/make.py 爱在西元前.mp3 --title 爱在西元前 --artist 周杰伦"
+ ],
+ "summary": "这个项目能把一首歌自动做成小球沿墙弹跳下落的卡点 MV，一条命令完成歌词搜索、人声与节拍卡点、道具贴纸搭配和视频渲染，输出竖屏 60fps 且可无缝循环的成片。它不需要语音识别或图片生成模型，适合想快速制作音乐卡点视频的创作者，也能作为 AI Agent 技能集成到工作流中。",
+ "tagline": "一条命令把歌曲做成小球坠落卡点MV"
+}

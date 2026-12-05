@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望免费试用多种顶级 AI 模型的开发者、学生和研究者，尤其是已使用 OpenCode 或 Codex CLI 等 OpenAI 兼容工具的用户。",
+ "date": "2026-12-05",
+ "features": [
+  "提供 13 个免费模型，包括 Claude、GPT 和 GLM 系列",
+  "完全兼容 OpenAI API 协议，支持 /v1/chat/completions 和 /v1/responses",
+  "提供 PowerShell 一键脚本，可快速聊天或配置 OpenCode",
+  "支持流式输出，适用于 OpenCode、Codex CLI 等工具",
+  "首次使用需回复一次访问协议，有效期 24 小时"
+ ],
+ "intro": "该项目由 Massachusetts Institute of Technology 的 Institute of AI 提供，声称免费开放 Claude、GPT、GLM 等 13 个模型，通过一个 OpenAI 兼容的端点访问。用户无需付费或绑定信用卡，即可在 OpenCode、Codex CLI 或 PowerShell 中调用这些模型。\n\nAPI 提供标准的 /v1/chat/completions 和 /v1/responses 接口，支持流式输出，并附带一个 PowerShell 一键安装脚本，可快速配置 OpenCode 或直接在终端聊天。首次使用需回复一次访问协议，有效期 24 小时。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 PowerShell 中运行：irm https://aimitlab.tech/go | iex",
+  "选择 [1] 直接在 PowerShell 中聊天，或选择 [2] 安装并配置 OpenCode",
+  "手动配置：将 README 中的 opencode.json 保存到项目文件夹并重启 OpenCode",
+  "首次请求时回复 Yes 接受访问协议，即可在 24 小时内使用所有模型"
+ ],
+ "summary": "这个项目提供由 MIT 免费开放的 AI API，聚合了 Claude、GPT、GLM 等 13 个模型，通过一个 OpenAI 兼容端点调用。它适合想零成本试用多种模型、或已在 OpenCode 等工具中工作的开发者，无需付费或注册，首次回复协议即可使用 24 小时。",
+ "tagline": "MIT 提供的免费 AI API，兼容 OpenAI 协议"
+}

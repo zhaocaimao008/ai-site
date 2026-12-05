@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合已经在用 Pandoc、希望获得更轻量或更快替代方案的开发者，以及需要在 Python、Node.js 或 LLM 流水线中处理文档转换的工程团队。",
+ "date": "2026-12-05",
+ "features": [
+  "以 pandoc 名称运行即进入 Pandoc 3.13 兼容模式，复用现有脚本与过滤器",
+  "支持 Markdown、HTML、Word、LaTeX、EPUB、PDF 等多种输入输出格式",
+  "--pdf-engine=embedded 内置 PDF 引擎，无需安装 TeX 即可生成 PDF",
+  "支持 Lua 5.4 过滤器与沙箱化 WebAssembly 过滤器",
+  "提供 weavon extract 文本抽取与分块、weavon diff 语义对比、weavon redact 敏感信息移除",
+  "提供 PyO3 与 Node-API 绑定，以及 weavon mcp、weavon lsp、weavon preview 等集成命令"
+ ],
+ "intro": "Weavon 是一个用 Rust 编写的文档转换工具，定位为 Pandoc 3.13 的替代品。它以 pandoc 这个名字运行时进入兼容模式，行为与 Pandoc 3.13 一致，现有脚本和过滤器无需修改即可使用。项目自述在 65,937 个基线测试单元中通过 65,891 个（99.93%），并公开了已知差异列表。\n\n除格式转换外，Weavon 还提供内置 PDF 引擎（无需 TeX 即可输出 PDF）、Lua 5.4 过滤器、citeproc 引用处理、WebAssembly 过滤器沙箱，以及面向 LLM 场景的文本抽取与分块、语义 diff、文档 lint 等能力。它同时提供 Python 和 Node.js 绑定，以及 MCP、LSP 和实时预览等工具集成方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux 一行安装：curl -fsSL https://weavon.org/install.sh | sh",
+  "如需直接替代 pandoc，安装时加 --as-pandoc：curl -fsSL https://weavon.org/install.sh | sh -s -- --as-pandoc",
+  "转换 Markdown 为 HTML：weavon notes.md -o notes.html",
+  "不装 TeX 生成 PDF：weavon notes.md -o notes.pdf --pdf-engine=embedded",
+  "生成 starter 配置：weavon init"
+ ],
+ "summary": "Weavon 是一个用 Rust 实现的文档转换工具，目标是作为 Pandoc 3.13 的替代品：以 pandoc 名称运行即进入兼容模式，已有脚本和过滤器可直接沿用。它支持 Markdown、HTML、Word、LaTeX 等格式互转，并内置无需 TeX 的 PDF 引擎，还提供文本抽取分块、语义 diff、Lua 与 WebAssembly 过滤器等能力，适合文档处理流水线和 LLM 相关场景。",
+ "tagline": "用 Rust 重写的 Pandoc 兼容文档转换工具"
+}

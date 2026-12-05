@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要可复现因果分析的产品分析师、实验评估人员，以及希望保留完整分析依据的研究者。",
+ "date": "2026-12-05",
+ "features": [
+  "登记数据合同：确认分析单位、指标、两组编码、分配机制和观察窗口。",
+  "规划与执行：生成确定性候选，经显式采纳、人工批准和独立启动后执行统计。",
+  "证据核查：运行六项确定性证据检查，记录采纳、拒绝或暂缓决定及历史修订。",
+  "专业分析入口：Streamlit 工作台提供 17 项注册统计方法及受约束的模型候选。",
+  "本地 RAG：通过字符 n-gram TF-IDF 检索方法卡，保留来源和段落位置。",
+  "可追溯报告：报告关联实际 Run、样本、方法、单位与限制。"
+ ],
+ "intro": "CausalOps 是一个面向因果推断与可复现统计的本地研究工作台。它把分析单位、分母、观察窗口等选择写入版本化数据合同，并记录候选方案、人工批准与独立启动等环节，使报告能追溯到具体运行、方法与适用范围。\n\n项目提供 React 对话工作台和 Streamlit 专业工作台，支持从 CSV 或 Parquet 导入单表数据，执行描述性统计或符合条件的双组 A/B 分析，并运行六项确定性证据检查。Agent 路径基于 LangGraph 实现受限路由、方法检索与人审中断，模型接入默认关闭。\n\n当前公开 Beta 面向本地单用户，React 主链限单表、双组、二元结果和受限设计，适合希望保留完整分析依据的产品分析、实验评估与研究练习场景。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Windows x64 准备 Git 与 Python 3.11。",
+  "克隆公开 Beta 分支并固定到已验证提交：git clone --single-branch --branch beta/react-workspace-0.21.0b2-20261117 https://github.com/JiamWei624/CausalOps.git CausalOps-beta",
+  "进入目录并检出提交：cd CausalOps-beta && git checkout --detach 32bb56c3521ac1e8c2e197ba7a4e602708bab0bb",
+  "创建虚拟环境并安装依赖：py -3.11 -m venv .venv && .\\.venv\\Scripts\\python.exe -m pip install -r requirements-windows-py311.lock.txt",
+  "安装项目并启动工作台：.\\.venv\\Scripts\\python.exe -m pip install --no-deps . && .\\.venv\\Scripts\\causalops-workbench.exe --workspace .\\causalops-workspace"
+ ],
+ "summary": "CausalOps 是一个本地运行的因果分析工作台，解决分析口径不透明、结论难以追溯的问题。它把分析单位、分母和观察窗口等选择写入版本化数据合同，并记录候选方案、人工批准与独立启动，使报告能关联到具体运行和方法。适合产品分析、实验评估和研究练习等需要保留完整分析依据的场景。",
+ "tagline": "本地因果分析工作台，强调可复现与证据审核。"
+}

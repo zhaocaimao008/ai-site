@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用编码 agent 生成演示文稿、设计稿、表格或文档，并希望在本机直接编辑和导出的开发者与设计、办公用户。",
+ "date": "2026-12-05",
+ "features": [
+  "支持 Slides、Design、Design System、Whiteboard、Sheets、Data、Docs、Motion、Page 九种产物类型",
+  "产物以普通文件保存在本地，可编辑、评论并导出为 PDF、PPTX、PNG、HTML、XLSX 等格式",
+  "通过“Send to agent”把页面上的评论发回 agent 会话继续修改",
+  "提供 Claude Code、Codex、Cursor、GitHub Copilot 等 agent 应用的插件",
+  "页面可调用用户授权的 MCP 连接器工具和自选模型"
+ ],
+ "intro": "Open Artifacts 是一个本地运行的产物（artifact）格式与编辑器。你让编码 agent 生成幻灯片、UI 设计、设计系统、白板、表格、数据看板、文档或动画短片，agent 会把它们写成普通文件夹里的文件；本地守护进程随后在浏览器中打开真实编辑器，你可以修改标题、移动便签、留下评论并导出。\n\n所有内容都保存在本机，无需账号、不上传，也不绑定特定模型或厂商。页面若需要模型能力（如表格建议公式），使用你自己选择的 API key 或本机已有的 agent 应用，并可按需授权 MCP 连接器工具。\n\n项目前身是 baoyu-design，现重构为与 agent 无关的开放格式：一个本地守护进程、一个页面框架、一个 /open-artifacts 技能，以及面向各 agent 应用的插件。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 22.18 或更高版本",
+  "从 GitHub Release 的 Assets 下载 open-artifacts-plugins.zip 并解压到固定位置",
+  "按所用 agent 应用安装插件，例如 Claude Code 中将解压目录添加为 marketplace 后安装 open-artifacts@open-artifacts",
+  "在 agent 会话中请求生成产物，例如输入 /open-artifacts slides a 6-slide pitch",
+  "在本地打开的页面中编辑、评论或导出"
+ ],
+ "summary": "Open Artifacts 让编码 agent 把幻灯片、UI 设计、表格、文档、看板等产物写成普通文件，再由本地守护进程在浏览器中打开真实编辑器，供你修改、评论和导出。所有内容保存在本机，不绑定特定模型或厂商，适合希望用 agent 生成可继续编辑的交付物、并保留本地文件控制权的开发者与办公用户。",
+ "tagline": "让编码 agent 生成可编辑、可评论的本地文件产物"
+}

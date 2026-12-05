@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Mac 上本地运行 MiniMax H3 Image 进行图像生成与编辑，并关注内存占用和推理速度的开发者与用户。",
+ "date": "2026-12-05",
+ "features": [
+  "基于 MLX 的原生 Apple Silicon 推理，支持文生图与多图编辑",
+  "W8A8 量化与 Metal 加速，降低内存占用",
+  "分阶段推理与按需分块加载权重，显著降低峰值内存",
+  "流式推理支持预取与异步，兼顾低内存与速度",
+  "提供 CLI 和 Python API，开箱即用"
+ ],
+ "intro": "H3 Image MLX 是面向 Apple Silicon Mac 的 MiniMax H3 Image 本地推理实现，基于 MLX 构建，支持文生图和多图编辑，提供 CLI 与 Python API。项目重点在于降低显存占用并提升推理速度：采用 W8A8 量化、分阶段推理和按需分块加载权重，使 4K 生成时的峰值进程内存约为 7 GB。\n\n项目还支持流式推理，在加载下一块权重的同时让 GPU 处理当前块，从而在保持低内存的同时接近常驻模式的生成速度。README 给出了在 M4 Pro、M5 Pro 等设备上的基准测试数据，并与 ComfyUI 做了同机对比。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个项目让 MiniMax H3 Image 能在 Apple Silicon Mac 上本地运行，支持文生图和多图编辑。它通过量化、分阶段推理和按需加载权重来控制内存，4K 生成时峰值内存约 7 GB，并提供流式推理选项。适合想在 Mac 上离线生成或编辑图片、又希望兼顾速度与内存占用的用户。",
+ "tagline": "在 Apple Silicon 上本地运行 MiniMax H3 Image 生成与编辑"
+}

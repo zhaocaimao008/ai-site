@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code 或 Codex、希望用文字简报快速产出视频的开发者、内容创作者和动画制作者。",
+ "date": "2026-12-05",
+ "features": [
+  "根据书面简报生成完整 MP4，并输出逐条核对的 REPORT.md",
+  "支持讲解视频、纪录片、Shorts、教程、数据故事等多种视频类型",
+  "提供 82 种艺术风格，从油画、Madhubani 到漫画、合成波和默片",
+  "包含会说话的角色、Blender 动画和带物理效果的 3D 产品",
+  "附带 brief2motion，用于制作动画网站"
+ ],
+ "intro": "brief2mp4 是面向 Claude Code 和 Codex 的 agent skill，用来把一份书面简报转成完成的 MP4 视频。简报里写明时长、尺寸、屏幕上的文字、每个时间点发生什么，以及一份“done when”检查清单；产出除了 final.mp4，还有一份 REPORT.md，逐条对照简报给出测量数据或截图作为依据。\n\n它覆盖 2D 讲解、旁白纪录片、数学动画、教程、Shorts 和 Reels、数据故事、产品发布、logo 动画、动态字体、会说话的角色、Blender 动画和带物理的 3D 产品等类型，并提供 82 种艺术风格。视频以代码形式生成，涉及 HTML、Manim、Three.js、Blender 和 ffmpeg 等工具。项目用 Python 编写，采用 MIT 协议，支持 macOS、Windows 和 Linux。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备一份 BRIEF.md，写明时长、尺寸、屏幕文字、时间安排和完成标准",
+  "在 Claude Code 或 Codex 中安装 brief2mp4 skill",
+  "运行 python3 plugin/skills/brief2mp4/scripts/film.py run --project my-film",
+  "查看生成的 final.mp4 和 REPORT.md，按报告核对简报要求"
+ ],
+ "summary": "brief2mp4 是一个给 Claude Code 和 Codex 用的 agent skill，把一份写明时长、画面文字和完成标准的文字简报，转成完整的 MP4 视频，并附一份逐条核对简报的检查报告。它适合需要快速制作讲解视频、纪录片、Shorts、动态图形或 3D 动画的创作者和开发者，也提供多种艺术风格和会说话的角色。",
+ "tagline": "把文字简报变成经过逐条核对的 MP4 视频"
+}

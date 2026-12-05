@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望加速迭代的 3D 艺术家、需要自动化重复工作的技术美术，以及想把 AI 工具接入 Blender 的开发者。",
+ "date": "2026-12-05",
+ "features": [
+  "场景感知的 AI 助手，可检查场景和对象结构后再执行操作",
+  "可视化 Studio 工作区，集成聊天、视口预览、操作审批和任务看板",
+  "支持多种 AI 提供商，包括 OpenAI、Claude、Gemini、Ollama 和自定义 API",
+  "单助手模式与多智能体团队链（manager/worker/reviewer）",
+  "内置 MCP 服务器，可连接 OpenCode 等兼容客户端",
+  "21 个场景工具，涵盖创建、编辑、截图、脚本执行、资产搜索和导出"
+ ],
+ "intro": "mcp-for-blender-pro 是一个 Blender 插件，把 AI 对话和场景操作结合起来。它内置 MCP 服务器，让 AI 模型能检查场景、创建物体、编辑材质、搜索资产并执行多步工作流。插件提供可视化 Studio 窗口，包含聊天、场景对象列表、视口快照、操作审批和任务看板。\n\n支持连接 OpenAI、Anthropic Claude、Google Gemini、OpenRouter、Ollama 等模型，也可用自定义端点。用户可以选择单个助手快速修改，或配置由 manager、worker、reviewer 组成的团队链处理结构化任务。内置 21 个场景工具，覆盖物体创建、编辑、截图、脚本执行、API 查询和导出。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载 mcp-for-blender-pro.zip",
+  "在 Blender 中打开 Edit → Preferences → Get Extensions → 菜单 → Install from Disk，选择 ZIP 并启用 mcp-for-blender-pro",
+  "打开 3D Viewport → N → MCP Pro 面板",
+  "选择 AI 提供商，填写连接信息并选择模型",
+  "在 Blender 中发送消息，或点击 Open Studio Window 打开可视化工作区"
+ ],
+ "summary": "mcp-for-blender-pro 是一个 Blender 插件，让 AI 模型能直接理解并操作你的 3D 场景。它内置 MCP 服务器，支持连接多种云端或本地模型，提供聊天窗口和场景工具，可创建物体、编辑材质、搜索资产或执行多步任务。适合想用自然语言加速建模流程的艺术家、技术美术和开发者。",
+ "tagline": "Blender 的 AI 助手与 MCP 服务器插件"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code 或 OpenCode 进行 AI 辅助编程的开发者，尤其是需要在多台电脑间同步环境、管理多个会话，或希望从手机远程查看和操作的用户。",
+ "date": "2026-12-05",
+ "features": [
+  "一条命令自动配置 Claude Code 和 OpenCode 的编码环境",
+  "所有 AI 会话集中在一个仪表盘，支持手机访问",
+  "在用量限制时自动或手动切换提供商继续会话",
+  "规则、技能和项目记忆保存在 git 仓库，跨电脑同步",
+  "内置网页代码编辑器（VS Code 核心）和浏览器桌面环境",
+  "通过公共链接从外网访问，无需自建服务器"
+ ],
+ "intro": "Hoprig 是一个开源的开发环境配置与 AI 编码会话管理工具。它通过一条命令自动安装 Claude Code 和 OpenCode 所需的依赖，无需交互，安装完成后自动打开浏览器并登录。所有 AI 编码会话集中在一个仪表盘中展示，支持在手机端访问，并可在某个提供商达到使用限制时将会话切换到另一个提供商继续。\n\nHoprig 强调数据自主：所有规则、技能和项目记忆保存在 git 仓库中，可在不同电脑间同步。它提供网页版代码编辑器、浏览器内的桌面环境，以及通过公共链接从外网访问的能力。此外，内置助手 Tia 可通过仪表盘路由执行任务，并支持在无人值守时自动回答编码工具的问题。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows：按 Win 键，输入 PowerShell 并回车，粘贴并运行：irm https://raw.githubusercontent.com/allswebtech/hoprig/main/install.ps1 | iex",
+  "Mac：按 Command+Space，输入 Terminal 并回车，粘贴并运行：curl -fsSL https://raw.githubusercontent.com/allswebtech/hoprig/main/install.sh | sh",
+  "Linux：按 Ctrl+Alt+T 打开终端，粘贴并运行：wget -qO- https://raw.githubusercontent.com/allswebtech/hoprig/main/install.sh | sh",
+  "安装完成后浏览器自动打开 Hoprig 并已登录，点击 Sign in to Claude（或选择按使用付费），然后新建项目或打开自己的文件夹",
+  "在聊天中告诉 Claude 要做什么，每个更改会显示为 diff，点击 Allow 或 Do not allow 进行确认"
+ ],
+ "summary": "Hoprig 帮助开发者快速配置 AI 编码环境，将 Claude Code 和 OpenCode 的会话统一管理。它通过一条命令完成安装，提供集中式仪表盘和手机访问，并能在用量限制时切换提供商。适合需要多机同步、远程管理 AI 编码会话的开发者。",
+ "tagline": "一条命令配好 AI 编码环境，所有会话集中管理"
+}
