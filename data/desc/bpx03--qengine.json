@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合拥有 RTX 3000/4000/5000 系列显卡、希望在本地运行大模型并通过兼容 API 接入现有工具链的开发者。",
+ "date": "2026-12-06",
+ "features": [
+  "用 C++/CUDA 实现推理引擎，针对 RTX 3090 级显卡调优",
+  "一个服务器同时提供 OpenAI 兼容和 Anthropic 兼容 API",
+  "支持 Qwen、DeepSeek、GLM、gpt-oss 等多个模型",
+  "Python 服务器处理工具调用、结构化输出、调度和缓存",
+  "提供 Docker 镜像，一个镜像可服务所有支持的模型",
+  "README 包含各模型在 3× RTX 3090 上的吞吐与质量对比数据"
+ ],
+ "intro": "QEngine 是一个用 C++/CUDA 编写的开源推理引擎，面向 NVIDIA RTX 3000、4000 和 5000 系列显卡，在 RTX 3090 上做了调优。它把多个模型的推理引擎编译为共享库，由 Python 服务器加载并对外提供 OpenAI 兼容和 Anthropic 兼容的 API，因此可以直接配合 Claude Code 等 agent 客户端使用。\n\n项目支持多个模型，包括 Qwen3.8-Flash-Next、Qwen3.8-27B、DeepSeek-V4.1-Flash、GLM-5.3-Flash、gpt-oss-120B 和 Inkling-2-Mini，不同模型对显卡数量和主机内存的要求不同。README 给出了在 3 张 RTX 3090 上的吞吐数据，并说明服务器负责 API、工具调用、结构化输出、调度和缓存。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备 Linux 系统、RTX 3000/4000/5000 系列显卡、支持 CUDA 13.1 的 NVIDIA 驱动和足够的主机内存",
+  "安装 Hugging Face 客户端：pip install -U \"huggingface_hub[cli]\"",
+  "下载模型，例如：hf download bpx03/Qwen3.8-Flash-Next-QEngine --local-dir models/Qwen3.8-Flash-Next-QE-INT4",
+  "安装 NVIDIA Container Toolkit 后，用 docker run 启动 QEngine 容器（命令见 README 第 2a 节）"
+ ],
+ "summary": "QEngine 是一个面向 RTX 3090 级显卡的本地大模型推理引擎，用 C++/CUDA 编写，通过一个服务器提供 OpenAI 和 Anthropic 兼容 API，可配合 Claude Code 等 agent 客户端。它支持 Qwen、DeepSeek、GLM、gpt-oss 等多个模型，适合想在自有 NVIDIA 显卡上部署模型并接入现有工具链的开发者。",
+ "tagline": "面向 RTX 3090 级显卡的 C++/CUDA 本地 LLM 推理引擎"
+}

@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在本地设备（如手机、Mac、NVIDIA GPU）上高效运行大语言模型的开发者和研究者，尤其是关注量化压缩与推理加速的工程师。",
+ "date": "2026-12-06",
+ "features": [
+  "基于 KL 散度的量化编译器，按敏感度分配比特以最小化精度损失",
+  "支持 Apple Silicon（MLX）、NVIDIA CUDA 和 iOS/macOS（Swift）的多平台运行时",
+  "提供 Inkling-2-Mini 从 3.9 GB 到 12.8 GB 的多种量化版本及 flash split 方案",
+  "集成 Turbo4 投机解码与 DSpark drafter，提升推理速度",
+  "包含本地 Sentinel 欺骗监控器与 Sovereign 宪法固化模型"
+ ],
+ "intro": "LookAtMyQuant 是一个量化编译器与多平台运行时，支持 Apple Silicon（MLX）、NVIDIA GPU（CUDA）以及 iOS/macOS（Swift）。编译器通过 KL 散度衡量模型每部分压缩后对输出的影响，再为每部分选择编码，使整个模型在给定大小预算下损伤最小。\n\n项目发布了多个量化模型，包括将 26.4B 参数的 Inkling-2-Mini 压缩到 3.9 GB 手机内存，以及 4-bit 投机解码在 Apple M5 Max 上超过 368 tok/s、在 H100 上达到 1,175 tok/s。还提供本地欺骗监控器（0.39–4.5 GB）和将宪法固化到模型权重的 Sovereign 版本。\n\n所有代码采用 MIT 协议，模型 checkpoint 发布在 Hugging Face。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "LookAtMyQuant 是一个量化编译器与多平台运行时，旨在让大模型在有限内存的设备上高效运行。它通过 KL 散度衡量压缩损伤，为模型各部分选择最优编码，从而在给定大小预算下最小化精度损失。项目提供了 Inkling-2-Mini 等多种量化模型，支持 Apple Silicon、NVIDIA GPU 和 iOS/macOS，并包含投机解码加速与本地监控工具。适合需要在手机、Mac 或 GPU 上部署大模型的开发者。",
+ "tagline": "面向 Apple Silicon 与 NVIDIA GPU 的量化编译器与多平台推理运行时"
+}

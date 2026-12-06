@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合已经在用 Gentle Shell、希望把 AI 编程代理从终端搬到原生桌面窗口的开发者，也适合需要在一个界面里同时管理代理、终端和 Git 的用户。",
+ "date": "2026-12-06",
+ "features": [
+  "每个代理标签页通过 RPC 协议驱动 Gentle Shell，复用其代理、权限与记忆能力",
+  "平铺窗格：代理、终端、文件窗格可拆分、调整大小和拖动，关闭可撤销",
+  "文件侧栏含 .gitignore 感知的树、语法高亮编辑器、Markdown/Mermaid 渲染和 diff",
+  "Git 面板支持暂存、提交、分支图、fetch/pull/push、stash、cherry-pick 等操作",
+  "命令面板（⌘K）统一搜索命令、工作区、标签、文件和分支，含 Gentle Shell 斜杠命令",
+  "原生支持 macOS、Windows 和 Linux，快捷键可在 keymap.json 中修改"
+ ],
+ "intro": "gentle-shell-gpui 是 Gentle Shell 的桌面应用外壳，用 Rust 和 GPUI 编写，为 AI 编程代理提供一个原生窗口。它本身不重新实现 Gentle Shell，而是每个代理标签页启动 `gentle-shell --mode rpc`，通过 Pi 的 RPC 协议通信，因此 ODD、Gentle Agents、权限、Engram 记忆、review、skills 等能力照常运行，终端里的界面则用原生组件重建。\n\n应用把代理对话、终端、文件树、Git 和预览放在同一个窗口里。工作区按项目划分并自动保存恢复，窗格可以平铺拆分，标签页可放在标题栏或左侧导航。文件侧栏支持语法高亮编辑、Markdown 与 Mermaid 渲染、与 HEAD 的 diff；Git 面板提供暂存、提交、分支图和工作树操作。\n\n由于是 RPC 宿主，部分能力受 Gentle Shell 版本限制，例如旧版本下实时助手不显示模型与费用信息，自动权限模式可能拒绝操作。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 页面下载对应平台的安装包",
+  "打开应用，新建一个代理标签页并输入第一条消息",
+  "在终端中运行 `gsd <folder>` 把某个文件夹作为工作区打开，或用 `⌘O` 打开文件夹浏览器",
+  "用 `⌘D` 拆分窗格，用 `⌃Space` 加一个键执行拆分、聚焦、开标签或切换工作区"
+ ],
+ "summary": "gentle-shell-gpui 把 Gentle Shell 的 AI 编程代理搬进原生桌面窗口，用 Rust 和 GPUI 实现，不依赖 webview。它通过 RPC 协议驱动已有的 Gentle Shell，因此代理、权限、记忆和技能等能力保持不变，同时把终端里的界面重建为可平铺的窗格。适合希望在一个窗口里同时管理代理对话、终端、文件和 Git 的开发者。",
+ "tagline": "用 Rust 和 GPUI 构建的 AI 编程代理原生桌面工作台"
+}

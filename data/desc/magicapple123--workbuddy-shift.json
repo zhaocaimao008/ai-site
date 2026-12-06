@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个 WorkBuddy / CodeBuddy 账号的开发者，以及需要跟踪积分与 Token 用量的用户。",
+ "date": "2026-12-06",
+ "features": [
+  "集中管理多个 WorkBuddy / CodeBuddy 账号，一键切换并自动重启客户端",
+  "会话复制或迁移到其他账号，并支持增量同步与关联管理",
+  "积分到期倒计时、请求用量与 Token 消耗统计，可导出 CSV / Excel",
+  "存储管理：分类清理会话、备份与回收站，删除先进回收站可恢复",
+  "自动签到、保活、CodeBuddy CLI 自动轮换与限额监听",
+  "桌面悬浮窗集中显示任务状态，支持浅色 / 深色主题"
+ ],
+ "intro": "WorkBuddy Shift 是一个非官方的第三方工具，用于集中管理多个 WorkBuddy / CodeBuddy 账号。它支持一键切换 WorkBuddy、CodeBuddy IDE、CodeBuddy CLI、VS Code 与 JetBrains 插件账号，并在切换后自动重启客户端。\n\n除了账号切换，它还提供会话复制与跨账号同步、积分到期与限额提醒、Token 与请求用量统计、存储清理、设置同步以及桌面悬浮窗等功能。数据只在本机读写，写操作前会先备份。\n\n项目提供 macOS / Windows / Linux 桌面版，另有 npm / WebUI 和 Docker 部署方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 页面下载对应平台的安装包并安装",
+  "打开应用，点击「OAuth 扫码添加」登录账号，或「导入备份」导入已有账号备份",
+  "在账号卡片上点击切换图标，选择目标客户端；运行中的客户端会自动关闭并重启",
+  "如需携带会话，在切换弹窗中勾选「复制会话 / 迁移会话」",
+  "通过侧栏的「关联会话」「积分统计」「Token 统计」「存储管理」查看副本状态、用量明细与磁盘占用"
+ ],
+ "summary": "WorkBuddy Shift 解决多账号用户频繁退出登录、会话不互通、积分与 Token 用量不透明的问题。它把 WorkBuddy、CodeBuddy IDE、CLI 及插件账号集中到一个界面，支持一键切换、会话复制与同步、用量统计和存储清理。适合同时持有多个账号、需要跟踪积分到期与消耗的开发者。",
+ "tagline": "多账号管理与用量统计工具"
+}

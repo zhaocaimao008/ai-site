@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "想寻找去审查开源模型权重、比较不同量化格式与硬件适配的开发者，以及需要按场景挑选本地可运行模型的用户。",
+ "date": "2026-12-06",
+ "features": [
+  "整理 Kimi、DeepSeek、GLM、Gemma、Qwen 等系列 abliterated 模型的档案与下载链接",
+  "按 GGUF、FP8、MXFP4、NVFP4、MLX 等格式列出 checkpoint 及下载体积",
+  "提供按使用场景（角色扮演、研究、编码、安全审查等）的选型建议表",
+  "汇总 Artificial Analysis 等来源的基准分数与模型间对比",
+  "解释 abliterated 与 uncensored 的区别，并附 FAQ 与本地运行文档"
+ ],
+ "intro": "这是一个面向 abliterated（权重被修改以降低拒答）和 uncensored 开源模型的社区索引仓库。它把 Kimi、DeepSeek、GLM、Gemma、Qwen 等系列的去审查版本整理成模型档案，汇总 Hugging Face 权重、GGUF、FP8、MXFP4、NVFP4、MLX 等不同格式的下载入口与文件体积。\n\n仓库还提供按任务选型的对照表，例如本地角色扮演、长文档研究、编码批处理、终端调试等场景分别推荐哪个模型，并给出 Kimi 与 DeepSeek、GLM 与 Flash 等模型之间的基准对比和排名来源。\n\n内容以文档和索引为主，附带 Python 脚本，本身不包含模型权重，也不提供训练或推理代码。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个仓库把 Kimi、DeepSeek、GLM、Gemma、Qwen 等系列的去审查（abliterated）模型整理成索引，汇总 Hugging Face 权重以及 GGUF、FP8、MLX 等格式的下载入口和体积，并给出按场景选型的对照表与基准对比。适合想找可本地运行的去审查模型、比较不同量化版本和硬件需求的开发者参考。",
+ "tagline": "去审查开源模型的索引与下载指南"
+}
