@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望为常用 AI 桌面应用增添个性化启动体验的开发者与普通用户，尤其是使用 Claude、ChatGPT、Gemini 或 DeepSeek 桌面端的用户。",
+ "date": "2026-12-07",
+ "features": [
+  "为 Claude、ChatGPT、Antigravity、DeepSeek Harness 等 AI 桌面应用提供独立开机动画",
+  "动画不修改应用本体，支持一键安装和卸载",
+  "菜单栏或托盘图标可调节背景不透明度、开屏音量、是否播放动画等",
+  "提供 Mac 和 Windows 的四合一管理工具，统一控制多个动画",
+  "Mac 版额外支持将动画循环段设为动态桌面壁纸和屏保"
+ ],
+ "intro": "这是一个为 AI 桌面应用添加开机动画的开源项目。它通过独立的小程序在应用启动时播放一段开屏动画，随后透出真实界面，并保留半透明的动态背景。所有动画均不修改应用本体，可随时一键卸载。\n\n目前支持 Claude、ChatGPT（含 Codex）、Antigravity（Gemini）和 DeepSeek Harness 等应用，覆盖 macOS、Windows 和 Linux（Linux 目前仅 Gemini 版）。每个动画都带有音效、配音和字幕，并可通过菜单栏或托盘图标调整背景浓度、开屏音量等参数。此外还提供 Mac 和 Windows 的四合一管理工具，以及 Mac 上的动态壁纸功能。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS：在终端运行 curl -fsSL https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/claude/web-install.sh | zsh",
+  "Windows：在 PowerShell 运行 [Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/claude/windows/web-install.ps1 | iex",
+  "Linux（仅 Antigravity/Gemini）：在终端运行 curl -fsSL https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/antigravity/linux/web-install.sh | bash",
+  "安装后通过菜单栏或托盘图标调整动画设置"
+ ],
+ "summary": "这个项目为 Claude、ChatGPT、Antigravity、DeepSeek Harness 等 AI 桌面应用添加开机动画，启动时先播放一段带音效和字幕的开屏，再透出真实界面，并保留半透明动态背景。动画以独立小程序实现，不修改应用本体，可随时卸载。适合想个性化 AI 工具启动体验的用户，覆盖 macOS、Windows 和 Linux（部分应用）。",
+ "tagline": "为 AI 桌面应用添加开机动画，不修改应用本体"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在没有 Python/Node.js 环境的机器上运行自主 AI agent 的开发者，以及关注 Rust 生态与安装可验证性的运维人员。",
+ "date": "2026-12-07",
+ "features": [
+  "以 Rust 二进制分发，无需 Python 或 Node.js 运行时",
+  "提供交互式 TUI 会话与一次性 chat 查询",
+  "支持 MCP 等 agent 工具集成",
+  "多平台安装：预编译包、Homebrew、deb/rpm、cargo",
+  "发布产物带 SHA256 校验、cosign 签名与来源证明",
+  "可限制单次运行的轮数与费用上限"
+ ],
+ "intro": "Reformed Agent 是 Hermes Agent 的 Rust 移植版本，目标是让自主 AI agent 以纯 Rust 二进制形式运行，安装后不依赖 Python 或 Node.js 运行时。它源自 Hermes Agent Ultra 分支，保留了后者的可靠性、安全与操作控制层，并追求与上游 NousResearch/hermes-agent 的功能对齐。\n\n项目提供命令行交互式会话、一次性查询以及通过聊天平台驱动的使用方式，支持 MCP 等 agent 相关能力。安装方式覆盖预编译二进制、Homebrew、deb/rpm 包以及 cargo 源码安装，发布产物附带 SHA256 校验、cosign 签名和构建来源证明。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行安装脚本：curl -fsSL https://github.com/yungSNAT/reformed-agent/releases/latest/download/install.sh -o install.sh && bash install.sh",
+  "执行初始化向导：hermes-ultra setup",
+  "启动交互式会话：hermes-ultra",
+  "或执行一次性查询：hermes-ultra chat --query \"summarize this repository\""
+ ],
+ "summary": "Reformed Agent 把 Hermes Agent 用 Rust 重写，安装后以原生二进制运行，不需要 Python 或 Node.js 环境。它提供命令行交互会话和一次性查询，适合想在干净机器上部署自主 AI agent、又不想引入额外运行时依赖的开发者，也方便通过包管理器或源码方式安装。",
+ "tagline": "用 Rust 重写的 Hermes Agent，无需 Python 或 Node.js"
+}

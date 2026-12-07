@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在 macOS 上并行处理多个代码仓库、并希望统一管理编码智能体、Git 和终端操作的开发者。",
+ "date": "2026-12-07",
+ "features": [
+  "原生 SwiftUI 界面与纯 Go 单二进制守护进程，无需 Electron 或 Node.js",
+  "支持 Antigravity（agy）、Claude Code、Codex 等本地 CLI，以及 OpenAI/Anthropic 兼容的自定义模型端点",
+  "内置实时网页预览（WKWebView），支持桌面/平板/手机视口、元素选择器和 Console/Network 面板",
+  "提供 Git 差异查看、暂存、提交、分支切换和 worktree 管理",
+  "每个项目或 worktree 内嵌交互式 PTY 终端，支持分屏和命令历史",
+  "支持多线程并行、每轮自动 Git 检查点与回滚、权限模式与 MCP 服务器扩展"
+ ],
+ "intro": "Morph Code 是一个面向 macOS 的原生编码智能体工作室，前端用 SwiftUI + AppKit 构建，后端是一个纯 Go 编写的单二进制守护进程 morphcode。它不依赖 Electron 或 Node.js 运行时，启动时使用 SQLite 存储，并内置实时网页预览、Git 差异与 worktree 工作流、交互式 PTY 终端。\n\n项目支持接入本地已安装的 Antigravity（agy）、Claude Code、OpenAI Codex 等 CLI，也可以直接使用内置的纯 Go 智能体循环，通过 ANTHROPIC_API_KEY、OPENAI_API_KEY、DEEPSEEK_API_KEY 或任意 OpenAI/Anthropic 兼容端点（如 OpenRouter、Ollama、Groq、xAI）调用模型。\n\n它适合需要在多个仓库和 Git worktree 之间并行运行编码任务、并希望在一个原生界面里完成预览、终端、Git 操作和权限控制的开发者。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装依赖：macOS 15.0+、Xcode 16.4+、Go 1.25+，并执行 brew install xcodegen",
+  "构建并测试 Go 守护进程：cd morphcode && go test -race ./... && CGO_ENABLED=0 go build -o bin/morphcode ./cmd/morphcode && ./bin/morphcode doctor",
+  "生成并打开 macOS 工程：cd apple && xcodegen generate && open MorphCode.xcodeproj",
+  "或使用命令行构建：cd apple && xcodegen generate && xcodebuild -project MorphCode.xcodeproj -scheme MorphCode -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO build",
+  "也可单独运行 CLI：cd morphcode && go build -o bin/morphcode ./cmd/morphcode && ./bin/morphcode start"
+ ],
+ "summary": "Morph Code 是一个原生 macOS 编码智能体工作室，用 SwiftUI 做界面、纯 Go 做本地守护进程，避免 Electron 和 Node.js 带来的额外开销。它把编码智能体、实时网页预览、Git 差异与 worktree、PTY 终端整合在一个窗口里，并支持接入本地 Claude Code、Codex 等 CLI 或通过 API Key 使用兼容模型。适合需要同时处理多个仓库、希望在一个原生工具中完成编码、预览和版本控制的开发者。",
+ "tagline": "原生 macOS 编码智能体工作室，支持多 CLI 与本地模型"
+}

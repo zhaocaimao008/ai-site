@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合从事三维视觉、新视角合成或扩散模型研究的开发者，以及需要从少量照片生成新视角图像或视频的创作者。",
+ "date": "2026-12-07",
+ "features": [
+  "支持图像模式：为指定的目标相机位姿生成稀疏视角图像",
+  "支持视频模式：沿相机轨迹逐帧生成视频",
+  "提供 50 步论文模型和 6 步蒸馏模型，后者可加速视频生成",
+  "包含自动生成场景描述（caption）的推理命令",
+  "提供 Python API 和命令行接口，可处理自定义场景"
+ ],
+ "intro": "ViewNeXt 是一个新视角合成模型，给定一张或几张已知相机位姿的场景图片，可以生成新相机视角下的场景画面。它基于扩散模型，提供两种输出模式：图像模式为每个目标相机位姿生成一张图像，视频模式则沿相机路径逐帧生成视频。\n\n项目发布了推理代码、论文模型权重以及一个 6 步蒸馏模型，并提供 Hugging Face 在线演示。模型以 MiniMax-H3 为基础，通过适配器进行微调，支持 1 至 7 张上下文图片（图像模式）或 1 至 4 张（视频模式）。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库并安装依赖：git clone --single-branch https://github.com/phai-lab/ViewNext.git && cd ViewNext，然后创建虚拟环境并 pip install -e '.[sift]'",
+  "下载基础模型 MiniMax-H3 和适配器权重：使用 hf download 命令分别下载到 models/MiniMax-H3 和 models/ViewNeXt",
+  "准备示例数据：运行 python inference/examples/fetch_mipnerf360.py --output examples-data/bicycle 获取 Mip-NeRF 360 bicycle 场景的三张照片",
+  "生成场景描述：python -m inference caption --spec examples-data/bicycle/scene.json --output examples-data/bicycle/caption.txt",
+  "运行推理：使用 python -m inference generate 命令，指定 --mode image 或 --mode video 生成新视角图像或视频"
+ ],
+ "summary": "ViewNeXt 是一个基于扩散模型的新视角合成项目，输入一张或几张已知位姿的场景照片，就能生成新相机视角下的图像或沿路径的视频。它提供图像和视频两种模式，适合需要从少量照片合成新视角的研究与创作场景，项目已开源推理代码和模型权重。",
+ "tagline": "基于扩散模型的新视角合成，支持图像与视频生成"
+}

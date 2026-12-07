@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让 AI 助手直接操作 Blender 完成建模、渲染等任务的开发者与 3D 创作者。",
+ "date": "2026-12-07",
+ "features": [
+  "26 个类型化工具，覆盖建模、材质、UV、烘焙、动画、渲染和导出",
+  "每次修改作为事务：一步撤销、场景差异和失败回滚",
+  "支持返回带标注角度的图像，让模型查看相机、视口、线框或纹理",
+  "默认在受保护策略下运行 Python，可用 --exec off 禁用",
+  "提供 --read-only 只读模式，拒绝修改场景或写文件",
+  "附带四个提示词和三个资源，方便常见任务"
+ ],
+ "intro": "rust-blender-mcp 是一个用 Rust 编写的 Blender MCP 服务器，让 AI 模型通过 Model Context Protocol 直接操作 Blender。它提供 26 个类型化工具，覆盖建模、材质、UV、烘焙、动画、渲染和导出，模型无需频繁编写 Python 脚本。\n\n每次修改都作为事务处理：合并为一步撤销，回复中附带场景差异，失败时自动回滚。它还能返回带标注角度的图像，让模型查看相机、视口、线框或纹理。默认在受保护策略下运行 Python，也可用 --exec off 完全禁用。支持 Windows、Linux 和 macOS，要求 Blender 4.2 或更新版本。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm install -g @el4cteo/rust-blender-mcp   # 或: cargo install rust-blender-mcp",
+  "rust-blender-mcp install                   # 将扩展添加到 Blender",
+  "claude mcp add --scope user blender -- rust-blender-mcp",
+  "打开 Blender，在 3D 视口按 N 打开侧边栏，选择 MCP 查看桥接状态",
+  "运行 rust-blender-mcp doctor 检查整条链路"
+ ],
+ "summary": "rust-blender-mcp 是一个用 Rust 实现的 Blender MCP 服务器，让 AI 模型通过类型化工具直接操作 Blender，完成建模、材质、动画和渲染等任务。它把每次修改当作事务处理，支持撤销、差异查看和失败回滚，并能在受保护策略下运行 Python。适合想让 AI 助手安全、高效地操作 Blender 的开发者与 3D 创作者。",
+ "tagline": "用 Rust 实现的 Blender MCP 服务器，工具调用更快"
+}

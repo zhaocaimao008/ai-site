@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合需要一站式 AI 图像、视频和音频创作工具的内容创作者、营销人员，以及希望自托管或集成多模型能力的开发者。",
+ "date": "2026-12-07",
+ "features": [
+  "支持 240+ 图像与视频模型，包括 Seedance、Kling、Veo、FLUX、Wan、MiniMax 等",
+  "图像生成与编辑：文生图、参考图编辑、放大",
+  "视频生成与编辑：文/图/参考生视频、首尾帧、编辑、延长、放大、运动控制、口型同步、换脸",
+  "音频功能：82 种语音的文本转语音、声音克隆、变声、音乐生成",
+  "内置 AI Agent、Ads、Marketing、Shorts、Faceless 等多个工作室与工作流",
+  "提供 CLI、MCP 服务器和 HTTP API，支持开发者集成与扩展",
+  "支持在自有 GPU 上本地运行 19 个开源模型，无需 API key"
+ ],
+ "intro": "Open Higgsfield 是一个免费开源的 AI 创作应用，定位为 Higgsfield 的替代品。它把图像生成与编辑、视频生成与编辑、音频生成以及多个成品工作室（如广告、短视频、营销）整合在一个界面里，支持超过 240 个云端模型，也支持在本地 GPU 上运行部分开源模型。\n\n用户可以使用自己的 VideoRouter、OpenRouter 或 Vercel API key 调用云端模型，按量付费给模型提供商；也可以不填 key，直接在本机 GPU 上运行 Z-Image、FLUX、Wan、HunyuanVideo 等 19 个模型。应用本身不额外添加内容过滤，但模型和托管方自身的限制仍然存在。\n\n项目提供网页版、桌面应用（macOS、Windows、Linux）、Docker 部署和一行安装脚本，并附带 CLI、MCP 服务器和 HTTP API，方便开发者集成或扩展新的模型提供商。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在浏览器中打开 https://videorouter.sh/open-higgsfield/ ，粘贴 VideoRouter、OpenRouter 或 Vercel API key 即可使用",
+  "或下载桌面应用（macOS Apple silicon、Windows x64、Linux x64）安装后打开",
+  "或使用一行命令安装（macOS/Linux）：curl -fsSL https://raw.githubusercontent.com/synvia-corp/Open-Higgsfield/main/install.sh | sh",
+  "或使用 Docker：docker compose up -d",
+  "打开 http://localhost:8787 ，在 Settings 中粘贴 API key 开始创作；没有 key 可选择在自有 GPU 上运行模型"
+ ],
+ "summary": "Open Higgsfield 是一个开源的 AI 创作应用，把图像、视频、音频生成和多个成品工作室整合在一个界面中。它支持调用 240 多个云端模型，也允许在本地 GPU 上运行部分开源模型，适合需要一站式创作工具的内容制作者，以及希望自托管或通过 API 集成多模型能力的开发者。",
+ "tagline": "开源多模型 AI 图像、视频与音频创作工作室"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要在 64 位 Windows 上以便携方式运行 Ollama、并希望配置留在本地的用户。",
+ "date": "2026-12-07",
+ "features": [
+  "从本地文件夹运行，不写入受保护的系统位置",
+  "启动时由动态模块加载器解析所需组件",
+  "通过 config/settings.json 管理本地配置",
+  "可选在应用变更前备份用户数据",
+  "文档标注支持 Windows 10 22H2 与 Windows 11 23H2/24H2"
+ ],
+ "intro": "Ollama Windows Portable 是一个面向 64 位 Windows 的独立便携包，让用户从本地文件夹运行 Ollama，并把配置保存在本地。README 说明它不会写入受保护的系统位置，适合希望把运行环境和设置集中在一个目录里的场景。\n\n包内包含动态模块加载器和配置管理器：启动时解析所需组件，本地设置存放在 config/settings.json，并可在应用变更前选择备份用户数据。文档给出的版本为 v3.7.1，支持 Windows 10 22H2 与 Windows 11 23H2/24H2，建议至少 8 GB 内存。\n\n需要注意，README 中的下载入口指向第三方页面，并给出压缩包密码，使用前应自行核实来源与安全性。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中给出的 package page",
+  "选择页面上的 Windows 安装命令，或下载独立 ZIP 压缩包并解压到本地文件夹",
+  "检查 config/settings.json 中的配置",
+  "运行应用程序"
+ ],
+ "summary": "这个项目提供 Ollama 的 Windows x64 便携包，让用户从本地文件夹启动程序，并把配置保存在本地，而不是写入受保护的系统位置。它带有模块加载器和配置管理器，支持在变更前备份用户数据，适合希望在 Windows 10 或 11 上以独立目录方式运行 Ollama、集中管理设置的用户。",
+ "tagline": "在本地文件夹运行的 Ollama Windows x64 便携包"
+}

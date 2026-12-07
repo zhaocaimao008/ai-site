@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多种编码 Agent、希望在一个窗口里统一管理会话的开发者，以及需要远程查看或审批 Agent 运行状态的用户。",
+ "date": "2026-12-07",
+ "features": [
+  "内置 22 种编码 Agent，并支持任意 ACP 工具",
+  "提示词直通官方 Agent 二进制，不注入指令或包装层",
+  "统一侧边栏浏览本地会话，支持跨英文与中日韩全文搜索",
+  "只读 Git diff、10 套内置与自定义主题、8 种界面语言",
+  "通过 Tailscale、HTTPS 反代或局域网进行私有远程访问与审批",
+  "提供无头 CLI，可用 verre serve 在浏览器中打开界面"
+ ],
+ "intro": "Verre 是一个用 Rust 编写的轻量原生桌面应用，为机器上已有的编码 Agent 提供统一窗口。它内置支持 Claude Code、Codex、Cursor、Antigravity、Gemini CLI、GitHub Copilot、OpenCode、Cline、Devin 等 22 种 Agent，也接受任意符合 Agent Client Protocol（ACP）的工具。\n\n它的核心特点是透明：提示词直接发送给官方 Agent 二进制，不注入系统指令、包装器或 MCP 服务器，因此 CLAUDE.md、config.toml、hooks、skills 和登录状态都与终端中一致。应用只写入 ~/.verre 目录，退出时清理子进程，卸载后不留痕迹。\n\n界面基于 Tauri 2 与系统 WebView，空闲内存约 40 MB，提供只读 Git diff、10 套主题、可选离线语音输入和 8 种界面语言。还可以通过 Tailscale Serve、自建 HTTPS 反向代理或局域网，在手机或浏览器上远程查看会话、处理审批并引导运行中的对话。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载对应平台的安装包，或使用无头 verre CLI",
+  "确保至少一个受支持的 Agent 已安装并完成登录",
+  "运行 verre serve --open 在浏览器中打开界面",
+  "使用 verre agents、verre threads、verre show <thread-id> 等 CLI 工具查看状态"
+ ],
+ "summary": "Verre 用 Rust 和系统 WebView 为多种编码 Agent 做一个统一的原生窗口，解决在多个终端和工具之间来回切换的问题。它把提示词直接交给官方 Agent 二进制，保留原有配置、登录和 hooks，适合已经使用 Claude Code、Codex、Cursor 等工具、希望集中查看会话并远程处理审批的开发者。",
+ "tagline": "为 22 种编码 Agent 提供统一轻量原生界面"
+}

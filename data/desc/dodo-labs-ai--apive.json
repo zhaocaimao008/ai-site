@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让编码代理访问团队内部文档、工单和聊天记录的开发者或小团队，尤其是使用 Claude Code 或 Codex 的用户。",
+ "date": "2026-12-07",
+ "features": [
+  "同步 Confluence、Jira、Teams 等团队知识源，并建立统一索引",
+  "将文档切分为段落，支持关键词搜索和基于 embedding 的语义搜索",
+  "通过 MCP 协议让 Claude Code、Codex 等代理搜索段落并打开原文",
+  "每个搜索结果都标注来源文档，并尽可能链接到原始页面",
+  "增量同步：只读取变更内容，替换或删除对应段落",
+  "本地运行，数据存储在本地，无需生成模型"
+ ],
+ "intro": "Apive 是一个面向 AI 代理的记忆层，让 Claude Code、Codex 等编码代理能够搜索团队写在文档、工单和聊天中的知识。它通过连接器提前同步 Confluence、Jira、Teams 等来源，将文档切分为段落并建立索引，代理通过 MCP 协议搜索这些段落，并得到带来源引用的结果。\n\n开源版运行在本地，采用 Apache-2.0 协议，单用户使用，数据存储在本地，需要自备 embedding 模型的 API key（也可用 Ollama 本地运行）。它只做同步和搜索，不写入 Memory；Memory 功能已移至 Apive Cloud。每次同步只读取变更内容，保持索引最新。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库并启动 Apive：git clone https://github.com/dodo-labs-ai/apive.git && cd apive && git checkout -q \"$(git describe --tags --abbrev=0 --match 'apive-v*')\" && cp .env.example .env && docker compose up",
+  "访问 http://localhost:5174 进入管理界面，在 Settings 中选择 embedding 模型并保存验证",
+  "在 Sources 中添加一个来源（如 Confluence 空间或 GitHub 仓库）并运行同步，可开启自动同步",
+  "安装代理插件：Claude Code 中执行 /plugin marketplace add dodo-labs-ai/apive 和 /plugin install memory@apive；Codex 中执行 codex plugin marketplace add dodo-labs-ai/apive 和 codex plugin add memory@apive",
+  "在新代理会话中提问，例如：Before you change this, search Apive for decisions and conventions that apply, and show the source for each one you rely on."
+ ],
+ "summary": "Apive 是一个为 AI 编码代理提供团队知识搜索的记忆层。它把团队写在 Confluence、Jira、Teams 等处的文档同步并切分成段落，建立关键词和语义索引，让 Claude Code、Codex 等代理通过 MCP 搜索相关段落并获取来源引用。适合希望代理在编码时参考团队内部决策和约定的开发者，开源版本地运行，数据不出本机。",
+ "tagline": "为 AI 代理提供团队知识搜索与引用的记忆层"
+}

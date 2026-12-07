@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Windows 10/11 上以绿色便携方式运行 Ollama、并希望配置和数据都留在本地文件夹的用户。",
+ "date": "2026-12-07",
+ "features": [
+  "自包含的 x64 便携包，从本地文件夹运行，不写入受保护的系统位置",
+  "动态模块加载器在启动时解析所需组件",
+  "通过 config/settings.json 管理本地配置",
+  "支持在应用改动前备份用户数据（autoBackup）",
+  "附带 vcruntime140.dll，减少额外运行库安装"
+ ],
+ "intro": "这是一个面向 64 位 Windows 用户的 Ollama 便携包，解压到本地文件夹即可运行，不需要写入受保护的系统目录。项目文档给出的版本为 v3.7.1（x64 build 1439bfad），要求 Windows 10 22H2 或 Windows 11 23H2/24H2，最低 4 GB 内存，建议 8 GB 以上，并依赖 Visual C++ Redistributable（已附带 vcruntime140.dll）。\n\n包内包含动态模块加载器，在启动时解析所需组件；配置管理器把设置保存在本地 config/settings.json，并可在应用改动前备份用户数据，示例配置中 autoBackup 默认为开启。\n\n需要注意的是，README 中的下载入口指向第三方页面而非 GitHub Releases，压缩包还设有公开的解压密码，使用前应自行评估来源可信度。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "访问 README 中给出的 package page",
+  "使用页面上的 Windows 安装命令，或下载独立 ZIP 并解压到本地文件夹",
+  "查看 config/settings.json 中的本地设置",
+  "运行应用程序"
+ ],
+ "summary": "这个项目把 Ollama 打包成 Windows x64 便携版，解压到本地文件夹即可运行，配置保存在 config/settings.json，并可在改动前备份用户数据。适合不想在系统目录留下安装痕迹、希望把模型运行环境和设置都放在本地目录的 Windows 10/11 用户。下载入口为第三方页面，使用前需自行判断来源。",
+ "tagline": "Ollama 的 Windows x64 便携版，配置与备份都在本地"
+}

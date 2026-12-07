@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要统一接入多家大模型、控制团队预算并追踪用量的开发者与团队；也适合想自托管 AI 网关的运维人员。",
+ "date": "2026-12-07",
+ "features": [
+  "同一端点原生支持 OpenAI、Anthropic、Gemini 四种协议，跨协议转换仅在无损时进行",
+  "按 key、成员、模型设置预算上限，调用前预留资金并按上游用量结算",
+  "每个请求记录 token、prompt cache、计费明细和耗时，可按 key 查询",
+  "图像、异步视频任务和音频接口共用同一账本",
+  "多上游通道按优先级和权重路由，支持健康检查和会话亲和",
+  "提供单 GPU 视频加速脚本与可视化基准（gpu/ 目录）"
+ ],
+ "intro": "Lazu 是一个用 Go 编写的开源 AI 网关。它用同一个 API key 以各家原生协议调用 Claude、GPT、Gemini、DeepSeek，以及 MiniMax-H3、Veo、Seedance 等图像和视频模型，并为每个请求记录可读的用量与计费明细。\n\n它同时提供 OpenAI Chat Completions/Responses、Anthropic Messages 和 Gemini generateContent 四种原生协议入口，只有在无损时才做跨协议转换，否则返回 400 并指出不支持的字段。网关支持用户、团队、项目、按 key 和成员的预算上限，调用前预留资金，按上游用量结算。\n\n仓库还包含独立的单 GPU 视频加速 PyTorch 脚本和对比基准，与网关主体解耦。可以自托管，也可以使用官方托管服务。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "复制环境变量模板：cp .env.example .env，并设置 ROOT_PASSWORD 和数据库密码",
+  "启动服务：docker compose --env-file .env -f platform/docker/docker-compose.yml up --build -d",
+  "打开 http://localhost:3000，用 ROOT_USERNAME / ROOT_PASSWORD 登录",
+  "将客户端 base URL 指向网关，例如 Claude Code 设置 ANTHROPIC_BASE_URL=http://localhost:3001"
+ ],
+ "summary": "Lazu 是一个开源自托管 AI 网关，让开发者用同一个 API key 以各家原生协议调用 Claude、GPT、Gemini、DeepSeek 以及图像和视频模型。它内置账本，可按 key 和成员设置预算上限，并为每次请求记录 token、缓存和计费明细，适合需要统一接入多家模型、控制成本并追踪用量的团队。仓库还附带单 GPU 视频加速脚本。",
+ "tagline": "开源 AI 网关，内置账本与单卡视频加速"
+}

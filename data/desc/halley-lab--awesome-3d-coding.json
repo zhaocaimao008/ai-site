@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合研究 3D 生成、CAD 程序合成或 LLM 智能体建模的研究者与开发者，也适合想了解该领域评测现状的读者。",
+ "date": "2026-12-07",
+ "features": [
+  "按任务整理 3D 代码生成的基准测试，如 BlenderWorld、3DCodeBench、CADBench",
+  "收录资产、场景与 CAD 程序相关数据集",
+  "汇总 Text to CAD、Shape to Code 等方法与表示",
+  "整理对象、场景布局、编辑重建等建模智能体系统",
+  "提供评估指标与开发工具分类入口"
+ ],
+ "intro": "这个项目汇总了通过可执行代码生成和编辑 3D 内容的研究资源，覆盖从 Blender 场景、参数化 CAD 零件到可交互 Three.js 世界的各类工作。\n\n内容按 Benchmarks、Datasets、Methods and Representations、Modeling Systems、Evaluation Metrics 等类别组织，每个条目附有论文、代码、数据集或排行榜链接，方便按任务类型查找。\n\n它本身是一个 awesome 列表，不提供代码或工具，适合作为该方向研究现状的索引。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个项目把用代码生成和编辑 3D 内容的相关研究整理成一份索引，涵盖 Blender 场景、参数化 CAD 零件和 Three.js 交互世界等方向。它按基准测试、数据集、方法与建模系统分类，每条附论文或代码链接，适合研究者快速定位任务与评测资源，也方便开发者了解该领域现状。",
+ "tagline": "用可执行代码生成与编辑 3D 内容的资源合集"
+}

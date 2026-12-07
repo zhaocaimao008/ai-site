@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 AI 编程助手进行前端或 UI 设计的开发者，以及需要收集设计灵感并分享给团队的设计师。",
+ "date": "2026-12-07",
+ "features": [
+  "274+ 个精选网站，覆盖 8 个设计分类，支持搜索、筛选和收藏",
+  "开放零认证 MCP 服务器，提供 browse_gallery、search_sites、get_site 等工具",
+  "可分享的 moodboard 列表，通过短 ID 或链接在浏览器和代理间共享",
+  "在支持 MCP Apps 的客户端中渲染交互式画廊，支持聊天内浏览和收藏",
+  "本地运行和测试，包含目录完整性、SSRF 安全等检查"
+ ],
+ "intro": "DesignTaste 是一个精选网站设计灵感画廊，收录了 274+ 个手工挑选的网站，并提供一个开放的、无需认证的 MCP 服务器，让 Cursor、Claude Code、Codex 和 ChatGPT 等 AI 代理在构建界面时能够查看真实的视觉参考。\n\n项目旨在解决 AI 编程助手在设计落地页时容易生成通用模板的问题。通过展示真实网站，而不是用形容词描述品味，帮助代理理解布局、节奏和克制。用户还可以创建可分享的 moodboard 列表，无需登录即可与团队或代理共享设计方向。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "将 MCP 客户端（如 Cursor、Claude Desktop）配置为指向 https://designtaste.wtf/api/mcp/",
+  "或使用 Claude Code CLI 运行：claude mcp add --transport http designtaste https://designtaste.wtf/api/mcp/",
+  "或使用 Codex CLI 运行：codex mcp add designtaste --url https://designtaste.wtf/api/mcp/",
+  "本地运行：克隆仓库后执行 npm ci --ignore-scripts 和 npm run dev，访问 http://127.0.0.1:4382"
+ ],
+ "summary": "DesignTaste 是一个面向 AI 编程助手的网站设计灵感库，收录 274+ 个精选网站，并提供无需认证的 MCP 服务器，让 Cursor、Claude Code 等工具在生成界面时能参考真实案例。它适合希望避免 AI 产出通用模板的开发者，也支持创建可分享的 moodboard 列表，方便团队或代理之间传递设计方向。",
+ "tagline": "为 AI 编程助手提供真实网站设计参考的精选画廊与 MCP 服务"
+}
