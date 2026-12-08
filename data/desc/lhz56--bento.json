@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想通过真实项目学习系统设计与工程实现的开发者、准备面试的人，以及希望快速看懂陌生代码库的工程师。",
+ "date": "2026-12-08",
+ "features": [
+  "提问后生成可运行、逐行解释的课程",
+  "粘贴 GitHub 仓库链接，生成项目结构蓝图与请求流转示意",
+  "展示项目所用工具及选型原因、潜在故障点、文件分类",
+  "内置 34 道面试算法题与 32 个知名工程技巧课程",
+  "复用本机已登录的 Claude、ChatGPT、Gemini 或 Copilot 订阅，无需 API key",
+  "代码在本地 WebAssembly 沙箱中运行，被拆解仓库只读不执行"
+ ],
+ "intro": "Bento 是一款免费开源的 Mac 应用，目标是让开发者通过可运行的代码和可视化图示理解真实软件是怎么构建的。你可以直接提问，比如某个系统如何工作，它会生成一段能实际运行、逐行用通俗语言解释的课程；也可以粘贴任意公开 GitHub 仓库链接，得到整个项目的结构蓝图。\n\n它复用你本机已登录的 Claude、ChatGPT、Gemini 或 Copilot 订阅，不需要额外 API key 或账号。代码在本地沙箱中运行，被拆解的仓库只读取不执行。除 Mac 应用外，官网还提供浏览器版本，方便没有 Mac 的用户试用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载 Bento-arm64.dmg（Apple 芯片）或 Bento-x64.dmg（Intel）并安装",
+  "确保本机已登录至少一个受支持的 AI CLI（如 claude、codex、gemini 或 copilot）",
+  "打开应用，按提示选择起点或直接输入问题",
+  "粘贴 GitHub 仓库链接，查看项目蓝图",
+  "如需从源码构建：git clone https://github.com/lhz56/bento && cd bento && npm install && npm run dev"
+ ],
+ "summary": "Bento 把学习真实软件的过程变成可交互的拆解：你可以向它提问，得到一段能运行、逐行解释的课程；也可以粘贴 GitHub 仓库链接，查看整个项目的结构、工具选型和潜在问题。它复用你本机已登录的 AI 订阅，代码在本地沙箱运行，适合想通过实际项目理解系统设计、准备面试或快速熟悉陌生代码库的开发者。",
+ "tagline": "把 GitHub 仓库拆解成可运行课程的开源 Mac 应用"
+}

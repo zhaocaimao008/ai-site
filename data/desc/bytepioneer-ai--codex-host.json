@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个编码 Agent、希望统一调度和协作的开发者与团队。",
+ "date": "2026-12-08",
+ "features": [
+  "跨 Agent 并行委派：输入 `#` 召唤本地可用 Agent，派发并行子会话并自动回报结果",
+  "跨 Agent 上下文交接：将完整对话上下文打包，中途切换到另一个 Agent 和模型",
+  "多 Agent 群聊：把多个 Agent 与自定义角色放入同一房间，共享记忆并用 `@mention` 转交",
+  "多机器协作网络：一键连接 Mac、Linux、Windows，跨节点委派任务并流式回传结果",
+  "多端同步：桌面、Web 和移动端实时同步，可在手机上审批和引导任务"
+ ],
+ "intro": "CodexHost 是一个面向多 Agent 编码的桌面图形界面。它把 Codex、Claude Code、Antigravity、Grok、Pi 等 20 多个编码 Agent 汇集到同一个界面里，提供简洁的 Codex 风格工作台，并支持在桌面、Web 和移动端之间实时同步。\n\n项目重点解决多个 Agent 之间的协作问题：可以在输入框中用 `#` 把并行子任务派发给不同 Agent，并自动收回汇总结果；也可以把完整对话上下文无损交接给另一个 Agent。多 Agent 群聊允许不同 Agent 和自定义角色共处一室，共享记忆并通过 `@mention` 转交工作。此外还支持多台机器组成协作网络，让不同机器上的 Agent 互相委派任务。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "CodexHost 是一个多 Agent 编码的图形界面，把 Codex、Claude Code、Antigravity、Grok 等编码 Agent 集中到一个工作台。它支持并行派发子任务、跨 Agent 交接上下文、多 Agent 群聊共享记忆，以及跨机器委派任务，适合需要同时调度多个编码 Agent 协作完成开发工作的场景。",
+ "tagline": "把多个编码 Agent 放进一个界面协作"
+}

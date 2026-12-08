@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合研究视频世界模型、扩散 Transformer 与具身/导航生成的研究者和开发者，需要具备多 GPU 环境与部署各世界模型的经验。",
+ "date": "2026-12-08",
+ "features": [
+  "轻量 head 读取冻结 DiT 的隐藏状态，预测运动是否会撞上障碍物",
+  "提供 collision 与 prediction 两种推理模式，后者几乎不增加耗时",
+  "NoPeBench 基准含三个任务，覆盖决策、闭环生成与开放域图像生成",
+  "为六个开源视频世界模型提供训练好的 head",
+  "基于 Unreal Engine 真实几何对生成结果进行评估"
+ ],
+ "intro": "NoPeWorld 是论文《Non-penetrating World Models》的官方实现，由香港理工大学 Learning & Generation Lab 发布。它针对视频世界模型的一个具体问题：当用户指令要求相机走向墙壁等障碍物时，模型会直接穿墙而过。项目训练了一个参数量不到 2M 的轻量 head，从冻结的 DiT 隐藏状态中读取碰撞信息，在推理时保留或替换不安全的运动指令。\n\n项目同时提供 NoPeBench 基准，包含三个任务：基于真实历史做决策、在 Unreal Engine 几何上评判闭环生成、以及从开放域图像生成。作者为六个开源世界模型发布了训练好的 head，并给出 collision 与 prediction 两种推理模式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库并安装：git clone https://github.com/yuhangdai427/NoPeWorld && cd NoPeWorld，然后 pip install -e .",
+  "下载 head 与 NoPeBench Task 2 数据：nopebench-download --what weights 和 nopebench-download --what data --tasks task2",
+  "用原始模型与 NoPeWorld 各跑一条 Task 2 路线：nopeworld-infer --generator hy_worldplay --method raw 或 --method nopeworld_collision",
+  "在评估环境中运行 nopebench-eval --task task2 对比结果",
+  "训练自己的 head：nopeworld-train --generator hy_worldplay --mode collision --output runs/train/hy_collision"
+ ],
+ "summary": "NoPeWorld 关注视频世界模型在导航生成中穿墙的问题：当指令要求走向障碍物时，多数开源模型会直接穿过。项目在冻结的 DiT 上训练一个很小的 head，从隐藏状态判断运动是否安全，并在推理时替换不安全的指令。配套的 NoPeBench 用 Unreal Engine 几何检验生成结果，适合研究世界模型可控性与物理一致性的开发者。",
+ "tagline": "让视频世界模型学会不穿墙"
+}

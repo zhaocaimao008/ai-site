@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用多个 Muse 账号构建“AI 员工团队”的个人开发者、独立创始人或自动化爱好者，也适合需要将 AI 任务分派集成到现有智能体工作流中的用户。",
+ "date": "2026-12-08",
+ "features": [
+  "将每个 Muse 账号转化为具有独立身份、记忆和技能的 AI 员工",
+  "通过 MCP（33 个工具）、REST API（/v1）或 CLI（19 个命令）让智能体分派和管理任务",
+  "员工档案以可读文件保存，支持备份与恢复（保留最近 30 个快照）",
+  "支持将员工档案安全迁移到另一个 Muse 账号，保留记忆、技能和任务历史",
+  "任务自动分配编号，结果和文件保存在本地",
+  "本地优先，无遥测，数据存储在用户目录"
+ ],
+ "intro": "Muse4AI 是一款开源桌面应用，它把你拥有的每个 Muse 账号变成一个具名的 AI 员工。每个员工拥有独立的身份、记忆和技能，这些资料以可读可编辑的文件形式保存在本地。你可以通过 MCP、REST 或命令行，让 Claude、ChatGPT、Cursor 等智能体用自然语言向员工分派任务，任务会获得唯一编号，结果和文件都保存在你的电脑上。\n\n员工档案包括身份（IDENTITY.md）、灵魂（SOUL.md）、记忆（MEMORY.md 和 memory/ 目录）以及技能（skills/ 目录），并自动保留最近 30 个备份快照。一个员工同一时间只使用一个 Muse 账号，一个账号也最多对应一个员工。当某个账号不可用时，你可以通过切换功能将员工档案迁移到另一个账号，同时保留身份、记忆、技能和任务历史。\n\n应用完全本地运行，不经过官方服务器，也没有账号系统和遥测，仅检查更新时会访问官网。目前提供 Windows 10/11 版本，Linux x64 为实验性支持。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从下载页面安装 Windows 10/11 版本（未签名，需选择“更多信息 → 仍要运行”），Linux x64 实验版使用 .tar.gz 包",
+  "打开 Accounts → Add account，登录你的 Muse 账号",
+  "打开 Employees → Create employee，选择账号并设置如 @scriptwriter 的句柄",
+  "打开 Settings → API & agent，将 MCP 智能体指向 http://127.0.0.1:47821/mcp 并用 6 位码批准，或创建 API key（msk_…）",
+  "使用 CLI 分派任务：muse4ai login 后运行 muse4ai assign scriptwriter \"Write three opening lines for the launch video\" --request-id launch-01 --wait"
+ ],
+ "summary": "Muse4AI 是一个本地桌面应用，它把你拥有的每个 Muse 账号变成一个有名字、有记忆、有技能的 AI 员工。你可以通过 Claude、ChatGPT、Cursor 等智能体，用自然语言向员工分派任务，任务和结果都保存在本地。适合想用多个 Muse 账号搭建“AI 员工团队”的个人开发者或独立创始人，也适合需要将 AI 任务分派集成到现有工作流的用户。",
+ "tagline": "将 Muse 账号变为持久 AI 员工的本地桌面应用"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上统一管理安卓设备、并让 AI 智能体安全接入手机操作的开发者；也适合关注 MCP 协议与桌面端人机协同架构的技术读者。",
+ "date": "2026-12-08",
+ "features": [
+  "Electron + React 桌面工作台，含首页、手机画面、应用、文件、通知、任务、运行记录七大视图",
+  "标准 stdio MCP Server，可接入 Claude Code、Cursor、Codex 等智能体",
+  "统一 CoreService 维护设备快照、连接代次、任务租约与目标显示绑定",
+  "受控 ADB 设备桥接：参数数组执行、超时取消、设备 ID 脱敏",
+  "内置工作区检查、严格类型检查、模块单元测试与独立验收测试"
+ ],
+ "intro": "Phone Workbench 是一个面向 Windows 11 与现代 Android 的开源人机协同项目，目标是让电脑前的人与 AI 智能体通过同一个核心工作台协作操作安卓手机。它不同于单一投屏工具或孤立脚本，而是以统一状态核心 CoreService 为枢纽，把 Electron + React 桌面界面与 MCP 智能体协议汇聚在同一套设备会话、显示目标和安全边界上。\n\n项目采用 TypeScript 编写，划分为 desktop、mcp-server、core、contracts、device-bridge 等模块。设备桥接层面向未 Root 设备，通过 ADB 以固定参数数组执行受限命令，并对设备序列号做本地加盐脱敏；渲染进程启用沙箱与上下文隔离。\n\n需要注意，当前 v1.0.0 主要交付桌面状态壳层、只读 CoreService、只读 ADB 适配器和只读 MCP 工具，真实投屏、应用副屏、文件工作区、通知回复与自动化引擎均标注为后续版本计划，尚未完成。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/bugu6601/phone-workbench.git",
+  "进入目录并按锁文件安装依赖：npm ci",
+  "构建桌面端：npm run build:desktop",
+  "以状态演示模式启动（不连接真实手机）：npm run start:desktop -- --demo",
+  "可选：运行 npm run typecheck、npm run test:modules、npm run test:acceptance 做本地验证"
+ ],
+ "summary": "Phone Workbench 想解决的是电脑端人与 AI 智能体如何共用同一台安卓手机的问题。它把桌面界面和 MCP 工具接到同一个核心上，统一管理设备状态、屏幕目标和人工接管权，避免两边各自操作设备。适合需要在 Windows 上受控地查看、操作安卓设备，或让智能体通过 MCP 接入手机能力的开发者。当前版本以状态壳层和只读能力为主。",
+ "tagline": "Windows 与安卓协同工作台，桌面与 MCP 智能体共用一套设备控制核心"
+}

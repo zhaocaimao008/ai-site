@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要将 3D 建模能力集成到 AI 代理工作流的开发者，以及希望用轻量工具替代无头 Blender 进行程序化建模的用户。",
+ "date": "2026-12-08",
+ "features": [
+  "声明式 Sculta-Pipe 语言，支持语义选择器（如 vertical、top_rim）避免脆弱索引",
+  "纯 Rust 水密流形内核，支持布尔、倒角、抽壳、细分、放样、扫掠等操作",
+  "内置零 GPU 渲染器，可输出多视角 PNG 和矢量 SVG 蓝图",
+  "支持 GLB、OBJ、STL、STEP、3MF 等格式导入导出，含 QEM 减面和 LSCM UV 展开",
+  "提供 MCP 服务器（4 个工具）和 CLI，方便 AI 代理集成",
+  "空间约束、特征查询和确定性工艺检查（lint），可检测装配体接触关系"
+ ],
+ "intro": "Sculta 是一个用纯 Rust 重写的无头 3D 建模引擎，旨在替代 Blender 的无头模式，为 AI 代理提供更轻量、高效的几何建模能力。它通过声明式管道语言 Sculta-Pipe 和语义选择器，让代理无需处理脆弱的顶点索引，即可完成布尔运算、倒角、抽壳等操作。\n\n项目提供 CLI、WASM 和 MCP 服务器三种使用方式，支持导入导出 GLB、OBJ、STL、STEP、3MF 等格式，并内置零 GPU 渲染器，可生成多视角预览图和矢量蓝图。其纯 Rust 内核保证了水密流形和快速布尔运算，同时提供空间约束、特征查询和确定性工艺检查等功能。\n\nSculta 适合需要将 3D 建模能力集成到 AI 工作流中的开发者，尤其是希望用轻量二进制替代庞大 Blender 栈、并通过 MCP 或 CLI 让代理直接生成和检查模型的场景。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "使用 npm 零安装运行（跨平台 WASM）：npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF' ... EOF",
+  "或从源码构建原生二进制：git clone https://github.com/wrong-nebula/sculta.git && cd sculta && cargo build --release",
+  "运行构建后的二进制：./target/release/sculta eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF' ... EOF",
+  "配置 MCP 服务器：在 MCP 客户端中添加命令 npx -y -p sculta-3d sculta-mcp"
+ ],
+ "summary": "Sculta 是一个纯 Rust 编写的无头 3D 建模引擎，旨在替代 Blender 的无头模式，为 AI 代理提供轻量高效的几何建模能力。它通过声明式管道语言和语义选择器简化建模流程，支持多种格式导入导出和零 GPU 渲染，适合需要将 3D 建模集成到 AI 工作流的开发者。",
+ "tagline": "纯 Rust 无头 3D 建模引擎，专为 AI 代理设计"
+}

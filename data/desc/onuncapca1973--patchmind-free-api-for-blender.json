@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Blender 进行 3D 建模、纹理和雕刻的艺术家、设计师及开发者，尤其是希望快速制作局部细节或材质变体、不想管理 API 密钥的用户。",
+ "date": "2026-12-08",
+ "features": [
+  "三种选区模式：Region（矩形/套索/笔刷）、Part（编辑模式面选择）、Object（整个对象）",
+  "局部重纹理、材质替换、雕刻细节、部件替换和清理污渍",
+  "非破坏性编辑图层，支持隐藏、排序、透明度调整和烘焙",
+  "每次请求生成 1 到 4 个变体，可锁定种子进行微调",
+  "独立的 Studio 窗口，提供前后对比滑块和完整编辑历史",
+  "内置免费托管 AI 服务，无需 API Key 或账号"
+ ],
+ "intro": "Patchmind 是一款 Blender 插件，它只修改你选中的区域，其余部分保持不变。你可以通过矩形、套索、笔刷或面选择来指定编辑范围，然后用一句话描述想要的变化，AI 就会在选区生成新的纹理、材质、雕刻细节或替换部件。\n\n该插件内置免费托管的 AI 服务，无需 API Key、账号或付费计划，安装后即可使用。所有编辑以非破坏性的图层形式保存，支持隐藏、排序、调整透明度和烘焙。适合环境艺术家、角色与道具艺术家、产品可视化人员以及游戏开发者快速制作局部细节或材质变体。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载 patchmind-free-api-for-blender.zip（无需解压）",
+  "在 Blender 中打开 Edit → Preferences → Get Extensions → 菜单 → Install from Disk，选择 ZIP 并启用 Patchmind",
+  "在 3D 视口按 N 打开 Patchmind 面板，选择选区模式（Region/Part/Object）",
+  "输入描述文字，例如 \"moss in the brick joints and a few hairline cracks\"，点击 Patch Selection 生成"
+ ],
+ "summary": "Patchmind 是一款 Blender 插件，解决 AI 编辑时误改整个模型的问题。它只对你选中的区域生效，支持矩形、面选择或整个对象三种方式，用一句话描述就能局部重绘纹理、更换材质、添加雕刻细节或替换部件。插件内置免费托管的 AI 服务，无需 API Key 或账号，适合需要快速制作局部磨损、材质变体或角色细节的 3D 艺术家和开发者。",
+ "tagline": "Blender 局部 AI 编辑插件，免费无需 API Key"
+}

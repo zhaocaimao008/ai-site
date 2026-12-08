@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合正在调 AI 角色人设、觉得回复「太 AI」或人设不稳的开发者与角色运营者，也适合想用可重复流程评估人设效果的人。",
+ "date": "2026-12-08",
+ "features": [
+  "用上线模型批量生成回复，由独立 reviewer agent 盲审",
+  "从评审报告定位人设中具体惹祸的句子并修改",
+  "每轮引入新场景，检测只在旧题上变好的情况",
+  "提供本地网页盲测，收集真人判断与原因",
+  "标准与轻量两种模式，可控制每轮样本和 reviewer 数量",
+  "六个脚本仅依赖 Python 标准库，可单独执行"
+ ],
+ "intro": "persona-loop 是一个 agent skill，用来解决人设写得漂亮、上线后却一眼看出是 AI 的问题。它不替你写人设，而是用真正上线的模型跑几百条回复，再让看不到人设的 reviewer agent 逐条盲审，从报告里定位是人设中哪句话导致的毛病，改掉后进入下一轮。\n\n每轮会加入一批从未见过的新场景，用来发现「只在调过的题上变好」的假进步；跑两三轮后还会生成一个本地网页，让真人做十分钟盲测，判断新版是否真的更像人。流程支持标准与轻量两种模式，脚本只依赖 Python 标准库，也可以脱离 agent 单独运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "把安装指令发给 AI agent：安装这个 skill：https://github.com/Eas00000n/persona-loop ，照仓库里的 INSTALL.md 做",
+  "设置环境变量 PERSONA_BASE_URL、PERSONA_MODEL、PERSONA_API_KEY，指向扮演角色所用模型的 OpenAI 兼容接口",
+  "开新会话，对 agent 说：用 persona-loop 帮我调一个人设：二十出头的女生，在 X 上回粉丝评论，嘴欠但不讨人厌，喜欢打游戏。",
+  "按 agent 引导补全设定、生成场景与样本、派 reviewer、查看报告并修改人设，每隔几轮完成一次真人盲测",
+  "也可不用 agent，直接运行 scripts/make_scenarios.py、gen_samples.py、lint_samples.py、split_batches.py、merge_reviews.py 等脚本"
+ ],
+ "summary": "persona-loop 针对的是 AI 角色人设「写得好但一说话就露馅」的问题：口癖、表情、反问句这些毛病单看人设看不出来，要摆出几百条回复才明显。它用上线模型批量生成回复，让看不到人设的 reviewer agent 盲审，再定位并修改人设中惹祸的句子，循环迭代，并穿插真人盲测判断新版是否真的更像人。适合需要反复打磨聊天角色人设的开发者与运营者。",
+ "tagline": "用盲审循环把 AI 角色人设调到像真人在说话"
+}

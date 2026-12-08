@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合需要长期跟踪多个研究方向、管理实验与写作流程的研究人员和研究生，也适合希望把自有算力与 AI 智能体结合使用的实验室团队。",
+ "date": "2026-12-08",
+ "features": [
+  "持久化科研空间：保存读过的论文、测试过的想法、启动的实验和写过的草稿",
+  "覆盖从文献检索、精读、构思、实验设计、结果分析、作图到论文写作与 rebuttal 的流程",
+  "Research Tree 可视化：展示项目从初始问题分叉到不同方向及最终胜出路径的过程",
+  "支持接入自有实验室服务器和 Slurm 集群，也可带入 Claude Code、Codex、Kimi Code、Antigravity 订阅",
+  "开源本地 Markdown Wiki 与 SciMem、SciFlow、SciDAG、SciEvolve 技能套件"
+ ],
+ "intro": "AutoSci 是北京大学 DAIR 实验室推出的个人科研智能体，目标是把文献阅读、想法探索、GPU 实验执行和论文写作放进一个持续存在的科研空间。与关闭标签页就丢失上下文的聊天工具不同，它会把读过的论文、试过的想法、跑过的实验和写过的草稿都保留下来，方便隔几周后继续推进。\n\n项目分为两部分：云端 Web 平台提供持久化科研空间、可视化的 Research Tree、LaTeX/PDF 实时预览和远程算力接入；开源部分则是本地 Markdown Wiki 与技能套件（SciMem、SciFlow、SciDAG、SciEvolve），对应 arXiv 论文。用户可连接自己的实验室服务器或 Slurm 集群，也可在 macOS、Windows、Linux 上接入已有的 Claude Code、Codex 等订阅。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "AutoSci 是一个面向科研全流程的个人 AI 智能体，解决聊天工具关闭即丢失上下文、实验与写作线索需要手工整理的问题。它把文献阅读、想法探索、GPU 实验执行和论文写作放在同一个持久化空间里，并用 Research Tree 展示研究方向的分叉与取舍。适合需要长期推进课题、管理实验记录和撰写论文的研究者，也支持接入自有服务器或集群。",
+ "tagline": "记住你全部研究过程的个人科研 AI 助手"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合独立游戏开发者、2D 美术和希望本地化生成游戏素材的团队，需要一定 GPU 和 Docker 使用经验。",
+ "date": "2026-12-08",
+ "features": [
+  "文本生成角色精灵，支持 4/8 方向转盘和 11 姿势套件",
+  "Wan 2.2 等视频后端生成精灵动画，可同步 32kHz 立体声音频",
+  "47-tile 自动拼接地图与正交无缝地形生成",
+  "模块化 2D 骨骼绑定与装备槽位",
+  "像素编辑器、法线/粗糙度贴图合成与实时多光源预览",
+  "126 个 MCP 工具，支持 AI 代理端到端操作"
+ ],
+ "intro": "Game Asset Studio 是一个开源的本地 2D/2.5D 游戏资产生产套件，目标是把 AI 生成的角色素材一路做成可用的动画精灵，并直接导出到 Godot 4 或 Unity。它基于 ComfyUI 和 Wan 2.2 等模型，在单张消费级 GPU 上完成角色生成、透明抠图、像素化、4/8 方向转盘、骨骼绑定和动画合成。\n\n除了角色，它还覆盖地形自动拼接、UI 套件、2D 法线光照、音频生成等环节，并提供 126 个 MCP 工具，让 Claude Code、Cursor 等 AI 代理可以驱动整个工作流。项目以 Docker 方式部署，支持 12GB 以上显存的 NVIDIA 显卡，也支持将生成任务指向远程 ComfyUI 服务器。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/JaySpiffy/GameAssetStudio.git && cd GameAssetStudio",
+  "标准 16GB+ 显存启动：docker compose up -d --build",
+  "12GB 显存精简启动：docker compose -f docker-compose.yml -f docker-compose.lite.yml up -d --build",
+  "仅本地 UI 并连接远程 ComfyUI：COMFYUI_URL=https://your-remote-comfyui:8188 docker compose -f docker-compose.remote.yml up -d --build",
+  "打开 Studio UI（:8190）开始创建资产"
+ ],
+ "summary": "Game Asset Studio 解决的是 AI 生成游戏美术后难以直接用于引擎的问题。它把角色生成、抠图、像素化、多方向转盘、动画合成、地形拼接和 UI 制作串成一条本地流水线，最终导出到 Godot 4 或 Unity。适合需要批量产出 2D 素材、又希望数据留在本地的独立开发者，也支持通过 MCP 让 AI 代理操作整个流程。",
+ "tagline": "本地 2D 游戏资产工作室，从生成到导出全流程"
+}

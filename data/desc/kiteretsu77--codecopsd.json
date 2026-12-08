@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合研究或使用 MiniMax-H3 等序列式生成模型、希望降低多条件生成计算成本的开发者和研究者，也适合在消费级 GPU 上运行视频/图像生成的用户。",
+ "date": "2026-12-08",
+ "features": [
+  "基于视频编解码器的条件 token 剪枝，减少冗余参考 token",
+  "在保留 token 上通过 on-policy 自蒸馏训练小型 LoRA",
+  "支持 MiniMax-H3 Ref2VA 与 MiniMax-H3-Image 推理",
+  "提供消费级 GPU（12–32 GB）优化方案",
+  "提供 ComfyUI 节点与示例工作流",
+  "包含推理、训练代码及 Gradio 演示"
+ ],
+ "intro": "CodecOPSD 针对 MiniMax-H3 Ref2VA、MiniMax-H3-Image 等序列式生成模型，这类模型会把每个参考条件都拼接到序列中，导致计算成本随条件数量急剧增长。项目提出用视频编解码器剪枝冗余的条件 token，再在保留的 token 上通过 on-policy 自蒸馏训练一个小型 LoRA，从而在几乎不损失质量的前提下减少计算量。\n\n在 MiniMax-H3 Ref2VA 上，CodecOPSD 平均可丢弃 70% 的条件 token，去噪速度提升 1.9 倍；在条件更多（三个参考视频、更高分辨率参考、更多帧、更高丢弃率）时最高可达 8.4 倍。在 MiniMax-H3-Image 上可丢弃 65% 的参考 token，去噪速度提升 2 倍。项目还支持在 12 至 32 GB 的消费级 GPU 上运行，并提供 ComfyUI 节点和示例工作流。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "参考 README 的 Installation 章节安装依赖",
+  "使用一行推理命令或 Gradio 演示运行 MiniMax-H3 Ref2VA / H3-Image",
+  "在 ComfyUI 中加载提供的节点和示例工作流",
+  "如需自定义，参考 Codec Pruning 与 Training 章节进行剪枝和 LoRA 训练"
+ ],
+ "summary": "CodecOPSD 解决的是多参考条件生成模型计算成本随条件数量急剧增长的问题。它用视频编解码器剪掉冗余的条件 token，再通过 on-policy 自蒸馏训练小型 LoRA，在保持生成质量的同时显著加快去噪速度。项目支持 MiniMax-H3 Ref2VA 和 H3-Image，并提供消费级 GPU 优化与 ComfyUI 集成，适合需要高效运行多条件视频或图像生成的开发者。",
+ "tagline": "用视频编解码器剪枝冗余条件 token，加速多参考视频与图像生成"
+}

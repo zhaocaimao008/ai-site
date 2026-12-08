@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地消费级 NVIDIA 或 AMD GPU 上运行量化 LLM 的开发者，以及需要自建推理服务、关注 MoE 大模型显存优化的用户。",
+ "date": "2026-12-08",
+ "features": [
+  "EXL3 量化（基于 QTIP）及 2–8 bit 缓存量化",
+  "张量并行与专家并行的灵活推理",
+  "CPU offloading 支持大型 MoE 模型，含 AVX2/AVX512",
+  "连续动态批处理、投机解码与多模态支持",
+  "广泛的 HF 模型架构支持与 Transformers 插件",
+  "可通过 TabbyAPI 提供 OpenAI 兼容 API"
+ ],
+ "intro": "ExLlamaV3 是一个用于在现代消费级 GPU 上本地运行大语言模型的推理库，支持 NVIDIA（CUDA）和 AMD（ROCm）显卡。它提供基于 QTIP 的 EXL3 量化方案，以及 2–8 bit 的缓存量化，目标是在有限显存下尽可能高效地加载和运行模型。\n\n除量化外，项目还支持张量并行与专家并行的灵活推理方式，并可通过 CPU offloading 让大型 MoE 模型在显存不足时运行，CPU 端支持 AVX2 和 AVX512。生成侧提供连续动态批处理、投机解码和多模态支持，同时兼容大量 Hugging Face 模型架构，并提供 Transformers 插件。\n\n如果需要服务化部署，官方推荐使用 TabbyAPI 作为后端，它提供 OpenAI 兼容 API、模型下载和聊天模板支持。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认已安装合适的 PyTorch（CUDA 12.4+ 或 ROCm 10.0+）",
+  "从 releases 页面选择匹配 Python 版本、系统和 torch 构建的预编译 wheel",
+  "执行 pip install <wheel 下载链接> 安装",
+  "或直接 pip install exllamav3（需本地 CUDA/ROCm 工具链编译扩展）",
+  "如需服务端，使用官方推荐的 TabbyAPI 提供 OpenAI 兼容 API"
+ ],
+ "summary": "ExLlamaV3 解决的是在消费级显卡上本地运行大语言模型时的显存与效率问题。它通过 EXL3 量化、缓存量化、张量/专家并行和 CPU offloading，让较大的模型（包括 MoE 架构）能在有限 GPU 资源下推理，并提供批处理、投机解码和多模态能力。适合想自建本地推理环境或通过 TabbyAPI 暴露 OpenAI 兼容接口的开发者。",
+ "tagline": "面向消费级 GPU 的本地 LLM 量化与推理库"
+}

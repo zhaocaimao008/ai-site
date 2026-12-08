@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望快速搭建场景草图的艺术家、设计师、游戏开发者，以及想以可控权限让 AI 操作 Blender 的技术美术和 Blender 新手。",
+ "date": "2026-12-08",
+ "features": [
+  "3D 视口内的 Muse 聊天面板，按文件保存对话历史，并显示每次回复调用的工具、目标与耗时",
+  "对较大请求先生成编号计划，逐步执行，支持暂停、停止并保留或停止并撤销",
+  "创建和编辑网格、材质（基础色、粗糙度、金属度、涂层、自发光）以及点光、聚光、面光、太阳光",
+  "每次批量修改前保存检查点，可在 Checkpoints 面板恢复；Review 模式可逐项批准变更",
+  "内置 MCP 服务器，默认仅本机连接并用客户端令牌保护，可查看已连接客户端",
+  "工具权限可设为允许、每次询问或关闭，运行模型建议的 Python 和删除对象默认需确认"
+ ],
+ "intro": "Meshmuse 是一个运行在 Blender 内部的 AI 助手插件，同时内置 MCP（Model Context Protocol）服务器。用户在 3D 视口的 Muse 面板中用自然语言描述需求，本地或云端模型会读取当前场景、制定分步计划，然后执行真实的 Blender 操作：创建和编辑网格、调整变换、分配材质、添加和调节灯光，并可截取视口快照检查结果。所有改动都进入撤销历史，可在 Outliner 中继续手动编辑。\n\n内置的 MCP 服务器让外部 AI 客户端（如桌面聊天应用或代码编辑器中的 agent）也能连接同一场景、使用同一套工具，并受相同的权限控制。项目提供检查点、变更审查、工具权限分级和活动日志，便于在可控范围内让 AI 操作 Blender。发布包面向 Windows x64 与 Blender 4.2 及以上版本。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载 meshmuse.zip，保持 ZIP 格式无需解压",
+  "在 Blender 中打开 Edit → Preferences → Get Extensions → 菜单 (˅) → Install from Disk，选择该 ZIP 并启用 Meshmuse",
+  "打开 3D Viewport → N → Muse 标签页",
+  "在 Edit → Preferences → Add-ons → Meshmuse 中选择连接配置（本地模型服务器或云端提供商），填写连接信息或密钥，选择模型并点击 Test Connection",
+  "回到 Muse 标签页输入请求（例如 \"Add a small wooden table with a lamp on it\"）并点击 Send"
+ ],
+ "summary": "Meshmuse 把 AI 助手直接装进 Blender：用自然语言描述想要的物体、材质或灯光，模型会读取当前场景、列出计划并逐步执行真实的 Blender 操作，每步都有检查点和变更审查。它还内置 MCP 服务器，让外部 AI 客户端在权限控制下操作同一场景，适合快速搭建场景草图或学习建模流程。",
+ "tagline": "在 Blender 里用自然语言让 AI 建模、调材质、布光"
+}

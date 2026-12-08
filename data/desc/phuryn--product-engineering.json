@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用编码 agent 的产品经理、创始人、设计师，以及关注产品全生命周期的工程师。",
+ "date": "2026-12-08",
+ "features": [
+  "提供 38 个 agent 技能，覆盖产品决策、构建、审查和发布全流程",
+  "支持多种 AI 编码代理，如 Claude Code、Codex、Cursor 等",
+  "通过 /product:start-here 命令随时获取当前工作状态和下一步建议",
+  "强调基于证据的决策，自动研究缺失信息并生成带来源的提案",
+  "引入独立审查机制，由未参与构建的 agent 进行多轮代码审查",
+  "包含发布门禁、法律页面、测试工具等实用技能，助力产品上线"
+ ],
+ "intro": "Product Engineering 是一套包含 38 个 agent 技能的集合，源自三个已上线产品的实践经验。它覆盖从决定构建什么、使用 Claude Code 或 Codex 构建、由第二个模型审查，到最终发布的完整流程。技能以 SKILL.md 文件夹形式提供，可在 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、GitHub Copilot 等支持该格式的 agent 中使用。\n\n项目强调基于证据的决策、可视化确认而非阅读代码、快速交付真实用户、以及独立审查机制。每个阶段都有对应的技能，例如 start-here 用于定位当前状态，propose 用于生成提案，independent-review 用于独立审查。整个流程旨在帮助非编码背景的产品经理、创始人、设计师以及关注产品全生命周期的工程师，更高效地将想法转化为可用的产品。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在支持的 agent（如 Claude Code）中安装技能包",
+  "输入 /product:start-here（Codex 中为 $product:start-here）并描述你当前的工作状态",
+  "根据提示选择下一步，例如生成提案或开始构建",
+  "在构建阶段，按照 agent 指引设置账户和密钥",
+  "完成构建后，使用独立审查技能进行代码审查"
+ ],
+ "summary": "Product Engineering 提供 38 个 agent 技能，帮助使用 AI 编码代理的团队从产品决策到上线全流程协作。它适合产品经理、创始人和工程师，通过证据驱动的提案、可视化确认和独立审查，降低沟通成本，加速产品交付。技能兼容 Claude Code、Codex 等多种代理，强调快速迭代和真实用户反馈。",
+ "tagline": "38 个 agent 技能，从决策到上线全流程辅助产品开发"
+}

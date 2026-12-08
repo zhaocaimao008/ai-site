@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想在低显存消费级显卡上本地运行大 MoE 模型、并愿意按 README 手动配置引擎参数的开发者。",
+ "date": "2026-12-08",
+ "features": [
+  "在 8GB 显存显卡上运行 35B MoE 模型，专家权重常驻主机内存",
+  "提供完整的 Strata 引擎命令行参数与占位路径说明",
+  "按上下文长度给出 K/V 缓存分级策略（VRAM、pinned RAM、k8v4）",
+  "记录预填充与解码在不同提示长度下的实测速度",
+  "说明测量方法、显存峰值与可复现条件"
+ ],
+ "intro": "这个项目记录了在单张 8GB 显存的 RTX 3060 上运行 Qwen4-35B-A3B（UD-IQ4_XS 量化）的完整实测配置与数据。由于权重无法全部放进显存，作者让全部 256 个专家常驻主机内存，只在 VRAM 中缓存一部分工作集，并配合 Strata 0.1.74 引擎、MTP 草稿头与 int8 K/V 缓存来提升速度。\n\nREADME 给出了测试平台、命令行参数、上下文分级策略和各项基准数据：日常解码约 70 tok/s，结构化输出峰值 87.1 tok/s，15K 提示词预填充 1483 tok/s，显存峰值约 6.9–7.0 GiB。作者也说明了测量方法，并提醒在 RTX 50 系列上可能需要换用其他引擎。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备 Strata 0.1.74（CUDA 13 Windows 构建）与 Qwen4-35B-A3B 的 Unsloth GGUF 分片文件",
+  "将命令中的 <STRATA_HOME> 替换为引擎及转换文件所在目录",
+  "将 <MODEL_DIR> 替换为原始 Unsloth GGUF 分片所在目录",
+  "运行 README 中的 strata.exe 命令行，注意 Windows 上必须加 --ple-io mmap",
+  "如需 HTTP 服务，可加 --host 0.0.0.0 --port 8085 --prompt-cache 3"
+ ],
+ "summary": "这个项目记录了如何在单张 8GB 显存的 RTX 3060 上运行 35B 的 Qwen4 MoE 模型：权重放不进显存，就把专家留在内存、只缓存工作集到 VRAM。README 给出了完整的 Strata 引擎参数、不同上下文长度的 K/V 策略，以及预填充和解码的实测速度，适合想在低显存设备上本地部署大模型的开发者参考复现。",
+ "tagline": "在 8GB 显存的 RTX 3060 上跑 35B MoE 模型的实测配置"
+}
