@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合研究长视频生成的研究人员与开发者，以及希望基于腾讯混元模型进行视频生成应用开发的工程师。",
+ "date": "2026-12-09",
+ "features": [
+  "支持文本到视频（T2V）和图像到视频（I2V）生成",
+  "提供 Base 与 Distilled 两种模型，Distilled 仅需 5 步去噪",
+  "支持单事件提示词或多事件有序序列控制",
+  "采用分层 KV 缓存和缓存重计算实现长视频连续生成",
+  "集成 SGLang Diffusion 和 vLLM-Omni 推理后端"
+ ],
+ "intro": "MovieRoll 是腾讯混元团队提出的长视频生成框架，包含从监督训练的 Base 模型到少步蒸馏的 Distilled 模型。其训练与推理设计旨在减少生成过程中的质量退化，支持文本到视频（T2V）和图像到视频（I2V）任务。\n\n框架通过窗口级 teacher forcing 训练 Base 模型，并利用 ODE 初始化和累积长调优（CuLT-DMD）得到 Distilled 模型。推理时采用联合窗口去噪、分层 KV 缓存和缓存重计算来支持连续生成，同时 AnnealCFG 在 Base 模型中减少引导。用户可以用单个提示词或有序事件提示词序列生成视频。\n\n项目提供 Base 和 Distilled 两种模型权重，支持 480p 分辨率，并已集成 SGLang Diffusion 和 vLLM-Omni 后端。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库并创建 Python 3.12 环境：git clone --single-branch https://github.com/Tencent-Hunyuan/MovieRoll.git && cd MovieRoll && conda create -n movieroll python=3.12 -y && conda activate movieroll",
+  "安装依赖：pip install -r requirements.txt && pip install flash-attn --no-build-isolation",
+  "安装 FlashAttention-3（需 Hopper GPU）：git clone --recursive https://github.com/Dao-AILab/flash-attention.git && cd flash-attention/hopper && pip install . --no-build-isolation",
+  "下载模型权重：设置 MODEL=distilled/t2v 并运行 hf download yunyangge/MovieRoll --include \"$MODEL/*\" --local-dir ./ckpts/movieroll",
+  "下载共享 VAE 和文本编码器：hf download tencent/HunyuanVideo-1.5 --include 'vae/*' --local-dir ./ckpts 和 hf download Qwen/Qwen2.5-VL-7B-Instruct"
+ ],
+ "summary": "MovieRoll 是腾讯混元团队提出的长视频生成框架，旨在解决长视频生成中随时长增加而出现的质量退化问题。它支持文本到视频和图像到视频任务，并允许通过单个提示词或有序事件序列控制生成内容。项目提供 Base 和 Distilled 两种模型，后者通过蒸馏减少去噪步数，适合需要连续生成长视频的研究与开发场景。",
+ "tagline": "腾讯混元开源的长视频生成框架，支持单事件与多事件控制。"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合高中生、零基础AI学习者、教师以及希望用初等数学理解大模型原理的开发者。",
+ "date": "2026-12-09",
+ "features": [
+  "中英双语三册教材，覆盖AI基础到LLM数理边界",
+  "用高中向量、概率与不等式推导20条定量结论",
+  "提供300 DPI印刷级PDF免费下载",
+  "Typst源码开放，可本地编译复现",
+  "配套在线互动数学实验站",
+  "包含故事漫画、原理图与分层习题解答"
+ ],
+ "intro": "《AI学》是一套面向高中生和零基础读者的AI通识读本，采用经典高中教材体例，用故事漫画、高中初等数学和人机协作实战讲解Transformer、注意力机制、混合专家、长上下文、多模态生成、智能体、偏好对齐等主题。\n\n中文版分上下两册：上册介绍主流模型谱系、交互机制与人机协作实践；下册用向量、概率与不等式定量推导AI的硬边界，包含20条微定理与工程判据。另有独立英文下册《Foundations of AI》，无需先读上册。\n\n全书提供300 DPI高清PDF免费下载，源码使用Typst编写，并配有在线互动数学实验站。教材内容采用CC BY-NC-SA 4.0协议，排版模板与脚本采用MIT协议。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从Releases页面下载最新三册PDF，或访问在线试读站",
+  "安装Python 3.10+与依赖：pip install typst matplotlib pillow numpy",
+  "编译中文母版：python scripts/build_fast.py",
+  "编译英文下册：python scripts/build_vol2_en.py",
+  "生成印刷级发布版：python scripts/build_release.py"
+ ],
+ "summary": "《AI学》是一套面向高中生和零基础读者的AI通识教材，用高中初等数学和漫画故事讲解Transformer、注意力、混合专家、多模态、智能体等主题，下册还定量推导20条模型边界。适合想系统了解大模型原理但数学背景有限的学生、教师和开发者，提供免费PDF和Typst源码。",
+ "tagline": "面向高中生与零基础读者的AI通识教材，中英双语，含互动实验。"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "希望在自己的机器上统一管理和编排多个 AI 编程 Agent 的开发者，以及已经订阅了 Claude Code、Codex 等 CLI 工具并想充分利用这些订阅的用户。",
+ "date": "2026-12-09",
+ "features": [
+  "Orchestrator 自动拆分任务并分派给不同角色的 Agent",
+  "每个任务在独立 git worktree 中编码，由另一模型审查后合并",
+  "关键操作前请求用户批准，支持按钮式提问和权限卡片",
+  "支持定时任务、cron 和 webhook 触发，可在夜间按配额节奏工作",
+  "Agent 记忆跨任务保留，中断的任务可恢复",
+  "通过插件自定义控件、页面、主题和布局，无需重启即可安装"
+ ],
+ "intro": "Timon 是一个运行在你自己机器上的 Agentic Workstation，用于集中编排多个 AI Agent。它通过你已有的 CLI 订阅（如 Claude Code、Codex、GitHub Copilot 等）驱动 Agent，而不是按 token 计费的 API。\n\n你只需用自然语言描述任务，内置的 orchestrator 会将其拆分为子任务，并分派给合适的 Agent。每个 Agent 有明确的角色（如 Coder、Reviewer、Merger），在独立的 git worktree 中工作，代码经过另一个模型审查后才会合并。所有操作都在一个驾驶舱界面中可见，Agent 在执行推送、发布或删除等关键操作前会向你请求批准。\n\n此外，Timon 支持记忆跨任务传递、任务中断恢复、配额耗尽时自动切换后端、内置浏览器以及语音输入等功能，并可通过插件自定义界面和扩展能力。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 页面下载适用于 Windows、macOS 或 Linux 的安装包",
+  "安装后启动 Timon，使用你已有的 CLI 订阅（如 Claude Code、Codex）登录",
+  "在驾驶舱中用自然语言描述任务，由 orchestrator 拆分并分派给 Agent 执行"
+ ],
+ "summary": "Timon 是一个本地运行的 AI Agent 编排工作站，解决多个 AI 编程助手分散、难以协同的问题。它通过你已有的 CLI 订阅驱动 Agent，由 orchestrator 自动拆分任务并分派给编码、审查、合并等角色，关键操作前会请求你批准。适合希望集中管理多个 Agent 并利用现有订阅的开发者。",
+ "tagline": "在本地编排多个 AI Agent 的桌面工作站"
+}

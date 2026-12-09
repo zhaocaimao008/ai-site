@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个 AI 编程助手、希望在本机统一调度和对比结果的开发者，以及关注本地优先与隐私的用户。",
+ "date": "2026-12-09",
+ "features": [
+  "一键连接 35 个 AI 应用，修改配置前自动生成 .bak 备份",
+  "共享聊天室中 @mention 多个 AI，支持对比回答与 Blind Compare",
+  "滑出式 Git diff 抽屉与原生 GitHub Issues/PRs 面板",
+  "Kanban 一键 Run in Worktree，自动引导 worktree 并带文件锁保护",
+  "共享 USER.md、MEMORY.md、SOUL.md 与 SKILL.md 记忆文件",
+  "支持 MCP 与 A2A v1.0 流式通信，提供桌面应用和 Docker 镜像"
+ ],
+ "intro": "Agent Hub 是一个运行在本机 127.0.0.1:18790 的本地聊天室与工程控制台，用来把 Claude Code、Codex、Cursor、Gemini CLI、Hermes 等多个 AI 工具放进同一个房间协作。它提供 Rust Tauri v2 桌面应用，打开后自动启动本地运行时，无需终端或手动配置服务器；也支持 Homebrew、源码和 Docker 方式运行。\n\n在 Simple 模式下，用户可以通过 Connect Apps 一键连接已安装的 AI 应用，连接前会生成带时间戳的 .bak 配置备份；在聊天中用 @ 提及即可让多个 AI 对比回答、共享记忆或并行工作。Full 模式则开放 35 个外部 MCP 应用、MCP 工具、模型预设、Git diff 与 GitHub Issues/PRs 面板、Worktree 编排、Cron/Watch/Hook 例程以及 A2A 流式通信等功能。项目强调本地优先、零 npm 依赖和零遥测。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载 Windows、macOS 或 Linux 安装包并打开，本地房间会自动启动",
+  "打开 Connect Apps，选择已安装的 AI 工具并点击 Connect Automatically",
+  "重启已连接的 AI 应用，在聊天室输入 @ 向多个 AI 提问",
+  "开发者也可执行 brew install ichikuruma22-star/tap/agent-hub && agent-hub start --open",
+  "或克隆仓库后运行 npm run demo 体验交互式演示"
+ ],
+ "summary": "Agent Hub 把多个 AI 编程工具接入同一个本地私密聊天室，让 Claude Code、Cursor、Codex 等在同一房间中对比回答、共享记忆并协同处理代码任务。它提供自动启动的桌面应用，也支持 Homebrew、源码和 Docker 运行，适合需要在本机统一调度多个 AI 助手、查看 Git 改动与 PR 的开发者。",
+ "tagline": "把多个 AI 编程工具接入同一个本地私密聊天室"
+}

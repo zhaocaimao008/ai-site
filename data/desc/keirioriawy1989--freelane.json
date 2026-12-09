@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望免费使用模型进行编程辅助的开发者、学习编程的学生，以及习惯在 PowerShell 中工作的系统管理员和高级用户。",
+ "date": "2026-12-09",
+ "features": [
+  "13 个模型共用一个 OpenAI 兼容端点，只需切换模型 ID",
+  "在 PowerShell 中直接聊天，支持 /model 切换模型和流式回答",
+  "一条命令完成 OpenCode 安装、配置全部模型并发送测试请求",
+  "提供 /v1/chat/completions 和 /v1/models 接口，支持流式输出",
+  "无需注册和付费，回复一次使用协议即可获得 24 小时访问"
+ ],
+ "intro": "Freelane 是一个面向开发者的免费 AI API 服务，把 13 个模型放在同一个 OpenAI 兼容的端点后面。它不需要注册账号、绑定银行卡或管理密钥，首次使用时回复一次使用协议即可获得 24 小时访问权限。\n\n项目提供两种使用方式：在 PowerShell 窗口中直接与模型对话，或通过一条命令把全部模型接入 OpenCode 终端编程助手。API 遵循 Chat Completions 协议，支持流式输出，现有工具可以按常规方式调用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 PowerShell（Win + R 输入 powershell，或 Win + X 选择终端）",
+  "粘贴并运行：irm https://freelane.pages.dev/i | iex",
+  "选择 [1] 直接在 PowerShell 中聊天，或选择 [2] 配置 OpenCode",
+  "发送第一条消息时回复 Yes 同意使用协议，获得 24 小时访问权限"
+ ],
+ "summary": "Freelane 把 13 个模型聚合到一个兼容 OpenAI 的免费 API 端点，省去注册、绑卡和密钥管理。它适合想零成本调用模型辅助编程的开发者：既可以在 PowerShell 里直接对话，也能一条命令接入 OpenCode 终端编程助手，按需切换模型。",
+ "tagline": "一个兼容 OpenAI 的免费 AI API，聚合 13 个模型"
+}

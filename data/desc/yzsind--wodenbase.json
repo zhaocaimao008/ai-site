@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "需要 MySQL 兼容、又想在同一套数据上兼顾事务与分析查询的开发者；以及希望让 AI agent 通过 SQL、REST 或 MCP 访问业务数据的团队。",
+ "date": "2026-12-09",
+ "features": [
+  "MySQL 兼容：可复用 MySQL 客户端、JDBC 驱动、常见 SQL 和 ROW/FULL binlog 集成",
+  "HTAP 混合负载：在同一数据集上并行执行事务读写与分析查询，支持并行执行和向量化",
+  "原生 AI 检索：内置向量检索、RRF 混合检索，并支持在 SQL 中调用外部模型",
+  "REST 与 MCP 接口：让服务和 AI agent 直接访问数据库引擎",
+  "自动 Zone Maps：默认对持久化用户表启用，帮助符合条件的扫描跳过无关数据块",
+  "在线 schema 变更与可直接查询的备份"
+ ],
+ "intro": "wodenbase 是一个用 Rust 编写的通用数据库，目标是同时支持 HTAP 混合负载、AI agent 场景和 MySQL 兼容。它让事务读写与分析查询跑在同一份业务数据上，应用可以继续复用 MySQL 客户端、JDBC 驱动和常见 SQL。\n\n除了传统数据库能力，它还提供原生全文与向量检索、RRF 混合检索、在 SQL 中调用外部模型，以及 REST 和 MCP 接口，方便服务和 agent 直接访问同一引擎。默认开启的 Zone Maps 可让符合条件的扫描跳过无关数据块，减少手工建索引的负担；在线 schema 变更和可直接查询的备份也降低了运维成本。\n\n当前源码构建的是 1.0.8 公开预览版，定位为功能验证和受控环境评估。README 中的性能数据来自更早的 MyDB 构建，尚未以 wodenbase 名义重新测试。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "wodenbase 是一个 Rust 编写的 MySQL 兼容数据库，面向 HTAP 混合负载和 AI agent 场景。它让事务读写与分析查询共用同一份数据，并内置向量检索、RRF 混合检索、SQL 模型调用以及 REST/MCP 接口，方便服务或 agent 直接访问业务数据。适合想复用 MySQL 生态、又需要检索与混合负载能力的开发者评估使用。",
+ "tagline": "用 Rust 编写的 MySQL 兼容 HTAP 数据库，内置 AI 检索"
+}

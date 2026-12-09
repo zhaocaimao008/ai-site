@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合已经在使用 Claude Code 等 AI 编程代理、希望把会话和自动化任务集中到自有服务器上管理的开发者。",
+ "date": "2026-12-09",
+ "features": [
+  "按项目、主题组织的持久会话，支持并排显示、实时流式输出和工具调用卡片",
+  "工作区、项目、主题三级 CLAUDE.md 与 memory.md 记忆，自动加载并由内置技能维护",
+  "文件浏览与编辑，支持图片、视频、PDF、Markdown、CSV 等多种格式预览",
+  "定时任务、带角色与每日预算的 Agent、Webhook 和统一通知流",
+  "Telegram 桥接，可在手机上继续会话并接收通知",
+  "可选的 Infra、邮件、团队聊天等扩展模块"
+ ],
+ "intro": "Harness Maxxing 是一个自托管的 Web 控制台，用来管理运行在自己服务器上的 AI 编程代理（如 Claude Code、Codex、OpenCode 等）。它把原本待在终端标签页里的会话搬到网页上，按项目和主题组织成多个持久会话，关掉笔记本后仍可从手机或 Telegram 继续。\n\n项目通过一条命令安装到 Ubuntu、Debian、Fedora、Arch、Mac 或 Windows（WSL 2）上，并配有引导式网页配置。它调用官方 Claude Code CLI，使用你自己的 Claude 订阅或 API key，对话和凭据都留在自己的服务器上。除会话外还提供记忆文件、文件浏览、任务看板、定时任务、通知流、Agent 角色等模块，其中部分功能为可选。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Ubuntu、Debian、Fedora、Arch、Mac 或 Windows（WSL 2）上执行安装命令：curl --proto '=https' --tlsv1.2 -fsSL https://get.harness-maxxing.com | bash",
+  "安装完成后打开网页，按引导完成初始配置",
+  "配置自己的 Claude 订阅或 API key，让服务调用官方 Claude Code CLI",
+  "创建项目与主题，开始新的持久会话"
+ ],
+ "summary": "Harness Maxxing 把 Claude Code 等 AI 编程代理的会话从终端搬到自托管网页控制台，按项目和主题保存多个持久对话，关掉电脑后仍能从手机或 Telegram 接着用。它还提供自动加载的记忆文件、文件浏览、定时任务、Agent 角色和通知流，适合希望把 AI 代理工作流集中在自己服务器上管理的开发者。",
+ "tagline": "自托管的 Claude Code 网页控制台"
+}

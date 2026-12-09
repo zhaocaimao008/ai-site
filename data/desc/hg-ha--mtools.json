@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望离线处理图片、音视频和文档的普通用户，以及需要本地模型 API、MCP 工具接入的开发者与 AI Agent 使用者。",
+ "date": "2026-12-09",
+ "features": [
+  "160+ 项图片、音视频、OCR、PDF/Office 文档与开发运维工具，默认本地处理",
+  "本地全模态 AI：对话、视觉 OCR、AI 绘画、AI 视频、语音合成与克隆、AI 音乐",
+  "自动调用 CUDA / DirectML / Apple Metal 硬件加速，免配置 Python 环境",
+  "一键暴露 OpenAI 与 Ollama 双协议本地 API，供第三方客户端调用",
+  "内置 Streamable HTTP MCP 服务，让外部 Agent 调用桌面工具与本地模型",
+  "系统级效率浮窗：剪贴板历史、记事本、定时提醒与全局截图 OCR"
+ ],
+ "intro": "MTools 是一款跨平台开源桌面工具箱，把图片处理、音视频编辑、OCR、文档转换、开发调试与远程连接等 160 多项常用功能集成到一个软件里，文件和数据默认在本机处理，不需要上传到在线网站。\n\n它同时内置本地模型工作台，可直接运行大模型对话、视觉识别、AI 绘画、AI 视频、语音合成与克隆等，并自动调用 NVIDIA CUDA、DirectML 或 Apple Metal 加速，无需自行配置 Python 环境。\n\n面向开发者与 AI Agent，MTools 还能把本地模型暴露为 OpenAI 与 Ollama 双协议 API，并通过内置 MCP 服务让 Claude Code、Cursor 等外部 Agent 调用这些桌面工具。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 或国内镜像下载对应平台的预编译包，无需安装 Python",
+  "Windows 按显卡情况选择标准版、CUDA 版或完整 CUDA 版；macOS 首次打开若提示损坏，执行 sudo xattr -cr /Applications/MTools.app",
+  "启动 MTools，在「本地模型」中下载并加载所需模型",
+  "如需外部调用，进入「本地模型 → 服务设置」开启本地开放 API 服务，默认地址 http://127.0.0.1:11435",
+  "如需 Agent 接入，在「设置 → MCP 服务」启用，默认端点 http://127.0.0.1:8765/mcp"
+ ],
+ "summary": "MTools 把图片处理、音视频编辑、OCR、文档转换、开发调试等 160 多项常用工具收进一个桌面软件，数据默认在本机处理，省去在多个在线网站之间切换和上传文件的麻烦。它还内置本地模型工作台，可离线运行对话、绘画、语音等 AI 能力，并支持把模型开放为 API 或通过 MCP 供 Agent 调用，适合注重隐私、想在本机完成日常处理与本地 AI 尝试的用户。",
+ "tagline": "集成 160+ 工具与本地全模态 AI 的离线桌面工具箱"
+}

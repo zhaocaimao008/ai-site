@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合像素艺术创作者、游戏开发者以及想要在本地运行轻量级图像生成模型的开发者。",
+ "date": "2026-12-09",
+ "features": [
+  "生成 64x64 像素艺术，支持透明背景和自定义调色板",
+  "小模型设计，绘图模型仅 542 MB，可在笔记本上运行",
+  "支持 Windows、Linux 和 macOS，自动选择设备",
+  "提供命令行工具和 Python API",
+  "支持 ComfyUI 自定义节点，可集成到工作流",
+  "可使用 LLM 扩展提示词，提升生成质量"
+ ],
+ "intro": "RD Flow 64 是一个 271M 参数的文本到图像模型，专门用于生成真正的 64x64 像素艺术。它不进行放大或缩小，每个图像都在 64x64 网格上逐像素绘制，并自带调色板和真实透明度。\n\n模型由 Retro Diffusion 开发，绘图模型文件仅 542 MB，可在笔记本电脑上运行。它包含两部分：提示读取器（基于 Qwen3-VL-4B-Instruct 的前 27 层）和绘图模型。提示读取器每个提示运行一次，适合 CPU；绘图模型受益于 GPU，但显存需求很低。\n\n本仓库提供 Windows、Linux 和 macOS 的推理代码，以及提示编写指南。还支持 ComfyUI 自定义节点，方便集成到工作流中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/Retro-Diffusion/rd-flow-64",
+  "创建虚拟环境并激活（根据系统选择命令）",
+  "安装 PyTorch 和依赖：pip install torch --index-url https://download.pytorch.org/whl/cu128（根据 GPU 选择）然后 pip install -r requirements.txt",
+  "运行生成：python generate.py \"A small red health potion in a round glass flask with a cork stopper. ...\""
+ ],
+ "summary": "RD Flow 64 是一个专门生成 64x64 像素艺术的小型文本到图像模型，由 Retro Diffusion 开发。它直接在像素网格上绘制，自带调色板和透明度，无需缩放。模型体积小，可在普通笔记本上运行，适合像素艺术创作和游戏素材生成。仓库提供跨平台推理代码、命令行工具和 ComfyUI 节点，方便开发者集成使用。",
+ "tagline": "271M 参数文本生成 64x64 像素画模型"
+}

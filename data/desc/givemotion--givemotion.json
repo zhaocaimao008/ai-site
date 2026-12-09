@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用 AI 编程助手快速产出动态图形视频的开发者、内容创作者和设计相关团队。",
+ "date": "2026-12-09",
+ "features": [
+  "AI agent 根据自然语言描述编写 HTML/CSS 动画并渲染 MP4",
+  "agent 可预览自己的帧画面并自行修正",
+  "支持按需求局部修改，只改动被要求的部分",
+  "内置十二种视觉风格示例，含 3D、数据图表、像素风等",
+  "零 npm 依赖，MIT 开源可自由 fork"
+ ],
+ "intro": "givemotion 是一个免费开源的代码转视频引擎，面向 Claude Code、Codex、Cursor 等 AI 编程助手。你只需用自然语言描述想要的视频，agent 就会编写 HTML/CSS 动画、预览自己生成的画面、修正问题，最后渲染成 MP4 文件。\n\n它适合制作 launch video、讲解视频、动态图表、竖屏短片、UI 演示和片头等动态图形内容。项目采用 MIT 协议，无需账号、按席位或按视频付费，也没有 npm 依赖，可以 fork 后自行改造。README 展示了 paper-cut、synthwave、isometric、3D explainer 等十二种风格示例。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "givemotion 把视频制作交给 AI 编程助手：你用自然语言描述需求，agent 编写 HTML/CSS 动画、检查预览并渲染出 MP4，适合做产品发布片、讲解视频、动态图表和竖屏短片。它面向 Claude Code、Codex、Cursor 等工具，开源免费，可自行改造。",
+ "tagline": "让 AI 编程助手用 HTML/CSS 写代码、渲染 MP4 视频的引擎"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用 AI 助手跨设备处理日常事务的 iPhone、iPad 和 Mac 用户，以及想了解或二次开发个人 AI Agent 的 Swift 开发者。",
+ "date": "2026-12-09",
+ "features": [
+  "AI 电话代打：通过 Twilio 号码拨打电话，语音 AI 代为沟通，支持实时字幕、接管和通话记录回放",
+  "Main Chat 与 Tasks：持续对话，任务列表展示进行中和待处理事项，可从通知直接批准步骤",
+  "多设备协同：配对 iPhone、iPad 和 Mac，组群聊并 @ 指定设备执行任务，结果返回原聊天",
+  "网页浏览与表单填写：内置浏览器中自动点击、填写和提交，可随时接管操作",
+  "控制其他 App：读取屏幕、点击、滑动和输入，关键操作前默认请求确认",
+  "日历、提醒与定时任务：查询日历和联系人、创建事件和提醒、运行快捷指令，支持定时执行"
+ ],
+ "intro": "Pallas Agent 是一个用 Swift 和 SwiftUI 编写的原生应用，内置适配移动端的 DeepSeek Harness 引擎，让 AI 助手在 iPhone、iPad 和 Mac 上协同工作。每个设备都有自己的 Pallas，你可以通过 Main Chat 持续对话，在 Tasks 中查看任务进展。\n\n它支持 AI 电话代打、网页浏览与表单填写、控制其他 App、管理日历提醒和定时任务，还能在设备内置的 Linux 环境中用 Python 处理表格。多设备之间可以配对、组群聊，通过 @ 提及指定设备执行任务，结果会回到发起任务的聊天中。\n\n模型推理使用你选择的在线服务，支持 ChatGPT、DeepSeek 或 OpenAI 兼容端点，引擎和本地任务在设备上运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 TestFlight 安装应用，并使用 ChatGPT、DeepSeek 或 OpenAI 兼容端点登录",
+  "在 Main Chat 中开始对话，可在输入框切换模型",
+  "如需 AI 电话，在 Settings → Capabilities → AI Phone Calls 中配置 Twilio 号码和 OpenAI API Key",
+  "如需手机控制，在 Settings › Capabilities › Phone Control 中安装插件并按引导完成设置（iOS 27+），或使用 Mac 安装器（iOS 18–26）"
+ ],
+ "summary": "Pallas Agent 是一个运行在 iPhone、iPad 和 Mac 上的个人 AI 助手，用原生 Swift 编写，内置移动端适配的 DeepSeek Harness 引擎。它把日常任务集中到持续对话和任务列表中，可以代打电话、浏览网页填表、操作其他 App、管理日历提醒，还能在多台设备间配对分工，适合希望用 AI 跨设备处理琐事的用户。",
+ "tagline": "跨 iPhone、iPad 和 Mac 的个人 AI 助手"
+}

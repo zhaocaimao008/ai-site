@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用米家智能家居、希望在 Windows 电脑上集中管理设备或接入 AI 助手的用户，也适合想开发插件的开发者。",
+ "date": "2026-12-09",
+ "features": [
+  "按家庭和房间管理设备，通过卡片控制并拖动排序",
+  "将常用设备固定为 Windows 桌面小组件，每台显示器可独立布局",
+  "全屏查看多路摄像头，部分型号支持回看、对讲、截图和录像",
+  "通过 Model Context Protocol 接入 AI 助手控制设备与查询读数",
+  "插件商店支持搜索、安装和管理独立插件"
+ ],
+ "intro": "米家桌面版是一个面向 Windows 10/11 的第三方开源米家客户端，基于 Tauri 2、Rust 和 TypeScript 构建。用户用手机米家 App 扫码登录后，即可在电脑上管理同一账号下的家庭和设备，按家庭与房间查看设备读数、详情，并通过卡片直接控制设备。\n\n除了基础设备管理，它还提供桌面小组件、多路摄像头同屏监控和插件商店。内置的 MCP 服务可让兼容的 AI 助手控制设备、查询读数或启动场景，设备匹配与操作由米家云端处理。项目为独立第三方客户端，与小米或米家无隶属关系。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载安装版（.exe）或便携版（.zip）",
+  "便携版完整解压后运行 mijia-desktop.exe",
+  "打开客户端，用手机米家 App 扫码登录并选择家庭",
+  "从源码运行：git clone https://github.com/ALittlePandaMan/mijia-desktop.git",
+  "cd mijia-desktop && npm ci && npm run tauri -- dev"
+ ],
+ "summary": "米家桌面版把米家智能家居的控制搬到 Windows 电脑上：扫码登录同一账号后，可按家庭和房间查看设备、用卡片控制，并把常用设备固定为桌面小组件。它还支持多路摄像头同屏监控，以及通过 MCP 让兼容的 AI 助手操作设备或查询读数，适合希望在电脑端集中管理米家设备的用户。",
+ "tagline": "Windows 上的开源米家客户端，支持桌面小组件与 MCP"
+}

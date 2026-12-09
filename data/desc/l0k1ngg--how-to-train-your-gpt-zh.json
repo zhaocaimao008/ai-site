@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合有Python基础、想从零理解GPT和Transformer内部原理的开发者与学生，无需机器学习经验。",
+ "date": "2026-12-09",
+ "features": [
+  "12章交互式教程，从分词到推理完整覆盖GPT实现",
+  "28篇专题讲解，深入每项技术的原理与代码",
+  "每行代码都有中文注释，说明作用与原因",
+  "新增中文训练章节，使用中文维基语料和自训练分词器",
+  "提供国内免费GPU一键运行notebook（ModelScope）",
+  "包含LoRA/QLoRA/DPO微调内容"
+ ],
+ "intro": "这是一本从零开始搭建、训练和运行现代语言模型的交互式教程中文版。全书共12章，从环境搭建、分词、嵌入、位置编码讲到注意力机制、Transformer块、完整GPT模型、训练流程和推理，每行代码都有中文注释，解释做了什么以及为什么这样做。\n\n除了正文，还有28篇独立专题讲解，深入剖析RoPE、RMSNorm、SwiGLU、KV cache、AdamW、混合精度等技术，并配有两篇故事式长文串联整个模型。中文版新增了用中文维基语料训练中文分词器的章节，以及在国内免费GPU平台运行的notebook，并补充了国内镜像配置和Qwen、DeepSeek等本土内容。\n\n项目基于MIT协议开源，代码保持原教程原样，适合想真正理解Transformer内部原理的开发者。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/l0K1ngg/how-to-train-your-gpt-zh.git && cd how-to-train-your-gpt-zh",
+  "python -m venv gpt_env && source gpt_env/bin/activate",
+  "pip install -r requirements.txt",
+  "python main.py",
+  "打开 chapters/00_overview.md 开始阅读"
+ ],
+ "summary": "这个项目是一本中文教程，教你从零手写一个GPT模型，涵盖分词、注意力、训练、推理以及LoRA/QLoRA/DPO微调。每行代码都有中文注释，并配有28篇专题讲解深入技术细节。中文版新增了用中文语料训练和国内免费GPU运行方案，适合想真正理解大模型内部原理的开发者学习。",
+ "tagline": "从零手写GPT的中文教程，含中文训练与微调"
+}

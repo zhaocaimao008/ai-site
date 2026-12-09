@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望把 Gemini 网页端接入本地仓库进行代码查看与修改的开发者，以及想为 Claude Code、Cursor 等宿主 Agent 增加零 token 等待子代理的用户。",
+ "date": "2026-12-09",
+ "features": [
+  "默认模式提供 8 个沙箱工具，覆盖工作区快照、代码大纲、搜索、批量读取、git diff、安全补丁、受限执行和回滚",
+  "delegate 模式增加任务领取与完成上报工具，配合 Chrome CDP 编排器让宿主 Agent 自动派发任务",
+  "所有工具调用走官方 Streamable HTTP MCP，不依赖浏览器插件或非官方接口",
+  "修改类操作触发 Gemini 原生 Allow/Deny 确认，并支持原子快照与 rollback_last 回滚",
+  "提供 gemlatch doctor 一键检查网关、delegate 模式、Chrome CDP 和 Gemini Web 就绪状态",
+  "支持通过 install-rule 为 Antigravity、Claude Code、Cursor 写入自动委派规则"
+ ],
+ "intro": "GemLatch 是一个用 Rust 编写的单二进制工具，通过 Google 官方的 Custom MCP Apps / Gemini Apps Developer Mode，把 Gemini 网页端接入本地开发环境。它提供两种模式：默认安全模式下，Gemini Web 可以直接调用 8 个沙箱工具来查看、搜索、修改本地仓库；开启 delegate 模式后，Claude Code、Cursor 或 Antigravity 可以把多文件任务派发给 Gemini Web 执行，等待期间不消耗宿主 token，并返回不超过 3 KiB 的 JSON 报告。\n\n项目依赖官方 MCP 协议，不注入插件，所有工具调用都经过 allowlist 和沙箱约束，修改操作支持原子快照与回滚。使用前需要满足 Google 对 Developer Mode 的账号、区域和语言要求，并通过 HTTPS 隧道暴露本地网关。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台压缩包并解压",
+  "运行 ./gemlatch --root /path/to/your/project --allowlist ./allowlist.toml --key-file ./secret.key 启动网关（端口 3006）",
+  "使用 ngrok http 127.0.0.1:3006 或 cloudflared tunnel --url http://127.0.0.1:3006 暴露 HTTPS 地址，拼接 secret.key 中的密钥得到 https://<your-domain>/mcp/<key>",
+  "在 Gemini Web 中打开 Developer Mode，注册 Custom MCP App 并选择 Streamable HTTP，确认工具数量",
+  "在新对话中 @<Your App Name> 即可让 Gemini 调用工具操作本地仓库"
+ ],
+ "summary": "GemLatch 解决的是让 Gemini 网页端直接参与本地代码工作的问题。它通过官方 MCP 协议把本地仓库的读取、搜索、补丁和回滚能力暴露给 Gemini Web，也可以作为子代理被 Claude Code、Cursor 等宿主调用，派发任务时不占用宿主 token。适合想用 Gemini 网页端辅助仓库操作、或为现有编码 Agent 增加委派能力的开发者。",
+ "tagline": "把 Gemini 网页端变成本地 Coding Agent 或省额子代理"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 ComfyUI 和 MiniMax H3 做 AI 视频生成的创作者与开发者，尤其是显存有限、需要多段续接或 MV 制作的用户。",
+ "date": "2026-12-09",
+ "features": [
+  "多段无缝续接：按时间线对齐分段参数，一键渲染完整成片",
+  "三采高清流程：面向 6GB 显存设计，配合显存管理节点",
+  "音频驱动与多图驱动的一键 MV 制作，支持节拍分镜",
+  "换脸、超分、插帧等视频后期节点",
+  "Director Studio 导演台与 AI Producer Hub 等一体化界面",
+  "提供可直接导入 ComfyUI 的成品三采工作流 JSON"
+ ],
+ "intro": "这是一个面向 MiniMax H3 模型的 ComfyUI 自定义节点包，界面与文档以中文为主。它围绕作者所说的“三采”流程组织，目标是在 6GB 显存的显卡上完成高清视频生成，并配套显存管理相关节点。\n\n功能覆盖多段视频无缝续接、Director Studio 导演台、AI Producer Hub、pin-frame 漂移控制，以及文本与字幕工具。此外还包含换脸、超分、插帧、音频驱动和多图驱动的一键 MV 制作等节点，仓库内提供了可直接导入 ComfyUI 的三采工作流 JSON。\n\n需要注意，MiniMax H3 模型权重、NVIDIA VFX/DLSS/Topaz 引擎与字体不随仓库分发，需按各自许可自行获取；部分节点依赖 ComfyUI-H3-Motion-Context，仓库内已附带一份副本。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "将仓库放入 ComfyUI/custom_nodes/ComfyUI-Banzhang-All",
+  "完全重启 ComfyUI（刷新网页不够）；若 js/ 下文件有改动，再按 Ctrl+F5",
+  "按 requirements.txt 安装 Python 依赖",
+  "从 workflows/ 下载三采工作流 JSON 并拖入 ComfyUI",
+  "按许可自行获取 MiniMax H3 模型权重等外部组件"
+ ],
+ "summary": "这个项目是给 ComfyUI 用的 MiniMax H3 视频生成节点包，重点解决多段视频拼接不连贯、显存不足难以出高清片的问题。它提供多段无缝续接、导演台式分段管理、音频或多图驱动的一键 MV，以及换脸、超分、插帧等后期节点，并附带可直接导入的工作流。适合用 ComfyUI 做 AI 视频、且显卡显存有限的创作者。",
+ "tagline": "面向 MiniMax H3 的 ComfyUI 视频生成节点包"
+}
