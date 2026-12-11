@@ -1,12 +1,12 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "errors": [
-  "mrnote-ai/MRNote: ApiError 402 {\"error\":{\"message\":\"Insufficient Balance (request_id: afee9e1a-8c95-4c19-bcf8-2965a061f8e3)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+  "51bodila/all-uncensored-ai: ApiError 402 {\"error\":{\"message\":\"Insufficient Balance (request_id: bbc04c91-70bc-40fc-bda9-0e1f7437cbea)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
  ],
  "generated": 0,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1455,
+ "repos": 1454,
  "skipped": [],
- "todo": 22
+ "todo": 38
 }
