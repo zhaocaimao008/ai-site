@@ -1,12 +1,12 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "errors": [
-  "51bodila/all-uncensored-ai: ApiError 402 {\"error\":{\"message\":\"Insufficient Balance (request_id: 33225bbc-8dc0-4480-b740-2efc22004eac)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+  "51bodila/all-uncensored-ai: ApiError 402 {\"error\":{\"message\":\"Insufficient Balance (request_id: e7298dbf-1547-4ede-882c-86b83a7416db)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
  ],
  "generated": 0,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1458,
+ "repos": 1460,
  "skipped": [],
- "todo": 68
+ "todo": 89
 }
