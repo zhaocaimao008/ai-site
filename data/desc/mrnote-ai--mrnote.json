@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要把笔记、白板和 Office 文件放在一起协作的团队，以及希望让 AI 直接操作 Office 文件的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "无限画布：页面、文件与可编辑的 Office 窗口和便签、图形并排",
+  "真实 Office 编辑器：文档、表格、演示、PDF 与代码，可读写 Word/Excel/PowerPoint 文件",
+  "数据库与日历：多种视图、表单、关联和自动化",
+  "AI 就地编辑：修改段落、单元格、公式、形状和幻灯片，变更可预览与撤销",
+  "实时协作：共享笔记本，页面、画布和 Office 文件同步编辑",
+  "MCP 支持：让外部 AI 客户端创建、编辑、读取和导出文档与表格"
+ ],
+ "intro": "MRNote 是一个基于开源编辑器构建的一体化 AI 工作空间，把笔记与 wiki、无限画布、数据库、日历，以及可打开和保存真实 Word、Excel、PowerPoint 文件的文档、表格、演示和 PDF 编辑整合到同一处。它由 MR Office 发展而来，本仓库公开了编辑器和前端工作区的源码。\n\n项目强调在画布上直接放置页面、文件和可编辑的编辑器窗口，让文档、表格、演示与 PDF 和便签、图形、SmartArt 并排编辑；数据库支持多种视图、表单、关联和自动化。AI 可以在文件内就地修改段落、单元格、公式、形状和幻灯片，修改前展示变更且可撤销，并可通过 MCP 服务器让 Claude、ChatGPT、Cursor 等客户端读写和导出 Office 文件。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在线试用或下载桌面端：访问 https://mr-note.com/en",
+  "在 Claude Code 中添加 MCP 服务器：claude mcp add mroffice -- npx -y mroffice-mcp",
+  "在 Codex 中添加 MCP 服务器：codex mcp add mroffice -- npx -y mroffice-mcp",
+  "或直接连接托管端点 https://mcp.mroffice.ai/mcp 并登录账号"
+ ],
+ "summary": "MRNote 把笔记、白板、数据库和日历与可编辑的 Word、Excel、PowerPoint、PDF 文件放进同一个工作空间，适合需要在画布上并排处理文档和图表、多人实时协作的团队。它基于开源编辑器构建，并提供 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 客户端直接创建、修改和导出 Office 文件。",
+ "tagline": "集笔记、白板、数据库与 Office 编辑于一体的 AI 工作空间"
+}

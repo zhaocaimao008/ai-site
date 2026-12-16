@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 macOS 上用语音或自然语言操作电脑的开发者与普通用户，也适合想接入自有或第三方模型的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "语音与屏幕输入：实时采集屏幕变化帧和语音转写，边说边开始执行",
+  "任意模型接入：通过 vendor:model 字符串选择 OpenAI、Anthropic、Gemini、OpenRouter、Ollama 等",
+  "流式命令执行：规划模型逐行输出命令，每行完成后立即交给本机执行器",
+  "安全控制：命令经过安全校验，支持确认、暂停和按两次 Esc 停止",
+  "本地语音选项：可用本地 Whisper 服务完成语音转文字，并支持多种语言",
+  "原生 macOS 应用：菜单栏、按住说话快捷键、屏幕伴随指示和四种输入模式"
+ ],
+ "intro": "Freefall 是一个面向 macOS 的语音与屏幕代理工具。它持续采集屏幕画面和麦克风语音，把内容交给规划模型，由模型逐行输出 click、type、press、drag、scroll 等命令，再由本机执行器操作鼠标和键盘。\n\n项目支持 OpenAI、Anthropic、Google Gemini、OpenRouter、Ollama、LM Studio、vLLM 等模型，也支持通过已登录的 Codex CLI 使用 ChatGPT 方案。屏幕采集只发送发生变化的帧，语音转写可选用本地 Whisper 服务；每条命令在执行前都会经过安全校验，按两次 Esc 或触碰鼠标键盘可停止或暂停。\n\n它提供原生菜单栏应用，包含 Dry-run、Background、Drive、Guide 四种模式，也提供命令行入口和无需密钥的演示模式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+  "git clone https://github.com/walidboulanouar/freefall && cd freefall",
+  "make app",
+  "open app/build/Freefall.app",
+  "make demo"
+ ],
+ "summary": "Freefall 是一个 macOS 上的语音与屏幕代理：它读取屏幕变化和语音输入，让模型生成鼠标键盘命令并在本机执行。适合希望用说话方式操作电脑、又不想绑定单一模型服务的用户；可接入 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型，并提供无需密钥的演示模式。",
+ "tagline": "macOS 语音与屏幕操作代理，支持任意模型"
+}

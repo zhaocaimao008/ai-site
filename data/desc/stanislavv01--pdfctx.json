@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要让 AI agent 检索和引用本地文档的开发者，以及使用 Claude、Cursor 等 MCP 客户端的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "将 PDF、Word、PowerPoint、HTML、Markdown 解析为带页码和边界框的章节树",
+  "提供 MCP server 与 REST 接口，供 Claude、Cursor 等 agent 客户端调用",
+  "本地检索，索引阶段无需 LLM 或 API key",
+  "支持逐行读取无边框 SEC 风格表格",
+  "提供导航、搜索、引用和上下文打包工具，并记录每次读取",
+  "附带 FinanceBench 评测脚本与结果"
+ ],
+ "intro": "pdfctx 是一个面向 AI agent 的文档检索工具，支持 PDF、Word、PowerPoint、HTML 和 Markdown。它把文档解析成由段落和表格组成的章节树，每个内容块都带有页码和边界框，方便 agent 定位、引用和打包上下文。\n\n项目提供 MCP server 和 REST 接口，可接入 Claude、Cursor 等 MCP 客户端。索引阶段不需要调用模型，检索在本地完成，README 中给出的全量检索延迟约为 50 ms。它还能逐行读取无边框的 SEC 风格表格，并记录每一次读取。\n\nREADME 中的 FinanceBench 评测显示，使用 pdfctx 的 agent 在 lenient 标准下达到 97% 准确率，与 PageIndex 相同，但索引不依赖 LLM；在全部 84 份文件同时检索时，证据页进入前 10 的比例为 76%。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "pip install pdfctx",
+  "启动本地 MCP server，并在 Claude、Cursor 等 MCP 客户端中配置连接",
+  "将 PDF、Word、PowerPoint、HTML 或 Markdown 文档加入索引",
+  "通过 agent 调用搜索、导航和上下文打包工具进行检索"
+ ],
+ "summary": "pdfctx 把 PDF、Word、PowerPoint、HTML 和 Markdown 文档解析成带页码与边界框的章节树，再通过本地 MCP server 向 AI agent 提供搜索、导航、引用和上下文打包能力。它适合需要让 agent 在本地文档中查找证据并给出引用的场景，索引阶段不调用模型，检索在本地完成。",
+ "tagline": "面向 AI agent 的本地文档检索与 MCP 服务"
+}

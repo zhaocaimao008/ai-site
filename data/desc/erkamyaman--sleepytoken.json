@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合订阅了多个 AI coding agent、夜间有闲置额度，并希望把零散想法自动推进成实际产出的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "从 agent 会话、笔记、TODO 注释和 GitHub issues 中挖掘并排序想法",
+  "由 agent 自动挑选当晚任务，并逐条追问生成 SPEC.md",
+  "多个 coding agent 并行执行，达到限额时自动交接任务",
+  "支持 Claude Code、Codex、Gemini CLI、Grok CLI、Cursor、Copilot CLI 等已安装的 agent",
+  "夜间保持机器唤醒，早上生成 REPORT.md 并支持 replay 回放",
+  "可指定具体任务或 pin 任务，结果保存在本地，不自动发布"
+ ],
+ "intro": "sleepytoken 是一个用 Rust 编写的命令行工具，用来在夜间自动消耗订阅中即将重置的 AI 用量额度。它会读取你本地的 Claude、Codex、Gemini 等 agent 会话记录、Markdown 笔记、TODO 注释和 GitHub issues，对反复出现的想法排序，再由 agent 挑选当晚要做的任务。\n\n每个想法会先被逐条追问并生成 SPEC.md，然后由多个 coding agent 并行执行。某个 agent 达到用量上限时，任务会依据 NOTES.md 交给下一个 agent 接手；窗口重置后原 agent 会回来继续。第二天早上生成一份报告，说明选了哪些任务、完成了什么以及结果保存在哪里。\n\n工具直接复用你已安装的 agent 和登录状态，支持 macOS、Linux 和 Windows，并在夜间保持机器唤醒。它不会自动发布或发送任何内容，结果都保存在本地任务文件夹中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "brew install sleepytoken  # 或 npm install -g sleepytoken / cargo install sleepytoken",
+  "sleepytoken status  # 查看已安装的 agent 和剩余额度",
+  "sleepytoken ideas  # 查看排序后的候选想法",
+  "sleepytoken run --until 07:30  # 开始夜间运行",
+  "sleepytoken report  # 早上查看完成情况和结果位置"
+ ],
+ "summary": "sleepytoken 面向订阅了 Claude、Codex、Gemini 等 AI coding agent 的用户，解决夜间额度重置前剩余用量被浪费的问题。它从本地会话记录、笔记、TODO 和 issues 中整理出你反复提到的想法，自动挑选任务、生成规格并让多个 agent 并行执行，限额时自动交接，早上输出报告。适合想把零散想法在夜间推进成实际产出的开发者。",
+ "tagline": "夜间自动消耗剩余 AI 额度，把笔记里的想法做成项目"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合 10～100 人、希望私有化部署 AI 办公助手的中小企业 IT 或运维人员，以及需要把 AI 接入飞书、钉钉、企业微信的团队。",
+ "date": "2026-12-16",
+ "features": [
+  "单机 Docker Compose 部署，6 容器常驻内存约 730 MiB，无需 K8s",
+  "飞书、钉钉、企业微信三端融合，并提供 Web 工作台与 OpenAI 兼容网关",
+  "多模型厂家直连，支持主备容灾与本地 Ollama",
+  "知识库混合检索与原文溯源，支持部门权限隔离",
+  "通用人工确认（HITL）审批，支持在线修改工具参数与拒绝后重规划",
+  "断网零密钥 Docker 沙箱执行数据分析与文件生成"
+ ],
+ "intro": "CorpDock（企坞）是一个面向 100 人以下中小企业的自托管 AI Agent 办公工作台，后端用 Go 编写，前端为 React，通过 Docker Compose 在单机 2 核 4G 或 4 核 8G 机器上部署，不依赖 Kubernetes。\n\n它把知识库检索、断网沙箱执行、MCP 工具调用、人工确认审批和飞书、钉钉、企业微信三端群聊整合到同一套企业大脑中，并支持 DeepSeek、通义千问、智谱、Kimi、豆包、OpenAI、Claude、Gemini、vLLM 及本地 Ollama 等多模型接入。\n\n项目强调数据与密钥留在企业内网，提供部门级权限隔离、预算熔断、循环上限控制、上下文压缩与恢复，以及 OpenAI 兼容网关，方便对接现有工具。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/corpdock-ai/corpdock.git && cd corpdock",
+  "cp .env.example .env",
+  "docker build -t corpdock/sandbox:latest ./sandbox",
+  "make up（或 docker compose up -d --build）",
+  "打开 http://localhost:3000，在「设置 → 模型管理」填入模型 API Key 或内网 Ollama 地址"
+ ],
+ "summary": "CorpDock 面向 10～100 人的中小企业，解决员工使用个人 AI 工具导致数据外泄、商业企业版席位成本高且生态锁定、重型开源平台部署门槛高的问题。它用单机 Docker Compose 部署一套私有 AI Agent 工作台，把知识库、沙箱执行、人工审批和飞书、钉钉、企业微信三端群聊统一到企业内网，适合希望低成本自托管 AI 办公能力的团队。",
+ "tagline": "面向中小企业的轻量开源企业级 AI Agent 工作台"
+}

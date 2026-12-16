@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望构建生成式 UI、又不愿被固定组件目录限制的前端与 AI 应用开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "模型直接编写 IUI 标记，渲染器将流式输出渲染为实时界面",
+  "UI SDK 提供 55 个入口、367 个部件的行为，按名称懒加载",
+  "DESIGN.md 的 token 转为 CSS 变量，文字说明进入 system prompt",
+  "内置 paper、noir、heritage、signal 四套设计",
+  "支持 state、derive、bind:value 等状态与事件绑定，以及 send() 回传",
+  "提供 playground、React 渲染器、core 包和 Vite + React 脚手架"
+ ],
+ "intro": "Open Intelligent UI 是一个生成式 UI 框架。它不要求模型从预定义组件目录里挑选组件，而是让模型直接编写类 MDX 的 IUI 标记，再由渲染器把流式输出变成可交互界面。\n\n项目把行为与外观分开：UI SDK 提供 55 个入口、367 个部件的行为，模型用布局、SVG 和 CSS 决定界面形态；DESIGN.md 中的颜色、字体、圆角、间距和动效 token 会转成 CSS 变量，其中的文字说明则进入 system prompt，替换 DESIGN.md 即可换主题。界面状态、事件和数据读写都由模型编写，`send()` 可把用户操作回传给模型。\n\n仓库包含 playground、React 渲染器、core 包和动效 skill，并提供 Vite + React 脚手架。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "pnpm install",
+  "pnpm dev",
+  "打开 http://localhost:5173 查看 playground",
+  "npm create open-intelligent-ui@latest my-app",
+  "cd my-app && npm install && npm run dev"
+ ],
+ "summary": "这个项目面向生成式 UI 场景：模型不再从固定组件目录里挑选组件，而是用类 MDX 标记直接描述页面，由渲染器把流式输出变成可交互界面。UI SDK 负责部件行为，DESIGN.md 负责视觉与动效规范，模型据此组合布局、SVG 和 CSS。适合需要灵活界面形态、又希望保留真实组件交互与设计一致性的 AI 应用开发。",
+ "tagline": "不依赖组件目录的生成式 UI 框架"
+}

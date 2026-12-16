@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code 或 OpenAI 兼容 API、希望降低模型调用成本又不想手动切换模型的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "本地 IMR-MODEL 对提示词做难度与任务类型评分，默认不上传",
+  "在 Haiku、Sonnet、Opus、Fable 之间自动选择模型，也支持自定义 OpenAI 风格模型",
+  "支持 Claude Code（imr claude）、OpenAI API 兼容工具、命令行与 Python 库",
+  "可 pin 模型、按任务类型写规则，并用 shadow mode 先观察路由结果",
+  "区分 24 种工作类型，并考虑会话延续与提示词缓存",
+  "提供 imr why、imr report 等命令查看路由原因与统计"
+ ],
+ "intro": "Intelligent Model Router（imr）是一个开源的提示词路由工具。它在本机运行一个小模型 IMR-MODEL，读取你发出的每条提示词，判断任务类型和难度，再把它交给最便宜且能胜任的模型：简单任务走 Haiku，普通 bug 走 Sonnet，难题走 Opus，更复杂的任务走 Fable。\n\n评分默认完全在本地完成，不需要账号，也不会上传提示词；它只改变请求中的模型和 effort，不会改动你的消息、system prompt 或工具。它支持 Claude Code、兼容 OpenAI API 的工具、命令行和 Python 调用，并提供 pin、规则、shadow mode 等控制方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "pip install intelligent-model-router",
+  "imr setup",
+  "imr claude",
+  "imr why"
+ ],
+ "summary": "这个项目解决的是“简单提示词也按最强模型付费”的问题。它在本机用小模型给每条提示词打分，判断任务类型和难度，再自动选择最便宜且够用的模型，同时保留对模型、规则和会话延续的控制。适合日常使用 Claude Code 或 OpenAI 兼容接口、希望在不改变工作方式的前提下降低调用成本的开发者。",
+ "tagline": "本地评分提示词，自动路由到最便宜的可用模型"
+}

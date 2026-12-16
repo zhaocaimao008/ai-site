@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合已有 ComfyUI 环境、希望用开源模型自动完成短视频制作的开发者，以及想为编码 Agent 增加视频生成能力的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "video-director 编排技能：从一句提示词生成故事设定、分镜、关键帧、视频、配音、音乐、字幕与成片",
+  "37 个 Agent Skills，覆盖音频驱动动作、背景抠像、镜头控制、调色 LUT、放大、插帧、字幕等环节",
+  "仅使用开源权重模型，不调用闭源或托管生成 API，模型权重需自行下载",
+  "与 Agent 无关：每个技能为独立文件夹，含 SKILL.md、标准库 Python 脚本与 ComfyUI 工作流",
+  "数据驱动的 70 条路由，可按需求映射到技能、工作流、输入绑定与回退路线",
+  "在故事设定、分镜、花费和关键帧处设置人工审批关卡，并限制重试次数与 GPU 时长"
+ ],
+ "intro": "open-higgsfield-skills 是一套与具体 Agent 无关的 Agent Skills 技能包，共 37 个技能，让 Claude Code、Codex、Cursor 等能读取 Agent Skills 的编码 Agent 像剧组一样协作。核心的 video-director 技能接收一句创意描述，依次拆解为故事设定、分镜、关键帧、视频镜头、配音、音乐、字幕和最终成片，并把每一步交给 ComfyUI 工作流执行。\n\n所有生成都基于开源权重模型，包括 FLUX Klein、LTX-2.x、Qwen-Image-Edit、Wan、SeedVR2、ACE-Step、Chatterbox、Whisper 等。仓库不包含模型权重，需要自备 ComfyUI 服务（本地 GPU、Google Colab 或托管 ComfyUI）并自行下载权重。每个技能是一个包含 SKILL.md、仅用标准库的 Python 脚本和 ComfyUI API 格式工作流的文件夹，路由由数据驱动，共 70 条路线。\n\n项目处于早期社区构建阶段，工作流来自 #OpenSourceHiggsfield 黑客松项目，多数只做过静态检查，尚未在 GPU 上端到端运行；demo 中的路线在 Google Colab GPU 上跑通。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备一个可用的 ComfyUI 服务（本地 GPU、Google Colab 或托管 ComfyUI），并自行下载所需模型权重",
+  "将 skills/ 下的技能文件夹放入你的 Agent 可读取 Agent Skills 的目录（如 Claude Code、Codex、Cursor）",
+  "在 Agent 中调用 video-director 技能，输入一句创意描述，例如 \"a lighthouse keeper finds a message in a bottle\"",
+  "按流程确认故事设定、分镜与关键帧等审批关卡，由 Agent 调度 ComfyUI 完成渲染与成片"
+ ],
+ "summary": "这个项目把视频制作流程拆成一组 Agent 技能，让编码 Agent 根据一句创意自动完成故事设定、分镜、关键帧、视频镜头、配音和字幕，并全部交给自建 ComfyUI 上的开源权重模型执行。适合已有 ComfyUI 环境、想用开源模型做短视频的开发者，以及希望给 Agent 增加视频生成能力的用户。项目仍处早期，多数工作流尚未在 GPU 上端到端验证。",
+ "tagline": "用开源权重模型把一句提示词变成完整短视频的 Agent 技能包"
+}

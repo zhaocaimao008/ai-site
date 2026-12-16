@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望让 AI 代理直接操作云基础设施的开发者，以及使用 Claude Code、Cursor、VS Code 等 MCP 客户端并需要 FFxF 云资源的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "通过 MCP 工具管理 KVM 虚拟机、托管数据库、私有网络、防火墙、负载均衡器和 GitHub Actions runner",
+  "提供 Claude Code、Cursor、VS Code 等客户端的现成配置示例",
+  "支持 API key 与 CI 环境中的短期 OIDC token 认证，并按作用域授权",
+  "目录查询工具（list_regions、list_plans、list_images）无需密钥即可调用",
+  "工具带有只读、破坏性等 MCP 注解，便于客户端在执行前请求确认",
+  "提供 estimate_vm 报价、get_action 异步任务跟踪和资源指标查询"
+ ],
+ "intro": "FFxF MCP server 是加拿大蒙特利尔云服务商 FFxF 提供的远程 Model Context Protocol 服务器，通过 Streamable HTTP 以无状态方式运行在 https://ffxf.net/mcp。AI 代理接入后，可以调用 FFxF API 租用和管理 KVM 虚拟机、托管数据库、私有网络、防火墙、负载均衡器以及 GitHub Actions runner。\n\n该仓库本身不包含服务器源码，也没有需要安装的内容，只记录托管服务的使用方式并提供现成的客户端配置示例。认证使用 FFxF API key（Bearer token），目录类工具无需密钥即可调用；在 CI 环境中也可以改用绑定作用域的短期 OIDC token。\n\nREADME 还说明了代理的使用规范：先读取区域、套餐和镜像目录，创建前用 estimate_vm 报价，异步操作需轮询 get_action，销毁、重装和删除数据库等破坏性操作要先征得用户确认。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 https://console.ffxf.net/account/api-keys 创建 API key，并只授予代理所需的作用域",
+  "在 Claude Code 中运行：claude mcp add --transport http ffxf https://ffxf.net/mcp --header \"Authorization: Bearer ffxf_live_…\"",
+  "或在 Cursor 的 ~/.cursor/mcp.json 中添加 mcpServers 配置，url 为 https://ffxf.net/mcp，headers 中携带 Authorization: Bearer <key>",
+  "VS Code 用户可在 .vscode/mcp.json 中配置 type 为 http 的服务器，并通过 inputs 提示输入 API key",
+  "连接后可先调用 list_plans 验证连通性，该目录工具无需密钥"
+ ],
+ "summary": "这个项目是 FFxF 云平台提供的远程 MCP 服务器，让 AI 代理通过 Model Context Protocol 直接调用云 API，租用和管理虚拟机、数据库、私有网络、防火墙、负载均衡器与 CI runner。仓库只提供托管服务的使用说明和客户端配置示例，无需本地安装；适合希望在 Claude Code、Cursor 等 MCP 客户端中让代理操作云资源的开发者。",
+ "tagline": "FFxF 云平台的远程 MCP 服务器，让 AI 代理管理云资源"
+}

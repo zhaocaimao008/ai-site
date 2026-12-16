@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望把 AI 助手用于日常自动化、又在意数据留在本机或自有服务器的个人用户和开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "每个 bot 拥有独立浏览器和桌面，可实时查看并接管登录或验证码",
+  "支持 once、daily、interval、cron 等计划，以及应用事件和 webhook 触发",
+  "可设置审批级别，风险操作以卡片形式请求确认",
+  "bot 记忆可查看和编辑，支持多个 bot 在同一房间协作",
+  "支持接入已有 AI 订阅、本地模型及 MCP server",
+  "可自托管，数据保存在本机或自选服务器"
+ ],
+ "intro": "dusk bot 是一个桌面应用，把 AI 助手做成联系人：创建 bot、用自然语言交代任务，然后像聊天一样使用。每个 bot 拥有独立记忆和一台自己的电脑，可以浏览网页、操作桌面，并在需要人工确认时停下来询问。\n\n它支持使用你已有的 ChatGPT、Claude 或 Grok 订阅登录，也支持 Gemini、Cursor、GitHub Copilot、OpenRouter 和本地模型；bot、聊天和文件保存在本机或你选择的服务器上。bot 可按计划或事件触发 routine，也能通过 GitHub、Notion、Linear、Stripe、Composio 和 MCP server 连接应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 https://dusk.bot/download 下载 Mac、Windows 或 Linux 桌面应用",
+  "首次运行时登录你已有的 AI 订阅或配置本地模型",
+  "创建一个 bot，用自然语言说明它的工作内容",
+  "在 bot 的 Computer 标签中查看其电脑，必要时点击 Take control 接管",
+  "按需设置 routine、权限和要连接的应用"
+ ],
+ "summary": "dusk bot 是一个本地优先的桌面 AI 助手应用，把多个 bot 作为联系人使用。每个 bot 有独立记忆和可操作的电脑，能按计划或事件执行任务，并在风险步骤前请求确认。它支持用已有 AI 订阅或本地模型驱动，适合希望把日常自动化留在自己设备或服务器上的用户。",
+ "tagline": "用已有 AI 订阅运行多个带记忆和电脑的桌面机器人"
+}

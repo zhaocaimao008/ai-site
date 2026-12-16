@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合需要比较 AI 视频生成成本、选择 API 或订阅方案的开发者、内容创作者和采购决策者。",
+ "date": "2026-12-16",
+ "features": [
+  "按模型、平台、分辨率和时长对比订阅与 API 单条视频价格",
+  "提供本地 MCP server，可接入 MCP 客户端查询价格",
+  "按日期保存 CSV 价格快照，每行含模型、平台链接与核对日期",
+  "提供在线成本计算器、Open API 和浏览器扩展入口",
+  "覆盖 HappyWan、Seedance 2.5、Kling 4.0、Wan 3.0 等多个模型"
+ ],
+ "intro": "这个项目维护一份 AI 视频生成模型的价格索引，覆盖 HappyWan、Seedance 2.5、Kling 4.0、Wan 3.0 等模型，按模型、平台、分辨率和时长对比美国订阅价格与 API 单条视频成本，并附带来源链接和核对日期。\n\n仓库同时提供本地 MCP server，可接入支持 Model Context Protocol 的客户端查询价格；数据以带日期的 CSV 快照形式保存在 data 目录，另有在线计算器、Open API 和浏览器扩展。README 说明数据每日同步，并提示价格可能变化，使用前应核对日期与证据。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "AI 视频生成模型的定价分散在各平台，订阅套餐和 API 计费口径也不一致，难以直接比较。这个项目把 HappyWan、Seedance 2.5、Kling 4.0、Wan 3.0 等模型的价格整理成索引，按模型、平台、分辨率和时长给出单条视频成本，并保留来源链接与核对日期。仓库还提供本地 MCP server 和带日期的 CSV 快照，适合在选型或估算生成成本时参考。",
+ "tagline": "AI 视频生成模型价格索引与 MCP 服务"
+}

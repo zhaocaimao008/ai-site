@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望降低代码库体积和 Agent token 消耗的开发者，以及使用 Claude Code、Codex、Gemini 等编码 Agent 的团队。",
+ "date": "2026-12-16",
+ "features": [
+  "把任意代码仓库重写为更精简的 nano 版本，保留所选行为",
+  "通过插件接入 Claude Code、Codex、Gemini 等编码 Agent，也可直接启动 MCP server",
+  "本地页面选择要保留的能力，支持无人值守端到端运行",
+  "所有改动隔离在 nanolize-runs/<repository>/ 的独立分支，不触碰原 checkout",
+  "提供跨语言、跨领域的示例仓库与检查结果"
+ ],
+ "intro": "nanolize 是一个 Python 工具，用来把已有代码仓库重写为更精简的 nano 版本，同时保留你选择的行为。它面向使用编码 Agent 的开发者：Agent 每次读取、编辑或运行代码都要消耗 token，代码库膨胀会带来认知负担和成本，nanolize 通过重写代码降低这些开销。\n\n安装后，你可以直接在自己已使用的编码 Agent 中调用它，例如 Claude Code、Codex 或 Gemini。运行时会打开本地页面，让你选择要保留的能力并提交；也可以附加参数无人值守地端到端执行。所有工作都在 nanolize-runs/<repository>/ 下的独立分支中进行，不会改动你的 checkout 或当前分支，除非你主动要求，否则不会合并或上传。\n\nREADME 还列出了 23 个跨语言、跨领域的示例仓库，包括 detectron2、accelerate、llama.cpp、react、lz4、httparse、uuid、superjson 等，并给出 token 变化和检查通过情况。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装运行时并确认版本：uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git && nanolize --version",
+  "为编码 Agent 添加插件，例如 Claude Code：claude plugin marketplace add https://github.com/NVlabs/nanolize.git && claude plugin install nanolize@nanolize",
+  "在干净的 Git checkout 旁启动会话并调用：/nanolize:nanolize path/to/repo（Claude Code）或 $nanolize path/to/repo（Codex）",
+  "在打开的本地页面选择要保留的能力并点击 Submit；如需无人值守可附加 scope=all unattended=on",
+  "结束后可用 nanolize stop 关闭残留后台进程"
+ ],
+ "summary": "nanolize 解决的是代码库膨胀带来的问题：编码 Agent 每次读写和运行代码都要消耗 token，仓库越大成本越高。它让你在已有的 Claude Code、Codex 或 Gemini 中调用，把指定仓库重写为精简的 nano 版本，并由你选择要保留的能力。适合希望缩小代码体积、降低 Agent 使用成本的开发者；改动隔离在独立分支，不会影响原仓库。",
+ "tagline": "用编码 Agent 把任意仓库重写为精简版 nano 仓库"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Mac 本地离线进行语音转写、并关注 Apple Silicon GPU 推理性能的开发者与用户。",
+ "date": "2026-12-16",
+ "features": [
+  "手写 Metal 内核在 Apple Silicon GPU 上运行 Cohere Transcribe 2.0 Nano，无需 PyTorch/Core ML/MLX 运行时",
+  "命令行转写 wav、m4a、mp3、flac、aiff 等音频，长录音自动在静音处切分",
+  "支持 8-bit 模型和约 200 MB 紧凑模型，可降低显存占用",
+  "可选导出并运行 Cohere Transcribe 2.0（2.15B）大模型",
+  "支持词级时间戳、强制对齐和可选 Neural Engine 编码器（Nano）",
+  "提供 --verbatim、--timing、--beam 等命令行选项"
+ ],
+ "intro": "cohere-metal 是 Cohere Transcribe 2.0 Nano 的非官方移植版本，用 Swift 和约 1000 行手写 Metal 内核在 Mac 的 GPU 上运行语音识别，运行时不需要 PyTorch、Core ML 或 MLX（除非主动启用 Neural Engine 编码器）。项目提供命令行工具，可读取 macOS 能解码的 wav、m4a、mp3、flac、aiff 等音频，超过 35 秒的录音会在最安静处切分。\n\nREADME 给出的基准显示，在 M5 Pro 上处理 LibriSpeech test-clean 达到 397 倍实时速度、1.77% 词错误率，与 Cohere 官方 PyTorch 代码精度相当且更快。项目还提供 8-bit 和约 200 MB 的紧凑模型选项，以及可选的 2.15B 大模型导出；词级时间戳、强制对齐和 Neural Engine 编码器仅支持 Nano。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/BradleyFarquharson/cohere-metal && cd cohere-metal",
+  "python3 -m venv .venv && .venv/bin/pip install -r tools/requirements.txt",
+  ".venv/bin/python tools/export.py",
+  "swift build -c release",
+  ".build/release/cohere-metal transcribe recording.m4a"
+ ],
+ "summary": "这个项目把 Cohere Transcribe 2.0 Nano 语音识别模型移植到 Mac 的 GPU 上，用 Swift 和手写 Metal 内核实现，运行时无需 PyTorch、Core ML 或 MLX。它提供命令行工具，可直接转写常见音频格式，并给出词级时间戳、量化模型和可选的大模型导出。适合希望在 Apple Silicon 上本地、离线完成语音转写，并关注推理速度与显存占用的开发者和用户。",
+ "tagline": "在 Apple Silicon GPU 上用 Metal 手写内核运行 Cohere 语音转写模型"
+}

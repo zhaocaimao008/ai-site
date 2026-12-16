@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Linux 上使用多张无法通过 CUDA P2P 直连的 NVIDIA/AMD 显卡，并希望运行 llama.cpp、PyTorch 或 vLLM 的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "让不同代际 NVIDIA 显卡直接共享显存，如 Tesla V100 与 RTX 3090",
+  "支持 NVIDIA 与 AMD Radeon 跨厂商显卡协同运行和训练",
+  "提供实验性 NCCL fork，供 CUDA 程序使用",
+  "提供不替换 NCCL 的 CUDA layer 方案",
+  "兼容 llama.cpp、PyTorch、vLLM 等现有程序",
+  "提供按显卡组合选择方案的文档与 AI 辅助安装说明"
+ ],
+ "intro": "VRAMShare 针对 Linux 上 CUDA 无法建立 P2P 连接的显卡组合，例如不同代际的 NVIDIA 显卡、NVIDIA 与 AMD Radeon 混插，以及 Intel Core 平台上的多卡。它通过修改 NVIDIA Linux 驱动、可选的 nvidia-drm 选项或小型 amdgpu 模块，并借助 dma-buf、Vulkan 和实验性的 NCCL fork，让显卡之间直接交换显存数据，而不是绕道系统内存。\n\n项目面向 llama.cpp、PyTorch 和 vLLM 等现有程序，README 称在多数测试的两卡组合上比经系统内存的 NCCL 更快，但并非所有机器都更快；三张以上不同代际显卡、双路 CPU、AM5 芯片组后置显卡等场景可能变慢。项目仅支持 Linux，不支持 Windows 和 WSL2。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认系统为 Linux，并查看 README 中按显卡组合对应的文档，例如 docs/amd.md 或 docs/intel.md",
+  "按文档安装或修改 NVIDIA Linux 驱动；使用 AMD 显卡时还需加载小型 amdgpu 模块",
+  "如需使用实验性 NCCL fork，按 README 说明替换或配置 NCCL",
+  "运行 README 中的检测命令，确认当前显卡组合适合哪种方案",
+  "按对应文档运行 llama.cpp、PyTorch 或 vLLM 进行验证"
+ ],
+ "summary": "这个项目解决 Linux 上多张显卡无法通过 CUDA P2P 直连时，数据只能绕道系统内存的问题。它让不同代际的 NVIDIA 显卡，或 NVIDIA 与 AMD Radeon 显卡直接交换显存，并尽量保持 llama.cpp、PyTorch、vLLM 等程序不变。适合多卡混插、Intel Core 平台或跨厂商显卡的用户，但并非所有机器都更快，且仅支持 Linux。",
+ "tagline": "让 Linux 上无法直连的 NVIDIA/AMD 显卡直接共享显存"
+}

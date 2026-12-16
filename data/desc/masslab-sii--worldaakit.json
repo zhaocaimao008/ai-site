@@ -1,0 +1,26 @@
+{
+ "ai_related": true,
+ "audience": "适合需要评测世界模型、视频生成模型、VLM 或机器人策略的研究者与工程团队，也适合希望接入自有基准或模型的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "统一接口覆盖四类评测任务：视觉理解、媒体生成、交互式世界响应与闭环机器人控制",
+  "协议驱动的解耦集成，模型与基准各自独立适配，新增协议无需改动匹配与执行逻辑",
+  "基准可在自身后端和隔离环境中复用官方模拟器、评测器与 judge，保留官方评测语义",
+  "每次运行保存逐样本预测、评分证据与来源元数据，支持按样本 ID 断点续跑",
+  "提供 catalog matrix 与 suite plan 命令，可在加载权重前检查模型与基准的协议兼容性",
+  "内置多个公开基准与示例配置，支持多 GPU 并行运行模型副本"
+ ],
+ "intro": "WorldAAKit 是 WorldAA（World Artificial Analysis）框架的开源评测工具包，用于统一评估世界模型能力。它把评测划分为四类任务（T1–T4）：世界理解、世界生成与预测、交互式世界响应、动作规划与效用，并对应八个能力维度（C1–C8），覆盖 VLM、Video、GWM、WAM、VLA 五类模型范式。\n\n框架采用协议驱动的解耦设计：模型和基准各自以插件形式独立集成，只要模型实现了基准所接受的协议即可组合评测；执行前会校验兼容性，并在隔离的 Python 环境中运行，基准可复用官方模拟器、评测器与 judge。每次运行都会保存逐样本预测、评分证据和来源元数据，中断后可按样本 ID 自动续跑。\n\n内置基准包括 CV-Bench、Video-MME-v2、VSI-Bench、PhysBench、VBench 2.0、WorldModelBench、Physics-IQ、RoboDojo、RoboTwin 2.0、LIBERO 等，既支持离线评测，也支持通过 rollout 驱动模拟器的闭环评测。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/MassLab-SII/WorldAAKit.git && cd WorldAAKit",
+  "python -m pip install -e .",
+  "worldaakit run --model mock --benchmark mock --output-dir outputs/quickstart",
+  "worldaakit catalog matrix",
+  "worldaakit suite plan --config examples/cv-bench/cosmos3-edge.yaml",
+  "cp -n .env.example .env  # 配置 WORLDAAKIT_DATA 与 WORLDAAKIT_MODELS 路径",
+  "worldaakit suite run --config examples/cv-bench/cosmos3-edge.yaml --preflight"
+ ],
+ "summary": "WorldAAKit 把世界模型评测统一到一套框架下，覆盖视觉理解、视频生成、交互式世界响应和机器人闭环控制四类任务。它用协议把模型与基准解耦，执行前校验兼容性，并在隔离环境中复用官方评测器；运行过程保存逐样本证据，支持断点续跑。适合需要横向比较不同范式模型、或想接入自有基准与模型的团队。",
+ "tagline": "WorldAA 世界模型统一评测工具包，覆盖四类任务"
+}

@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合正在从单机 coding agent 转向多 agent 协作的工程团队，以及希望统一管理 agent 工作流、权限与评估的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "用 Markdown 与 YAML 声明式描述软件工厂，可纳入版本控制",
+  "支持 foreman 与专职 worker 的多 agent 分工，可配置模型与 harness",
+  "通过 automations、webhooks 和 cron 触发任务进入工厂",
+  "Blueprint 用 stages、transitions、gates 以自然语言编排工作流",
+  "runners 定义 Linux、macOS、Windows 隔离沙箱与权限边界",
+  "内置 scorers 与 benchmarks，支持 LLM-as-a-judge 评分和运行回放对比"
+ ],
+ "intro": "Open Factory Spec 是一份开放规范，用于以代码形式描述软件工厂的架构与行为，且不依赖具体运行基础设施。所谓软件工厂，是把多个 agent 集中到一套共享配置中协作产出软件，让团队从各自机器上的零散 agent 设置，转向统一构建、度量和改进 agent 输出。\n\n规范用结构化的 Markdown 和 YAML 文件组织工厂：factory.yaml 定义仓库、默认值、治理与可选的 blueprint；stages 描述各阶段提示词；automations 与 webhooks 定义事件、定时或外部回调触发；workers 定义 foreman 及各类专职 agent；runners 指定 Linux、macOS、Windows 沙箱；skills 存放共享技能；scorers 与 benchmarks 用于 LLM-as-a-judge 评分和回放历史运行做对比。\n\nREADME 强调三个目标：版本化，让工厂配置可评审、可分支对比、可回滚；可复现，便于在项目与团队间共享成熟架构；可改进，通过评分与基准测试用自有数据衡量性能变化。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "当团队从单个 coding agent 走向多 agent 协作时，提示词和技能文件散落各处，难以看清整体流程，也难以判断改动是否带来质量提升。Open Factory Spec 提供一套声明式规范，用 YAML 和 Markdown 描述 worker、触发方式、沙箱环境、治理控制与评估循环，让软件工厂像基础设施即代码一样被版本化、复现和度量。它适合需要统一管理 agent 工作流并持续评估效果的工程团队。",
+ "tagline": "用声明式配置定义多智能体软件工厂的开放规范"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望用语音控制电脑、同时要求数据和模型留在本机的开发者与普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "完全本地运行，支持 macOS、Windows 和 Linux",
+  "语音或文字输入，后台持续监听并显示转录与回复",
+  "Do 模式执行点击、输入、滚动、拖拽、打开应用和按键",
+  "Show me 模式只指向控件并解释下一步，不执行点击",
+  "任务中可打断、纠正或说 stop 取消",
+  "四个组件可组合使用，也可只用点击器"
+ ],
+ "intro": "localdive 是一个完全在本地运行的语音电脑操作工具，定位为 OpenAI Skydive 的开源替代方案，支持 macOS、Windows 和 Linux。它由四个部分组成：决策模型负责选择每一步动作，Deixis 负责指向和点击，VoxCPM 或本地语音负责朗读回复，语言模型负责回答问题；也可以只使用其中的点击器部分。\n\n用户通过语音或文字发出指令，localdive 在后台持续监听，屏幕上显示转录和回复，语音回复可选。任务执行过程中可以打断、纠正或说 stop 取消。它提供 Do 模式执行点击、输入、滚动、拖拽、打开应用和按键等操作，以及 Show me 模式只指示控件位置并解释下一步、不执行点击。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装并启动 Ollama 0.12.11 或更新版本",
+  "运行 npx localdive 或 npm install -g localdive 安装",
+  "运行 localdive setup 并确认模型下载",
+  "运行 localdive up 启动助手",
+  "运行 localdive do \"Open https://github.com/EschatiaLabs/localdive in my browser\" 试用任务"
+ ],
+ "summary": "localdive 让用户用语音或文字指挥电脑完成任务，所有模型都在本机运行，不依赖云端服务。它把决策、点击、语音和语言模型拆成可组合的部分，既能完整执行点击输入等操作，也能只做控件指示。适合重视隐私、希望离线使用语音桌面自动化的 macOS、Windows 和 Linux 用户。",
+ "tagline": "完全本地运行的语音电脑操作助手"
+}

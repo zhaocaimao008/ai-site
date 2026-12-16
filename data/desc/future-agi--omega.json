@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要构建长时运行、可自主推进任务的智能体或智能体团队的开发者，以及希望从 Python 调用或接入已有智能体框架的团队。",
+ "date": "2026-12-16",
+ "features": [
+  "目标驱动的自主执行：给定目标、预算与护栏后自动拆解任务并分派给专家角色",
+  "主动触发与持久运行：支持 webhook、Slack/WhatsApp 事件、定时计划，崩溃后可恢复",
+  "多智能体团队协作：专家角色、同伴协作、结构化辩论、共享预算与实时干预",
+  "Omega Memory 记忆系统：多种可插拔存储，支持可选的重建式记忆",
+  "工具与执行环境：内置连接器、虚拟 MCP 路由，以及隔离的 Docker/浏览器/桌面执行",
+  "多种使用入口：omega CLI、自动更新的 TUI、可视化 Studio，以及 Python 客户端"
+ ],
+ "intro": "Omega 是一个用 TypeScript 编写的开源智能体框架，面向需要持续运行数小时甚至数天的任务。与常见的单次请求—响应式框架不同，它允许给智能体或智能体团队设定目标、预算和约束，由框架自行拆解任务、分派给不同角色的成员，并在遇到阻碍时调整策略。\n\n框架支持按 webhook、Slack/WhatsApp 事件和定时计划主动触发，通过持久化工作流在崩溃后恢复运行；多智能体方面提供专家角色、协作与辩论、共享预算和实时干预。配套的 Omega Memory 支持多种可插拔存储，并内置连接器与 MCP 路由、隔离的 Docker/浏览器执行环境，以及命令行 TUI 和可视化 Studio。\n\n智能体、工具和团队在 TypeScript 中定义，运行需要 Node.js 22.18+；Python 侧可通过 omega-client 调用已启动的智能体服务，或借助适配器接入已有的 Python 框架智能体。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm i -g @future-agi/omega",
+  "omega --version",
+  "npx @future-agi/omega --version（不想全局安装时试用）",
+  "pip install omega-client（从 Python 调用已启动的智能体服务）"
+ ],
+ "summary": "Omega 面向需要长时间持续运行的任务：给智能体或智能体团队一个目标、预算和约束，由它自行拆解任务、分派给不同角色，并按计划或外部事件主动推进。它通过持久化工作流在崩溃后恢复，支持多智能体协作、记忆存储和隔离执行环境，适合构建常驻型自动化智能体，也提供 Python 客户端供已有系统调用。",
+ "tagline": "面向长时运行、自主改进的多智能体团队的开源 TypeScript 框架"
+}

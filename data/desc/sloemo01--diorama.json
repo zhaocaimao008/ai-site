@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 AI agent 做创意编程、游戏美术或程序化场景的开发者，以及想用 Three.js 快速搭建像素风微缩场景的创作者。",
+ "date": "2026-12-16",
+ "features": [
+  "三种视觉风格：pixel（默认）、stroked toon、pixel + stroke",
+  "两种模型来源入口：素材库与自建几何体混合，或全程联网素材、agent 建模",
+  "确定性场景：画面是 t 的纯函数，任意帧可冻结截图并比对",
+  "自由环绕相机、64 色调色板与有序抖动、描边轮廓",
+  "带关节动画的玩具比例角色阵容",
+  "逐实体的帧级 QA 脚本与验证示例"
+ ],
+ "intro": "Diorama 是一套面向 AI agent 的 playbook 与 Three.js 代码工具包，用来制作细节丰富的微缩场景（diorama）。它要求在建第一个 mesh 之前先确定两件事：采用三种视觉风格中的哪一种（pixel、stroked toon 或 pixel + stroke），以及模型来自素材库还是自行建模。\n\n场景被定义为一块底板上的小型舞台：可重置的四分之三视角主相机、自由环绕、64 色带有序抖动的调色板、描边轮廓，以及带真实关节动画的玩具比例角色。整个场景是时间 t 的纯函数，因此任意一帧都可以冻结、截图并比对，截图作为验证证据而非偶然抓拍。\n\nSKILL.md 是工作流与质量标准的来源，references/ 按主题拆分供长会话按需查阅，其余为可直接复制的代码与模板。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm i @sloemo/diorama && npx diorama \"<target>\"",
+  "npx --yes @sloemo/diorama \"<target>\"（不修改 package.json 的一次性安装）",
+  "npx diorama --version",
+  "ls \"<target>\"",
+  "阅读 SKILL.md、references/INDEX.md 与 templates/ 下的设计文档后再开始搭建"
+ ],
+ "summary": "这个项目提供一套给 AI agent 使用的 playbook 和 Three.js 代码工具包，用于搭建像素风微缩场景。它先让使用者确定视觉风格和模型来源，再按固定流程生成带底板、环绕相机、调色板与描边、关节动画角色的场景。由于画面是时间的纯函数，任意帧都能冻结截图做逐帧检查，适合需要可复现、可验证的创意编程与游戏美术场景制作。",
+ "tagline": "用 Three.js 搭建像素风微缩场景的 playbook 与代码工具包"
+}

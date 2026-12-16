@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望自托管内容站点、需要自定义内容类型和 API 的开发者,以及想用 Go 单二进制替代 WordPress 类方案、并关注 AI 爬虫与流量统计的站点运营者。",
+ "date": "2026-12-16",
+ "features": [
+  "可视化页面构建器与带 SEO 检查的文章编辑器",
+  "在后台自定义内容类型,字段可拖拽排序并自动生成编辑表单",
+  "每个内容类型自动提供 REST API、公开内容 API 与 MCP 工具",
+  "无 cookie 分析,单独统计 AI 助手渠道并提供爬虫报告",
+  "基于签名的 WebAssembly 插件与自动更新",
+  "支持 VPS 脚本、Docker Compose 和二进制三种部署方式"
+ ],
+ "intro": "Hatamoto 是一个用 Go 编写的自托管 CMS,以单个 Go 二进制加 Postgres 的形式提供,不依赖 PHP 或 Node,也不需要在核心之外堆叠插件。它把可视化页面构建器、文章编辑器、自定义内容类型、多语言、SEO、缓存、表单、评论、重定向、媒体库、REST API 和 MCP 都做进了核心。\n\n内容类型可以在后台直接创建,字段从列表中选择并拖拽排序,保存后即可通过 REST API 和 MCP 读写,无需写代码或生成代码。分析功能不使用 cookie,并把 AI 助手作为独立渠道统计;爬虫报告会显示哪些 AI agent 抓取了哪些页面,并可按训练、搜索、用户抓取等用途允许或阻止。\n\n插件基于签名的 WebAssembly,支持自动更新。项目提供 VPS 安装脚本、Docker Compose 和二进制三种部署方式,官方说明其已用于生产站点,但插件 SDK 仍处于 v0 阶段,可能在次版本间变化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Linux VPS 上执行:curl -fsSL https://hatamoto.dev/install.sh | sudo sh",
+  "或使用 Docker:git clone https://github.com/Zen-Labs-Corp/hatamoto.git && cd hatamoto && docker compose up",
+  "查看日志中的 setup 地址(docker compose logs hatamoto),打开后创建账号和站点",
+  "用 hatamoto admin-url 获取后台地址"
+ ],
+ "summary": "Hatamoto 是一个自托管的 Go 语言 CMS,把页面构建、内容类型、SEO、缓存、表单、媒体库、REST API 和 MCP 都集成在一个二进制里,配合 Postgres 运行。它适合想摆脱 PHP 与插件堆栈、需要自定义内容类型并对外提供 API 的站点,同时内置无 cookie 分析和 AI 爬虫统计,便于观察 AI 助手带来的访问。",
+ "tagline": "Go 编写的自托管 CMS,内置 AI 分析与 WebAssembly 插件"
+}

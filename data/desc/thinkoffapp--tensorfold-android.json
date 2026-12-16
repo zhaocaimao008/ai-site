@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Android 手机上离线使用大模型、且设备具备 12 GB 以上内存和 Vulkan 1.2 支持的开发者与用户。",
+ "date": "2026-12-16",
+ "features": [
+  "完全离线运行 Qwen4-35B-A3B 模型，无需服务器或云端调用",
+  "基于 Vulkan 的 GPU 推理，MoE 专家按需从存储流式读取",
+  "本地语音识别与文字转语音，无网络回退",
+  "Live Canvas：模型生成的 HTML 页面在聊天旁实时运行",
+  "本地工具调用：定时器、闹钟、日历事件、短信、笔记",
+  "TensorFold Connect：通过 OpenAI 兼容 API 向其他应用或设备共享模型"
+ ],
+ "intro": "TensorFold for Android（应用名为 LocalFrontier）是一个 Android 端离线聊天应用，把 Qwen4-35B-A3B（NVFP4）模型、语音识别和语音回复全部放在手机本地运行，不依赖服务器或云端调用。模型约 47 GB，远超手机内存，因此引擎把常驻权重留在内存，MoE 层只按每个 token 选中的专家从存储读取，并通过 Vulkan compute shader 在 GPU 上执行。\n\n应用提供流式文字聊天、本地语音对话、Live Canvas（模型生成的 HTML 页面在聊天旁实时运行）、代码高亮和本地工具调用（定时器、闹钟、日历、短信、笔记）。它还通过 OpenAI 兼容 API 把本地模型共享给同机其他应用或同一 Wi-Fi 下的设备。\n\n目前是预览版本，仅在 Galaxy Z Fold8 和 Galaxy S26 Ultra 上测试过，需要 12 GB 以上内存、约 49 GB 可用存储和 Vulkan 1.2。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认手机满足要求：12 GB 以上内存、约 49 GB 可用存储、Vulkan 1.2",
+  "从 release 页面下载并安装 APK（应用中显示为 LocalFrontier）",
+  "在应用内点击 Download Model 下载约 47 GB 的模型（默认仅 Wi-Fi，可断点续传）",
+  "可选：在 Settings 中开启 Fast mode，在支持 Hexagon NPU（v81）的 Snapdragon 手机上用 NPU 读取提示词"
+ ],
+ "summary": "这个项目把 35B 参数的 Qwen4-35B-A3B 模型完整放到 Android 手机上运行，提供离线的文字和语音聊天，不经过服务器。由于模型体积远超手机内存，它通过 Vulkan 在 GPU 上执行，并按需从存储读取 MoE 专家权重。应用还支持本地语音、在聊天旁运行模型生成的 HTML 页面、调用手机本地工具，以及通过 OpenAI 兼容接口把模型共享给其他应用。目前仅在两款三星手机上测试过，需要 12 GB 以上内存和约 49 GB 存储。",
+ "tagline": "在 Android 手机上离线运行 Qwen4-35B-A3B 的语音与文字聊天应用"
+}

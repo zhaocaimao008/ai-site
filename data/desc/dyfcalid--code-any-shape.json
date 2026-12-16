@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合需要从图片快速得到可编辑三维模型的研究者与开发者，以及熟悉 Blender 和 Python 的三维建模用户。",
+ "date": "2026-12-16",
+ "features": [
+  "单次前向推理从一张图片生成 GeoFunc 程序",
+  "输出为可编辑代码，修改常量即可改变形状",
+  "GeoFunc 函数式几何语言，覆盖 CAD、网格与程序化建模",
+  "支持从 GLB、glTF、OBJ、STL、PLY、FBX 网格生成程序",
+  "提供命令行工具 cas generate / cas run / cas render",
+  "支持 vLLM 后端批量生成，速度更快"
+ ],
+ "intro": "Code-Any-Shape 是一个 4B 参数的视觉语言模型：输入一张物体图片，模型在一次前向推理中写出 GeoFunc 程序，再由 Blender 执行该程序重建三维形状。与直接输出网格不同，输出的是代码，零件以函数组织、关键尺寸常写成命名常量，改动一个数字即可重新生成形状。\n\nGeoFunc 是嵌入 Python 的函数式几何语言，包含 86 个词、11 个类别，覆盖 CAD 特征、网格建模与程序化操作。项目提供模型权重、推理与评测代码、CAS-Bench 以及 CAS-600K 数据集，并支持从 GLB、OBJ、STL 等网格文件生成程序。\n\n模型在单物体灰色渲染图上训练，其他图片会先做背景转黑、重新取景并转灰的预处理；真实照片在外观和姿态上可能存在差距，README 建议先做灰度重渲染或重建网格再输入。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/dyfcalid/code-any-shape.git && cd code-any-shape",
+  "pip install -e .",
+  "export GEOFUNC_BLENDER=/path/to/blender-5.0.1-linux-x64/blender",
+  "geofunc doctor",
+  "cas generate examples/images/skateboard.png",
+  "cas run outputs/skateboard.py"
+ ],
+ "summary": "这个项目让模型看一张物体图片，直接写出一段 GeoFunc 程序，再由 Blender 执行程序重建三维形状。由于产物是代码而非固定网格，零件和尺寸以函数与常量表达，改一个数值就能重新生成。适合希望从图片快速得到可编辑三维模型、并愿意用代码调整形状的开发者与建模用户。",
+ "tagline": "单张图片生成可编辑的 Blender 三维程序"
+}

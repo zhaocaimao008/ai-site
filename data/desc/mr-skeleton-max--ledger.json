@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合研究长上下文注意力机制、稀疏注意力与 KV cache 压缩的研究者和需要复现论文实验的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "Last-Occurrence 读取规则与永久 KV 删除，使 KV cache 亚线性增长",
+  "跨层中继（B → D → Q）机制，在原始 token 被删除后仍可间接检索信息",
+  "Split-Horizon Scoring 融合 Triton kernel，支持零校准长度外推",
+  "CUDA kernel 绑定与增量解码实现",
+  "论文复现实验脚本（RULER、PG19、FWE/CWE 等）与结果归档",
+  "vLLM 服务集成与并发解码工具"
+ ],
+ "intro": "Ledger 是一个面向长上下文 Transformer 的注意力机制实现，核心思路是让每个 query 只读取局部滑动窗口以及前缀中每种 token 最近一次出现的位置，旧出现位置在 token 再次出现后被永久删除，从而让 KV cache 随上下文长度亚线性增长。\n\n项目包含核心库 pte（可见性区间、Split-Horizon Scoring 的 Triton 融合 kernel、CUDA kernel、增量解码与模型模块）、论文复现实验脚本、结果 JSON 以及单元测试，并提供 Hugging Face 上的 BF16 checkpoint 与论文预印本。README 报告了在 RULER、PG19 和 A100 效率上的实验结果。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Mr-Skeleton-Max/Ledger.git",
+  "cd Ledger",
+  "pip install -e .",
+  "import torch; from pte.visibility import expiry, nocc_x; from pte.kernel import Index",
+  "r_s = expiry(tokens, W=512); index = Index.build(tokens, ...)"
+ ],
+ "summary": "Ledger 针对长上下文 Transformer 中 KV cache 随序列长度线性膨胀的问题，提出一种基于 token 最近出现位置的读取规则：每个 query 只访问局部窗口和每种 token 最近一次出现的位置，旧位置在 token 复现后被永久删除，使缓存增长呈亚线性。项目提供 Triton/CUDA kernel、增量解码、模型模块与论文复现脚本，适合研究长上下文注意力与 KV cache 压缩的开发者。",
+ "tagline": "基于 token 最近出现位置的亚线性 KV-Cache 注意力"
+}

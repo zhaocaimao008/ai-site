@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在 iPhone 上本地运行大模型、关注端侧 AI 与隐私的开发者，以及愿意自行编译并具备付费 Apple Developer 账号的进阶用户。",
+ "date": "2026-12-16",
+ "features": [
+  "完全离线的语音与文字对话，模型、语音识别和语音合成均在设备本地运行",
+  "按需从闪存流式加载 MoE 专家权重，配合 1536 MB 专家缓存控制内存占用",
+  "免提语音对话：回答朗读完毕后自动重新开启麦克风，静音 10 秒后结束",
+  "应用内模型管理：Hugging Face 清单、SHA-256 校验、Wi-Fi 后台断点续传下载",
+  "支持通过 USB 拷贝模型文件夹，并可将 8 位共享矩阵缓存为 tf-resident-q8.bin 以加快加载"
+ ],
+ "intro": "TensorFold for iPhone 是一个在 iPhone 上完全本地运行的语音与文字聊天应用，使用 Qwen4-35B-A3B（NVFP4）模型，不依赖服务器或云端调用。语音识别使用 Apple 的 on-device SFSpeechRecognizer，回答通过 AVSpeechSynthesizer 朗读，模型生成过程中即可开始播报。\n\n应用通过 Metal 引擎按需从闪存流式加载激活的专家权重，并维护一个 1536 MB 的专家缓存，将峰值内存控制在约 4.3 GiB。模型管理支持从 Hugging Face 下载（带 SHA-256 校验和断点续传），也可以通过 USB 拷贝模型文件夹。\n\n目前为预览版本，仅在 iPhone 16 Pro Max（8 GB RAM）上实测；应用代码采用 AGPL-3.0，引擎位于独立仓库并采用 Apache 2.0。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库并查看 ENGINE_PINS.json 中固定的 TensorFold 引擎提交",
+  "使用 Xcode 打开项目并配置 Apple 开发者账号的 com.apple.developer.kernel.increased-memory-limit 权限",
+  "编译并签名应用，安装到 iPhone 16 Pro Max（8 GB RAM）",
+  "在应用内下载 Qwen4-35B-A3B-NVFP4 模型，或通过 USB 拷贝模型文件夹",
+  "打开模型后即可开始离线语音或文字对话"
+ ],
+ "summary": "这个项目把 35B 规模的 Qwen4-35B-A3B 模型搬到 iPhone 上本地运行，提供离线语音和文字聊天，全程不调用服务器。它通过按需从闪存流式加载专家权重、限制专家缓存大小，把内存峰值压在 8 GB 设备可承受的范围内。适合想体验端侧大模型、重视隐私或需要在无网络环境下使用对话功能的开发者和用户，但当前仅在 iPhone 16 Pro Max 上验证，且需要自行编译。",
+ "tagline": "在 iPhone 上离线运行 Qwen4-35B-A3B 的语音与文字聊天应用"
+}

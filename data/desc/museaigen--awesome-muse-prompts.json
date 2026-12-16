@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Muse Image / Muse Video 生成图片和视频的创作者，以及需要提示词数据集的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "按 9 个主题分类整理 Muse Image 与 Muse Video 提示词",
+  "每条提示词附带封面预览图，可跳转官网查看高清结果",
+  "提供结构化 JSON 数据集，便于程序化读取",
+  "支持在官网一键启动提示词生成",
+  "README 提供仓库内浏览与在线画廊两种入口"
+ ],
+ "intro": "这是一个开源的 Muse Image 与 Muse Video 提示词合集，按主题整理成 9 个分类，涵盖时尚特写、自拍 vlog、男友视角、80/90 年代复古、转场换装、电影剧情、舞蹈编排、纪录片风景等方向。每条提示词都配有封面预览图，点击缩略图可在官网查看完整高清结果，并一键启动生成。\n\n仓库同时提供结构化的 JSON 数据集，方便开发者直接读取和复用提示词内容。README 中列出了各主题的提示词数量与简介，并给出仓库内浏览和在线观看的入口。项目采用 MIT 协议开源。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开在线画廊 https://www.museaigen.com/gallery 浏览提示词",
+  "在 README 的 Topic Collections 中选择主题，点击「Browse in Repo」查看仓库内提示词文件",
+  "点击封面缩略图或「Watch Online」在官网查看高清结果",
+  "在官网页面一键启动该提示词进行生成"
+ ],
+ "summary": "这个项目把 Muse Image 和 Muse Video 的提示词按主题整理成合集，覆盖时尚特写、自拍 vlog、复古风格、转场换装、电影剧情等方向。每条提示词都带封面预览，可在官网查看高清效果并一键启动生成，同时提供结构化 JSON 数据，方便开发者直接复用。适合想快速找到可用提示词的创作者，以及需要提示词数据的开发者。",
+ "tagline": "Muse Image 与 Muse Video 的 AI 提示词合集"
+}

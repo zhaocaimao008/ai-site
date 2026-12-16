@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望用语音或文字自动化桌面操作的普通用户，以及需要在本地或自有模型服务上运行桌面代理的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "通过语音或文字控制桌面，执行打开应用、点击、滚动和输入等操作",
+  "支持 ChatGPT（Codex）、Gemini Live、Ollama + Whisper 离线方案及 OpenAI 兼容 API",
+  "跨 macOS、Windows、Linux 平台，提供安装包与源码构建",
+  "支持 74 种语言",
+  "提供权限检查、快捷键唤起、托盘常驻和自动更新设置",
+  "README 说明各模型提供方会接收哪些数据"
+ ],
+ "intro": "Opensky 是一个面向 macOS、Windows 和 Linux 的免费开源 AI 桌面代理。用户可以通过语音或文字下达指令，让它打开应用、指向按钮、点击、滚动并在不同窗口间输入内容。\n\n它支持多种模型接入方式：通过 Codex 使用 ChatGPT 订阅，通过 Gemini Live 实时共享麦克风与屏幕，也可以使用 Ollama 和 Whisper 在本地离线运行。项目提供 74 种语言支持，并附带下载安装包与源码构建方式。\n\nREADME 还说明了各平台的权限设置、快捷键、更新方式和隐私注意事项，例如 Gemini Live 与 MiniCPM Live 会共享麦克风和主屏幕。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台安装包并安装，或按 README 从源码构建",
+  "首次启动可选择 Skip for now，输入 label Hello 和 open downloads 测试本地命令",
+  "在 Settings → Connection 中选择模型与连接方式，语音模型需标记 Voice 或 Live audio + video",
+  "选择 Continue → Check all permissions，按平台授予辅助功能、屏幕录制和麦克风权限",
+  "选择 Start listening 或 Use text only，按 Ctrl + Space 或从托盘选择 Show Opensky 唤起"
+ ],
+ "summary": "Opensky 是一个跨 macOS、Windows 和 Linux 的开源 AI 桌面代理，让用户用语音或文字指挥电脑完成打开应用、点击、滚动和输入等操作。它既可接入 ChatGPT 订阅或 Gemini Live 实时共享屏幕，也能用 Ollama 与 Whisper 在本地离线运行，适合希望以自然语言操作桌面、又在意模型选择与数据去向的用户。",
+ "tagline": "开源 AI 桌面代理，用语音或文字操控电脑"
+}

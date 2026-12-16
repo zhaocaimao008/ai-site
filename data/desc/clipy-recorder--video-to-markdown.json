@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要把视频内容交给 AI agent 处理、整理会议或屏幕录制文档的开发者，以及希望快速检索视频内容的普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "将 YouTube、Loom 链接或本地 MP4/MOV 等视频文件转换为 Markdown",
+  "输出带时间戳的转录文本、关键时间点和对应截图",
+  "支持指定字幕或转录语言，也可使用已有的 .vtt、.srt 或 transcript.json",
+  "提供 --json 输出，便于脚本和 AI agent 读取路径与结果",
+  "无需账号、API key 或上传，转录在本机完成",
+  "支持 Windows PowerShell 与 Unix shell 安装使用"
+ ],
+ "intro": "video-to-markdown 是一个命令行工具，把 YouTube、Loom 链接或本地视频文件转换成一份 Markdown 文档，包含带时间戳的转录文本、关键时间点以及每个关键点的截图。它基于开源 Clipy CLI 实现，输出符合 AREC 格式，方便直接交给 Claude、ChatGPT、Codex、Cursor 等 AI agent 阅读，或提交到文档目录、用 grep 检索。\n\n对于 YouTube 和 Loom 链接，工具只生成转录文档，不下载视频；对于本地视频文件，会在本机完成转录，并保存关键帧截图、transcript.json 和视频副本到同名的 bundle 文件夹中。整个过程无需账号、API key，也不会上传文件。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 18.17 或更高版本",
+  "一次性运行：curl -fsSL https://raw.githubusercontent.com/clipy-recorder/video-to-markdown/main/video-to-markdown | bash -s -- \"https://www.youtube.com/watch?v=<id>\"",
+  "或安装命令：curl -fsSL https://raw.githubusercontent.com/clipy-recorder/video-to-markdown/main/install.sh | bash",
+  "转换本地视频：video-to-markdown ./bug-report.mp4",
+  "需要脚本读取结果时加 --json：video-to-markdown ./demo.mov --json"
+ ],
+ "summary": "video-to-markdown 解决的是 AI agent 无法直接读取视频的问题：输入 YouTube、Loom 链接或本地视频文件，输出一份带时间戳转录、关键时间点和截图的 Markdown。适合把教程、会议录屏、bug 复现视频整理成可交给 Claude、Codex、Cursor 等 agent 阅读或检索的文本资料，全程在本机处理，无需账号和 API key。",
+ "tagline": "把视频转成 AI agent 可读的 Markdown 文档"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合需要批量复刻或改写社交内容的创作者、运营人员，以及希望把内容生产接入 AI agent 工作流的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "粘贴社交平台链接，复刻爆款视频或图文帖",
+  "支持 10+ 平台链接，包括 TikTok、Instagram、YouTube、小红书、抖音等",
+  "内置 200+ 爆款内容模板",
+  "兼容 Codex、Claude Code 等 20+ 个 AI agent",
+  "生成结果保留为可编辑项目，可在编辑器中调整文字、图层和时间线",
+  "支持保存灵感链接，便于后续创作"
+ ],
+ "intro": "Popost 是一个面向 AI agent 的社交内容复刻与创作 Skill。把 Instagram、TikTok、YouTube、X、小红书、抖音、B站等 10 多个平台的链接交给 agent，它会分析参考内容的风格、结构和节奏，再结合你的主题与素材生成新的视频或图文帖。\n\n项目提供 200+ 爆款内容模板，支持 Codex、Claude Code 等 20+ 个 agent。生成结果不是一次性成品，而是可在 Popost 的视频和图片编辑器中继续修改的项目，文字、图层和时间线都能调整，也可以直接让 agent 改。\n\nPopost 强调 post to code：每条内容都由可编辑的元素组成，希望做社交视频和图文像写文档一样简单。项目可本地运行，README 也提供了 npm 安装方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在支持 Skills 和命令行工具的 agent 中发送：npm install -g popost && popost install — help me install Popost and remake viral content.",
+  "安装完成后，向 agent 提供参考链接和创作需求，例如：Reference video: POST_LINK / Use Popost to remake this viral video, following its style, structure, and hook. / My content: YOUR_IDEA",
+  "根据 agent 返回的结果，在 Popost 编辑器中继续调整文字、图层或时间线。"
+ ],
+ "summary": "Popost 解决的是“看到爆款内容后如何快速做出自己的版本”这一问题。它把社交平台链接交给 AI agent，由 agent 分析参考内容的风格与结构，再结合你的主题和素材生成可继续编辑的视频或图文项目。适合需要持续产出社交内容的创作者和运营人员，也适合想把内容生产接入 Codex、Claude Code 等 agent 工作流的开发者。",
+ "tagline": "用 AI agent 一键复刻爆款短视频和图文帖"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想把闲置 Android 手机交给 AI agent 使用、又不想依赖电脑和 ADB 的开发者或高级用户。",
+ "date": "2026-12-16",
+ "features": [
+  "在手机内嵌 Go 服务端,提供 Tailscale、TLS、OAuth 2.0 与 MCP",
+  "支持读取屏幕内容、打开原生应用、查看并回复通知",
+  "提供点击、输入等控制能力,可暂停或撤销全部访问",
+  "支持 Public Funnel 与 Tailnet Only 两种连接范围",
+  "可为指定应用配置通知 webhook,转发新提醒到自定义端点",
+  "提供可选 DroidPod skill,辅助屏幕导航与中断恢复"
+ ],
+ "intro": "DroidPod 是一个 Android 应用,把一台闲置手机变成远程 MCP 服务器。它把 Tailscale、TLS、OAuth 2.0 和 MCP 服务端都打包进 APK,不需要电脑、不需要 root,手机连上 Wi-Fi 后即可独立运行。\n\n配对后,支持远程 MCP(Streamable HTTP + OAuth)的客户端可以读取屏幕、打开原生应用、查看和回复通知,也能执行点击、输入等控制操作。连接方式可选 Public Funnel 或仅限 Tailnet,访问需经过 OAuth 授权,并可在应用内暂停或撤销全部访问。\n\n项目目前处于早期发布阶段,README 说明设备测试只覆盖一台运行 Android 17 的 POCO X3 Pro,并要求使用 Android 9 及以上、arm64 或 armeabi-v7a 的备用手机。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Android 手机上安装 APK(扫描二维码或从 GitHub Releases 下载)",
+  "在应用内完成检查:允许通知、无障碍和通知访问权限,并关闭电池优化",
+  "登录 Tailscale,启用 MagicDNS 与 HTTPS 证书,等待状态变为 LIVE",
+  "把手机的 MCP URL 作为远程连接器添加到客户端,在 DroidPod 同意页面输入六位配对码",
+  "让 agent 调用 phone_status 验证连接,再尝试让它打开计算器并计算 123 × 456"
+ ],
+ "summary": "DroidPod 让一台闲置 Android 手机自己充当远程 MCP 服务器,把 Tailscale、TLS、OAuth 和 MCP 服务端都放进 APK 里,不需要电脑和 root。配对后,AI agent 可以读取屏幕、打开应用、查看和回复通知,也能执行点击输入等操作。适合希望让 agent 操作真实手机、又不想依赖 USB 和 ADB 的场景,但 README 建议使用专用手机并谨慎授予控制权限。",
+ "tagline": "把闲置 Android 手机变成远程 MCP 服务器,让 AI agent 操作真机"
+}

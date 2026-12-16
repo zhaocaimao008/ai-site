@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在个人电脑上使用语音助手、重视隐私与本地运行，并愿意自行配置 Python、Node.js 和 Ollama 的开发者或进阶用户。",
+ "date": "2026-12-16",
+ "features": [
+  "离线唤醒词与 faster-whisper 语音识别，支持免手对话",
+  "本地声纹识别，只响应本人声音，忽略电视、视频和访客",
+  "NVIDIA Nemotron、OpenRouter 免费模型与 Ollama 本地模型自动回退",
+  "桌面悬浮神经球和全屏 HUD，实时显示对话与运行状态",
+  "天气、搜索、提醒、日历、邮件、文件、剪贴板、媒体控制、浏览器自动化等工具",
+  "敏感信息脱敏、操作确认、动作日志及 CSRF/DNS 重绑定防护"
+ ],
+ "intro": "Open Ultron 是一个运行在个人电脑上的语音 AI 助手，基于斯坦福 OpenJarvis 框架构建。它通过离线唤醒词和 faster-whisper 语音识别实现免手操作，并支持 NVIDIA Nemotron、OpenRouter 免费模型以及本地 Ollama 模型作为后备，断网时仍可继续使用。\n\n项目强调隐私与身份识别：首次启动时会学习用户声纹，之后只响应本人声音，忽略电视、视频和访客；所有服务仅监听 127.0.0.1。它还提供桌面悬浮神经球与全息 HUD、天气、搜索、日历、邮件、文件、剪贴板、媒体控制、浏览器自动化等工具，并在执行发送邮件、关机等有副作用的操作前要求确认。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/codeWithNitish01/OpenUltron.git && cd OpenUltron",
+  "uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser --group desktop-native",
+  "cd frontend && npm install && cd ..",
+  "安装并启动 Ollama，然后执行 ollama pull qwen3.5:2b",
+  "在 build.nvidia.com 获取 NVIDIA Nemotron API key，并按 README 后续步骤配置 OmniRoute"
+ ],
+ "summary": "Open Ultron 把语音助手放在你自己的电脑上：离线唤醒词和语音识别负责听，免费云模型与本地 Ollama 模型负责答，断网时也能继续工作。它通过本地声纹只响应本人声音，并让桌面神经球和 HUD 显示对话状态。适合重视隐私、希望免手操作电脑，且能自行配置 Python、Node.js 与 Ollama 的用户。",
+ "tagline": "本地优先的语音 AI 助手，只响应你的声音"
+}

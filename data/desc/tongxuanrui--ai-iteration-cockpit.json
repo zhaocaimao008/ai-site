@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合用 Git 管理代码、希望把 AI 编码助手纳入迭代交付流程的开发者与团队，也适合想先通过离线演示了解流程的普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "按迭代编排需求澄清、方案评审、切片计划与依赖调度",
+  "支持单仓库与多仓库交付，独立切片并行执行",
+  "本地网页处理人工待拍板事项，记录答复与证据",
+  "提交级证据核验，缺少证据或验收失败时阻塞发布",
+  "SQLite 保存状态，支持重启恢复与失败切片重试",
+  "可创建待人工合入的 GitHub PR，并提供命令与 Python 插件适配接口"
+ ],
+ "intro": "AI Iteration Cockpit 是一个面向迭代需求的开源 AI 研发员工脚手架。它把一份需求交给驾驶舱，由规划器生成方案与切片计划，再调度 AI 编码助手在隔离的 Git 工作区中执行，并把构建、部署和功能验收结果关联到候选提交。\n\n项目支持单仓库和多仓库交付，独立切片可并行，有依赖的切片按顺序执行。方案评审、高风险切片和交付确认等环节可在本地网页上人工拍板，验收通过后可创建待人工合入的 GitHub PR。迭代状态、决策和运行记录保存在 SQLite 中，服务重启后可恢复，失败切片可在新工作区重试。\n\n脚手架自带一个可离线运行的 WMS 库位盘点演示，使用 Python 标准库和模拟执行器，便于先了解完整流程再接入自己的仓库。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备 Python 3.11 或更高版本，克隆仓库并进入项目目录：git clone https://github.com/tongxuanrui/ai-iteration-cockpit.git && cd ai-iteration-cockpit",
+  "运行离线演示（macOS / Linux）：python3 -m delivery_orchestrator demo --full --ui --fail-first",
+  "在浏览器打开终端打印的 http://127.0.0.1:端口/，按页面提示完成评审、验收与模拟合入",
+  "接入自己的仓库时先生成配置：python -m delivery_orchestrator init project-setup",
+  "编辑 project-setup/delivery.json、requirement.md 和 plan.json 后启动迭代：python -m delivery_orchestrator run --config project-setup/delivery.json --plan project-setup/plan.json --requirement project-setup/requirement.md --title \"我的第一个迭代\" --ui"
+ ],
+ "summary": "这个项目把一份迭代需求推进到可验收的候选版本：由规划器给出方案和切片计划，调度 AI 编码助手在隔离的 Git 工作区里开发，并把构建、部署和功能验收结果对应到具体提交。方案评审、高风险切片和交付确认等环节留给人在本地网页上拍板，验收通过后可创建待人工合入的 GitHub PR。适合用 Git 管理代码、希望把 AI 编码助手纳入迭代交付流程的开发者，也提供可离线运行的演示便于先了解流程。",
+ "tagline": "编排 AI 编码助手完成迭代开发与验收的开源脚手架"
+}

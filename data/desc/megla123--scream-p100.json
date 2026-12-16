@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "拥有 Tesla P100 等 Pascal 显卡、希望在本地运行大型 MoE 模型的开发者与 homelab 用户。",
+ "date": "2026-12-16",
+ "features": [
+  "在双 Tesla P100 16 GB 上运行 Qwen4-35B-A3B、Inkling 2 Mini、Flash-Next 125B 等 MoE 模型",
+  "提供自研 q4e 与 ink2 引擎，以及移植到 P100 的 strata-split-2 切分引擎",
+  "支持单对话或四对话并发，并给出写作、代码编辑、长提示读取的 tok/s 数据",
+  "提供 OpenAI 兼容 API",
+  "支持 MTP drafter、prompt lookup 和图片输入（按模型与引擎而定）",
+  "包含 2× Tesla M40 与 Hy4 的实验性测试分支"
+ ],
+ "intro": "Scream P100 是一套面向 NVIDIA Tesla P100（Pascal，sm_60）的本地大模型推理方案，目标是在两块 16 GB P100 上运行大型 MoE 模型。项目包含多个引擎：从零编写的 q4e 用于 Qwen4-35B-A3B，ink2 用于 Inkling 2 Mini，以及将 Strata 的全卡切分引擎移植到 P100 的 strata-split-2，用于 Flash-Next 125B、Edge0-145B 等模型。\n\nREADME 给出的数据来自同一台双 P100 机器，涵盖写作、代码编辑和长提示读取等场景，并说明部分模型需要从内存经 PCIe 流式加载专家。项目提供 OpenAI 兼容 API，README 还提到 MTP drafter、prompt lookup、多对话并发和图片输入等能力。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "bash engine-q4e/build.sh",
+  "bash build.sh",
+  "MODEL=q35 bash build.sh",
+  "setup.sh --model qwen4_35b --engine split"
+ ],
+ "summary": "这个项目面向仍在使用 Tesla P100 的本地推理场景，试图让大型 MoE 模型在显存有限的老卡上跑起来。它提供自研的 q4e、ink2 引擎和移植版 strata-split-2，覆盖 Qwen4-35B-A3B、Inkling 2 Mini、Flash-Next 125B 等模型，并给出写作、代码编辑和长提示读取的实测速度。适合想用旧卡搭建本地模型服务、需要 OpenAI 兼容接口的开发者参考。",
+ "tagline": "在两块退役 Tesla P100 上运行大型 MoE 模型的本地推理引擎"
+}

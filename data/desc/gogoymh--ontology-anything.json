@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要把多源异构文件整理成结构化知识图谱的开发者，以及希望为 RAG 或 AI agent 提供可溯源长期记忆的团队。",
+ "date": "2026-12-16",
+ "features": [
+  "支持文本、PDF、Office、HWP、图片、音频、视频等多种输入，按文件魔数路由到 Rust 原生预处理器",
+  "schema-first 抽取，提供 strict、hybrid、auto、open 四种模式",
+  "为每个实体和关系保留字符偏移、页码、单元格、时间戳等溯源信息",
+  "Rust 解析器与符号化校验在输出前验证事实，未通过的事实进入 held 并说明原因",
+  "可切换输出格式：property_graph、JSON-LD、Turtle、Neo4j CSV、GraphML、Mermaid、auto_ontology_mcp",
+  "支持替换抽取策略、证据校验器和模型后端，不锁定单一模型"
+ ],
+ "intro": "Ontology Anything 是一个用 Rust 编写的无状态 CLI 与 HTTP/gRPC 服务，目标是把文本、PDF、Office、HWP、图片、音频、视频等各类文件统一抽取为符合给定 schema 的实体与关系，并生成知识图谱。\n\n项目强调 schema-first 与可验证溯源：每个实体和关系都保留字符偏移、PDF 页码、幻灯片、单元格、帧索引或音视频时间戳等来源信息；模型给出的结论只有在 Rust 侧于引用来源中找到对应证据时才会保留，否则进入 held 并附带原因。输出格式可切换为 property_graph、JSON-LD、Turtle、Neo4j CSV、GraphML、Mermaid 或 MCP 知识库。\n\n它既可以作为命令行工具一次处理整个目录，也可以作为服务通过 HTTP 或 gRPC 接收文件，并支持替换抽取算法、证据校验器和模型后端。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行示例目录抽取：ontology-anything extract examples/mixed/ --offline",
+  "按需指定输出格式，例如 -f property_graph 或 -f json_ld",
+  "通过 --strategy 选择内置抽取策略，或传入自定义脚本路径",
+  "通过 --verifier 选择 exact、fuzzy、off 或自定义校验脚本",
+  "作为服务运行时，通过 HTTP 或 gRPC 端点上传文件"
+ ],
+ "summary": "这个项目解决的是把分散在文档、表格、图片、音视频里的信息整理成结构化知识图谱时，需要拼接多个预处理、提示词、去重和校验脚本的问题。它用一条命令或一个服务端点完成抽取，并让每条事实都带上来源位置，只有能在原文中找到证据的结论才会被保留。适合需要构建可查询、可引用知识库，或为 RAG 与 AI agent 提供长期记忆的场景。",
+ "tagline": "把任意数据转成带溯源的本体与知识图谱"
+}

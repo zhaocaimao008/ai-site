@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Ghidra 做二进制逆向、需要恢复去符号代码中结构体与指针类型的分析人员,以及希望通过 MCP 让编码代理查询结构体信息的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "在 Ghidra 中本地恢复 C/C++ 结构体、指针与 vtable 类型",
+  "通过 MCP 向编码代理提供已保存的结构体查询",
+  "1.7B 量化模型本地推理,无需 API key 或云端 token",
+  "支持多种架构与 Rust 二进制,可对单个函数打补丁或扫描整个二进制",
+  "跨函数合并结构体布局并进行第二遍过程间处理",
+  "提供基于规则的演示流程,无需 GPU、模型下载或 Ghidra"
+ ],
+ "intro": "TypePatch 是一个面向逆向工程的类型恢复工具:它把去符号的二进制文件还原成可在 Ghidra 中查看的 C 结构体,也可以把已保存的结构体通过 MCP 提供给编码代理查询。类型、指针和 vtable 的推断由本地运行的 1.7B 量化模型完成,推理过程不需要 API key 或云端 token。\n\n项目由 Ghidra 插件、本地模型服务和 MCP 服务组成。插件从反编译结果中提取代码、内存访问与调用关系,静态证据标注器提取指针、API、vtable 等线索,模型输出受约束的 JSON 补丁,再由 stitcher 跨调用者与被调用者合并布局并做第二遍过程间处理,最后回写 Ghidra 并重新反编译。\n\nREADME 说明支持 x64、x86、ARM64、ARM32/Thumb-2、MIPS32、PowerPC32、RISC-V 以及 Rust 二进制,并给出了在未见函数上的基准结果。需要注意,类型结果属于预测,使用前应核对指针目标与合并后的结构体。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Elfonie/TypePatchLLM.git",
+  "cd TypePatchLLM",
+  "python agent_setup.py --demo",
+  "python -m pip install https://github.com/Elfonie/TypePatchLLM/releases/download/v2.1.0/typepatch-2.1.0-py3-none-any.whl",
+  "typepatch setup && typepatch serve"
+ ],
+ "summary": "TypePatch 用于处理去符号二进制文件中的类型信息缺失问题:它在本地运行一个 1.7B 量化模型,推断结构体字段、指针和 vtable,并把结果写回 Ghidra,也可以把结构体通过 MCP 暴露给编码代理查询。适合需要离线分析、不想调用云端 API 的逆向工程场景,覆盖多种 CPU 架构与 Rust 二进制。",
+ "tagline": "在 Ghidra 中本地恢复 C/C++ 类型,并可通过 MCP 供编码代理查询"
+}

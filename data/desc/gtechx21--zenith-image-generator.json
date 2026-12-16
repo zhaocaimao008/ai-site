@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要文本生成图片、希望聚合多个图像生成供应商并管理多个 API token 的开发者与普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "多供应商文生图：支持 A4F、Gitee AI、HuggingFace Spaces、ModelScope",
+  "API token 自动轮换：限流后切换下一个 token，并跳过当日已耗尽 token",
+  "可选宽高比：支持 1:1、16:9、9:16、4:3 等比例",
+  "API key 本地加密存储：使用 AES-256-GCM 保存在浏览器本地存储",
+  "OpenAI 兼容接口：接收 OpenAI 格式请求并返回供应商图片 URL",
+  "令牌面板显示活跃与耗尽 token 数量"
+ ],
+ "intro": "Zenith Image Generator 是一个基于 Web 的 AI 图像生成应用。用户在生成界面输入文本提示词并选择供应商，即可得到指定宽高比的图片。项目支持 A4F、Gitee AI、HuggingFace Spaces 和 ModelScope 等多个供应商。\n\n当某个 API token 触发限流时，应用会自动切换到下一个 token，并在当天跳过已耗尽的 token；令牌面板会显示活跃与耗尽的数量。API key 使用 AES-256-GCM 加密后保存在浏览器本地存储中。此外，项目提供 OpenAI 兼容接口，可接收 OpenAI 格式的图像生成请求并返回供应商图片 URL，方便其他工具调用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目提供的安装/下载页面（README 中的 Installation 链接）",
+  "在 64 位 Windows 10 或 11 系统上准备网络连接并完成安装",
+  "启动应用，在生成界面输入文本提示词",
+  "选择供应商与所需宽高比，提交生成请求",
+  "如需供其他工具调用，可使用其 OpenAI 兼容接口"
+ ],
+ "summary": "这个项目提供一个网页端文生图工具，用户输入提示词并选择供应商即可生成指定比例的图片。它聚合了多个图像生成服务，并在 API token 触发限流时自动轮换、跳过当日已耗尽的 token，适合需要同时管理多个密钥、希望用统一界面或 OpenAI 兼容接口调用图像生成能力的场景。",
+ "tagline": "多供应商 AI 文生图 Web 应用，支持令牌轮换与比例选择"
+}

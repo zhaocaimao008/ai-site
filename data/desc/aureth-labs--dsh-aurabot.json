@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "想在 QQ、Telegram 等平台部署个性化聊天机器人的用户，以及希望基于 DeepSeek Harness 开发插件的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "为机器人设定性格和声音",
+  "记住朋友的喜好",
+  "在 QQ、Telegram 等平台聊天",
+  "作为 DeepSeek Harness 插件安装与更新",
+  "提供插件开发文档与 API 手册"
+ ],
+ "intro": "AuraBot 是运行在 DeepSeek Harness 上的跨平台聊天机器人框架，用 TypeScript 编写。你可以为机器人设定性格和声音，让它记住朋友的喜好，并在 QQ、Telegram 等平台与大家聊天。\n\n项目以插件形式接入 DeepSeek Harness，安装时只需在「插件 → 添加插件」中粘贴仓库地址，桌面端无需另装 Git。框架支持按提交检查更新，也可在全局设置中回退到历史发行包。\n\n开发者可基于主仓 v2 分支参与贡献，本地通过 pnpm 安装依赖并启动开发环境，文档中提供了编写第一个插件、搭建开发环境和 API 手册等资料。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 DeepSeek Harness 的「插件 → 添加插件」",
+  "粘贴地址 https://github.com/aureth-labs/dsh-aurabot/archive/refs/heads/v2.tar.gz",
+  "安装并启用 AuraBot V2 开发版",
+  "按文档接入聊天平台或在沙盒中试聊"
+ ],
+ "summary": "AuraBot 是一个运行在 DeepSeek Harness 上的聊天机器人框架，可以给机器人设定性格和声音，让它记住朋友的喜好，并在 QQ、Telegram 等平台参与聊天。它通过插件方式安装，适合想搭建个性化聊天机器人的普通用户，也适合基于该框架开发插件的开发者。",
+ "tagline": "运行在 DeepSeek Harness 上的跨平台聊天机器人框架"
+}

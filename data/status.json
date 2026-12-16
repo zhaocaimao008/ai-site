@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "errors": [
-  "51bodila/all-uncensored-ai: ApiError 402 {\"error\":{\"message\":\"Insufficient Balance (request_id: bbb31bc3-97be-4e24-a36f-aa42e2b571f8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+  "dsAI-Q/h3-tela-Studio: JSONDecodeError Extra data: line 2 column 1 (char 508)"
  ],
- "generated": 0,
+ "generated": 99,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1446,
+ "repos": 1443,
  "skipped": [],
  "todo": 100
 }

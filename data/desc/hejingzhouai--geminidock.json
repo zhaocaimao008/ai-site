@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Apple Silicon Mac 上使用 Antigravity、Codex、Claude Code 或 Cursor 的开发者，希望把局部编码、测试、文档和调研任务交给本机 Gemini.app 后台执行。",
+ "date": "2026-12-16",
+ "features": [
+  "通过原生 Swift AXUIElement 助手在后台操作 Gemini.app，零弹窗复用会话池",
+  "提供 CLI 与零依赖 stdio MCP 服务，支持 dispatch、followup、status 等工具",
+  "支持并发非阻塞状态查询、异步任务与 wait_seconds 防客户端超时",
+  "多账号隔离、防串话、草稿保护与发送确认防重发",
+  "一键接入 Antigravity、Codex、Claude Code、Cursor 等宿主 Agent",
+  "可选 Google Colab 无头 GPU 与 colab-mcp 扩展"
+ ],
+ "intro": "GeminiDock 是一个面向 macOS 的本地子代理桥接工具。它通过 macOS 辅助功能 API（AXUIElement）操作本机已登录的 /Applications/Gemini.app，把编码、写测试、文档和仓内调研等任务在后台投递给 Gemini 的任务模式，并回收项目目录下的 result.md。\n\n项目提供 CLI 和零第三方依赖的 stdio MCP 服务，可接入 Antigravity、Codex、Claude Code、Cursor 等宿主 Agent。它使用预建会话池实现后台复用，支持并发非阻塞查询、同一会话追问、模型切换、多账号隔离和草稿保护，全程不抢前台、不弹窗。\n\n核心功能依赖 Apple Silicon 与 macOS 15+，不支持 Intel Mac 和 Windows；另提供可选的 Colab GPU 扩展。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/hejingzhouai/geminidock.git && cd geminidock && bash install.sh --add-path",
+  "bash scripts/setup-agent.sh --agent all",
+  "在系统设置中为 gemini-ax-helper 和宿主应用开启辅助功能权限",
+  "在 Gemini.app 设置中关联项目父目录，然后运行 geminidock prepare-pool --dir ~/projects --count 2",
+  "bash scripts/doctor.sh"
+ ],
+ "summary": "GeminiDock 解决的是在 macOS 上把本机 Gemini.app 的任务模式当作后台子代理使用的问题。它不抓包、不反代，而是通过系统辅助功能 API 操作已登录的 Gemini.app，把编码、补测试、写文档和仓内调研等任务投递到后台并回收结果文件。项目同时提供 CLI 和 MCP 接口，可接入 Antigravity、Codex、Claude Code、Cursor 等工具，适合希望把局部任务交给本机 Gemini 分担的 Apple Silicon Mac 用户。",
+ "tagline": "把 macOS 本机 Gemini.app 变成后台 CLI 与 MCP 子代理"
+}

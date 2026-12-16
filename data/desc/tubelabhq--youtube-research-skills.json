@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合做 YouTube 内容策划、赛道调研、竞品分析和变现评估的创作者、运营人员，以及希望用 AI agent 自动化调研流程的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "提供赛道发现、赛道验证与赛道观察等调研技能",
+  "生成趋势报告，并拆解视频结构、钩子与节奏",
+  "提供标题公式与缩略图概念等包装类技能",
+  "支持评论与字幕挖掘、竞品与赛道逆向分析",
+  "支持变现风险审计、赞助商寻找与品牌方创作者匹配",
+  "可通过 TubeLab MCP 接入，也可按 README 替换为自有数据源"
+ ],
+ "intro": "这是一组以 Markdown 编写的 AI agent 技能，用于 YouTube 频道与赛道调研。技能覆盖赛道发现、赛道验证、趋势报告、脚本拆解、标题公式、缩略图概念、评论与字幕挖掘、变现风险审计、赞助商寻找等流程，按“赛道侦察、验证、趋势分析、脚本分析、包装、变现”六类角色组织。\n\n每个技能是一段简短的研究工作流，包含专家判断、常见陷阱和报告结构；数据来自 TubeLab MCP，报告中的数字、频道、标题、播放量、异常倍数和日期都来自工具返回。项目可与 Claude Code、Cursor、Codex、ChatGPT、Grok 等支持 Agent Skills 规范的客户端配合使用。\n\n技能本身开源免费，但部分功能依赖 TubeLab 付费数据；README 也说明了如何删除 TubeLab 依赖，改用 YouTube Data API、其他 MCP 或爬虫作为数据源。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx skills add TubeLabHQ/youtube-research-skills",
+  "claude mcp add --transport http tubelab https://public-api.tubelab.net/mcp",
+  "在客户端中完成 TubeLab MCP 的 OAuth 授权",
+  "在对话中调用所需技能，例如 niche-finder 或 trend-report"
+ ],
+ "summary": "这套技能把 YouTube 调研拆成可交给 AI agent 执行的工作流，覆盖找赛道、验证赛道、看趋势、拆脚本、写标题、挖评论、查变现和找赞助商等环节。它适合内容创作者和运营者做选题与竞品分析，也适合开发者把调研流程接入自己的 agent；数据依赖 TubeLab MCP，部分功能需要付费，README 也给出了替换数据源的做法。",
+ "tagline": "面向 AI agent 的 YouTube 调研技能集"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望把个人或团队聊天记录接入 AI 助手进行检索和总结的开发者，以及愿意自行部署、关注数据加密的自托管用户。",
+ "date": "2026-12-16",
+ "features": [
+  "通过 MCP 让 ChatGPT、Claude、Gemini 等 AI 应用列出、读取和搜索聊天消息",
+  "支持 WhatsApp、Telegram、Slack，并通过 mautrix 桥接接入 Discord、Signal、Instagram 等更多平台",
+  "消息、草稿、附件名、语音转写和活动日志在存储时加密，数据密钥由 passkey 解锁",
+  "提供自托管版本，可用 Docker Compose 或 Render、Heroku、DigitalOcean、Codespaces 一键部署",
+  "公开 Go 与 TypeScript 两套加密实现，并交叉测试以保证格式一致"
+ ],
+ "intro": "ConnectChats 是一个用 Go 编写的开源 MCP 服务器，用来把 WhatsApp、Telegram、Slack 等聊天应用连接到 ChatGPT、Claude、Gemini 等 AI 助手。用户可以选择共享哪些会话，然后让助手检索、总结聊天内容，例如找出群聊里被埋没的决定，或起草一条待确认的回复。\n\n项目支持通过 mautrix 桥接接入 Discord、Signal、Instagram、Messenger、X、Bluesky、Google Messages、LinkedIn 和 LINE。消息在存储前会加密：每个用户拥有一个 X25519 数据密钥，服务端只保存公钥，私钥由浏览器生成并用 passkey 包装。仓库公开了加密核心和自托管版本，可用 Docker Compose 或 Render、Heroku、DigitalOcean 等按钮部署。\n\n需要说明的是，这里的加密针对静态存储的文本，并非端到端加密；消息在进入后端内存到被加密之间仍以明文存在，部分桥接器也会保留历史或失败消息的临时表。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "使用 Render、Heroku、DigitalOcean 或 GitHub Codespaces 按钮部署 selfhost/ 版本，或在本地运行 docker compose up",
+  "打开自托管仪表盘并创建 passkey",
+  "在仪表盘中连接聊天应用，例如用二维码登录 WhatsApp、用个人账号登录 Telegram、连接 Slack",
+  "在 ChatGPT、Claude、Gemini 或 Cursor 等 AI 应用中配置 MCP，指向已部署的 ConnectChats 服务",
+  "在 AI 助手中选择要共享的会话，然后检索或总结聊天内容"
+ ],
+ "summary": "ConnectChats 是一个开源 MCP 服务器，把 WhatsApp、Telegram、Slack 等聊天应用接入 ChatGPT、Claude、Gemini 等 AI 助手，让用户选择共享的会话后检索和总结聊天内容。它提供自托管部署方式，并对存储的消息文本做加密，适合希望用 AI 处理聊天记录、又在意数据存放方式的用户。",
+ "tagline": "把 WhatsApp、Telegram、Slack 等聊天接入 AI 助手的开源 MCP 服务器"
+}

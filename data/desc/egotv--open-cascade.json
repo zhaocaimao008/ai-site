@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "想在本地搭建实时语音对话或语音 Agent 的开发者，以及希望自托管语音通话、避免依赖云端 API 的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "全本地运行的语音到语音通话链路，覆盖 VAD、轮次检测、STT、LLM 回复与 TTS",
+  "一条命令 `./up.sh` 自动安装依赖、选择模型精度并启动全部服务",
+  "支持 Apple Silicon（MLX）与 NVIDIA GPU（vLLM）两种本地推理后端",
+  "通过 `.env` 可替换 TTS、STT、房间服务和模型端点，接入托管服务",
+  "提供浏览器通话页面，输入 prompt 即可发起实时语音对话",
+  "附带 Gemma 4 31B Persona-Voice 微调模型及 GGUF 权重"
+ ],
+ "intro": "open-cascade 是一个开源的语音到语音（speech-to-speech）对话项目，目标是提供 GPT-Live 的本地替代方案。它把整条链路拆成可替换的组件：LiveKit 负责房间与 WebRTC 传输，NVIDIA Parakeet 做语音识别，Gemma 4 31B 微调模型生成回复，Breeze TTS 2 负责合成语音，全部可在自己的 Mac 或 GPU 上运行。\n\n项目提供一条命令的启动脚本 `./up.sh`，会自动准备环境、按机器内存选择模型精度、启动模型服务、语音服务和房间服务，然后在浏览器里输入 prompt 即可发起通话。各环节也能通过 `.env` 换成 Cartesia、Deepgram、LiveKit Cloud 或任意 `/v1/chat/completions` 接口。README 还给出了与 GPT-Live 的盲测通话对比数据，以及不同硬件配置下的运行方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/egotv/open-cascade && cd open-cascade && ./up.sh",
+  "首次运行按提示确认许可协议，脚本会自动安装 uv、livekit-server 并下载模型与语音组件",
+  "打开 http://127.0.0.1:8080，粘贴 prompt 后点击 Call 开始通话（建议戴耳机）",
+  "如需在脚本中自动接受许可，可运行 ACCEPT_LICENCES=1 ./up.sh"
+ ],
+ "summary": "open-cascade 把语音识别、大模型回复和语音合成串成一条可在本机运行的实时通话链路，用 LiveKit 处理音频传输，默认使用 Gemma 4 31B 微调模型和本地 TTS。它适合想自托管语音对话、或需要替换云端语音服务组件的开发者，一条命令即可在 Mac 或 NVIDIA GPU 上启动整套服务。",
+ "tagline": "全本地开源语音对话栈，一条命令跑通实时通话"
+}

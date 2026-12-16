@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望快速把想法变成可运行界面原型、又不想依赖云端订阅的开发者与产品设计人员；也适合希望用本地模型或自有 API Key 控制成本的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "本地优先桌面应用，支持 macOS、Windows、Linux，项目文件保存在本机",
+  "BYOK 接入 OpenAI、DeepSeek、Ollama 等模型，也可使用本地模型",
+  "从提示词或截图生成可运行的 React / Next.js / Expo 项目",
+  "元素级 Local Edit：定位组件文件与行号，做局部样式或 AI 修改，无需整页重生成",
+  "本地沙箱与自愈机制，支持依赖安装和实时预览",
+  "基于 Git 的本地版本快照，可回退历史版本"
+ ],
+ "intro": "LiorUI 是一款本地优先的 AI 代码设计桌面应用，支持 Web、Desktop 和 Mobile 三类界面原型。用户输入提示词或截图后，它会生成可运行的 React / Next.js / Expo 项目，而不是 HTML、图片或私有格式。\n\n工具本身免费，模型调用采用 BYOK 方式，可接入 OpenAI、DeepSeek、Ollama 或其他 OpenAI 兼容服务；项目文件保存在本地磁盘，数据存放在本地 SQLite 数据库，并支持基于 Git 的本地版本快照。\n\n它定位为快速原型与设计迭代工作区，而非 Claude Code、Cursor 这类编码代理的替代品：先快速得到可运行、可编辑的原型，再回到常用编辑器中继续开发。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS 安装：brew update && brew install --cask blue-idea/tap/liorui",
+  "Windows / Linux 从 Releases 下载对应安装包或二进制文件",
+  "首次运行选择平台（Web / Desktop / Mobile）与模型提供方",
+  "描述想要的产品，生成项目后在本地编辑器中继续修改",
+  "构建 React / Next.js / React Native 项目需本地已安装 pnpm，Expo 项目需配置好 Expo 环境"
+ ],
+ "summary": "LiorUI 是一款本地优先的 AI 界面生成桌面工具，把提示词或截图转成可运行的 React、Next.js 或 Expo 项目。它不依赖云端工作区，项目文件保存在本机，模型可自带 Key 或使用 Ollama 本地模型。适合想快速做出可编辑原型、又希望控制成本与数据位置的开发者。",
+ "tagline": "本地优先的 AI UI 生成桌面工具，输出可编辑的 React 项目"
+}

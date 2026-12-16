@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地生成歌曲的音乐创作者、开发者，以及需要文本到音乐能力的应用集成者。",
+ "date": "2026-12-16",
+ "features": [
+  "从文本描述和可选歌词生成整首歌曲，最长 10 分钟、48 kHz 立体声",
+  "支持 30 种语言演唱或纯器乐，并采用流式输出",
+  "支持 Apple silicon、NVIDIA、AMD、Vulkan 和 CPU，最低可到 8 GB 显存",
+  "可用 ABC notation 生成并编辑旋律与和弦，支持移调、八度调整和翻唱",
+  "提供桌面应用、网页、命令行、HTTP API 服务和 agent skill",
+  "内置 200 个示例，可预览和编辑生成计划并保存为 JSON"
+ ],
+ "intro": "ACE Music V1 Flash 是 ACE Music v1 面向本地推理的版本。它基于 Qwen3.5 2B 改造为 looped transformer，配合 DiT 与音频解码器，支持 MLX、PyTorch/vLLM 和 C++ 后端。项目提供桌面应用、网页、命令行、HTTP API 服务和 agent skill 等多种使用方式。\n\n模型可以根据一段描述和可选歌词生成最长 10 分钟、48 kHz 立体声的完整歌曲，支持 30 种语言演唱或纯器乐。README 称其采用流式生成，在 RTX 5090 上约 4.4 秒、M5 Max 上约 10.7 秒即可听到第一段音频，3 分 40 秒的歌曲约 55 秒完成。\n\nFlash 还可以先用 ABC notation 写出旋律与和弦，允许用户修改乐谱、移调或翻唱已有歌曲，并支持在生成音频前预览和编辑计划参数。项目提供 macOS、Windows、Linux 安装包以及终端安装脚本，首次运行会自动选择 GPU 配置并下载模型。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应系统的安装包，或使用 README 中的 install.sh / install.ps1 脚本安装",
+  "首次启动时让程序自动选择 GPU 配置并下载模型",
+  "运行 `acemusic examples` 查看内置示例",
+  "运行 `acemusic run --example 009 -o duet.flac` 生成示例歌曲",
+  "运行 `acemusic run \"your description of the song\" --lyrics-file lyrics.txt -o song.flac` 生成自定义歌曲，并打开 http://127.0.0.1:23765 查看页面"
+ ],
+ "summary": "ACE Music V1 Flash 是一个可在本地运行的文本生成整首歌曲模型，基于改造为 looped transformer 的 Qwen3.5 2B，并搭配 DiT 与音频解码器。它支持用描述和歌词生成最长 10 分钟的立体声歌曲，采用流式输出，适合希望在自己电脑上生成音乐、编辑乐谱或集成文本到音乐能力的用户。",
+ "tagline": "在本地电脑上从文本生成整首歌曲的流式音乐模型"
+}

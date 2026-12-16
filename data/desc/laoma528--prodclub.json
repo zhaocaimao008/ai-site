@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "想了解或使用 ChatGPT Plus/Pro 代充服务的国内用户，以及需要核对开通条件和售后流程的人。",
+ "date": "2026-12-16",
+ "features": [
+  "说明 ChatGPT Plus/Pro 代充的开通条件与账号限制",
+  "提供支付宝/USDT 付款、优惠码使用和下单流程指引",
+  "解释 Session 的获取方式与安全注意事项",
+  "给出 Plus 与 Pro 套餐的选择建议",
+  "整理订单找回、退款、质保和 Codex 接码等常见问题"
+ ],
+ "intro": "ProdClub 是一个面向国内用户的 ChatGPT Plus/Pro 第三方代充服务说明仓库，内容主要是开通条件、套餐选择、下单步骤、Session 提交方式、订单售后与常见问题。\n\nREADME 说明该服务通过支付宝或 USDT 付款，充值到用户本人的 ChatGPT 账号，不提供账号密码，只需提交一次 Session；同时列出个人账号、已有订阅、iOS 宽限期、团队账号等不同情况的处理方式，以及 Plus 与 Pro 的选用建议。\n\n仓库本身是服务指南和教程文档，不是可安装运行的软件项目。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份关于 ChatGPT Plus/Pro 代充服务的说明文档，重点讲清楚哪些账号可以开通、支付宝付款后如何提交 Session、Plus 与 Pro 怎么选，以及订单、退款和售后如何处理。适合想在国内为本人账号开通付费订阅、需要先确认条件和风险的用户阅读，仓库本身不包含可运行的程序。",
+ "tagline": "ChatGPT Plus/Pro 支付宝代充开通指南"
+}

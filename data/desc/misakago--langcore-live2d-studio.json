@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想体验 Live2D 风格角色动画、面捕交互的普通用户，以及需要研究或二次开发 WebGL2 动画工作台的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "WebGL2 网格变形与 Physics3 物理效果",
+  "MediaPipe 本地面部追踪，支持 52 项 ARKit 面部信号",
+  "角色选择、表情切换、口型与参数手动调节",
+  "快照 PNG、造型数据导出与全息卡离线 HTML 导出",
+  "支持桌面端与移动端操作，提供桌宠模式",
+  "可构建离线静态产物并部署到 Cloudflare Workers"
+ ],
+ "intro": "LangCore Live2D Studio 是一个基于 WebGL2 的动画与本地人脸捕捉工作台，提供在线公益站和可本地运行的源码。项目以语核酱为例，展示如何从一张设定图拆出 47 个图层，并在浏览器中完成网格变形、物理效果和表情切换。\n\n工作台支持 MediaPipe 本地追踪 52 项面部信号，可尝试转头、眨眼、微笑和口型变化；同时提供手动参数调节、图层与物理面板、快照导出、造型导出以及全息卡离线 HTML 导出等功能。项目还包含角色胶囊、AI 娘合集和社区创作演示，方便直接试玩不同角色。\n\n源码使用 TypeScript 编写，可构建为 100% 离线自包含的静态产物，并支持部署到 Cloudflare Workers Static Assets。README 还提供了角色制作流程、Agent Skill、绑定指南和 FAQ 等文档。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm install",
+  "npm run dev",
+  "npm run build",
+  "npm run deploy"
+ ],
+ "summary": "这个项目把 Live2D 风格的角色动画和本地人脸捕捉放进浏览器工作台：打开摄像头后，角色可以跟随转头、眨眼和微笑，也能手动调节表情、口型、图层与物理参数。它适合想直接试玩角色动画的普通用户，也适合研究 WebGL2 渲染、MediaPipe 面捕和角色拆件流程的开发者。",
+ "tagline": "开源 WebGL2 动画与本地面捕工作台，让 Live2D 角色跟随面部动作。"
+}

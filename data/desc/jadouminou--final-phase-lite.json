@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code 或 OpenCode 制作视频的创作者和开发者，尤其是希望实时查看 AI 编辑过程、精确指出修改位置并控制成本的人。",
+ "date": "2026-12-16",
+ "features": [
+  "实时显示 Claude Code / OpenCode 的每一步操作、计划清单和卡住警告",
+  "无需渲染即可播放 HyperFrames 视频，支持逐帧浏览和场景时间轴",
+  "在暂停画面上圈选元素并输入修改说明，自动附带时间点和对应代码位置",
+  "显示每次对话与备注的 token 用量和费用，以及 Claude 套餐额度使用情况",
+  "支持 OpenCode 免费模型和本机 Ollama 模型，本地模型可零成本编辑",
+  "修改后预览自动刷新并保持在同一时间点"
+ ],
+ "intro": "Final Phase Lite 是一个本地运行的浏览器窗口，用来配合 Claude Code 或 OpenCode 制作视频。它解决三个问题：AI 编辑时看不到进度、必须渲染后才能看到成片、以及用文字描述修改点不够精确。\n\n窗口会实时显示 AI 的每一步操作和计划清单，并在长时间无动作时给出提示；对于 HyperFrames 视频，可以直接从源文件播放预览，支持逐帧查看和场景时间轴，AI 保存修改后预览会自动刷新到同一时刻。暂停画面后可以圈选或点击某个元素并输入修改说明，AI 会收到精确时间点、带圈选的画面截图以及该元素对应的代码位置。\n\n项目还显示每次对话和备注的 token 与费用，并支持通过 OpenCode 的免费模型或本机 Ollama 模型进行编辑。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载项目：在 GitHub 页面选择 Code → Download ZIP 并解压，或执行 `git clone https://github.com/Jadouminou/final-phase-lite.git`",
+  "在 Claude Code 中打开项目文件夹，输入 `install this for me`，由 Claude 检查 Node 20+、Claude Code 或 OpenCode、FFmpeg 并安装 skill",
+  "在制作视频的文件夹中打开 Claude Code，输入 `open Final Phase Lite`，窗口会在浏览器中打开",
+  "也可以不使用 skill，直接运行 `node server.mjs \"<your video folder>\"` 启动窗口"
+ ],
+ "summary": "这个项目为使用 Claude Code 或 OpenCode 制作视频的人提供一个本地浏览器窗口。它让 AI 的编辑步骤和计划实时可见，并能在不渲染的情况下直接播放 HyperFrames 视频、逐帧查看。用户暂停画面后可以圈出需要修改的元素并写下说明，AI 会获得对应时间点、截图和代码位置，从而更准确地完成修改；窗口同时显示 token 与费用，并支持免费模型和本机 Ollama 模型。",
+ "tagline": "在浏览器里实时查看 AI 剪辑视频并圈选修改"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用 Antigravity 与本地 Codex CLI 的开发者，以及研究 MCP 服务器和多智能体编排实现的工程师。",
+ "date": "2026-12-16",
+ "features": [
+  "零依赖 Python 3.9+ stdio MCP 服务器，支持 macOS、Linux 与 Windows 11",
+  "Gemini 负责需求、UX 文案与最终评审，Codex 后台执行编码并返回结构化报告",
+  "基于 Git worktree 的并行任务隔离，使用 codex/<task_id>-r<seq> 分支",
+  "codex_resume 将反馈送回同一 Codex 会话，保留上下文继续修复",
+  "Antigravity Composer Widget 与 Codex Monitor 查看配额、切换 Fast mode 和权限策略",
+  "提供安装脚本、doctor 诊断与卸载/升级选项"
+ ],
+ "intro": "Codex Castor 是一个面向 Antigravity 与 Codex CLI 的零依赖 Python 3.9+ stdio MCP 服务器。它把 Gemini 放在架构与需求的位置，让本地 Codex CLI 在后台无头执行编码任务，并返回结构化报告，从而避免在对话中反复轮询等待、消耗 token。\n\n项目通过 Git worktree 为并发任务隔离工作目录，支持用 codex_resume 把反馈送回同一 Codex 会话继续修复；同时提供 Antigravity Composer Widget 与 Codex Monitor，用于查看配额、切换 Fast mode 和权限策略。README 还给出了同一提示词下 Solo Codex 与 Gemini + Codex 组合的对比数据，并说明该仓库可作为 MCP 与多智能体设计的参考实现。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux：git clone https://github.com/JAY201368/codex-castor.git && cd codex-castor && ./scripts/install.sh --install-statusline",
+  "重新加载 Antigravity，然后运行 python3 scripts/doctor.py 验证安装",
+  "Windows 11：git clone https://github.com/JAY201368/codex-castor.git 后执行 py -3 scripts/install.py --install-statusline",
+  "重启 Antigravity，并用 py -3 scripts/doctor.py 验证"
+ ],
+ "summary": "Codex Castor 解决的是单独使用本地 Codex CLI 时需求沟通、界面文案和等待轮询消耗 token 的问题。它让 Gemini 在 Antigravity 中负责需求澄清与评审，Codex 在后台执行编码，并通过 Git worktree 隔离并行任务、用 codex_resume 延续同一会话。适合希望在一个对话里完成多智能体协作的开发者，也可作为 MCP 服务器与异步委派协议的参考实现。",
+ "tagline": "让 Gemini 负责需求与评审，Codex 在后台执行编码的 MCP 编排工具"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合想快速制作竖屏动画短片的创作者，以及希望用 Claude Code 和 Blender 搭建自动化动画流程的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "输入一句创意或自有脚本，自动生成场景与镜头脚本",
+  "内置多种现成 3D 场景和平面手绘角色",
+  "支持录音或 text-to-speech 配音，字幕按词对齐",
+  "提供多种镜头运动与烟雾、火花、钞票、彩纸等效果",
+  "输出 9:16、30 fps 的竖屏视频，含音效、背景音乐和说明文字"
+ ],
+ "intro": "Beta Version Toon Studio 是一个基于 Claude Code skill 和 Blender 的动画短片制作工具。你可以输入一句创意，或直接提供自己的脚本，由 Claude Code 生成场景与镜头脚本，再用 Blender 渲染出 9:16、30 fps 的竖屏卡通短片。\n\n项目自带街道、办公室、交易大厅、工厂、数据中心、商店、屋顶、海面和沙漠等现成 3D 场景，以及会走路、说话、指向和反应的平面手绘角色。配音可以是自己的录音或任意 text-to-speech 声音，字幕按词对齐；还提供推拉、跟拍、升降、环绕等镜头运动，以及烟雾、火花、钞票和彩纸等效果。\n\n最终输出带音效、背景音乐和简短说明的竖屏视频，适合直接发布到 Shorts、Reels 等平台。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Claude Code，然后在其中粘贴：Set up github.com/ezpeezee/beta-version-toon-studio on my PC, and run its test.",
+  "按提示安装 Blender 5.2、Python 3.11+、ffmpeg 等依赖，并完成 Python 环境与路径配置",
+  "手动方式：将 skill/ 复制到 ~/.claude/skills/beta-version-toon-studio/，将 kit/ 复制到项目目录并重命名为 Reels",
+  "在 Reels 目录中打开 Claude Code，输入：/beta-version-toon-studio a short video about why bread goes stale"
+ ],
+ "summary": "这个项目把 Claude Code 与 Blender 串成一条竖屏动画短片流水线：给一句创意或现成脚本，就能生成场景和镜头脚本，渲染出 9:16 的卡通短片。它内置多种 3D 场景、手绘角色、按词对齐的字幕和镜头特效，适合想低成本制作 Shorts、Reels 内容的创作者，也适合研究自动化动画流程的开发者。",
+ "tagline": "用 Claude Code 和 Blender 把想法做成竖屏动画短片"
+}

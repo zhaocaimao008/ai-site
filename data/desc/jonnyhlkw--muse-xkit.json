@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要让 AI Agent 免费读取 X 内容的开发者，以及使用 Muse 等支持技能目录的 Agent 框架的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "读帖全文、分页读评论、抓取账号时间线、搜索关键词与账号",
+  "X 趋势榜与中文平台热榜（微博、知乎、抖音等）",
+  "关键词涨速跟踪，结合状态文件中的历史基线判断趋势",
+  "多通道自动回退，status 命令查看各通道健康状态",
+  "批量读帖、整串读取、图视频列出与下载",
+  "可作为 Muse 技能包使用，也支持 pip install 安装为 xkit 命令"
+ ],
+ "intro": "muse-xkit 是一个面向 AI Agent 的 X（Twitter）只读工具包，用 Python 3 标准库实现，无需 X API 密钥和账号 cookie。它通过一个 CLI 提供读帖全文、读评论、抓取账号时间线、关键词搜索、趋势榜、中文平台热榜、关键词涨速跟踪等十五条命令，并可作为 Muse 技能包按 SKILL.md 使用。\n\n每条能力背后都有多通道回退链，例如 FxEmbed、公开 Nitter 实例、本地 SearXNG、Exa 语义索引、RSSHub 和浏览器兜底，某条通道失败会自动切换到下一条；status 命令可一次探测全部通道的健康状态。搜索命令会并行合并多个免费搜索来源的结果并去重。\n\n项目还提供 MCP 形态，并支持通过环境变量开启或关闭可选通道，例如 SearXNG、Exa、DuckDuckGo、Startpage、Tavily、You.com 等。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Jonnyhlkw/muse-xkit.git ~/workspace/custom-skills/muse-xkit",
+  "python3 ~/workspace/custom-skills/muse-xkit/scripts/xkit.py status",
+  "python3 scripts/xkit.py read <x.com 帖子链接>",
+  "python3 scripts/xkit.py search \"<关键词>\" --count 10"
+ ],
+ "summary": "muse-xkit 让 AI Agent 在不申请 X API 密钥、不使用账号 cookie 的前提下读取 X 内容，包括帖子全文、评论、账号时间线、关键词搜索和趋势榜，并附带中文平台热榜与关键词涨速跟踪。它把多种公开通道串成回退链，某条通道失效时自动切换，适合需要低成本获取 X 信息的 Agent 场景。",
+ "tagline": "免登录、免 API Key 的 X 只读工具包，供 AI Agent 调用"
+}

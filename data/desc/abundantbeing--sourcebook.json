@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "需要在本地整理多来源资料、要求回答可溯源的研究者、学生和技术人员，以及已在 Hermes Desktop 中配置模型的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "本地 SQLite 工作区，支持 PDF、DOCX、Markdown、CSV、JSON、YouTube 字幕、本地文件夹与网页 URL 导入",
+  "混合检索：FTS5 BM25、语义向量与 RRF 融合，另有 Exact/Regex 与 Deep Find 多轮扫描",
+  "回答带编号引用，Claim Ledger 审计事实陈述与跨来源矛盾",
+  "Passage Inspector 支持 PDF 页面高亮预览、YouTube 时间戳跳转和 CSV/JSON 列统计",
+  "八种 Studio 格式：学习指南、双人 Audio Overview、思维导图、闪卡、测验、信息图、数据表、幻灯片",
+  "幻灯片支持 .pptx 与 .pdf 导出，并可使用 Hermes 中配置的图像生成提供方"
+ ],
+ "intro": "SourceBook 是 Hermes Desktop 的插件，把 PDF、DOCX、Markdown、CSV、JSON、YouTube 字幕、本地文件夹和网页 URL 收集到同一个本地工作区，数据以 SQLite WAL 存储。它结合 SQLite FTS5 BM25 关键词检索与本地语义向量，通过 RRF 融合做混合检索，回答时用编号引用标出原文段落。\n\n项目还提供 Claim Ledger，用于核对回答中的事实性陈述和跨来源矛盾，并跟踪语料覆盖情况。检索结果可进一步生成八种 Studio 格式，包括学习指南、双人 Audio Overview、思维导图、闪卡、测验、信息图、数据表和幻灯片，并支持导出 .pptx 与 .pdf。\n\n模型方面，它直接调用 Hermes 中已配置的模型提供方，并通过三级 JSON 兼容策略保证结构化生成。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "SourceBook 是一个本地研究笔记本工具，把 PDF、文档、表格、字幕和网页等资料集中到同一工作区，用关键词与语义混合检索回答问题，并为每段回答标注原文引用。它还会核对陈述与跨来源矛盾，并把资料转成学习指南、音频概览、思维导图、幻灯片等八种形式。适合需要可溯源检索和多格式整理的研究、学习与写作场景。",
+ "tagline": "面向 Hermes Desktop 的本地溯源研究笔记本与多格式 Studio"
+}

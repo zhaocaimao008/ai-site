@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想在无 GPU 的 Linux 或 Mac 机器上做日语语音合成的开发者，以及需要在 Muse 等受限 CPU 环境中调用 TTS 的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "纯 CPU 运行，无需 GPU、Python 或 CUDA，单个二进制文件即可使用",
+  "支持参考音频克隆音色，以及用文字描述声线和说话方式",
+  "提供 say、worker、serve 等命令，可作为 OpenAI 语音合成 API 或 speech.cpp worker 使用",
+  "针对 AVX-512、AVX2、ARM dotprod/i8mm/SME2 等指令集提供优化内核",
+  "可选 int8、bf16、f32 精度，兼顾速度与音质",
+  "模型与 voice file 可与 speech.cpp 共享，支持签名校验的自动更新"
+ ],
+ "intro": "irodori-cpu 是一个用 C++ 编写的运行时，用于在无 GPU 的机器上运行日语语音合成模型 Irodori-TTS 的 v5-Small 与 v5-Small-MF。它提供单个二进制文件，不需要 Python 或 CUDA，模型在首次使用时自动下载。\n\n它支持用参考录音克隆音色，也支持用文字描述声线和说话方式（仅 v5-Small），并兼容 v5 的语音标签。除了命令行合成，它还能以 OpenAI 语音合成 API 的形式提供 HTTP 服务，或按 speech.cpp 的 worker 协议通过 JSON Lines 交互，模型文件和 voice file 可与 speech.cpp 共用。\n\n项目针对 x86 的 AVX-512/AVX2 与 ARM 的 dotprod、i8mm、SME2 等指令做了内核适配，并提供 int8、bf16、f32 三种精度选项，在速度与还原度之间取舍。单次请求最长生成 60 秒音频，更长文本需分段拼接。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "curl -fsSL https://raw.githubusercontent.com/nyosegawa/irodori-cpu/main/install.sh | sh",
+  "irodori-cpu pull irodori-tts-v5-mf",
+  "irodori-cpu voice me.wav me.voice.gguf",
+  "irodori-cpu say irodori-tts-v5-mf --voice me.voice.gguf --text \"[笑い]明日の東京は晴れです。\" -o out.wav",
+  "irodori-cpu serve irodori-tts-v5-mf"
+ ],
+ "summary": "irodori-cpu 让日语语音合成模型 Irodori-TTS 在没有 GPU 的电脑上运行。它用单个二进制文件完成安装和调用，支持用录音克隆音色、用文字描述声线，也能作为本地 HTTP 服务或 worker 进程接入现有流程。适合在 CPU 资源有限的环境里做日语朗读、有声内容生成，或替换 speech.cpp 的 CPU worker。",
+ "tagline": "在纯 CPU 上运行日语语音合成模型 Irodori-TTS 的快速运行时"
+}

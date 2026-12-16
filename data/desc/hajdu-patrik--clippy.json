@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想把长视频、播客或直播快速剪成短视频的创作者，以及希望在本机处理、不愿上传素材或付费订阅的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "用本地 LLM（Qwen3-14B via Ollama）挑选钩子最强的片段并全局重排",
+  "Whisper 转写并按视频原语言生成逐词动画字幕",
+  "自动剪掉静音和填充词，按真实词边界切分",
+  "虚拟摄像机做镜头检测、人脸跟踪和说话人构图",
+  "手机端音频处理：人声 EQ、压缩器和两遍 −14 LUFS 响度标准化",
+  "Web 聊天界面与 CLI 双入口，支持自然语言编辑片段和版本管理"
+ ],
+ "intro": "Clippy 是一个在本地电脑上运行的 AI 剪辑工具，把 YouTube、TikTok、Instagram、Twitch、Kick、Facebook 等平台的长视频、播客或直播，转换成 9:16 竖屏短片。它通过 Ollama 运行本地 LLM（Qwen3-14B）挑选钩子最强的片段，用 Whisper 转写并生成逐词动画字幕，再用虚拟摄像机做人脸跟踪和说话人构图，最后做手机端音频母带处理。\n\n项目提供类似 ChatGPT 的 Web 聊天界面和命令行两种入口。默认只输出片段本身，开场文字、CTA、音乐、特效、贴纸、B-roll 等额外内容需要在聊天中用自然语言提出，例如要求把某个片段提前两秒或加上开场文字。每次修改都会生成新版本，旧版本仍可播放。\n\n所有处理都在本机完成，不需要订阅或上传；推荐使用 12-16 GB 显存的 NVIDIA GPU，也支持 CPU 运行，并可在同一 Wi-Fi 下通过配对链接在手机或平板上使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/hajdu-patrik/clippy.git && cd clippy",
+  "Windows 运行 powershell -ExecutionPolicy Bypass -File install.ps1，macOS/Linux 运行 sh install.sh",
+  "ollama pull hf.co/Qwen/Qwen3-14B-GGUF:Q6_K 并创建本地模型",
+  "运行 clippy start 启动 Web 应用并打开浏览器",
+  "或运行 clippy clip <link> 直接从命令行生成片段"
+ ],
+ "summary": "Clippy 解决的是把长视频、播客和直播快速剪成竖屏短视频的问题。它在本机用本地 LLM 挑选高光片段，配合 Whisper 字幕、自动去静音和虚拟摄像机构图，输出 9:16 成片；额外包装可通过聊天指令追加。适合不想上传素材、希望免费本地处理的创作者。",
+ "tagline": "本地运行的 AI 剪辑工具，把长视频切成带字幕的竖屏短片"
+}

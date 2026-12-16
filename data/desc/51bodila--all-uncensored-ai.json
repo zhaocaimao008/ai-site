@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在本地离线运行无审查大模型、又不想手动比对模型与显存适配的开发者或普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "检测 GPU、内存和磁盘，自动选择适配硬件的无审查模型",
+  "自动安装 Ollama、下载模型并调优为 `my-ai`",
+  "按可用内存设置 8K 到 64K 上下文长度",
+  "`uai list` 查看适配模型、评分与量化版本",
+  "`uai compare` 并排比较两个模型的回答",
+  "`uai test` 用 20 个问题测试模型拒绝率"
+ ],
+ "intro": "这是一个 Python 命令行工具，用于在电脑上部署本地无审查大模型。它会读取 GPU、内存和可用磁盘空间，从数百个模型中挑选最适合当前硬件的无审查版本或原版模型，自动安装 Ollama、下载模型并调优为 `my-ai`，随后测试生成速度。\n\n安装后即可离线使用，无需账号。工具会根据可用内存把上下文长度设为 8K 到 64K，避免 Ollama 在显存不足 24 GB 时默认 4K 上下文导致长对话遗忘开头的问题。它还提供 `uai list`、`uai chat`、`uai compare` 和 `uai test` 等命令，其中 `uai test` 会用 20 个常见问题检查模型是否拒绝回答。\n\nREADME 还说明了手机端方案：按 iPhone 和 Android 的内存给出模型文件与 PocketPal AI 的四步操作；以及通过 `uai grokbot` 将本地模型接入 GrokBot 的桥接方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux: `curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash`",
+  "Windows PowerShell: `irm https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.ps1 | iex`",
+  "或克隆仓库后运行 `python3 uai.py`（需要 Python 3.9+）",
+  "按提示选择模型，完成后用 `ollama run my-ai` 或 `uai chat` 开始对话"
+ ],
+ "summary": "这个项目解决的是本地部署无审查大模型时选型与配置繁琐的问题：用户不必自己比对上百个模型和量化版本与显存的匹配度，也不必处理 Ollama 默认上下文过短的情况。它读取硬件信息后自动挑选并安装模型，按可用内存调优上下文，适合想在个人电脑上离线、私密地使用大模型，并希望减少拒绝回答的用户。",
+ "tagline": "一条命令在本机安装并调优无审查本地大模型"
+}

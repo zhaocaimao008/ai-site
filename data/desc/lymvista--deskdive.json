@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望让 AI 代理直接操作本地桌面的开发者，以及需要把桌面控制能力接入编码代理或本地模型环境的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "单个 16.3 MB 原生 Rust 二进制，无 Electron/Chromium 依赖",
+  "毫秒级桌面截屏、点击与紧急停止",
+  "支持 DeepSeek、Gemini Live、Ollama 及任意 OpenAI 兼容端点",
+  "内置 `deskdive mcp` stdio 服务，可接入 Claude Code、Codex、Cursor、OpenCode",
+  "本地 Confirm 确认门，MCP 调用无法绕过破坏性操作",
+  "支持语音与纯文本会话，可加载 TOML 配置档"
+ ],
+ "intro": "DeskDive 是一个用 Rust 编写的开源桌面控制代理，定位为 OpenAI Skydive 的替代方案。它编译为单个 16.3 MB 二进制文件，不依赖 Electron 或 Chromium，支持 Linux、macOS 和 Windows。README 给出的数据包括 1080p 截屏低于 6 ms、真实桌面点击与紧急停止约 10–15 ms。\n\n模型方面，它可以接入 DeepSeek、Gemini Live、Ollama、本地 CUDA worker 或任意 OpenAI 兼容端点，并提供 `deskdive mcp` stdio 服务，供 Claude Code、Codex、Cursor、OpenCode 等工具调用。安全设计上，移动鼠标或按键即可立即接管，双击 Escape 或点击 Stop 可停止；破坏性点击会停在本地 Confirm 按钮前，MCP 调用无法绕过。\n\nLinux 上主要测试 X11，Wayland 支持仍在开发中且需特性开关，目前原生 Wayland 只能截屏，不能移动鼠标或按键。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux/macOS 安装：`curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh`",
+  "Windows PowerShell 安装：`irm https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.ps1 | iex`",
+  "配置 API key 到 `~/.config/deskdive/env`，或使用 `deskdive.example.toml` 指向 Ollama/OpenAI 兼容端点",
+  "运行 `deskdive doctor` 检查截屏、音频与模型状态",
+  "运行 `deskdive run` 启动会话，或用 `deskdive mcp --print-config` 生成 MCP 配置"
+ ],
+ "summary": "DeskDive 是一个用 Rust 写的桌面控制代理，目标是让 AI 模型直接操作本地桌面。它打包成单个小体积二进制，不依赖浏览器内核，截屏和点击都在毫秒级完成；模型可自由选择 DeepSeek、Gemini Live、Ollama 或任意 OpenAI 兼容接口，也能通过 MCP 接入编码代理。适合想把桌面自动化接进本地模型或 AI 编程工具的场景，同时提供紧急停止和破坏性操作确认等保护。",
+ "tagline": "16 MB 原生 Rust 桌面控制代理，支持任意模型与 MCP"
+}

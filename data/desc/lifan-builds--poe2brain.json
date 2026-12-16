@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让 AI 助手准确回答 PoE2 机制与构筑问题的玩家，以及需要把 PoE2 计算能力接入 MCP 工作流的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "提供 63 个 MCP 工具与 139 条 CLI 命令，可接入 Claude Code、Cursor、Codex 等 AI 客户端",
+  "基于无头 LuaJIT 版 PathOfBuilding-PoE2 进行 DPS 审计、装备替换与瓶颈分析",
+  "内置同步的离线 PoE2 SQLite + FTS5 数据库，覆盖机制、职业、升华与多语言实体名",
+  "支持 trade2 装备升级按性价比排序，并生成单件购买链接",
+  "提供精确条件词缀池 MDP 与蒙特卡洛制作成本估算",
+  "包含掉落过滤器编译器、NeverSink 风格化与过滤器诊断工具"
+ ],
+ "intro": "poe2brain 是一个面向 AI 代理的 Path of Exile 2（PoE2）情报引擎与实时 Web 工作台。它把无头 LuaJIT 版 PathOfBuilding-PoE2、同步的离线 PoE2 SQLite + FTS5 数据库、官方 trade2 定价、精确制作概率求解器和自校验掉落过滤器工作室整合到一个 Python 3.12+ 引擎中，对外提供 63 个 MCP 工具和 139 条 CLI 命令。\n\n项目主要解决通用大模型在 PoE2 上频繁混淆 PoE1 机制、编造数值的问题。通过本地 PoB2 计算、机制卡片与实体库，它可以做 DPS 审计、装备升级性价比排序、制作成本期望估算和过滤器校验，并且不需要 POESESSID，Windows 上也不需要 C 编译器。\n\nREADME 还提供了 PoE2Bench 离线基准，用于对比同一模型在接入前后回答 PoE2 问题的准确率。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "将仓库地址 https://github.com/lifan-builds/poe2brain 交给 AI 助手，或自行克隆仓库",
+  "按 README_ZH.md 安装 Python 3.12+ 依赖并初始化 PoB2",
+  "将 poe2brain-mcp 接入 Claude Code、Cursor、Codex 等 MCP 客户端",
+  "通过 poe2 ... --json 命令行或 MCP 工具调用各项功能"
+ ],
+ "summary": "通用大模型回答《流放之路 2》问题时，常把一代机制和过时数值混进来。poe2brain 把 PoB2 计算、离线机制数据库、交易定价、制作概率和过滤器校验封装成 MCP 工具与命令行，让 AI 助手基于真实 PoE2 数据做构筑审计、装备升级和制作成本估算。适合想用 AI 辅助配装与查机制的玩家，以及需要接入 MCP 的开发者。",
+ "tagline": "面向 AI 代理的《流放之路 2》数据与计算引擎"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 AI 助手处理乐谱、扒谱和编曲的音乐人、乐器学习者，以及希望在本地集成音乐工具的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "通过远程 MCP 服务器接入 ChatGPT、Claude、Codex、Gemini CLI、Cursor、VS Code、Cline 等客户端",
+  "查找已有乐谱，并把录音或 YouTube 链接转写为鼓、钢琴、吉他 TAB、贝斯谱",
+  "获取和弦、分轨、音频转 MIDI，以及转调、简化、添加和弦标记、输出简谱",
+  "提供 17 个本地免费音乐工具，无需账号且不联网调用服务",
+  "提供 Claude Code 插件市场与 Gemini CLI 扩展的安装方式"
+ ],
+ "intro": "GrooveSheet 是一套面向 AI 助手的乐谱插件，通过托管在 `https://api.groovesheet.net/mcp` 的 MCP 服务器，让 ChatGPT、Claude、Claude Code、Codex、Gemini CLI、Cursor、VS Code、Cline 等客户端可以处理歌曲中的音符相关问题：查找乐谱、把录音或 YouTube 链接转写成鼓、钢琴、吉他 TAB 或贝斯谱、获取和弦、分轨、音频转 MIDI，以及转调、简化、添加和弦标记或写成简谱。\n\n仓库同时包含 17 个本地免费音乐工具，可在自己的机器上运行，不调用 GrooveSheet 或其他服务器，也不需要账号，可作为本地 MCP 服务器、带脚本的 skill 或普通 Python 函数使用。首次使用托管服务需登录免费 GrooveSheet 账号，无需 API key；只想搜索曲库时可用公开端点 `https://api.groovesheet.net/mcp/public`。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Claude Code：`/plugin marketplace add groovesheet/groovesheet-plugins#release`",
+  "Claude Code：`/plugin install groovesheet@groovesheet`",
+  "Gemini CLI：`gemini extensions install https://github.com/groovesheet/groovesheet-plugins --ref release`",
+  "Codex：`codex mcp add groovesheet --url https://api.groovesheet.net/mcp`",
+  "其他 MCP 客户端：添加远程服务器 URL `https://api.groovesheet.net/mcp`，首次使用时登录免费 GrooveSheet 账号"
+ ],
+ "summary": "这个项目把乐谱相关能力接入常见 AI 助手：通过远程 MCP 服务器，用户可以让 ChatGPT、Claude、Cursor 等查找乐谱、把录音或 YouTube 链接转写成鼓谱、钢琴谱、吉他 TAB 或贝斯谱，并做和弦提取、分轨、音频转 MIDI、转调、简化和简谱输出。仓库还附带 17 个本地免费音乐工具，无需账号即可在个人电脑上运行，适合音乐学习者和需要处理乐谱的开发者。",
+ "tagline": "让 AI 助手帮你找谱、扒谱、转调与分轨的音乐插件"
+}

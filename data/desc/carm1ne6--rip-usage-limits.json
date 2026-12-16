@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "经常使用 Claude Code、Codex 等编码 agent 并会撞到用量上限的开发者,以及希望把部分工作放到本机模型上运行的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "额度耗尽时自动或一条命令把任务切换到本机 Ollama 无审查模型",
+  "用 RELAY.md 记录目标、进度与下一步,实现跨模型接力",
+  "mix 模式让云端与本地模型并行分工,按 [cloud]/[local] 标签分配步骤",
+  "安装脚本按 GPU 显存自动选择合适大小的 abliterated 模型",
+  "本地窗口带守卫配置,阻止 commit、push、改 git 配置和 rm -rf 等危险操作",
+  "支持 Claude Code、Codex、Antigravity、Grok Bot 四种 agent 的接入方式"
+ ],
+ "intro": "RIP USAGE LIMITS 针对编码 agent 的用量上限问题:Claude Code、Codex、Antigravity、Grok Bot 在 5 小时窗口或周额度用尽后会直接停下。项目在你自己电脑上部署一个本地无审查模型(Ollama 上的 abliterated 构建),并用一个名为 RELAY.md 的“接力棒”文件记录目标、已完成步骤和下一步,让任务在云端额度耗尽后由本地模型接着做。\n\n切换方式因 agent 而异:Claude Code 通过 StopFailure hook 在触发 rate_limit 时自动打开本地窗口;Codex 用一条命令切到 --oss 模式;Antigravity 需在 IDE 里加 Cline 指向 Ollama;Grok Bot 则需在 70~80% 时手动配置。额度恢复后,在本地窗口退出并重新运行 claude,说 take the baton 即可把工作交回云端。\n\n项目还提供 mix 模式,让云端与本地模型并行,云端 agent 给每步打 [cloud] 或 [local] 标签,本地模型负责批量修改、测试、文档等。安装脚本会按 GPU 显存挑选模型,本地窗口带 .rip/local.json 守卫,禁止 commit、push、改 git 配置和 rm -rf 等操作。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Ollama 0.40.21 或更新版本,并把上下文长度设为 64k(OLLAMA_CONTEXT_LENGTH=65536)",
+  "克隆仓库并运行安装脚本:bash rip-usage-limits/install.sh /path/to/your/project(Windows 用 install.ps1)",
+  "按脚本提示执行 ollama pull 拉取模型,再用 bash .rip/rip.sh model 检查是否放得下",
+  "额度用尽时由 hook 自动切换,或手动运行 bash .rip/rip.sh(Codex 加 codex,mix 模式加 mix)"
+ ],
+ "summary": "编码 agent 撞到 5 小时窗口或周额度就会中断任务。这个项目在你自己的电脑上用 Ollama 跑一个无审查本地模型,并通过 RELAY.md 记录目标、进度和下一步,让 Claude Code、Codex 等 agent 在额度耗尽后由本地模型接着做,额度恢复后再交回云端。也支持云端与本地并行分工,适合经常被用量限制打断的开发者。",
+ "tagline": "用量到顶时,把编码 agent 接力到本机无审查模型继续干活"
+}

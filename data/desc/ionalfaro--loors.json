@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地或自托管环境中使用 AI 编码 Agent、并把重复性 AI 任务编排成可复用工作流的开发者与运维人员。",
+ "date": "2026-12-16",
+ "features": [
+  "Agent Mode：与可读写项目、运行测试的编码 Agent 协作，支持文件树、实时 Git diff、共享浏览器、子代理和四级权限",
+  "Workflow Studio：在可视化画布上搭建带检查与重试上限的工作流，并可一键重复运行",
+  "Workflow Designer：用自然语言描述工作流并生成图，或对现有工作流提出审查建议，应用前可查看变更",
+  "模型选择：内嵌 llama.cpp 运行本地 GGUF 模型（CUDA、Vulkan、Metal 或 CPU），或连接多家模型 API 与本地服务",
+  "无头运行：loors-cli 可执行 Agent、一次性 CI 工作流及由 cron、间隔、webhook、Telegram 或邮件触发的后台服务",
+  "自托管 Web 面板：提供按 token 的角色、JSONL 审计日志和 Prometheus 指标"
+ ],
+ "intro": "Loors 是一个本地优先的 AI Agent 与工作流平台，提供桌面工作室、CLI 和自托管 Web 面板。它基于 Tauri 与 Rust 构建，可内嵌 llama.cpp 运行本地 GGUF 模型，也可接入 OpenAI、Anthropic、Gemini、Ollama 等模型 API。\n\n在 Agent Mode 中，你可以让 Agent 读取、修改并测试项目，配合文件树、实时 Git diff、共享浏览器、子代理和权限分级使用。Workflow Studio 则提供可视化画布，用 Coder、Tests、Judge、Loop Guard 等节点搭建带检查和重试上限的工作流，并可一键重复运行。\n\n项目还提供无头 CLI，用于运行一次性 CI 工作流或由 cron、间隔、webhook、Telegram、邮件触发的后台服务；自托管 Web 面板包含按 token 的角色、JSONL 审计日志和 Prometheus 指标。README 明确标注项目处于 alpha 阶段，行为可能随版本变化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载并安装对应系统的桌面版（Windows 为 Loors_*_x64-setup.exe，Linux 为 .AppImage、.deb 或 .rpm）",
+  "在欢迎界面选择模型：本地模式可一键安装 llama.cpp 并从内置 Hugging Face 浏览器下载 GGUF 模型；API 模式在 Settings → Providers 中填写密钥或服务地址",
+  "按 Ctrl+1 打开 Agent Mode 处理项目，或按 Ctrl+2 打开 Workflow Studio 并按 + 创建工作流"
+ ],
+ "summary": "Loors 把本地模型推理、编码 Agent 和可视化工作流放在同一个桌面应用里，同时提供 CLI 与自托管 Web 面板。它适合希望数据尽量留在本机、又需要把 AI 任务固化成可重复流程的开发者：既能让 Agent 读写并测试项目，也能在画布上搭建带检查和重试的工作流，再按需、在 CI/CD 中或作为后台服务运行。",
+ "tagline": "本地优先的 AI Agent 与可重复工作流平台"
+}

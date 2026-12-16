@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 NVIDIA DGX Spark 等内存有限设备上本地运行大模型、并希望保持模型输出质量的开发者与高级用户。",
+ "date": "2026-12-16",
+ "features": [
+  "SSD 流式加载，在内存受限的机器上运行大模型",
+  "保持官方权重精度，不依赖量化换速度",
+  "stblarge run 一键下载模型并进入终端对话",
+  "stblarge serve 提供兼容 OpenAI 风格的 HTTP API，支持流式与工具调用",
+  "stblarge doctor 检查运行环境，stblarge list/convert 管理本地模型",
+  "支持思考模式、上下文长度、内存预留等启动参数"
+ ],
+ "intro": "STBLarge 是一个用 CUDA 编写的 SSD 流式推理引擎，目标是在内存有限的机器上运行高精度大模型。项目主要在单台 NVIDIA DGX Spark（CUDA 13）上开发和测试，需要 Python 3.12 或更高版本。\n\n它的思路是不通过量化来换取速度，而是依靠 GPU 工程、I/O 调度和运行时设计来加速，并尽量保持官方权重的精确比特位。README 中列出了 DeepSeek-V4.1-Flash、Hy4-flash、GLM-5.3-Flash、Qwen3.8-Flash-Next、Qwen4-35B-A3B 等模型的运行命令，部分模型首次使用需要下载并做一次性转换。\n\n命令行工具 stblarge 提供 doctor 环境检查、run 一键下载并进入对话、serve 启动 HTTP API 服务（端口 8008，支持 /v1/chat/completions 等接口、流式输出与工具调用），以及 list、convert 等子命令。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/joyzhang14-14/STBLarge.git && cd STBLarge",
+  "python3 -m venv .venv && . .venv/bin/activate && pip install -e . && make -C stbl",
+  "stblarge doctor",
+  "stblarge run deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "stblarge serve MODEL"
+ ],
+ "summary": "STBLarge 是一个 SSD 流式推理引擎，用于在内存有限的机器上运行高精度大模型。它不靠量化牺牲输出质量，而是通过 GPU 工程、I/O 调度和运行时设计来加速，并尽量保持官方权重的精确比特位。项目主要在单台 NVIDIA DGX Spark 上开发测试，提供命令行对话和 HTTP API 服务，适合想在本地设备上跑大模型又在意输出质量的用户。",
+ "tagline": "面向小内存机器的 SSD 流式大模型推理引擎"
+}

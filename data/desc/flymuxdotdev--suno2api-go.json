@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "需要自建 Suno 音乐生成接口、统一管理多个上游账号的开发者与团队，以及希望通过 MCP 在 Claude Code、Cursor 等客户端中调用音乐生成能力的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "多账号池管理：集中维护 Suno 账号，支持 JWT 刷新、额度缓存、健康跟踪与 Cookie 导出扩展",
+  "账号调度与故障切换：优先级/均衡选择、按账号绑定代理、多维度冷却与资源亲和路由",
+  "统一 /v0/ 数据面：覆盖音乐生成、翻唱、扩展、分轨、MIDI、歌词、波形分析、WAV 下载与声音克隆，并兼容 Suno-API 接口",
+  "独立 MCP Server：以 Streamable HTTP 方式暴露最多 29 个 Suno 工具，供 MCP 客户端调用",
+  "异步任务与对象存储：Asynq 后台处理生成任务，音频与封面写入 S3 兼容存储并以预签名 URL 提供",
+  "多副本与运维能力：PostgreSQL/Redis 支撑横向扩展，内置管理控制台、RBAC、OIDC、Prometheus 指标与 Swagger"
+ ],
+ "intro": "Suno2API 是一个用 Go 与 React 编写的自托管 API 网关，把多个 Suno 账号集中管理起来，对外提供统一的 /v0/ 风格异步 REST 接口。客户端只需使用网关签发的 API Key，服务端负责上游账号的会话刷新、额度统计、账号调度与故障切换，并兼容 Suno-API 的 /suno/submit 与 /suno/fetch 接口。\n\n项目还提供独立的 Streamable HTTP MCP Server，可向 Claude Code、Cursor 等 MCP 客户端暴露音乐生成、翻唱、扩展、分轨、MIDI、歌词、波形分析、上传与声音克隆等工具。生成任务由 Asynq 后台异步处理，音频与封面可写入任意 S3 兼容对象存储并通过预签名 URL 访问。\n\n网关支持多副本部署，依赖 PostgreSQL 与 Redis，内置 React 管理控制台、RBAC、OIDC 单点登录、Prometheus 指标与 Swagger 文档。README 同时提示，使用该项目可能违反 Suno 等上游服务条款，仅供技术学习与研究。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Suno2API 解决的是多个 Suno 账号难以统一调用和管理的问题：它把账号池、会话刷新、额度统计、调度与故障切换收拢到服务端，对外只暴露一套稳定的 REST 接口，并附带 MCP Server 供 AI 客户端调用。适合需要自建音乐生成网关、做多账号容错或接入 MCP 工具链的开发者。",
+ "tagline": "自托管多账号 Suno AI 音乐生成 API 网关与 MCP 服务"
+}

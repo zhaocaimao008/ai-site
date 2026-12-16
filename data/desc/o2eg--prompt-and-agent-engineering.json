@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望把编码智能体引入日常开发流程的软件工程师,以及需要编写和评估 LLM 应用 prompt 的开发者;入门路线不要求机器学习背景。",
+ "date": "2026-12-16",
+ "features": [
+  "系统讲解 prompt 编写、few-shot、ReAct 与 prompt 模板设计",
+  "提供 16 个 agent skills,可直接复制到项目目录供编码智能体调用",
+  "覆盖规格驱动开发、项目规则(AGENTS.md)、harness 与多会话任务拆分",
+  "介绍跨智能体独立代码审查、测试审计与验收方法",
+  "包含 prompt 回归排查、解码参数参考与错误回答诊断案例",
+  "提供五语种在线版本、全文检索、Python 练习与知识测验"
+ ],
+ "intro": "这是一本面向开发者的实践教程与参考书,主题是 prompt engineering 和 agentic software development。内容从如何编写和评估 prompt 讲起,延伸到用规格说明、项目指令和代码审查来引导编码智能体,覆盖从需求提出到实现、独立评审与验收的完整流程。\n\n书中包含 16 个可直接使用的 agent skills,例如 project-onboarding、test-audit、stabilization-review,并给出在 Codex CLI、Claude Code、Kimi Code CLI 等客户端中的安装目录与调用方式。此外还讨论了 AGENTS.md 项目规则、harness 建设、多会话任务拆分、跨智能体评审、测试可信度以及 prompt 回归排查等工程问题。\n\n全书提供英文、俄文、西班牙文、简体中文、韩文五个版本,支持全文检索、主题地图、Python 练习和带解析的知识测验,入门路线面向没有机器学习背景的工程师。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "将 skills/test-audit/ 整个文件夹复制到项目根目录下的对应目录:Codex CLI 与 Kimi Code CLI 用 .agents/skills/,Claude Code 用 .claude/skills/",
+  "打开一个新的会话",
+  "在消息中输入对应命令:$test-audit(Codex CLI)、/test-audit(Claude Code)或 /skill:test-audit(Kimi Code CLI)",
+  "在命令后附上你的任务描述,例如让智能体检查测试是否覆盖某个边界条件"
+ ],
+ "summary": "这个项目是一本关于 prompt engineering 与智能体辅助软件开发的实践教程,面向想把编码智能体真正用进开发流程的工程师。它不只讲怎么写 prompt,还讲如何用规格说明、项目规则、技能和代码审查来约束智能体,并给出可复制的 agent skills 与评估方法,帮助团队在提速的同时避免返工。",
+ "tagline": "从提示词工程到用智能体做软件开发的实践指南"
+}

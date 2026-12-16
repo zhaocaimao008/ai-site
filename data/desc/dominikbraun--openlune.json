@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要在多个 AI 编程客户端之间统一维护指令、agent 和 MCP 配置的开发者与团队。",
+ "date": "2026-12-16",
+ "features": [
+  "共享清单：一份声明式文件定义 AI 环境，可应用到不同客户端",
+  "MCP 配置：安装 MCP 服务器及其运行时，并配置客户端使用",
+  "密钥管理：凭据保存在操作系统凭据存储，不写入清单或生成配置",
+  "可移植 agents：能力声明一次，按需指定各客户端模型与推理强度",
+  "变更可审阅：先预览将安装和配置的内容，经确认后才执行"
+ ],
+ "intro": "OpenLune 是一个用 Go 编写的命令行工具，把 AI 开发环境当作代码来管理。你在项目里写一份 `openlune/manifest.yaml`，声明 instructions、agents、skills 和 MCP servers，OpenLune 再把这些内容配置到你选择的 AI 客户端中，避免为每个客户端重复维护定义、编写自定义安装脚本或手动引导。\n\n它支持 Claude Code、Copilot、Grok Build、Codex 和 Antigravity 等客户端。执行时会先生成计划供你审阅，确认后才生成厂商专属的指令文件（如 `CLAUDE.md`、`copilot-instructions.md`）、带工具权限的 agent 定义和自定义 skills，并下载安装 MCP 服务器及其运行时。凭据保存在操作系统凭据存储中，不会写入清单或生成的配置。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在项目内创建 `openlune/manifest.yaml`，声明 instructions、agents、skills 和 mcp",
+  "macOS/Linux 安装：`curl -fsSL https://openlune.io/install.sh | bash`；Windows 安装：`irm https://openlune.io/install.ps1 | iex`",
+  "预览环境：`openlune plan --client copilot`",
+  "审阅计划后应用：`openlune apply`"
+ ],
+ "summary": "OpenLune 面向同时使用多个 AI 编程客户端的开发者，解决同一套指令、agent、skill 和 MCP 服务器需要在各客户端重复配置的问题。它让你在项目里用一份 YAML 清单声明这些内容，再按所选客户端生成对应的指令文件、agent 定义和 skill，并安装 MCP 服务器及其运行时。执行前可先预览计划，凭据保存在系统凭据存储中。",
+ "tagline": "用一份清单声明 AI 开发环境并分发到各客户端"
+}

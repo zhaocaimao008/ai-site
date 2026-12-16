@@ -1,0 +1,24 @@
+{
+ "ai_related": false,
+ "audience": "适合希望离线复现或批量测试 TradingView 公开策略的量化开发者、Python 交易研究者，以及需要将策略输出接入分析流程的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "将 449 个 TradingView 社区策略、471 个指标和 85 个 Pine 库编译为 PyneCore Python 脚本",
+  "使用 CCXT 下载并缓存任意支持交易所的 OHLCV 行情，离线执行回测",
+  "输出交易明细、策略统计、逐根 K 线数据及可选的绘图对象文件",
+  "支持通过 --security 为 request.security 提供多周期数据",
+  "可通过 .toml 文件修改输入参数和策略设置，无需改动代码",
+  "保留原始 Pine 源码，并支持使用 pyne compile 重新编译"
+ ],
+ "intro": "这个仓库收集了 TradingView 上公开的 Pine Script 策略、指标和库，并把它们编译成 PyneCore 脚本，使这些代码可以在 Python 中逐根 K 线离线执行，不再依赖 TradingView 账号或浏览器图表。\n\n仓库包含 449 个策略、471 个指标和 85 个 Pine 库，原始 Pine 源码保存在 assets/ 目录，编译后的脚本位于 scripts/。PyneCore 提供与 Pine 类似的序列历史、na 处理、经纪商模拟和绘图对象，回测结果会输出交易明细、策略统计和逐根 K 线数据到 CSV 文件。\n\n脚本可以基于 CCXT 支持的交易所行情运行，也支持通过 --security 传入更高或更低周期的数据，用于处理 request.security 调用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/theonetrade/pynecore-strategies.git",
+  "cd pynecore-strategies",
+  "uv sync --python 3.13",
+  "uv run pyne data download ccxt:GATE:BTC/USDT@60 --from 2025-09-25",
+  "uv run pyne run strategy_macd_reloaded_strategy_VO6DY8s1 ccxt_GATE_BTC_USDT_60"
+ ],
+ "summary": "TradingView 上的公开策略大多以 Pine Script 形式存在，回测通常只能在图表环境里进行。这个项目把这些策略、指标和依赖库编译成 PyneCore 脚本，让它们在 Python 中按 K 线逐根运行，并可用 CCXT 获取的行情离线回测。适合想复现社区策略、批量测试不同市场，或把交易信号接入自有分析流程的开发者。",
+ "tagline": "把 TradingView 社区策略与指标编译成 Python 离线回测脚本"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合注重隐私、希望离线使用语音输入和 AI 写作的 Android 用户，以及需要 Rime 方案与自定义词库的中文输入法用户。",
+ "date": "2026-12-16",
+ "features": [
+  "原生 librime 双引擎打字，内置全拼、双拼、九键 T9 与智能英文",
+  "sherpa-onnx 离线语音识别与 llama.cpp 本地 Qwen 0.8B 净写",
+  "BYOK 接入 Gemini Live、DeepSeek、百炼、豆包、OpenAI 或 Ollama",
+  "悬浮语音胶囊，支持听写、翻译、帮写、改写与一键撤回",
+  "剪贴板管理、主题皮肤与 2D 配列工坊",
+  "手机与电脑局域网加密协同，支持无线麦、剪贴板与拍图 OCR"
+ ],
+ "intro": "TypeFree 是一款面向 Android 的本地优先输入法，把 Rime 打字引擎和 AI 语音、写作能力放在同一个键盘里。打字部分基于原生 C++ librime，内置智能英文 QWERTY、雾凇全拼、九键 T9 和多种双拼，也支持导入 Rime 方案与自定义词库。\n\nAI 部分提供两条路径：一是下载 sherpa-onnx 离线语音模型和 llama.cpp 本地 Qwen 0.8B，断网也能听写和净写；二是填入自有 API Key，直连 Gemini Live、DeepSeek、阿里云百炼、豆包、OpenAI 或本地 Ollama，实现流式听写、帮写和划词问 AI。\n\n此外还有悬浮语音胶囊、剪贴板管理、主题与 2D 配列工坊，以及手机与电脑之间的局域网加密协同。项目采用 Open-Core 模式，提供纯开源版和含 Pro 买断功能的官方完整版。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从官网或 GitHub Releases 下载 APK 并安装，按引导启用输入法",
+  "在「语音与 AI → 离线模型」下载语音模型和 Qwen 0.8B，即可离线听写净写",
+  "如需云端能力，在「语音与 AI → 模型与 API」填入自有服务商 Key",
+  "在「键盘 → 词库管理」导入 Rime 方案或自定义词库"
+ ],
+ "summary": "TypeFree 把 Rime 输入法和 AI 语音写作整合进同一个 Android 键盘。它既支持全拼、双拼、九键和智能英文等离线打字方式，也能在端侧运行语音识别与本地小模型，或使用自己的 API Key 接入云端服务完成听写、帮写和改写。适合希望减少数据外传、又需要语音输入效率的中文用户。",
+ "tagline": "本地优先的 AI 语音与 Rime 输入法"
+}

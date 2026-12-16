@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 AI 编程代理开发独立移动应用的开发者、独立开发者和产品设计人员。",
+ "date": "2026-12-16",
+ "features": [
+  "300+ iOS UI 风格与 DESIGN.md 设计说明",
+  "100 个 60fps SwiftUI/Expo 动效",
+  "166 个真实付费墙流程与转化数据",
+  "1,000 个 App Store 商店页与 ASO 样本",
+  "离线 App Store 预检扫描器，含 26 条拒审规则",
+  "520k 应用市场数据与 84 份研究报告"
+ ],
+ "intro": "Stringers 是一套面向 AI 编程代理的移动应用开发资源集合，覆盖从选题、UI 设计、动效、付费墙到上架审核与推广的多个环节。它提供 300+ iOS UI 风格、100 个 60fps SwiftUI/Expo 动效、166 个付费墙流程、1,000 个 App Store 商店页样本和 814 条视频广告素材，并附带离线预检扫描器与 520k 应用市场数据接口。\n\n项目以 Agent Skills 形式接入 Claude Code、Cursor、Codex、Windsurf 等工具，安装后可按需加载对应模块，无需登录即可使用大部分内容。README 还提供 84 份中英双语研究报告，以及 807 个经过测试的开源设计 Skills 对比。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx skills add komako-workshop/stringers",
+  "在 Claude Code 中执行 /plugin marketplace add komako-workshop/stringers",
+  "执行 /plugin install stringer@stringers",
+  "安装后直接向代理描述需求，例如让代理用 Stringers 重设计 SwiftUI 界面或生成付费墙"
+ ],
+ "summary": "Stringers 为使用 AI 编程代理开发移动应用的开发者提供一套可检索的参考资源，包括 iOS UI 风格、动效、付费墙、商店页与广告素材，并配有离线预检工具和市场数据接口。它适合需要让代理产出更贴近真实设备与 App Store 商业实践的独立开发者，安装后可按阶段调用对应模块。",
+ "tagline": "面向 AI 编程代理的开源独立移动应用资源栈"
+}

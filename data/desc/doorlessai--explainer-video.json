@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要批量制作解说视频、数据可视化或产品发布动画的创作者，以及希望用 AI 编程助手快速生成动效视频的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "132 个 Three.js / WebGL / Canvas 确定性模板，覆盖 100+ YouTube 解说频道风格",
+  "一个 prompt 选择风格并生成带配音、字幕和音效的 1080p MP4",
+  "纯代码渲染，文字与数据图表保持清晰，不依赖 AI 视频模型",
+  "作为 skill 接入 Claude Code、Codex、Google Antigravity、Cursor",
+  "包含 32 个 SaaS 3D 发布、CLI 演示与 Shorts 模板",
+  "提供在线预览页面，可查看各风格效果并获取对应 prompt"
+ ],
+ "intro": "Explainer Video 是一个面向 AI 编程助手的技能包，提供 132 个确定性的 Three.js、WebGL 与 Canvas 模板，其中 100 多个参考了 Vox、Kurzgesagt、Fern、3Blue1Brown 等 YouTube 解说频道的视觉风格，另有 32 个面向 SaaS 3D 发布、CLI 演示和 Shorts。\n\n它的思路是不调用 AI 视频模型，而是用代码生成画面，因此文字、数字和图表保持清晰，不会出现生成式视频常见的乱码或幻觉。用户给出一个 prompt、选定风格后，可在本地渲染出带配音、字幕和音效的 1080p MP4。\n\n项目以 skill 形式接入 Claude Code、Codex、Google Antigravity 或 Cursor，README 还提到自动重叠检查（auto overlap QA）和零 API 费用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开在线预览页 https://doorlessai.github.io/explainer-video/ 浏览 100+ 风格并获取对应 prompt",
+  "在 Claude Code、Codex、Google Antigravity 或 Cursor 中启用该 skill",
+  "输入一个 prompt 并选择目标风格",
+  "在本地渲染输出 1080p MP4（含配音、字幕与音效）"
+ ],
+ "summary": "这个项目把 100 多个热门 YouTube 解说频道的视觉风格做成可复用的代码模板，用 Three.js、WebGL 和 Canvas 直接渲染画面，而不是调用 AI 视频模型。它适合需要制作解说视频、数据可视化或产品发布动画的人：文字和图表由代码生成，保持清晰，还能通过 AI 编程助手按 prompt 选择风格并输出带配音、字幕和音效的 1080p 视频。",
+ "tagline": "用纯代码复刻 100+ 热门 YouTube 动画风格"
+}

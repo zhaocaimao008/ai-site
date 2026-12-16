@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用编码 Agent 处理大量文件、命令输出或网页内容，并希望控制上下文占用、保持数据本地的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "将工具输出保存在本地 SQLite 索引中，只向 Agent 返回所需片段",
+  "使用 SQLite FTS5 进行全文搜索",
+  "Code Mode：由 Agent 编写脚本处理数据，仅输出结果进入上下文",
+  "本地沙箱运行，索引存放在 ~/.context-mode",
+  "支持 Claude Code、Codex、Gemini CLI、OpenCode、Copilot CLI 等多种 Agent",
+  "声明零遥测，安装后可离线使用"
+ ],
+ "intro": "Context Mode 是一个本地运行的插件，面向 Claude Code、Codex、Gemini CLI、OpenCode、Copilot CLI 等编码 Agent。它把文件读取、命令执行和网页抓取等工具输出放到本地沙箱中处理，完整结果写入本机 SQLite 索引，只把 Agent 需要的那部分返回给上下文窗口，从而减少上下文占用。\n\n插件支持 SQLite FTS5 搜索，并提供 Code Mode：Agent 可以写一段短脚本处理数据，只让脚本打印的内容进入上下文。README 称，在原始输出不少于 10 KB 的 36 条基准记录中，回复体积中位数比原始输出小 99.4%。\n\n所有索引保存在 `~/.context-mode` 下，每个项目一个 `context.db`；插件声明零遥测，安装后可离线运行。安装需要 Node 24.15.0 或更高版本，Windows 还需 Git for Windows。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node 24.15.0 或更高版本；Windows 用户还需安装 Git for Windows",
+  "Claude Code：运行 `claude plugin marketplace add mksglu/context-mode`",
+  "Claude Code：运行 `claude plugin install context-mode@context-mode`",
+  "Codex：运行 `codex plugin marketplace add mksglu/context-mode` 和 `codex plugin add context-mode@context-mode`，再执行 `npm i -g context-mode` 与 `context-mode setup --agents codex`",
+  "Gemini CLI：运行 `gemini extensions install https://github.com/mksglu/context-mode`"
+ ],
+ "summary": "编码 Agent 读取文件、执行命令和抓取网页时，完整输出会不断挤占上下文窗口。Context Mode 把这些工作放到本地沙箱中执行，将完整结果存入本机 SQLite 索引，只把 Agent 请求的部分返回，并支持全文搜索和用脚本处理数据。适合需要长时间调试、处理大量工具输出，同时希望数据留在本机的开发者。",
+ "tagline": "把工具输出移出编码 Agent 上下文窗口的本地插件"
+}

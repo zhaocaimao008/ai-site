@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望用多个 AI agent 并行处理编码与日常任务的开发者,以及想在自己电脑上搭建个人 AI 工作流的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "一个 first mate 统一规划并分派任务给多个并行工作的 crewmate",
+  "结果以卡片呈现,包含改动与图片、录屏、测试结果等证据",
+  "支持 Claude、Codex、Grok、Copilot、Kimi Code、OpenRouter、Amazon Bedrock 及自定义 API",
+  "按任务智能路由模型,并支持 Jev 等 System One 模型做快速决策",
+  "可设置定时任务、自动回答研究问题、驱动网页操作",
+  "可让 first mate 生成自定义 widget,并记住你的工作偏好"
+ ],
+ "intro": "Infinitary 是一款面向 macOS、Linux 和 Windows 的免费开源桌面应用,另有 iPhone 与 iPad 配套版本。你只需向一个 first mate 说明需求(打字或按住按键说话),它负责规划工作,并把每个任务分派给各自的 crewmate——一个在独立工作副本中执行该任务的 AI agent。\n\n任务结果以卡片形式返回:要么是需要你拍板的决策,要么是已完成的结果,卡片中附带改动内容与证据(图片、录屏、测试结果)。crewmate 会运行项目自身的测试与检查,改动可经过独立审查,默认在合并前先征求你的同意,自主程度由你决定。\n\n模型运行在你已有的服务商上,支持 Claude、Codex(ChatGPT)、Grok、Copilot、Kimi Code、OpenRouter、Amazon Bedrock 或自定义 API,也可把其他 Mac、Linux、Windows 机器接入你的私有网络。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从官网下载页获取 macOS、Linux 或 Windows 安装包;Mac 也可用 `brew install --cask infinitary-labs/tap/infinitary`",
+  "准备至少一个 AI 订阅或 API key;使用 Claude 时需先安装 Claude Code",
+  "从源码运行:`git clone https://github.com/infinitary-labs/infinitary-apps.git && cd infinitary-apps && pnpm install && pnpm dev`",
+  "如需使用临时数据,将 `INFINITARY_USER_DATA_DIR` 指向一个空文件夹"
+ ],
+ "summary": "Infinitary 是一个开源桌面应用,把 AI 编程从“盯着一轮轮对话”改成“向一个负责人交代任务”。你告诉 first mate 想做什么,它拆分任务并分派给多个在各自工作副本中运行的 crewmate,完成后以卡片形式交回结果或需要你决定的选项。它复用你已有的模型订阅与 API key,适合希望并行推进多项编码和日常自动化任务、又不想被长对话和 diff 淹没的开发者。",
+ "tagline": "开源桌面 AI 工作室,由一队 AI agent 协作完成任务"
+}

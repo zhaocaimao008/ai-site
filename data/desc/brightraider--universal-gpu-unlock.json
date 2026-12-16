@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "在同一台 Windows 电脑上既玩游戏又跑本地 AI（如 ComfyUI、Stable Diffusion、LLM）的 RTX 40/30/20 用户，以及需要确认显卡是否已解锁的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "在 UEFI 预启动阶段解锁 RTX 40/30/20 的 Tensor Core 矩阵运算速率",
+  "不刷写 VBIOS，仅内存操作，不对显卡做永久修改",
+  "RTX 30/40 在 Windows S3 睡眠唤醒后保持解锁，RTX 20 通过休眠实现",
+  "支持免 U 盘自动解锁（安装小型启动驱动）与 Secure Boot",
+  "支持多 GPU 与无头配置，解锁在系统启动前完成，适用于 Windows、PyTorch、CUDA 和 WSL2",
+  "提供 Dashboard 测速、睡眠状态、功耗与频率上限查看，以及 Check-GPU-Unlock.bat 快速检查"
+ ],
+ "intro": "Universal GPU Unlock 是一个在 UEFI 预启动阶段运行的 Tensor Core 解锁工具，面向 NVIDIA GeForce RTX 40（Ada）、RTX 30（Ampere）和 RTX 20（Turing）显卡。NVIDIA 在 GeForce 卡上限制了 AI 矩阵运算（FP16/BF16 -> FP32）的速率，该工具在 Windows 启动前恢复这部分 AI 算力，同时不影响游戏性能。\n\n它不需要刷写 VBIOS，也不对显卡做永久改动；安装后无需一直插着 U 盘，支持 Secure Boot，并可在多 GPU 环境下使用。RTX 30/40 在 Windows S3 睡眠唤醒后仍保持解锁状态，RTX 20 则通过休眠实现。解锁在操作系统之前完成，因此 Windows、PyTorch、CUDA 和 WSL2 都能受益。\n\n项目提供 Setup.bat 制作启动 U 盘、UEFI 启动菜单选择解锁方式，以及 Windows 下的 Dashboard 进行测速和查看睡眠状态、功耗与频率上限。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载并解压最新 ZIP，插入 FAT32 U 盘，运行 Setup.bat 选择 [1] New USB setup 或 [2] Update existing USB",
+  "从 U 盘启动，在 UEFI 菜单中按 [U] 单次解锁、[P] 解锁并支持睡眠，或按 [I] 安装免 U 盘自动解锁（输入 INSTALL 确认）",
+  "进入 Windows 后运行 Launch-Dashboard.bat 进行测速和查看状态，或运行 Check-GPU-Unlock.bat 快速检查",
+  "首次启动前在 BIOS 中设置 CSM = Disabled（纯 UEFI），Secure Boot 关闭或添加项目密钥"
+ ],
+ "summary": "这个项目针对 GeForce RTX 40/30/20 显卡在 AI 矩阵运算上被限制速率的问题，在 UEFI 预启动阶段恢复 Tensor Core 算力，且不刷写 VBIOS、不做永久改动。适合在同一台 Windows 机器上兼顾游戏与本地 AI 推理的用户，解锁在系统启动前完成，Windows、PyTorch、CUDA 和 WSL2 均可受益，RTX 30/40 在睡眠唤醒后仍保持解锁。",
+ "tagline": "在 Windows 启动前解锁 RTX 40/30/20 显卡的 Tensor Core 算力"
+}

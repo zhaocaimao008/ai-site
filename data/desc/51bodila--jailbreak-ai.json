@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在本机修改开源模型行为、去除拒答或套话的开发者，以及想用 Ollama 运行定制模型的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "一条命令完成权重消融、GGUF 转换与 Ollama 模型创建",
+  "自动检测硬件，支持 NVIDIA CUDA、Apple Silicon MLX 和 Google Colab",
+  "内置 uncensor、no-slop、no-syco、terse、no-humor 预设，支持自定义预设 JSON",
+  "生成前后对比 HTML 报告，含拒答数、IQ 检查与 KL 散度",
+  "提供 --fast/--deep/--trials 等速度与试验次数控制，以及 --json 机器可读输出"
+ ],
+ "intro": "jailbreak-ai 基于 Heretic、Oathburn 和 mlx-heretic，对可下载权重的开源模型（如 Qwen、Llama、Gemma、Mistral）在本地做定向消融，无需训练即可修改权重，并自动转换为 GGUF、创建 Ollama 模型，同时生成修改前后的 HTML 对比报告。\n\n脚本会先检测硬件：NVIDIA CUDA 走 Heretic/Oathburn 分支，Apple Silicon 走 MLX，无 GPU 或显存不足时给出免费 Google Colab 链接。除默认的去除拒答外，还提供 no-slop、no-syco、terse、no-humor 等预设，也可用自定义 JSON 定义行为对。\n\nREADME 提醒：仓库中的云端提示词（AI Models/）不要直接粘贴到付费主账号，存在账号受限风险；本地开源模型流程完全在本机运行，不涉及云端账号或 API。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Python 3.9+、git 和 Ollama",
+  "Windows 运行：irm https://raw.githubusercontent.com/51bodila/jailbreak-ai/main/install.ps1 | iex",
+  "macOS/Linux 运行：curl -fsSL https://raw.githubusercontent.com/51bodila/jailbreak-ai/main/install.sh | sh",
+  "运行 python jb.py 交互选择模型，或指定模型：python jb.py Qwen/Qwen3-1.7B",
+  "可选预设示例：python jb.py Qwen/Qwen3-4B --preset no-slop --fast"
+ ],
+ "summary": "这个项目面向想在本地改造开源大模型行为的用户：它通过定向消融直接修改模型权重，不需要训练，就能减少拒答、套话或过度附和等表现，并自动导出 GGUF、生成 Ollama 模型和前后对比报告。脚本会按显卡情况选择 CUDA、Apple Silicon MLX 或免费 Colab 路径，适合有本地算力、希望自行定制模型输出风格的人。",
+ "tagline": "一条命令对开源大模型做定向消融，去除拒答与套话"
+}

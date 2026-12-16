@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个编码 agent、希望在桌面端集中管理会话与代码改动的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "在同一个窗口中并排运行 Claude Code、Codex 和 Antigravity 会话，支持会话间通信与嵌套会话",
+  "侧边栏按项目、会话、worktree 和分组组织，并支持跨会话搜索",
+  "Changes 面板展示每次改动的 diff、历史和提交，Files 面板可浏览项目并与分支对比",
+  "面板可作为浮层、停靠、全屏或独立窗口打开",
+  "Smart Run 可从应用内启动项目的运行和测试命令，并让 agent 读取输出",
+  "显示 Claude 或 ChatGPT 套餐用量与 token 消耗，支持 ⌘K 命令面板"
+ ],
+ "intro": "ShanFlow 是一个面向 macOS 和 Windows 的免费桌面应用，把 Claude Code、Codex 和 Google 的 Antigravity 三种编码 agent 放进同一个工作区。每个会话可以单独选择引擎，ShanFlow 会安装所需组件并引导登录，Antigravity 通过 Google 的 `agy` 使用你的 Google 账号。会话之间可以互相发消息，也能启动嵌套会话。\n\n界面按项目、会话、worktree 和分组组织在侧边栏中，并支持跨会话搜索。Changes 面板会在对话旁展示每次改动的 git 上下文（diff、历史、提交），Files 面板可直接浏览项目并与分支对比；这些面板可以以浮层、停靠、全屏或独立窗口的形式打开。此外还提供 Smart Run 运行项目命令、侧边对话、用量与 token 统计、⌘K 命令面板，并会导入已有的 Claude Code 和 Codex 会话历史。\n\nShanFlow 不经过自己的服务器，代码和提示词只发送给你选择的 Anthropic、OpenAI 或 Google。源码以 PolyForm Strict License 1.0.0 发布，允许阅读及个人非商业构建运行，但限制修改、分发和商业使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 20.19 或更高版本，并安装、登录 Claude Code、Codex 或 Google 的 `agy`",
+  "克隆仓库后执行 `npm install`",
+  "执行 `npm run dev` 从源码运行",
+  "执行 `npm run build` 生成生产构建到 `out/`（需在桌面会话中运行，且与目标 CPU 架构一致）"
+ ],
+ "summary": "ShanFlow 把 Claude Code、Codex 和 Antigravity 三种编码 agent 整合进一个桌面窗口，让开发者可以同时运行多个会话，并在侧边栏中管理项目、worktree 和分组。它把改动 diff、文件浏览、终端和命令面板放在对话旁边，便于在信任 agent 的修改前先审查。适合已经在使用这些 agent、希望减少窗口切换并集中查看代码改动的开发者。",
+ "tagline": "在一个桌面窗口里并排运行 Claude Code、Codex 和 Antigravity"
+}

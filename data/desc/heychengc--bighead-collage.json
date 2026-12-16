@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合想做人物经历、创业故事、公司历史等竖屏故事类短视频的创作者，以及希望用 Agent 自动化视频制作的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "输入选题或文案，自动完成配音、逐字对齐、导演表、素材生成、渲染、音效与混音",
+  "支持 Claude Code、Codex 等 Agent 工具，通过 Skill 方式调用",
+  "默认 edge-tts 免费配音，也可使用整条录音或接入自定义 TTS",
+  "生图支持 codex CLI、OpenAI 兼容接口、自定义命令或手动生成",
+  "网页引擎逐帧渲染 9:16 画面，包含小舞台、运镜、字幕轨和平台安全区",
+  "出片前进行十项自查，检查可理解性、卡字、音画对齐和平台遮挡等问题"
+ ],
+ "intro": "bighead-collage 是一个面向 Claude Code、Codex 等 Agent 工具的 Skill，输入选题或文案后，可生成 9:16 竖屏大头拼贴人物故事短片。流程覆盖逐句配音与逐字对齐、导演表、人物与场景素材生成、网页引擎逐帧渲染、音效与混音，以及出片前十项自查。\n\n项目默认使用 edge-tts 配音，也支持自带录音或接入其他 TTS；生图可走 codex CLI、OpenAI 兼容接口、自定义命令或手动生成。安装需要 Python 3.10+、Node.js 18+ 和 ffmpeg，没有 NVIDIA 显卡也能运行，语音识别会走 CPU。\n\nREADME 说明一条 30 秒视频约 25 到 35 分钟出一版，时间主要花在生成图片上；作者使用 Claude Pro 时，一条大约消耗五小时限额的 20% 到 30%。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/HeyChengC/bighead-collage.git ~/.claude/skills/bighead-collage",
+  "cd ~/.claude/skills/bighead-collage",
+  "pip install -r requirements.txt",
+  "npm install",
+  "npx playwright install chromium",
+  "python scripts/doctor.py"
+ ],
+ "summary": "这个项目把“大头拼贴人物短片”的制作流程封装成一个 Agent Skill：你给出选题或文案，它负责配音、逐字对齐、生成人物与场景素材、逐帧渲染画面、配乐音效和出片前自查。适合做人物经历、创业故事、公司历史等 15–60 秒竖屏内容，也适合想用 Claude Code 或 Codex 自动化短视频制作的开发者。",
+ "tagline": "给选题和文案，AI 一键生成 9:16 大头拼贴人物短片"
+}

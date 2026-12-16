@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在编辑器内使用 AI agent 的开发者，以及想研究或二次开发 VS Code 上 AI 集成的工程师。",
+ "date": "2026-12-16",
+ "features": [
+  "在代码库上使用 AI agent 进行对话与编辑",
+  "对改动做 checkpoint 并可视化查看 diff",
+  "支持接入任意模型或本地模型，消息直连提供方",
+  "自建 AI provider 代码，支持 autocomplete（FIM）等自定义响应",
+  "基于 VS Code fork，扩展了 React + Tailwind 构建流程",
+  "提供 EditCodeService、VoidModelService 等文件编辑服务"
+ ],
+ "intro": "Void 是一个基于 VS Code 源码 fork 的开源桌面代码编辑器，把 AI agent 直接嵌入到编辑器工作流中。你可以在代码库上使用 AI agent，对改动做 checkpoint 并可视化查看，也可以接入任意模型或本地部署的模型。README 说明 Void 会把消息直接发送给模型提供方，不保留用户数据。\n\n项目包含 Void 桌面应用的完整源代码。除了在 VS Code 内嵌 AI 能力，项目还扩展了 VS Code 的构建流程（如挂载 React + Tailwind）、自建 AI provider 代码以支持 autocomplete（FIM）等自定义响应，并通过 EditCodeService、VoidModelService 等服务实现流式 diff 展示与后台文件编辑。\n\n项目全部开源，官网、Roadmap、贡献指南和代码库指南均可在仓库中找到。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "查看官网 https://voideditor.com 了解项目",
+  "从 Releases 页面下载旧版本 Void，或查看 Void Forks 列表获取较新的 fork",
+  "如需自行开发，阅读 HOW_TO_CONTRIBUTE.md 与 void-builder 仓库",
+  "参考 VOID_CODEBASE_GUIDE.md 了解代码库结构"
+ ],
+ "summary": "Void 是一个从 VS Code 源码 fork 出来的开源代码编辑器，把 AI agent 直接放进编辑器里，让开发者能在代码库上对话、修改代码，并对改动做 checkpoint 和可视化查看。它支持接入任意模型或本地模型，消息直接发给模型提供方而不留存数据。适合想在编辑器内使用 AI 编程助手、或想研究 VS Code 上 AI 集成方式的开发者。",
+ "tagline": "基于 VS Code 的开源 AI 代码编辑器"
+}

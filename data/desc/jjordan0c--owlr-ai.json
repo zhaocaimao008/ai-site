@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code、Codex 或 Gemini CLI 等编码代理的 VS Code 用户，希望直观看到代理改了哪些文件、每次提示词带来了哪些改动。",
+ "date": "2026-12-16",
+ "features": [
+  "实时回放代理的每次文件编辑，光标按代理着色，可暂停、加速或跳过",
+  "Claude Code 生成文本时即可实时写入，无需等待保存",
+  "按提示词分组展示改动，Last AI Changes 可链接到对应提交",
+  "`owlr run` 在可见终端中执行代理的 shell 命令并返回退出码",
+  "仅本地通信，使用 127.0.0.1 与 HMAC 认证，不发起外部网络请求",
+  "支持 Claude Code、Codex、Gemini CLI 及 Antigravity 中的 Gemini 编辑"
+ ],
+ "intro": "owlr 是一个 VS Code 扩展加 Rust CLI 的组合，用来跟踪 Claude Code、Codex 等编码代理在项目中的改动。代理每编辑一个文件，owlr 就在 VS Code 中打开该文件并实时回放编辑过程，光标会按代理名称着色：Claude Code 为橙色，Codex 为蓝色。回放支持暂停、加速或直接跳到结果。\n\n每次提示词产生的改动会被归为一组，显示在 Last AI Changes 中，并链接到包含这些改动的提交。使用 Claude Code 时，文本在模型生成过程中就会实时出现，无需等待文件保存。`owlr run` 会把代理执行的 shell 命令放到可见的终端标签中运行，并把退出码返回给代理。\n\n代理 hook 通过 127.0.0.1 与编辑器通信，并使用 HMAC 认证，owlr 不发起外部网络请求。支持 Claude Code、Codex（CLI 与 Desktop）和 Gemini CLI，以及 Antigravity 中的 Gemini 编辑跟踪。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 VS Code Marketplace 或 Open VSX 安装 Owlr AI，或运行 `code --install-extension JJordan0C.owlr`",
+  "在 VS Code 中打开受信任的项目，在新集成终端运行 `owlr --version` 检查内置 CLI",
+  "选择 Install & Set Up Agents 安装稳定版 CLI 并运行 `owlr init`，在提示中选择要接入的代理",
+  "在状态栏点击 Owlr AI (Off) 并选择 Auto，然后在该文件夹中启动新的代理会话并请求一次编辑",
+  "运行 `owlr status` 检查桥接连接和监听设置"
+ ],
+ "summary": "owlr 解决的是编码代理在后台改代码、开发者难以看清改动过程的问题。它作为 VS Code 扩展配合 Rust CLI，把 Claude Code、Codex 等代理的每次文件编辑在编辑器里实时回放，并按提示词把改动分组，方便事后审阅。适合在 VS Code 中使用编码代理、希望直观跟踪文件变化和代理命令执行的开发者。",
+ "tagline": "在 VS Code 中实时回放 Claude Code 与 Codex 的代码编辑"
+}

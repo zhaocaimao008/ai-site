@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合需要把生产调用数据训练成专用小模型的 AI 工程师与 MLOps 团队，也适合想低成本部署任务特定模型、并希望自行掌控数据与模型的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "CLI 管理训练任务，支持 --plan 预估配置与费用、--wait 实时查看 loss 曲线",
+  "内置 RouterRecipe、DecisionModelRecipe 等预定义训练配方，参数可自定义",
+  "支持从 .jsonl/.parquet、Hugging Face 及 Langfuse、LangSmith、Braintrust、PostHog 等来源导入数据",
+  "训练后可部署模型，或下载 LoRA 适配器配合 vLLM、SGLang 自行推理",
+  "提供 Python、TypeScript、Go、Rust SDK，便于在 CI 或后台任务中自动化训练",
+  "支持本地运行、Kubernetes 自托管或使用托管服务"
+ ],
+ "intro": "grad 是一个开源的后训练（post-training）工具栈，面向希望把生产环境中的调用数据转化为专用小模型的开发者。项目主张用 100M–27B 参数的小模型在特定任务上替代通用大模型，从而降低推理成本与延迟，适用于模型路由、安全分类器、决策模型或 embedding 等场景。\n\n它提供 CLI 管理训练任务，并内置 RouterRecipe、DecisionModelRecipe 等预定义训练配方，数据可从 .jsonl/.parquet、Hugging Face 或 Langfuse、LangSmith、Braintrust、PostHog 等 trace 来源导入。训练前可用 --plan 查看学习率、数据规模和预估费用，训练后可部署模型或下载 LoRA 适配器自行用 vLLM、SGLang 服务。\n\n项目支持本地运行（grad local）、Kubernetes 自托管或使用 Gradiated 托管服务，并提供 Python、TypeScript、Go、Rust SDK 以便在 CI 或后台任务中自动化训练。目前处于 beta 阶段，API、CLI 参数和配方可能随版本变化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "brew install gradiated/tap/grad",
+  "grad login（SSH 或容器环境可用 grad login --device）",
+  "grad datasets import hf gradiated/yoda --split train",
+  "grad train --plan --dataset yoda --name yoda --recipe sft --model qwen/qwen3.5-0.8b --batch-size 8 --epochs 2 --thinking off",
+  "grad train --dataset yoda --name yoda --recipe sft --model qwen/qwen3.5-0.8b --batch-size 8 --epochs 2 --thinking off --max-cost-usd 1 --wait",
+  "grad deploy yoda@latest"
+ ],
+ "summary": "grad 是一个开源后训练工具栈，帮助开发者把生产环境中的调用数据训练成专用小模型。它提供 CLI 和预定义训练配方，支持从 Hugging Face、Langfuse、Braintrust 等来源导入数据，训练前可预估费用，训练后可部署或下载 LoRA 适配器自行推理。适合需要低成本、低延迟运行模型路由、安全分类、决策模型等任务特定场景的团队。",
+ "tagline": "开源后训练工具栈，把生产数据训练成专用小模型"
+}

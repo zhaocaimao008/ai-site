@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望在日常浏览的同时用 AI 处理网页任务的 macOS/Windows 用户,以及想把已登录浏览器接入 Claude Code、Codex 等外部 agent 的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "agent 在独立标签组中工作,不占用你的标签页,可随时接管",
+  "付款、发送、删除等操作前弹出确认卡片",
+  "使用浏览器已有登录状态完成需要登录的网页任务",
+  "支持 ChatGPT 登录、自有 API key 或 OpenAI 兼容端点",
+  "通过 MCP server 让 Claude Code、Codex 等外部 agent 操作标签页",
+  "内置 Skills 市场,可保存和复用站点技能;支持定时任务与子 agent 并行"
+ ],
+ "intro": "Kaze 是一款面向 macOS 和 Windows 的浏览器,内置一个在独立标签页中工作的 agent。你提出需求后,它会在按任务命名的标签组里打开所需页面,逐步展示操作过程,你可以随时接管;在付款、发送、删除等操作前,它会先给出确认卡片。\n\n它使用浏览器里已有的登录状态,因此可以直接处理需要登录的站点任务,例如导出支付宝账单、京东订单,或在多个平台发布内容。首次启动时可以从 Chrome、Arc、Edge、Brave、Safari 导入标签页、登录信息、书签、历史和扩展。\n\n模型方面,可以登录 ChatGPT、填写自己的 API key,或配置任意 OpenAI 兼容端点。Kaze 还通过 MCP server 向 Claude Code、Codex、Cursor 等外部 agent 开放已登录的标签页。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载对应安装包:Mac 使用 Kaze-<version>-arm64.dmg 或 Kaze-<version>.dmg,Windows 使用 Kaze-<version>-win-x64.exe 或 -win-arm64.exe",
+  "首次启动时选择从 Chrome、Arc、Edge、Brave 或 Safari 导入标签页、登录信息、书签、历史和扩展",
+  "在 Settings › Agent 中登录 ChatGPT、填写 API key,或添加 OpenAI 兼容端点",
+  "按 ⌘E 打开 agent,输入任务,例如:Find a flight from London to Lisbon on Friday under €120",
+  "如需外部 agent 接入,在 Settings › External agents 中一键连接 Claude Code、Codex 等客户端"
+ ],
+ "summary": "Kaze 是一款把 AI agent 直接做进浏览器里的桌面浏览器,支持 macOS 和 Windows。它复用你已有的登录状态,让 agent 在独立标签组中完成需要登录的网页操作,并在付款、发送、删除前先征求确认。适合想在日常浏览中顺手处理网页任务、又不想被扩展接管浏览器的用户,也适合把已登录标签页接入 Claude Code、Codex 等外部 agent 的开发者。",
+ "tagline": "内置 AI agent 的日常浏览器,支持 macOS 与 Windows"
+}

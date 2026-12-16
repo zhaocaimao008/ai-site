@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合拥有 8GB 显存消费级显卡、希望在本地运行繁体中文大模型并做写码或工具代理的开发者；也适合想复现其融合与推理调校流程的研究者。",
+ "date": "2026-12-16",
+ "features": [
+  "纯 CPU 的 LoRA 正交融合与再量化工具，可复现模型打包流程",
+  "针对 8GB 显存的 Basalt 引擎配置，含 resident-experts、NVFP4 KV 与 MTP 投机解码",
+  "面向繁体中文的调校，README 宣称简体字泄漏与英文夹杂为 0",
+  "无审查输出，README 实测拒答率为 0%",
+  "Cognition 3.0 代理脚本：双阶段温度、在线早停、工具参数置信度拦截",
+  "KV-Safe SQLite FTS5 记忆手册，用于跨对话复用前缀缓存"
+ ],
+ "intro": "Qwen4-Max-Astra（Formosa Edition）是一套面向台湾繁体中文的本地大模型方案，基于 Qwen4-35B-A3B，目标是在单张 8GB 显存显卡（README 实测为 RTX 5060）上运行并提升速度与可用性。项目不直接分发模型权重，而是提供可复现的工具链：用纯 CPU 将三颗 LoRA 与基底模型做正交融合与再量化，再配合 Basalt 推理引擎的 8GB 驻留配置。\n\nREADME 给出的实测对比显示，相比初始原版，解码速度提升到 80–147 tok/s，长文预填提升到约 4,005 tok/s，上下文窗口扩展到 192K，并宣称简体字泄漏与拒答率降为 0。项目还附带一个纯标准库实现的代理脚本，包含双阶段 thinking_temperature、早停与工具调用前的低置信度拦截，以及基于 SQLite FTS5 的跨对话记忆手册。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备基底 .basalt 模型与 Basalt v0.7.3+ 推理引擎（README 注明主显卡需为 Blackwell sm_120/sm_121，其他显卡走 GGUF 流程）",
+  "下载并校验三颗 LoRA：python tools/fetch_loras.py --out ./loras",
+  "使用 tools/merge_trinity_basalt.py 在纯 CPU 上完成融合与再量化，生成 .basalt 模型",
+  "加载 configs/basalt_config.rtx5060-8gb.json 启动 Basalt 推理",
+  "按需运行 agent/qwen4_max_astra_agent.py 使用代理与记忆功能"
+ ],
+ "summary": "这个项目针对在 8GB 显存显卡上运行 Qwen4-35B-A3B 时速度慢、繁体中文输出夹杂简体字和英文、拒答率高的问题，提供了一套可复现的改造方案。它用纯 CPU 工具把三颗 LoRA 与基底模型做正交融合和再量化，并给出 Basalt 引擎的 8GB 驻留配置，同时附带一个带早停、工具调用拦截和跨对话记忆的代理脚本。适合想在本地跑繁体中文模型并做写码或工具代理的开发者参考。",
+ "tagline": "面向繁体中文的 8GB 显存无审查 Qwen4 推理与代理方案"
+}

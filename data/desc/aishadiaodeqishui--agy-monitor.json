@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Antigravity 进行 AI 编程、希望监控配额消耗并减少 token 用量的开发者，以及想自定义界面外观和桌宠的用户。",
+ "date": "2026-12-16",
+ "features": [
+  "实时配额与上下文遥测：5h/7d 双环看板、53 周热力图、真实上游 model_id 拆账与 CSV 导出",
+  "省额与提速：上下文优化、跨窗接力 sessionHandoff、大图/录屏/音频自动压缩",
+  "多 Agent 协作掌握：主次协作拓扑图、操作历程折叠、命令快照对比与撤回",
+  "界面美化：整机透明壁纸、12 套发光输入框、7 套纯 CSS 氛围特效",
+  "可插拔 AI 桌宠：独立透明悬浮进程、6 轨帧动画、实时额度气泡与鼠标穿透",
+  "多账号与安全：加密多号热切、.agysess.zip 跨机迁移、4 档防封策略与危险命令拦截"
+ ],
+ "intro": "AGY Console（agy-monitor）是面向 Antigravity 的插件式控制台，用纯 Node.js 实现且无外部 npm 依赖。它把配额与上下文遥测、省额优化、多 Agent 协作视图和界面美化集中到一个面板里，默认采用不改动 app.asar、不读取外部 OAuth 的零侵入安全模式。\n\n在省额方面，README 给出了上下文优化、跨窗接力 sessionHandoff 以及图片/录屏/音频首字优化 ttftBoost 三项能力，并附有实测基准。界面侧提供整机透明壁纸、12 套发光输入框、7 套氛围特效和可插拔 AI 桌宠；此外还有多账号热切、会话跨机迁移、防误删护栏与消息推送等辅助功能。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确保已安装 Node.js >= 22.5.0",
+  "Windows (PowerShell)：irm https://raw.githubusercontent.com/aishadiaodeqishui/agy-monitor/main/scripts/install.ps1 | iex",
+  "macOS / Linux：curl -fsSL https://raw.githubusercontent.com/aishadiaodeqishui/agy-monitor/main/install.sh | bash",
+  "或下载 Release 压缩包，Windows 双击 install.cmd，macOS/Linux 执行 chmod +x install.sh && ./install.sh",
+  "打开 Antigravity -> Customizations -> Plugins -> 开启「AGY 控制台 (agy-monitor)」开关"
+ ],
+ "summary": "AGY Console 是 Antigravity 的插件式控制台，主要解决 AI 编程中配额不透明、长会话 token 消耗快的问题。它提供实时配额与上下文遥测、跨窗接力等省额手段，并附带多 Agent 协作拓扑、界面壁纸与输入框美化、AI 桌宠等扩展。适合日常使用 Antigravity 编码、想看清用量并控制成本的开发者。",
+ "tagline": "Antigravity 全能控制台：配额遥测、省额接力与界面美化"
+}

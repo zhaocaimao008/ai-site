@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望在 Windows 或 Linux 上本地运行大模型、又不想手动配置推理引擎和 API 的开发者与普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "下载前读取 GGUF/safetensors 头部，判断模型兼容性、显存需求与推荐量化",
+  "自动选择 llama.cpp、Strata、PolyStrata、Basalt 等推理引擎，也可手动指定",
+  "提供固定的本地 OpenAI 兼容 API 地址，并支持 Anthropic Messages",
+  "下载时进行 SHA-256 校验，支持断点续传，并可导入已有模型目录",
+  "实时监控速度、首 token 延迟、上下文占用与显存/GPU 使用率，内置基准测试",
+  "引擎一键更新与回滚，可选局域网共享，界面支持中英文切换"
+ ],
+ "intro": "Plinth 是一个面向 Windows 10/11 x64 和 Linux x86_64 的桌面应用与命令行工具，用于在本地运行语言模型。它会检查硬件，并在下载前读取 Hugging Face 上 GGUF 与 safetensors 文件的头部信息，判断模型能否在本机运行、需要多少显存以及适合哪种量化，然后下载文件并启动推理引擎。\n\nPlinth 会在 llama.cpp、Strata、PolyStrata、Basalt 等引擎之间自动选择，但自动选择只是建议，用户仍可自行指定模型、量化方式和引擎，并调整上下文长度、GPU 层数与 KV cache，还能为同一模型保存多个命名配置。模型启动后，Plinth 会提供固定地址 http://127.0.0.1:17870/v1，兼容 OpenAI 接口，也支持 Anthropic Messages，供 Cherry Studio、Chatbox、VS Code、Open WebUI、Claude Code 等工具连接。\n\n此外，Plinth 还提供下载时的 SHA-256 校验与断点续传、实时监控（tok/s、首 token 延迟、显存与 GPU 占用）、内置基准测试、引擎一键更新与回滚，以及可选的局域网共享和零遥测。界面支持简体中文与英文切换。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 Windows 安装包并运行，安装到当前用户目录，无需管理员权限",
+  "按首次运行向导搜索 Hugging Face 模型或导入本地模型，确认前先检查兼容性",
+  "使用推荐设置启动模型，就绪后发送第一条消息",
+  "其他应用连接 http://127.0.0.1:17870/v1 使用该模型",
+  "Linux 用户可执行 sudo apt install ./Plinth_VERSION_amd64.deb，或 chmod +x Plinth_VERSION_amd64.AppImage && ./Plinth_VERSION_amd64.AppImage"
+ ],
+ "summary": "Plinth 解决的是在本地跑大模型时配置繁琐的问题：它会先检查硬件，并在下载前判断 Hugging Face 上的模型能否在本机运行、需要多少显存，再自动挑选推理引擎并启动服务。适合想在 Windows 或 Linux 上快速试用本地模型，并让聊天客户端、编辑器插件等工具通过统一本地地址接入的用户。",
+ "tagline": "在 Windows 上一键运行本地大模型并提供 OpenAI 兼容接口"
+}

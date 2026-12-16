@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用语音或自然语言控制桌面、并统一调度多个编程代理的开发者，以及关注本地运行和操作可审计性的技术用户。",
+ "date": "2026-12-16",
+ "features": [
+  "语音优先的桌面操作：通过 Dive Bar 说出或输入目标，由视觉模型规划并执行点击、输入等动作",
+  "Agent voice：在同一 harness 循环中调用 Claude Code、Codex、Gemini CLI、Cursor 等编程代理",
+  "本地优先模型接入：支持 OpenAI 兼容与 Anthropic 兼容端点，以及 Ollama、vLLM、LM Studio 等本地运行时",
+  "安全策略与人工确认：dry-run、review、auto 策略，Confirm Pill 倒计时与快捷键，动作限流和循环保护",
+  "可读、可审计的运行记录：结构化事件转为人类可读步骤，支持历史回放、帧预览和日志导出",
+  "跨平台桌面桥接：提供 Windows、Linux X11 和 macOS 的原生桥接，以及 Electron UI 外壳和托盘/安装包"
+ ],
+ "intro": "iCode Dive 是一个开源、语音优先的 computer-use harness，定位为 OpenAI Skydive 的开源替代。它通过悬浮的 Dive Bar、按需打开的 Console 工作区、目标高亮 Overlay 和贴近目标的 Confirm Pill，让用户用一句话或键盘输入下达目标，由 Go sidecar 驱动整个执行循环。\n\nDive 会观察当前活动窗口，询问具备视觉能力的模型下一步做什么，按策略检查动作，在目标上展示即将执行的操作，并记录每一步。除了点击、输入等桌面操作，它还能在同一循环中调用 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf、Cline、Amp、Qwen Code、Goose、OpenCode 和 Pi 等编程代理。\n\n项目强调本地优先与安全默认：支持任意 OpenAI 兼容 Chat Completions 或 Anthropic 兼容 Messages 端点，包括 Ollama、vLLM、LM Studio 等本地运行时；默认只截取活动窗口，副作用动作可走 dry-run、人工确认或自动执行策略，运行历史以 JSONL 和帧文件保存在本地。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从项目 Releases 页面下载对应操作系统的安装包，或按 README 的 Build & install 章节从源码构建",
+  "启动后完成首次 Onboarding，在 Safety 步骤中可先尝试 live dry run 预览计划动作",
+  "配置模型端点：使用 OpenAI 兼容或 Anthropic 兼容接口，或接入 Ollama、vLLM、LM Studio 等本地运行时",
+  "通过 Dive Bar 说出或输入任务目标，观察 Overlay 与 Confirm Pill，按策略确认或自动执行动作",
+  "在 Console 中查看可读步骤、帧预览、原始事件和任务历史，必要时导出日志"
+ ],
+ "summary": "iCode Dive 是一个语音优先的电脑操作框架，让用户用一句话下达目标，由视觉模型观察当前窗口并规划点击、输入等桌面动作，同时也能在同一流程中调用 Claude Code、Codex、Gemini CLI 等编程代理。它支持本地模型运行时，默认只截取活动窗口，副作用动作可先预览或要求确认，适合希望用语音控制桌面、统一调度多个编程代理并保留可审计运行记录的开发者。",
+ "tagline": "语音优先、本地优先的跨平台电脑操作与编程代理调度工具"
+}

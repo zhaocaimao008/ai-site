@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合正在批量投递实习的学生，以及愿意使用 Claude 和 Chrome 自动化申请流程的开发者。",
+ "date": "2026-12-16",
+ "features": [
+  "从公开列表查找实习岗位，并可按地区或方向筛选",
+  "针对每个岗位定制并事实核对一页简历，支持 Overleaf 或 Word",
+  "在表单有对应位置时生成 cover letter",
+  "Chrome 扩展用保存的 profile 即时填写固定字段，Claude 处理其余部分",
+  "用 tracker.xlsx 记录申请状态、跟进事项和面试准备",
+  "支持让 Claude 填写全部字段或自动提交，也可先人工检查再提交"
+ ],
+ "intro": "AutoInternshipClaude 由两个 Claude skills 和一个 Chrome 扩展组成，用于把实习申请流程串起来：从公开列表里找岗位、针对每个岗位定制一页简历并做事实核对、在需要时生成 cover letter、填写申请表，并把每次申请记录到 tracker.xlsx。\n\n其中 internship-application 负责找岗位、改简历和填表，internship-tracker 维护申请状态、跟进和面试准备；AutoInternship 扩展则用你保存的 profile 即时填写姓名、联系方式、学校、链接、是非题和下拉项等固定字段，不消耗 Claude，剩余部分交给 Claude 完成。\n\n使用时需要付费 Claude 计划、Claude 桌面应用、Chrome 以及 Overleaf 或 Word 格式的简历；README 也说明 ChatGPT 版本处于 beta，可能存在问题。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从最新 release 下载 internship-application.zip 和 internship-tracker.zip，在 Claude 的 Customize → Skills 中上传",
+  "从 Chrome Web Store 安装 AutoInternship 扩展，并在 profile 页面填写一次个人资料",
+  "安装 Claude in Chrome 扩展并登录，让 Claude 可以在浏览器中操作",
+  "新建求职文件夹，放入 resume 文件夹（Overleaf 源码或 Word .docx），可选加入 profile.json、jobs.txt 和 transcript.pdf",
+  "在 Claude 桌面应用的 Cowork 中选择该文件夹，然后输入：Apply to 6 jobs fill all"
+ ],
+ "summary": "这个项目把实习申请中的找岗位、改简历、填表和记录串成一套流程：两个 Claude skills 负责根据岗位定制简历、生成 cover letter 并维护申请表格，Chrome 扩展则用预存资料快速填写常见字段。适合需要批量投递实习、又希望每份简历针对岗位调整的人，也支持在提交前人工检查。",
+ "tagline": "用 Claude 找实习、定制简历、自动填表并跟踪申请"
+}

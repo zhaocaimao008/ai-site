@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要免账号远程控制多台电脑、在手机或平板上操作桌面，以及希望通过命令行或 AI Agent 跨设备执行任务的开发者和普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "Windows、macOS、Linux 跨平台互控，最高 4K 144 fps、4:4:4 画质与系统音频",
+  "全端双向文件、文件夹与文本传输，支持断点续传和离线队列",
+  "隐私屏、虚拟屏、跨屏拉窗、多屏独立副窗与一键隐藏",
+  "Android / iOS 导播台、触控板与直触模式，Android 支持虚拟手柄和虚拟键鼠",
+  "原生 CLI 与 AI Agent 接入，可让 Claude Code、Codex 跨电脑执行命令和操作桌面",
+  "基于 QUIC 的端到端加密连接，支持自建 rc-relay 中转与网络诊断"
+ ],
+ "intro": "Remote Control 是一个基于 Rust 与 iroh 的开源远程控制工具，无需注册账号即可在 Windows、macOS、Linux 之间互控，Android 与 iOS 可作为主控端操作电脑。它支持最高 4K 144 fps、4:4:4 画质与系统音频，提供双向文件与文本传输、隐私屏、虚拟屏、跨屏拉窗和 Xbox 手柄直通等功能。\n\n项目还提供原生命令行与 AI Agent 接入能力，可让 Claude Code、Codex 跨电脑执行命令、传输文件、截屏并操作桌面软件。连接优先走局域网直连或 NAT 打洞，全程端到端加密并基于 QUIC 抗丢包；直连不通时可自建 rc-relay 中转。\n\n需要注意，macOS、Linux 与 iOS 目前为测试版，手机只能作为主控端，且没有免费公共中转，复杂网络下可能需要 EasyTier 组网或自建中转。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows：从 GitHub Releases 或 CNB 国内镜像下载 remote-control.exe 直接运行",
+  "macOS：下载 arm64 或 x86_64 压缩包，拖入「应用程序」运行",
+  "Linux：按系统选择 desktop、desktop-legacy 或 headless 包安装",
+  "局域网内自动发现设备后点击「控制」；跨网络复制连接码或扫码连接",
+  "需要管理员窗口、锁屏或 UAC 控制时，在「设置 → 后台服务 → 安装」启用后台服务"
+ ],
+ "summary": "Remote Control 解决的是跨设备远程操作电脑的问题：无需注册账号，Windows、macOS、Linux 可互相控制，手机和平板也能作为主控端查看并操作桌面。它把远程桌面、文件传输、隐私屏、虚拟屏和手柄支持放在一个工具里，并提供命令行与 AI Agent 接入，适合需要远程办公、跨设备传文件或让 AI 代理操作桌面的场景。",
+ "tagline": "免账号跨平台远程桌面、终端与 AI Agent 控制工具"
+}

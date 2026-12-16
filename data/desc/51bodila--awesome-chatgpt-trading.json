@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想系统学习量化交易、或希望用 AI 代理做策略研究和模拟交易的开发者与普通用户。",
+ "date": "2026-12-16",
+ "features": [
+  "7 阶段学习地图与 30 天量化交易学习计划",
+  "44 个策略说明和 13 个可运行的 Python 回测",
+  "100 个 ChatGPT 提示词，以及 Codex 技能与工作流",
+  "基于 Vibe-Trading、TradingAgents 等仓库的 AI 交易 desk",
+  "多空委员会辩论与 GO / GO SMALLER / NO-GO 决策输出",
+  "Alpaca 模拟交易，实盘默认关闭并需手动启用"
+ ],
+ "intro": "这个仓库把两条路径放在一起：一条是从零学习量化交易，另一条是用 AI 交易代理直接做研究和模拟交易。学习路径包含 7 个阶段的学习地图、30 天计划、44 个策略说明、13 个可运行的 Python 回测，以及 100 个 ChatGPT 提示词，并可在 ChatGPT 或 Codex 中按步骤学习。\n\n交易路径提供一个“desk”：由 GPT-6.3 Astra 生成交易想法，Vibe-Trading 做回测，多空委员会辩论，再由裁判给出 GO、GO SMALLER 或 NO-GO，以及入场、止损、两个目标和仓位；默认只做研究和 Alpaca 模拟交易，实盘需手动开启。仓库还包含 AI hedge fund 的 paper trading 示例、链上与加密量化内容，以及交互式数学资料。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/51bodila/awesome-chatgpt-trading.git",
+  "cd awesome-chatgpt-trading",
+  "codex",
+  "cd desk && ./install.sh",
+  ".venv/bin/openai-tradingagents AAPL --dry-run"
+ ],
+ "summary": "这个项目把量化交易学习和 AI 交易代理放在同一个仓库里。想入门的人可以按学习地图和 30 天计划，配合策略说明、可运行回测和 ChatGPT 提示词逐步学习；想直接动手的人可以用 desk 流程，让 AI 生成交易想法、回测、多空辩论并给出交易决策，默认只做研究和 Alpaca 模拟交易。适合希望借助 ChatGPT 或 Codex 学习量化、或搭建 AI 交易研究流程的开发者。",
+ "tagline": "量化交易学习路线与 AI 交易代理工具集"
+}

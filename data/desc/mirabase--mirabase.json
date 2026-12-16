@@ -1,0 +1,21 @@
+{
+ "ai_related": true,
+ "audience": "需要为多个 AI Agent 统一管理文件、知识库和长期记忆的开发者与团队。",
+ "date": "2026-12-16",
+ "features": [
+  "带版本管理的文件存储，人和 Agent 共享同一 Space",
+  "知识库与长期记忆，配合 Context Compiler 提供精确上下文",
+  "通过 MCP 或 REST API 接入 Claude Code、Codex 等客户端，支持按 Agent 分配权限",
+  "提供 CLI、TypeScript/Python/Go SDK 及多种 Agent 框架集成",
+  "支持本地单容器运行与服务器部署，可自托管"
+ ],
+ "intro": "Mirabase 是一个开源引擎，把带版本的文件、知识库、长期记忆和 Context Compiler 放在同一个 Space 中，让人和 AI Agent 共享文件、知识与记忆，并为每个 Agent 提供精确的上下文。\n\nClaude Code、Codex 等客户端可以通过 MCP 或 REST API 接入同一个 Space，并各自拥有独立权限。项目提供 CLI、TypeScript/Python/Go SDK，以及 LangChain、LangGraph、CrewAI、LlamaIndex、OpenAI Agents 等集成，支持本地单容器运行和服务器部署。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "本地运行：按 README 的 Run it in one container 说明启动单容器",
+  "启动本地控制台：mirabase web",
+  "通过 MCP 或 REST API 连接 Agent 或代码（见 Connect your agent or your code）"
+ ],
+ "summary": "Mirabase 把文件、知识库和长期记忆集中到一个可版本化的 Space 中，让 Claude Code、Codex 等 Agent 通过 MCP 或 REST API 共享同一份上下文，并按各自权限访问。它适合需要让多个 Agent 协作、复用团队资料并控制上下文精度的开发场景，支持本地单容器运行和自托管部署。",
+ "tagline": "面向 AI Agent 的开源文件、知识库与长期记忆引擎"
+}

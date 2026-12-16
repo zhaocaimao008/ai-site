@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个 AI 编码代理、希望跨聊天和 IDE 保持项目记忆与协作秩序的开发者，以及需要本地可控、无云依赖的多代理工作流团队。",
+ "date": "2026-12-16",
+ "features": [
+  "Git 原生持久记忆：epics、cards、DECISIONS.md 与 GraphRAG 召回，跨会话保留上下文",
+  "跨 IDE Metaswarm：多个编码代理在同一仓库协作，支持原子声明、路径锁与冲突仲裁",
+  "安全反射机制：重试熔断、花费上限、毒化隔离、停滞看门狗与 <=5s 全局 kill switch",
+  "可选高阶编排：Autopilot v2、专家团队、YAML 蓝图与 FinOps 成本控制",
+  "本地 Dashboard（cns ui）与 MCP server，支持看板、知识图谱和多会话状态查看",
+  "验证与审计：SHA-256 验证回执、盲测 Holdout 与 Writer != Auditor 交叉审查"
+ ],
+ "intro": "SwarmCNS（CNS）是一个面向 AI 编码代理的协调与记忆系统，定位类似“代理的 CMS”。它把 epics、cards、决策记录等状态保存在普通 Git 文件中，让 Claude Code、Codex、Cursor、Antigravity、Gemini CLI 等不同 IDE 和聊天会话共享同一份上下文，而不依赖云服务器、数据库或强制 API key。\n\n项目围绕四层能力组织：Git 原生记忆（DECISIONS.md、GraphRAG 召回、cns rewind）、跨 IDE 的 Metaswarm 看板与原子锁、确定性的安全反射（重试熔断、花费上限、停滞看门狗、<=5s 全局 kill switch），以及可选的 Autopilot v2 编排与 FinOps。它还提供本地 Dashboard（cns ui）和 MCP server，用于查看卡片、知识图谱与多会话状态。\n\nREADME 强调其目标是解决多代理协作中的上下文丢失、并行代理文件冲突、未经验证的“已完成”声明和失控循环等问题，并声称在并发测试中保持状态一致与低延迟。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装：pip install swarmcns",
+  "在编码代理中或终端使用 CLI：cns / swarmcns",
+  "启动本地 Dashboard：cns ui",
+  "可选：运行内置演示项目 python3 framework/epic.py site serve --repo examples/showcase-demo --port 8766"
+ ],
+ "summary": "SwarmCNS 把 AI 编码代理的协作状态放进普通 Git 文件，让不同 IDE 和聊天会话共享记忆、任务卡片与决策记录。它面向多代理并行开发场景，提供路径锁、冲突仲裁、验证回执和花费/停滞保护，并可选启用自动编排。适合希望本地可控、不依赖云数据库的开发者。",
+ "tagline": "用 Git 文件为 AI 编码代理提供持久记忆与协调层"
+}
