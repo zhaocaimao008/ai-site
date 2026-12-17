@@ -1,12 +1,12 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "errors": [
-  "dsAI-Q/h3-tela-Studio: JSONDecodeError Extra data: line 2 column 1 (char 508)"
+  "doorlessai/stickman-video-director: JSONDecodeError Extra data: line 1 column 381 (char 380)"
  ],
- "generated": 99,
+ "generated": 19,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1443,
+ "repos": 1442,
  "skipped": [],
- "todo": 100
+ "todo": 20
 }

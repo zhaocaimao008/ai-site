@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在桌面环境中用自然语言或语音完成自动化操作的开发者与普通用户，尤其是关注本地模型和隐私控制的 macOS 用户。",
+ "date": "2026-12-17",
+ "features": [
+  "语音或文字输入，观察屏幕并驱动鼠标键盘完成任务",
+  "支持多种云端 API、本地模型以及 ChatGPT/Claude 订阅命令行",
+  "Dry-run、Background、Drive、Guide 四种运行模式",
+  "命令执行前经过安全检查，危险操作会要求确认",
+  "提供 MCP 服务，可让其他代理调用",
+  "无遥测，运行日志保存在本机"
+ ],
+ "intro": "Open Skydive 是一个开源的语音与屏幕代理工具。它会观察屏幕、听取语音输入或读取文字指令，然后通过鼠标和键盘执行操作。项目支持 macOS、Windows 和 Linux，其中 macOS 提供 SwiftUI 应用，Windows 与 Linux 客户端用 Rust 实现，核心逻辑是 Python。\n\n模型选择比较灵活：可以使用 OpenAI、Anthropic、Google、OpenRouter、DeepSeek 的 API key，也可以连接本地运行的 Ollama、LM Studio、vLLM 或任意 OpenAI 兼容服务；还能通过 Codex 和 Claude Code 命令行工具复用已有的 ChatGPT 或 Claude 订阅，无需 API key。\n\n工作流程是：把变化触发的降采样截图和用户请求交给规划模型，模型逐行输出命令，每条命令先经过安全检查，再由本机执行器执行，随后回传新画面继续循环。它提供 Dry-run、Background、Drive 和 Guide 四种模式，并带有停止、确认和敏感信息保护等安全机制。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从最新 release 下载 OpenSkydive-macOS.dmg，拖入 Applications",
+  "首次启动被系统拦截时，在“系统设置 > 隐私与安全性”中选择“仍要打开”",
+  "按引导授予屏幕录制、辅助功能和输入监控权限，并选择模型",
+  "从源码构建：git clone <this repository> && cd open-skydive && make app",
+  "运行演示：make demo；或使用 openskydive run --dry-run --text \"open Safari and search for flights\""
+ ],
+ "summary": "Open Skydive 是一个开源的桌面代理，能观察屏幕、接收语音或文字指令，并通过鼠标键盘完成操作。它支持多种云端 API、本地模型以及已有的 ChatGPT/Claude 订阅，提供干跑、后台、直接驱动和引导四种模式，适合希望用自然语言自动化桌面任务、又在意隐私与可控性的用户。",
+ "tagline": "开源语音与屏幕代理，用说话或打字操控电脑"
+}

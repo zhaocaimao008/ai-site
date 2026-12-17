@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个编码 Agent、希望集中查看调用记录与成本，并需要控制 Agent 对代码目录改动权限的开发者。",
+ "date": "2026-12-17",
+ "features": [
+  "统一接入 Claude Code、Codex、Antigravity、OpenCode 及 OpenRouter 模型",
+  "记录每次模型调用的输入、输出与成本",
+  "支持 Agent 之间跨厂商互相提问、分派任务和审查结果",
+  "提供 Direct、Copy、Sandbox 三种工作模式与 Review/Apply 流程",
+  "所有会话、调用记录和密钥保存在本机",
+  "通过统一 API 让 Agent 自行管理会话和其他 Agent"
+ ],
+ "intro": "AgentBus 是一个用 Go 编写的跨厂商中间件，位于 Claude Code、Codex、Antigravity、OpenCode 等编码 Agent 与模型厂商之间。它记录每一次模型调用、调用成本以及完整对话内容，并让不同厂商的 Agent 在同一个会话中互相提问、分派任务和检查工作。\n\n每个 Agent 可选择 Direct、Copy 或 Sandbox 模式：Direct 直接操作你的目录；Copy 在独立副本中工作，改动需经 Review 和 Apply 才写入；Sandbox 在 Copy 基础上叠加 Allow/Ask/Forbid 权限规则。会话记录、模型调用和密钥都保存在本机数据目录中。\n\nAgentBus 还提供统一的 API，Agent 本身也能通过该 API 启动会话、调用其他 Agent 和读取记录，因此可以由一个协调 Agent 管理一组 Agent。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行 `agentbus up -open` 启动 AgentBus 并在浏览器打开 cockpit",
+  "在 Agents 栏点击 + New，创建 Claude Code 和 Codex Agent",
+  "在本机执行 `claude auth login` 和 `codex login` 完成工具登录",
+  "在 Sessions 栏新建会话，选择 Claude Code 并指定项目目录后开始对话",
+  "在同一会话中让 Claude 向 Codex 提问，查看跨 Agent 协作结果"
+ ],
+ "summary": "AgentBus 解决多个编码 Agent 各自独立运行、调用过程难以追踪的问题。它作为中间层接入 Claude Code、Codex 等工具，记录每次模型调用与成本，并允许不同厂商的 Agent 在同一会话中协作。适合需要同时使用多个 Agent、希望集中观察调用情况并控制代码改动权限的开发者。",
+ "tagline": "统一管理多个编码 Agent 的跨厂商中间件"
+}

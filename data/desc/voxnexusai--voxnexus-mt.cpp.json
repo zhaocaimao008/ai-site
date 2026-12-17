@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Linux 或 Android 设备上离线运行多语言翻译的 C/C++ 开发者，以及希望集成端侧翻译能力的应用开发者。",
+ "date": "2026-12-17",
+ "features": [
+  "基于 llama.cpp 的端侧翻译，支持 33 种语言及文字变体",
+  "提供 C API 库 libvoxnexus-mt，支持加载、翻译、流式输出和取消",
+  "附带 CLI、基准测试工具和最小 C 示例",
+  "提供 Linux x86-64、Android arm64-v8a 与 armeabi-v7a 预编译包",
+  "运行时按 CPU 能力选择 NEON、dotprod、i8mm、SVE 等后端",
+  "提供 convert_hf_to_gguf.py 转换 Hugging Face 检查点"
+ ],
+ "intro": "voxnexus-mt.cpp 是一个基于 llama.cpp 的端侧机器翻译引擎，使用 0.6B 的 VoxNexus-MT 模型。该模型采用 T5Gemma 2 编码器-解码器架构，支持 33 种语言及文字变体，以 Q4_0 量化感知训练，GGUF 文件约 346 MiB。\n\n项目提供小型 C API 库 libvoxnexus-mt，支持加载一次后反复翻译、流式输出与取消；同时附带命令行工具 voxnexus-mt-cli（翻译文本、文件或标准输入）、voxnexus-mt-bench（延迟与内存基准）和最小 C 示例。已测试 Linux x86-64、Android arm64-v8a 与 32 位 armeabi-v7a，并可按 CPU 能力在运行时选择 NEON、dotprod、i8mm、SVE 等后端，也可通过 --n-gpu-layers -1 使用 llama.cpp 的 GPU 后端。\n\n仓库还包含 convert_hf_to_gguf.py，用于把 Hugging Face 上的 T5Gemma2ForConditionalGeneration 检查点转换为 GGUF。模型权重需在 Hugging Face 页面接受许可后下载。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone <this repository> voxnexus-mt.cpp && cd voxnexus-mt.cpp",
+  "cmake -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j --target voxnexus-mt-cli",
+  "在 Hugging Face 模型页接受许可后执行 hf auth login",
+  "hf download voxnexusai/VoxNexus-MT-0.6B-GGUF VoxNexus-MT-0.6B-Q4_0.gguf --local-dir .",
+  "./build/bin/voxnexus-mt-cli --model ./VoxNexus-MT-0.6B-Q4_0.gguf --source zh --target en --text \"请问最近的地铁站在哪里？\""
+ ],
+ "summary": "这个项目把 0.6B 的 VoxNexus-MT 翻译模型接到 llama.cpp 上，做成可在设备本地运行的翻译引擎，覆盖 33 种语言及文字变体。它提供 C 库和命令行工具，并给出 Linux 与 Android 的预编译包，适合需要在手机或桌面端离线翻译、又不想依赖云服务的场景。",
+ "tagline": "基于 llama.cpp 的端侧多语言机器翻译 C 库与命令行工具"
+}

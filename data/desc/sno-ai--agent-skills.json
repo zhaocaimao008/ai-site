@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code、Codex 等 AI 编码代理的开发者，尤其是希望引入跨厂商代码审查、额度耗尽时自动交接和任务完成验证的团队。",
+ "date": "2026-12-17",
+ "features": [
+  "peer-review：由另一家厂商的 AI 在全新会话中审查代码改动",
+  "less-is-more：保留解决问题所需的代码，删去不必要的复杂度",
+  "rotate-agent / handoff：在用量额度停止工作前把任务和确切 commit 交给另一个代理",
+  "think-deeper：检查请求背后的假设，并提出更精确的版本供确认",
+  "按类别组织的技能集合，覆盖审查、构建、交接、报告、委派与复盘",
+  "支持通过 npx skills 安装全部或单个技能"
+ ],
+ "intro": "Sno Agent Skills 是一组面向 Claude Code、Codex、Antigravity、Grok Build、OpenCode 和 Hermes Agent 的 agent skills，用指令文件的方式给这些编码代理补充工作流程。核心场景包括：让另一家厂商的 AI 在全新会话中审查改动、在用量额度耗尽前把任务和确切 commit 交接给另一个代理、精简不必要的代码复杂度，以及用真实运行来证明任务完成。\n\n技能按类别组织，涵盖同行评审与审计、构建与发布、沟通与交接、报告与可见性、委派与工单、复盘与改进。部分技能依赖 Sno Station 程序才能运行，README 说明可以只安装单个技能，也可以让代理从 GitHub 安装 sno.ai 以获取全部技能及其程序。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装全部技能：npx skills add sno-ai/agent-skills",
+  "只安装单个技能（以 less-is-more 为例）：npx skills add sno-ai/agent-skills --skill less-is-more",
+  "如需全部技能及其依赖程序，告诉代理：install sno.ai from GitHub"
+ ],
+ "summary": "这个项目为 Claude Code、Codex 等编码代理提供一组可安装的技能指令，用来补足日常开发流程中的几个环节：让另一家厂商的模型独立审查改动、在额度耗尽前把任务交接给其他代理、精简多余代码，以及用真实运行验证任务是否完成。适合已经在使用这些代理、希望把审查和交接流程固定下来的开发者。",
+ "tagline": "为多种 AI 编码代理提供代码审查、交接与简化等技能"
+}

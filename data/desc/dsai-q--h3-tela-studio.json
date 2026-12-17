@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "想在 Windows 上本地运行 MiniMax-H3 视频与图像生成、又不熟悉命令行的开发者和创作者。",
+ "date": "2026-12-17",
+ "features": [
+  "多模态参考 Ref2VA：文生视频，支持最多 9 张参考图、16 段参考视频和 16 段参考音频",
+  "首尾帧 FL2VA：首帧必填、尾帧可选，可按首帧宽高比出片",
+  "AI 生图与图像编辑：文生图默认 16 MP，图像编辑最多 4 张参考图并可保持参考图宽高比",
+  "Viggle 视频改写：角色互换与视频剪辑，可保持源视频宽高比",
+  "放大与 ControlNet：RelayVSR / SeedVR2 放大，ControlNet-Union 姿态、深度、边缘控制",
+  "环境自检、模型下载与显存/内存自限，常驻 tela serve 配合 KV 缓存加速重复生成"
+ ],
+ "intro": "tela-Studio 把 sfumato-ai/tela（MiniMax-H3 的 C++20/CUDA 推理引擎）封装成 Windows 桌面工具，用户无需敲命令，在窗口里填写提示词、放入参考图，即可生成带声音的视频。\n\n工具提供多模态参考 Ref2VA、首尾帧 FL2VA、AI 生图与图像编辑、Viggle 视频改写、放大、ControlNet 等功能页，并内置环境自检、模型下载与显存/内存限制。界面常驻一个 tela serve 服务，配合 KV 前缀缓存，同一提示词第二次生成可明显缩短耗时。\n\n当前版本适配 tela ≥ 0.5.20，按 nvidia-smi 自动选择 cu128 或 cu134 引擎包；模型目录支持复用已有 ComfyUI 权重。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 tela Releases 下载对应引擎包（cu128 用 tela-windows-x86_64-cu128.zip，cu134 用 tela-windows-x86_64-cu134.zip），解压到任意英文目录",
+  "准备模型目录，至少包含 3 个 INT4 diffusion_models、qwen3vl_32b_minimax_h3_int8_convrot.safetensors、视频编码/解码 VAE、音频 VAE 和 2D 图片 VAE",
+  "运行 tela-Studio.exe，在顶部「tela 程序」选到 tela.exe，在参数区「模型目录」选到 models",
+  "填写提示词、放入参考图，点击「开始生成」"
+ ],
+ "summary": "tela-Studio 是 MiniMax-H3 的 tela 推理引擎的 Windows 图形界面，把原本需要命令行的本地视频、图像生成流程变成窗口操作。它支持多模态参考、首尾帧、AI 生图与局部重绘、Viggle 视频改写、放大和 ControlNet，并内置环境自检、模型下载与显存内存限制。适合想在 Windows 上本地出片、又不熟悉命令行的开发者和创作者。",
+ "tagline": "MiniMax-H3 的 tela 推理引擎 Windows 图形界面"
+}

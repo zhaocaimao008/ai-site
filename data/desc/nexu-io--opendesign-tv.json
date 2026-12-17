@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合想低成本制作竖屏短剧、动态漫画和 AI 视频的创作者，以及希望通过编码 Agent 自动化视频生产流程的开发者。",
+ "date": "2026-12-17",
+ "features": [
+  "无限画布与 DAG 工作流，覆盖剧本拆解到成片",
+  "210+ 可一键改写的短剧、动态漫画与口型广告模板",
+  "通过 MCP 工具接入 Claude Code、Codex、DeepSeek 等编码 Agent",
+  "本地优先的 Electron 桌面应用，支持 BYOK 与本地文件夹",
+  "3D 导演台、时间线剪辑、剧集改编与导出分享",
+  "支持多语言配音、口型同步与 SRT 字幕，面向多平台分发"
+ ],
+ "intro": "OpenDesign TV 是一个本地优先的开源 AI 视频创作工具，定位为 Higgsfield 与 LibTV 的替代方案。它围绕无限画布组织剧本拆解、关键帧、视频生成、口型同步和 FFmpeg 成片流程，内置 210+ 短剧、动态漫画、口型广告与 A/B 模板，可替换角色、画风、配音和语言。\n\n项目支持 BYOA（自带 Agent）方式，通过 MCP 工具让 Claude Code、Codex、DeepSeek 等编码 Agent 直接驱动制作流程；同时提供 Electron 桌面应用，可本地文件夹管理项目，并支持 BYOK 接入多种模型。README 还提到 3D 导演台、时间线剪辑、剧集改编和导出分享等界面功能。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js >= 22.19.0 与 FFmpeg / FFprobe",
+  "git clone https://github.com/nexu-io/opendesign-tv.git",
+  "cd opendesign-tv && npm install && npm run build",
+  "cd desktop && npm install && npm run dev",
+  "npm run setup -- --host codex（也可用 claude、cursor、deepseek 等）",
+  "npm run mcp:check"
+ ],
+ "summary": "OpenDesign TV 面向需要批量制作竖屏短剧、动态漫画和 AI 视频的创作者，提供本地优先的开源工作台。它用无限画布串联剧本、关键帧、视频、口型同步和 FFmpeg 成片，并内置大量可改写模板；同时通过 MCP 让编码 Agent 直接参与制作，适合想控制成本、在本地管理素材并尝试 Agent 驱动视频流程的用户。",
+ "tagline": "开源本地优先的 AI 短剧与动态漫画制作工具"
+}

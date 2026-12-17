@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合希望用 Python 开发聊天机器人、并需要同时对接多个聊天平台的开发者。",
+ "date": "2026-12-17",
+ "features": [
+  "跨平台支持 OneBot v11/v12、QQ Bot、Telegram、飞书、GitHub 等",
+  "基于 Python 异步编程模型",
+  "提供统一的事件与消息处理抽象",
+  "使用 black、pyright、ruff 等工具保障代码质量",
+  "MIT 协议开源，配套文档站点 nonebot.dev"
+ ],
+ "intro": "NoneBot 是一个用 Python 编写的异步聊天机器人框架，支持接入 OneBot v11/v12、QQ Bot、Telegram、飞书、GitHub 等多个平台。项目以 MIT 协议开源，要求 Python 3.11 及以上版本，代码风格使用 black，类型检查使用 pyright，并配合 ruff 与 pre-commit 做质量保障。\n\n框架本身提供跨平台的事件与消息抽象，开发者可以基于同一套代码逻辑对接不同聊天平台。README 中列出了各平台徽章与官方文档站点 nonebot.dev，具体安装方式与插件生态需参考文档。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "NoneBot 是一个 Python 异步聊天机器人框架，面向需要对接多个聊天平台的开发者。它把不同平台的消息与事件统一抽象，让同一套逻辑可以运行在 OneBot、QQ、Telegram、飞书等渠道上，适合自建机器人服务或做跨平台机器人开发的场景。",
+ "tagline": "跨平台 Python 异步聊天机器人框架"
+}

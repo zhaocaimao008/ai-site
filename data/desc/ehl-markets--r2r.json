@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要自建检索增强问答服务的开发者，以及希望用 RESTful API 接入文档检索与 RAG 能力的团队。",
+ "date": "2026-12-17",
+ "features": [
+  "多模态文档摄取，支持 txt、pdf、json、png、mp3 等格式",
+  "混合搜索：语义检索与关键词检索结合，使用 reciprocal rank fusion",
+  "知识图谱：自动抽取实体与关系",
+  "Agentic RAG 与 Deep Research API，支持多步推理",
+  "用户认证与集合管理",
+  "提供 Python SDK（r2r）与 JavaScript SDK（r2r-js）"
+ ],
+ "intro": "R2R 是一个面向生产环境的 AI 检索系统，核心是围绕 RESTful API 构建的 Retrieval-Augmented Generation（RAG）能力。它支持多模态内容摄取，可解析 .txt、.pdf、.json、.png、.mp3 等格式，并提供语义与关键词结合的混合搜索、知识图谱自动抽取实体与关系，以及完整的文档管理。\n\n除基础检索与带引用的 RAG 问答外，R2R 还提供 Deep Research API，通过多步推理从知识库或互联网获取相关数据，为复杂问题生成更丰富的回答。系统包含用户认证与集合管理，并提供 Python 和 JavaScript SDK 供客户端调用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "pip install r2r",
+  "export OPENAI_API_KEY=sk-...",
+  "python -m r2r.serve",
+  "from r2r import R2RClient; client = R2RClient(base_url=\"http://localhost:7272\")",
+  "client.documents.create(file_path=\"/path/to/file\")"
+ ],
+ "summary": "R2R 是一个围绕 RESTful API 构建的检索增强生成系统，帮助开发者把自有文档接入大模型问答。它支持多种格式的内容摄取、混合搜索和知识图谱，并提供带引用的 RAG 接口与多步推理的 Deep Research 能力，适合需要自建文档检索与问答服务的场景。",
+ "tagline": "带 RESTful API 的 Agentic RAG 检索系统"
+}

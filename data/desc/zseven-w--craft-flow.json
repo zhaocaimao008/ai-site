@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Google Antigravity 与 Google Flow 额度进行图片、视频和音乐创作的设计师、内容创作者及开发者。",
+ "date": "2026-12-17",
+ "features": [
+  "在聊天中让 AI 修改设计、安排镜头或调整标题，并与侧边栏手动编辑共用同一项目",
+  "通过 Google Flow 面板生成图片和视频，生成前可查看模型、比例与额度报价",
+  "支持多 Gmail 账号切换，各账号保留独立草稿",
+  "分层 SVG 实时编辑、4 层 RGBA 画布与 3D Explode 查看",
+  "Lyria 4 与 Flow Music 音乐生成预览，以及 Scene Builder 时间轴编辑",
+  "Open Workflow Plaza 提供 12 个创意模块和 8 个 Flow Pack，并支持 SHA-256 文件校验"
+ ],
+ "intro": "Craft Flow 是一个面向 Google Antigravity 的 AI 原生创意工作室。用户可以在聊天中让 AI 助手安排镜头、修改标题，再在侧边栏里微调时间轴和排版；AI 助手与用户编辑的是同一个项目。\n\n生成图片和视频时，项目使用用户自己的 Google Flow 额度，通过常规 Chrome 登录，无需 API key 或 Chrome 扩展。导入的图片会成为图层，视频会成为时间轴片段；对已有素材的剪辑不消耗 Flow 额度。项目还提供分层 SVG 编辑、4 层 RGBA 画布与 3D Explode、Lyria 4 音乐预览，以及带 SHA-256 校验的 Flow Pack 工作流广场。\n\n当前提供 Mac 安装包和 Windows x64 预览版，需要 Antigravity App 2.34.0 或更高版本、Google Chrome 以及符合条件的 Google Flow 账号。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Antigravity App 2.34.0 或更高版本，并准备常规 Google Chrome 与符合条件的 Google Flow 账号",
+  "从 Releases 下载对应平台的安装包：Mac 0.3.6 稳定版 ZIP，或 Mac / Windows x64 的 0.4.7 预览版",
+  "按 docs/FLOW_QUICKSTART.md（Mac）或 docs/WINDOWS_QUICKSTART.md（Windows）完成安装与 Chrome 连接配置",
+  "在 Craft Flow 的 Google Flow 面板中登录账号，点击 Check credits 查看额度报价后再确认生成",
+  "导入图片或视频后，在 Scene Builder 中调整镜头与时间轴，或直接在聊天中让 AI 助手修改"
+ ],
+ "summary": "Craft Flow 把 AI 对话式编辑和本地素材编辑放在同一个项目里：你可以让助手安排镜头、改标题，也可以自己拖时间轴、调排版。图片和视频生成走用户自己的 Google Flow 额度，不需要 API key 或浏览器扩展，适合已经在用 Google Antigravity 和 Flow 做图、做视频的人。",
+ "tagline": "面向 Google Antigravity 的 AI 原生创意工作室"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让 AI 编程代理自动产出动态图形、动画或短视频的开发者，以及需要制作 explainer、数据动画和竖版社交视频的内容创作者。",
+ "date": "2026-12-17",
+ "features": [
+  "提供 56+ 个面向 AI 编程代理的动态图形与视频技能，分布在 19 个技能包中",
+  "覆盖 kinetic typography、数据可视化、explainer、TikTok/Reels、WebGL、Manim、Remotion 等方向",
+  "支持通过 npx skills add 一行安装，兼容 Claude Code、Codex、Cursor、Gemini CLI 等 40+ 代理",
+  "提供 npx iart-motion 本地 studio，支持实时预览、版本管理与点击标记反馈",
+  "README 附带由一句话 prompt 生成的示例影片，并可在 iArt 在线平台直接试用"
+ ],
+ "intro": "这是一个面向 AI 编程代理的开源技能集合，README 称其包含 56+ 个技能、分布在 19 个技能包中，其中 10 个核心技能可直接从本仓库一行命令安装。技能覆盖 kinetic typography、数据可视化动画、explainer 视频、TikTok/Reels 竖版内容、WebGL、Manim、Remotion 视频以及代码绘制的 canvas 动画等场景。\n\n安装后，Claude Code、Codex、Cursor、Gemini CLI 等代理可以按技能指引生成动态图形和视频。项目还提供本地 studio 命令，用于实时预览、版本管理和点击标记反馈；README 同时给出了在 iArt 在线平台用一句话 prompt 生成影片的入口，并附有若干示例影片。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装技能：npx skills add iart-ai/motion-skills",
+  "启动本地 studio：npx iart-motion",
+  "在 Claude Code 或 Codex 中调用已安装的技能生成动态图形或视频",
+  "如需在线生成，可打开 README 中的 iArt 示例 prompt 链接并替换主题"
+ ],
+ "summary": "这个项目把动态图形和视频制作拆成一组可安装的 AI 代理技能，让 Claude Code、Codex、Cursor 等工具在写代码之外也能按规范产出动画。它覆盖 kinetic typography、数据可视化、explainer、竖版短视频、WebGL、Manim 和 Remotion 等常见需求，并提供本地预览 studio。适合想用 AI 代理批量制作说明视频、社交内容或代码驱动动画的开发者与创作者。",
+ "tagline": "教 AI 编程代理制作动态图形与视频的开源技能包"
+}

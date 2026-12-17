@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要文本转语音、声音克隆或风格化语音合成的开发者与研究者，也适合通过 Gradio 界面直接试用模型的普通用户。",
+ "date": "2026-12-17",
+ "features": [
+  "用文字描述说话人音色，无需参考音频",
+  "基于参考音频的声音克隆，支持多段拼接",
+  "Style caption 控制情绪、语速等表达风格",
+  "文本内联标签与作用域标签控制局部语气",
+  "支持续写已有录音、自动时长预测，单次最长 60 秒",
+  "提供 LoRA 微调、Speaker Inversion、量化与水印"
+ ],
+ "intro": "Irodori-TTS 是一个基于 Flow Matching 的文本转语音模型，仓库提供 Irodori-TTS v5 的训练与推理代码。其架构参考 Echo-TTS：由 Rectified Flow Diffusion Transformer（RF-DiT）生成连续的 DACVAE 潜变量，再经 codec 解码为 48 kHz 波形。\n\n模型支持多种音色控制方式：用文字描述说话人（Voice caption）、提供参考音频进行声音克隆，或使用 Speaker Inversion 学习到的说话人嵌入；同时可用 Style caption 描述情绪、语速等表达方式。文本中还可以插入 `[...]` 自由描述标签和 `<whisper>`、`<emphasis>` 等作用域标签。\n\n仓库提供命令行、Gradio Web UI、Python API 等接口，并支持 LoRA 微调、INT8/INT4/FP8 量化以及 SilentCipher 音频水印。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Aratako/Irodori-TTS.git && cd Irodori-TTS",
+  "uv sync --extra cu128  # 按硬件选择 cu128 / rocm / xpu / cpu",
+  "uv run --no-sync python infer.py --hf-checkpoint Aratako/Irodori-TTS-v5-Small --text \"こんにちは、私はAIです。これは音声合成のテストです。\" --voice-caption \"落ち着いた低めの声の男性\" --style-caption \"穏やかに、ゆっくりと話す\" --output-wav outputs/sample.wav",
+  "uv run --no-sync python gradio_app.py --server-name 0.0.0.0 --server-port 7860  # 启动 Web UI"
+ ],
+ "summary": "Irodori-TTS 是一个基于 Flow Matching 的文本转语音项目，提供 v5 模型的训练与推理代码。它允许用文字描述说话人音色，或用参考音频克隆声音，并可通过风格描述和内联标签控制情绪、语速等表达方式。适合需要语音合成、声音克隆或风格化配音的开发者与研究者，也提供命令行、Gradio 界面和 Python API 等使用方式。",
+ "tagline": "基于 Flow Matching 与表情符号风格控制的文本转语音模型"
+}

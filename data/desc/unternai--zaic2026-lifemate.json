@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合研究语音识别与 LLM 智能体融合、手机语音助手或竞赛方案复现的开发者。",
+ "date": "2026-12-17",
+ "features": [
+  "双语音识别融合：Gipformer v3 与 Whisper large-v3-turbo 分别转写，由智能体核对两份结果",
+  "基于 Qwen3.5-4B 的 4B 智能体，配合 rank-96 LoRA 适配器完成推理与工具调用判断",
+  "时间解析交由 Python 处理，智能体负责判断用户所指日期",
+  "提供权重下载与哈希校验脚本，可在 CPU 上合并适配器",
+  "无模型、无 token 即可在 CPU 上运行单元测试",
+  "支持在单个 NVIDIA GPU 的离线容器中运行"
+ ],
+ "intro": "这是 Zalo AI Challenge 2026 LifeMate 赛道的获奖方案 Fusion-in-Thought，由 Team TrustedAI 提交。项目面向手机语音助手场景：两个语音识别器可能对同一个名字给出不同结果，方案让一个 4B 智能体结合对话上下文和手机已安装的工具，判断哪些信息有依据、哪些需要查询、何时向用户追问。\n\n系统由 Gipformer v3（CPU 端带热词的语音识别）、Whisper large-v3-turbo（补充英文人名与术语的第二份转写）以及基于 Qwen3.5-4B 的 Fusion-in-Thought 智能体组成，后者使用 rank-96 的 t_3m LoRA 适配器。README 还记录了从 62.15 到 82.76 的逐步提分过程，包括 CoT、双路 ASR 融合、困难样本和三次运行合并等改动。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/UnternAI/ZAIC2026-LifeMate.git",
+  "cd ZAIC2026-LifeMate",
+  "python -m unittest discover -s tests",
+  "python -m pip install huggingface_hub torch safetensors",
+  "python scripts/fetch_weights.py"
+ ],
+ "summary": "这个项目是 Zalo AI Challenge 2026 LifeMate 的获奖方案，针对手机语音助手中两个语音识别结果不一致的问题：让一个 4B 智能体对照对话上下文和手机工具，判断哪些信息可信、哪些需要查询、何时向用户确认。它把 Gipformer 与 Whisper 两路转写融合，并用 LoRA 适配器驱动 Qwen3.5-4B 完成推理，适合研究语音识别与智能体结合、或复现竞赛方案的开发者参考。",
+ "tagline": "双语音识别加 4B 智能体的手机助手方案"
+}

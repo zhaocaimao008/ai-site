@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 AI 编程助手或脚本中自动化调用 Google Flow 生成图像和视频的开发者，以及习惯使用命令行的用户。",
+ "date": "2026-12-17",
+ "features": [
+  "提供 Google Flow 的 MCP 服务器，可接入 Claude Code、Cursor、Codex 等客户端",
+  "提供命令行工具，支持文生视频、图生视频、文生图、图生图等生成命令",
+  "支持 Veo 3.1、Omni 视频模型与 Nano Banana 图像模型",
+  "默认无头运行，浏览器仅用于获取 reCAPTCHA token，其余走直接 HTTP",
+  "支持图像与视频放大、图像分层、SVG 生成、视频延长与串联等命令",
+  "提供中文、英文、土耳其语、葡萄牙语、日语等多语言文档"
+ ],
+ "intro": "gflow-cli 是一个开源工具，把 Google Flow 的生成能力接入命令行和 MCP 客户端。它支持生成 Veo 3.1 与 Omni 视频、Nano Banana 图像，覆盖文生视频、图生视频、文生图、图生图等流程，可在 Claude Code、Claude Desktop、Cursor、Codex、VS Code 或终端中使用。\n\n项目以 Python 编写，可从 PyPI 安装，支持 macOS、Windows 和 Linux。生成请求消耗用户自己 Google 账号的 Flow credits。默认情况下，浏览器只在必要时用于获取 reCAPTCHA token，其余请求通过直接 HTTP 发送；不同命令的浏览器模式在文档中有逐条说明。\n\n该项目是独立项目，与 Google 无关联，目前状态为 beta。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "使用 uv 安装：uv tool install gflow-cli",
+  "在终端运行 gflow 命令，或通过 MCP 配置接入 Claude Code、Cursor 等客户端",
+  "按需使用 image、video 等子命令生成内容，具体参数与浏览器模式见官方文档"
+ ],
+ "summary": "gflow-cli 把 Google Flow 的图像与视频生成能力封装成命令行工具和 MCP 服务器，让 Claude Code、Cursor 等 AI 客户端或脚本可以直接调用 Veo 3.1、Omni 和 Nano Banana 生成内容。它默认以无头方式运行，浏览器只用于获取 reCAPTCHA token，其余请求走直接 HTTP，适合需要把生成流程自动化、并希望消耗自己账号 Flow credits 的开发者。",
+ "tagline": "Google Flow 的 MCP 服务器与命令行工具"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用 AI 辅助阅读网页、自动填写表单和完成浏览器操作的用户，以及想接入本地或云端 LLM 的开发者。",
+ "date": "2026-12-17",
+ "features": [
+  "侧边栏 AI agent，可针对当前页面提问或执行多步任务",
+  "Ask / Act / Dev 三种权限模式，控制 agent 可执行的操作",
+  "支持本地模型服务，如 llama.cpp、Ollama、vLLM、LM Studio",
+  "支持多种云端模型 API 与 OpenAI 兼容网关",
+  "提供 Chrome、Firefox、Edge 扩展安装方式，也可从源码加载"
+ ],
+ "intro": "WebBrain 是一个面向 Chrome、Firefox 和 Edge 的开源浏览器扩展，在标签页旁的侧边栏中运行 AI agent。你可以让它阅读当前页面、回答问题，也可以交给它一个任务，由它自行点击、输入和跳转页面。\n\n项目提供 Ask、Act、Dev 三种模式，分别对应只读问答、浏览器操作和包含页面源码、样式、控制台与网络信息的开发辅助；默认会根据消息内容自动选择模式，也可用 /ask、/act、/dev 手动指定。\n\n模型方面，WebBrain 支持默认的 WebBrain Compass 1.0，也支持 llama.cpp、Ollama、vLLM、LM Studio 等本地 OpenAI 兼容服务，以及 OpenAI、Anthropic、Gemini 等云端 API，用户可自行选择运行方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Chrome Web Store、Firefox Add-ons 或 Edge Add-ons 安装扩展",
+  "点击 WebBrain 图标打开侧边栏",
+  "输入如 \"Summarize this page\" 或 \"Fill in the search box with 'AI agents' and click Search\" 的指令",
+  "如需本地模型，启动 llama-server 或 ollama serve 等 OpenAI 兼容服务并在设置中选择对应提供方",
+  "也可从源码加载：git clone --filter=blob:none https://github.com/webbrain-one/webbrain.git，然后在浏览器扩展页加载 src/chrome 或 src/firefox/manifest.json"
+ ],
+ "summary": "WebBrain 是一个开源浏览器扩展，在侧边栏中提供 AI agent，可读取当前页面回答问题，也能按指令点击、输入、导航和填写表单。它支持只读、操作和开发三种模式，并允许用户选择本地模型服务或云端 API，适合需要网页问答与浏览器自动化辅助的场景。",
+ "tagline": "开源 AI 浏览器代理扩展，可对话页面并自动执行任务"
+}

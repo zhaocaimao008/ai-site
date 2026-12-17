@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合需要统一接入多种生成式 AI 模型的开发者，以及希望快速构建 AI 应用的创作者。",
+ "date": "2026-12-17",
+ "features": [
+  "兼容 OpenAI 的统一 API，覆盖图像、文本、视频、音频、3D、实时与 embedding 模型",
+  "提供 playground、SDK、CLI 与 MCP server 等开发工具",
+  "支持按量付费，并可通过 Pollinations 登录使用个人余额",
+  "模型列表接口支持返回 Markdown 格式的模型目录",
+  "SDK 提供 responses() 与 responsesStream() 方法，支持函数调用工作流",
+  "CLI 支持 polli gen decide 等命令，可用于选择、评分类决策"
+ ],
+ "intro": "Pollinations.ai 是一个开源生成式 AI 平台，提供兼容 OpenAI 的统一 API，覆盖图像、文本、视频、音频、3D、实时和 embedding 等模型。除 API 外，项目还包含 playground、SDK、CLI 和 MCP server，采用按量付费（pay as you go）方式。\n\nREADME 中展示了社区应用列表，例如聊天应用、图像生成工具和 agent skill 等，这些应用通过 Pollinations 登录并使用各自的余额调用模型。项目还提供模型目录、Responses API 相关 SDK 方法以及 CLI 决策命令等更新内容。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Pollinations.ai 把图像、文本、视频、音频、3D 等多种生成式模型收拢到一个兼容 OpenAI 的 API 下，并配套 playground、SDK、CLI 和 MCP server。它适合想用一套接口调用多种模型、快速搭建 AI 应用的开发者，也提供按量付费的调用方式。",
+ "tagline": "开源生成式 AI 平台，统一 API 接入多种模型"
+}
