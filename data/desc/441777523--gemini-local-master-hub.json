@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "希望让网页版或手机端 Gemini 等云端 AI 直接操作本地项目、终端和浏览器的开发者，以及需要在本机统一调度多个 AI 工具的用户。",
+ "date": "2026-12-18",
+ "features": [
+  "内置 53 个本地工具，覆盖文件读写、终端、浏览器与桌面自动化等 9 大功能组",
+  "代码修改后自动检查，报错自动还原，并支持控制台一键整批回滚",
+  "支持多客户端独立入口，可为 Gemini、Claude、ChatGPT 等分别配置工具集",
+  "反向派单模式，将重任务交给本机 Gemini Desktop 后台执行以节省额度",
+  "Mission Control 可视化控制面板，实时查看执行状态、健康检查与审计日志",
+  "提供 OAuth 2.1 PIN 门禁、三档安全权限、目录白名单与一键熔断"
+ ],
+ "intro": "Gemini Local Master Hub 是一个运行在本机的 MCP 服务，把 53 个本地工具（分 9 大功能组）接入 Gemini 网页版、桌面端和手机端，让云端对话可以直接读写项目文件、执行终端命令、操控浏览器和桌面软件。项目支持 Windows / macOS / Linux，并提供可视化的 Mission Control 控制面板。\n\n除了 Gemini，它还兼容 Meta Muse、Manus Cue、Claude、ChatGPT、Open WebUI 等云端 AI，可为每个客户端分配独立入口并单独勾选可用工具。代码修改后会自动运行检查，报错时自动恢复原状，也支持在控制台整批回滚。\n\n项目还提供反向派单模式：Antigravity 可以把扫描大项目、批量改代码、读长日志等重活交给本机 Gemini Desktop 后台执行，只带回精简结论。安全方面包含 OAuth 2.1 PIN 门禁、三档权限、目录白名单和审计日志。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个项目在本机运行一个 MCP 服务，把文件读写、终端执行、浏览器和桌面操作等本地能力开放给 Gemini 网页版、桌面端和手机端，也兼容 Claude、ChatGPT 等云端 AI。它适合想让云端对话直接处理本地代码、跑脚本、排查网页问题的开发者，并提供自动回滚、权限控制和可视化控制面板来降低误操作风险。",
+ "tagline": "让 Gemini 等云端 AI 直接操控本地电脑的 MCP 服务"
+}

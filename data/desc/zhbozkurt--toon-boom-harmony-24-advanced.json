@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合正在使用或考虑升级 Toon Boom Harmony 24 Advanced 的动画制作人员与工作室技术人员，用于查阅版本变化和迁移注意事项。",
+ "date": "2026-12-18",
+ "features": [
+  "介绍 24.0.0 至 24.0.3 各版本的更新内容与修复项",
+  "列出骨骼链、曲线变形器、包络变形器等绑定功能",
+  "说明 bitmap 图层绘制、多平面摄像机与景深合成等动画能力",
+  "提供从 Harmony 23 及更早版本迁移的步骤与备份建议",
+  "FAQ 解答旧场景兼容性、PSD 图层组导入、快捷键存储路径等问题"
+ ],
+ "intro": "这个仓库是一个关于 Toon Boom Harmony 24 Advanced 的参考页面，内容围绕该 2D 动画软件在 Windows 10/11 工作站上的版本说明展开，包括 24.0.x 各版本的更新记录、核心功能列表、从旧版本迁移的注意事项以及常见问题。\n\nREADME 中提到的功能包括在 Node view 中搭建骨骼链与变形器绑定、在 bitmap 图层上绘制与逐帧动画、多平面摄像机与景深合成、Xsheet 与 Timeline 时间控制、调色板与渐变填充、通过 Python 和 JavaScript 脚本自动化流程，以及导出 .mov、.mp4 和图像序列等。\n\n需要说明的是，仓库本身并不包含该商业软件的安装包或源码，页面中的下载链接指向外部参考页；项目语言标注为 Rust，但 README 未提供任何构建或运行说明。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个介绍 Toon Boom Harmony 24 Advanced 的参考页面，整理了该 2D 动画软件在 Windows 上的版本更新、绑定与绘制功能、旧版本迁移步骤和常见问题。适合需要了解 24 版变化、准备从 Harmony 23 升级的动画制作人员查阅，但仓库本身不提供软件安装包或可运行代码。",
+ "tagline": "Toon Boom Harmony 24 Advanced 的 Windows 参考页"
+}

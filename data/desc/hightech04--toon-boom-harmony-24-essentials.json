@@ -1,0 +1,18 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Toon Boom Harmony 24 Essentials 功能变化、准备从 23.x 升级或迁移自定义笔刷的 2D 动画从业者与爱好者。",
+ "date": "2026-12-18",
+ "features": [
+  "介绍矢量与位图绘图、骨骼变形与 cut-out 角色绑定",
+  "逐帧动画、onion skinning 与曝光表时间控制",
+  "节点式合成工作区,支持摄像机运动与 multiplane 图层",
+  "导出 MP4、MOV、图像序列和 PSD 图层",
+  "整理 24.x 各版本更新内容与 23.x 升级迁移步骤",
+  "FAQ 说明场景兼容、音频设置位置与笔刷迁移方法"
+ ],
+ "intro": "这个仓库是一个关于 Toon Boom Harmony 24 Essentials 的参考页面,内容围绕 Windows 10/11 上的 2D 动画软件展开,介绍其绘图、绑定、逐帧动画、合成工作区和导出等能力,并整理了 24.0.0 到 24.0.3 各版本的更新要点。\n\nREADME 还给出了从 23.x 升级到 24 的迁移说明:新版本使用 HMY24 场景格式,旧场景以只读兼容模式打开,需要另存为新格式;Sound Scrubbing 面板已移除,音频同步选项移到 Edit > Preferences > Audio。FAQ 部分回答了场景兼容、自定义笔刷迁移等问题。\n\n页面声明其独立于厂商维护,功能与文件兼容性以各版本官方发布说明为准。仓库本身没有提供可安装的软件包或构建步骤,语言标注为 Rust,但 README 中未见相关代码说明。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个介绍 Toon Boom Harmony 24 Essentials 的参考页面,面向 Windows 上的 2D 动画用户。内容涵盖绘图、绑定、逐帧动画、节点合成与导出等核心功能,并列出 24.x 各版本更新记录。对准备从 23.x 升级的人来说,页面还说明了 HMY24 场景格式的只读兼容、音频设置位置变化以及笔刷目录迁移方式,便于提前备份和核对。",
+ "tagline": "Toon Boom Harmony 24 Essentials 的 Windows 参考页面"
+}

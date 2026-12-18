@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要为内部 AI Agent、LLM 路由和 MCP 工具服务建立统一身份、权限与审计体系的后端和安全团队，也适合希望自托管多租户 IAM 的开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "多租户身份与细粒度 RBAC，支持组织单元、层级权限组和应用级角色",
+  "AI Agent 一等身份与 `sk_live_...` 单受众密钥，支持委托归属和 `maxScopes` 约束",
+  "Token Exchange：将 `aud=portal` 会话换取降权的 `aud=ai` / `aud=mcp` 令牌",
+  "可审计 MCP Gateway，支持 Streamable HTTP 与 SSE，按 scope 过滤工具列表并记录调用",
+  "Apache APISIX `forward-auth` 边缘鉴权与限流集成",
+  "钉钉、纷享销客 SSO 与组织镜像同步连接器，以及 RS256 密钥轮换和 `prod` 启动校验"
+ ],
+ "intro": "AI-IAM 是一个自托管的多租户 IAM 平台，基于 Java 17、Spring Boot 3.5、PostgreSQL + Flyway 和 Vue 3 构建，并集成 Apache APISIX 与可审计的 MCP Gateway。它把人类用户和 AI Agent 作为两类身份统一管理，提供租户隔离、组织单元、层级权限组、应用级角色和动态访问诊断。\n\n在凭证层面，平台区分 `aud=portal`、`aud=ai`、`aud=mcp` 等受众边界，人类会话需通过 `POST /api/v1/auth/token/exchange` 换取降权令牌；AI Agent 使用绑定单一受众的 `sk_live_...` 密钥，密钥仅以 SHA-256 哈希存储。内置 `mcp-gateway` 支持 MCP Streamable HTTP 与 HTTP+SSE，可按调用方 scope 过滤 `tools/list` 并记录 `tools/call` 审计。\n\n项目还提供钉钉、纷享销客等可插拔 SSO 与组织同步连接器，以及 APISIX `forward-auth` 边缘鉴权、RS256 密钥轮换和 `prod` 环境启动校验等默认安全配置。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/huizhi-ai/AI-IAM.git && cd AI-IAM",
+  "make dev-api",
+  "make seed",
+  "make dev-web",
+  "make dev-mcp"
+ ],
+ "summary": "AI-IAM 面向接入 LLM、工作流编排和 MCP 工具服务的团队，解决人类会话与 AI Agent 共用凭证、权限边界不清的问题。它把 Agent 作为独立身份管理，用受众隔离、Token Exchange 和单受众 `sk_live_...` 密钥限制访问范围，并通过内置 MCP Gateway 与 APISIX 边缘鉴权统一做权限校验和调用审计。",
+ "tagline": "面向人类与 AI Agent 的多租户身份与网关治理平台"
+}

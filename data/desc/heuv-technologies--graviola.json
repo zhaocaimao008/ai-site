@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用 AI 助手完成候选人寻源、B2B 潜在客户查找和邮件外联的招聘人员、销售团队及开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "通过 MCP（Streamable HTTP）和 REST API 提供人员搜索与联系人数据",
+  "招聘场景：按职位、地点、技能、教育背景查找候选人并保存到项目或候选名单",
+  "销售场景：按职业画像和公司查找潜在客户，整理并导出 CSV",
+  "支持个性化邮件序列、跟进及从已连接邮箱执行定时外联",
+  "可连接 Gmail、Microsoft 365 与 HubSpot 进行邮件和联系人同步",
+  "支持 OAuth 2.0 或工作区 API key 认证，兼容 Claude Code、Codex、Cursor 等 MCP 客户端"
+ ],
+ "intro": "Graviola 是 Heuv Technologies 推出的产品，通过 MCP 和 REST API 为 AI 助手提供人员搜索、可用联系人数据以及邮件外联基础设施。AI 负责规划、评估职业背景证据和撰写内容，Graviola 负责检索数据、整理联系人并执行经授权的流程。\n\n它主要面向招聘和销售两类场景：招聘侧可按职位、地点、技能和教育背景查找候选人，查看经历与教育信息，将候选人保存到项目和候选名单，并个性化邮件序列与跟进；销售侧可按职业画像和公司查找潜在客户，整理并导出 CSV，从已连接的邮箱执行定时外联。\n\n项目提供 Streamable HTTP 的 MCP 端点与 REST API，支持 Claude、Claude Code、Codex、Cursor 等兼容 MCP 的客户端，可连接 Gmail、Microsoft 365 和 HubSpot。受保护操作需要 OAuth 2.0 或工作区 API key 认证，可用字段、额度、权限和邮箱限制决定实际可执行范围，联系方式和招聘或销售结果不作保证。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Claude Code 中添加远程 MCP 服务器：claude mcp add --transport http --scope user graviola https://mcp.graviola.dev/api/mcp",
+  "打开 Claude Code，运行 /mcp，选择 Graviola 并登录，选择工作区和访问级别",
+  "先发送验证提示：Show my Graviola workspace, available credits and projects. Do not run searches or send emails yet.",
+  "如需 REST 调用，使用端点 https://api.graviola.dev/api/v1，并按文档配置 OAuth 或 API key"
+ ],
+ "summary": "Graviola 把人员搜索、联系人数据和邮件外联能力做成 MCP 服务器与 REST API，让 AI 助手在招聘和销售场景中检索职业背景、整理联系人并执行经授权的邮件流程。适合想用 Claude Code、Codex、Cursor 等客户端做候选人寻源或 B2B 潜在客户开发的团队，需要自行配置 OAuth 或 API key 并遵守工作区权限与额度限制。",
+ "tagline": "为你的 AI 提供人才搜索、联系人数据与授权邮件外联能力"
+}

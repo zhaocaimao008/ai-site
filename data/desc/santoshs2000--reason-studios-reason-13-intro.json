@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Reason 13 Intro 功能、版本变化和升级迁移注意事项的 Windows 用户与音乐制作初学者。",
+ "date": "2026-12-18",
+ "features": [
+  "介绍模块化机架、音序器与混音台等核心功能",
+  "列出 13.3.1 至 13.4.2 的版本更新要点",
+  "说明从 Reason 12/13.0 迁移的备份与配置步骤",
+  "解答 Rack Extension、歌曲兼容性和偏好设置位置等问题",
+  "提供指向 Windows 参考页面的入口"
+ ],
+ "intro": "这个仓库是 Reason Studios Reason 13 Intro 的参考说明页面，内容围绕 Windows 10/11 上的模块化音乐制作套件展开。README 介绍了机架、音序器和混音台等核心功能，并列出 13.3.1 到 13.4.2 的版本更新记录，例如 Browser 标签编辑器、导出速度提升和 ReWire 选项移除。\n\n页面还说明了从 Reason 12 或 13.0 迁移时的注意事项，包括备份歌曲文件与偏好设置、首次启动完成配置迁移，以及 Rack Extension 授权和歌曲兼容性等常见问题。仓库本身不提供软件安装包，页面也声明与 Reason Studios AB 无关联。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个介绍 Reason 13 Intro 音乐制作套件的参考页面，面向 Windows 10/11 用户。内容涵盖机架、音序器和混音台等核心功能、近期版本更新记录，以及从旧版本迁移时的备份和配置注意事项。它更适合想了解该软件功能范围、升级变化和常见问题的人，而不是直接获取安装包。",
+ "tagline": "Reason 13 Intro 音乐制作套件的 Windows 参考说明页"
+}

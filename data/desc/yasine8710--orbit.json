@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合经常在浏览器、邮件和文档里处理外文或需要改写文本的 Windows/Linux 桌面用户，以及希望用本地 Ollama 离线运行 AI 的开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "选中文本后按 Ctrl+Alt+Space 弹出环形菜单，在光标旁直接得到结果",
+  "内置 Fix、Translate、Rewrite、Simplify、Explain、Summarize、Synonyms、Examples 等操作，并可自定义四个动作",
+  "Screen text 框选屏幕文字做 OCR，Screenshot 截取区域为图片",
+  "Alt+Q 打开聊天窗口直接提问",
+  "支持 Gemini、OpenAI、Anthropic、Ollama 及任意 OpenAI 兼容服务器",
+  "按 Ctrl+Alt+V 才替换原文，未确认前不改动内容"
+ ],
+ "intro": "Orbit 是一个用 Rust 编写的桌面 AI 助手，主打“在光标处直接处理文本”。在浏览器、邮件或文档中选中文字后按 Ctrl+Alt+Space，光标旁会弹出环形菜单，可选择 Fix、Translate、Rewrite、Simplify、Explain、Summarize、Synonyms、Examples 等操作，结果直接显示在指针旁边；按 Ctrl+Alt+V 才会把结果替换回原文，在此之前不会改动你的内容。\n\n除了选中文本，Orbit 还能用 Screen text 框选图片或视频里的文字做 OCR，用 Screenshot 截取区域，或按 Alt+Q 打开聊天窗口提问。AI 后端可接 Gemini、OpenAI、Anthropic 的 API key，也可连接本机 Ollama 离线使用，或填写任意 OpenAI 兼容服务器地址。\n\n项目提供 Windows 安装包（小于 5 MB），也支持 Ubuntu、Debian、Linux Mint、Fedora 等 Linux 发行版。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载并运行 Orbit-RS-Setup.exe（Windows 安装包小于 5 MB）",
+  "若系统提示“protected your PC”，点击 More info 后选择 Run anyway",
+  "双击任务栏时钟旁的 Orbit 图标，打开 AI provider 并连接 AI（Gemini/OpenAI/Anthropic 的 API key、本机 Ollama，或自定义 OpenAI 兼容地址）",
+  "在任意应用中选中文本，按 Ctrl+Alt+Space 选择操作，按 Ctrl+Alt+V 将结果替换回原文"
+ ],
+ "summary": "Orbit 解决的是“把文字复制到聊天机器人里再粘回来”这一繁琐流程：在任意可选中文本的应用中选中内容，按快捷键即可在光标旁完成翻译、纠错、改写、解释等操作，确认后才替换原文。它还支持框选屏幕文字做 OCR 和快捷聊天，可接入云端 API 或本机 Ollama 离线模型，适合日常阅读外文、写邮件和整理文档的桌面用户。",
+ "tagline": "Windows 上跟随光标的 AI 文本助手，用 Rust 编写"
+}

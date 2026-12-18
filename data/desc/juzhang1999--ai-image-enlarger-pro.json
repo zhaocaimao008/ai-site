@@ -1,0 +1,19 @@
+{
+ "ai_related": true,
+ "audience": "需要放大低分辨率照片、插画或扫描件，并准备打印输出的摄影师、设计师和普通 Windows 用户。",
+ "date": "2026-12-18",
+ "features": [
+  "支持 JPEG、PNG、TIFF、WebP、HEIC、RAW 等格式，单次最高 8 倍放大",
+  "文件夹批量处理与拖放队列，输出到指定目录",
+  "保留 alpha 通道、ICC 色彩配置和 EXIF 元数据",
+  "按摄影、线稿、文字扫描等场景切换专用模型",
+  "放大前可预览目标分辨率的裁剪区域",
+  "导出时写入 DPI 标签，支持 TIFF、PNG、JPEG 打印流程",
+  "DirectML GPU 推理，不可用时自动回退 CPU"
+ ],
+ "intro": "AI Image Enlarger Pro 是一款面向摄影师和设计师的 Windows 10/11 桌面应用，用于把低分辨率图片和照片放大到更高的像素尺寸。它支持 JPEG、PNG、TIFF、WebP、HEIC 和 RAW 相机文件，单次最高可放大 8 倍，并可通过拖放或文件夹批量队列处理。\n\n放大流程会保留 alpha 通道、ICC 色彩配置和 EXIF 元数据，并提供摄影、线稿、文字扫描等专用模型切换。导出时可写入明确的 DPI 标签，便于打印流程；推理可在支持 DirectML 的 GPU 上运行，不可用时回退到 CPU。\n\n项目以 Rust 编写，README 主要介绍版本更新、功能与迁移说明，未给出从源码构建或安装的具体命令。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一款 Windows 桌面图像放大工具，面向需要把低分辨率照片、插画或扫描件提升像素尺寸的摄影师和设计师。它支持多种常见图片与 RAW 格式，可单张或批量处理，并在放大时保留透明通道、色彩配置和 EXIF 信息，导出时还能写入 DPI 标签，适合打印前的尺寸准备。",
+ "tagline": "Windows 上的 AI 图像放大与打印准备工具"
+}

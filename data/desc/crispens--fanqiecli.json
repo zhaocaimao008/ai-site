@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想把网文离线保存、批量导出 TXT 的普通读者，以及需要让 AI Agent 读取或处理小说内容的开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "网页书城：搜索、分类筛选、热搜榜、书籍详情与分章目录",
+  "沉浸式阅读器：多纸张主题、字号行距调节、快捷键切章与下一章预加载",
+  "单文件 CLI：免 Python 依赖，支持 macOS/Linux/Windows 一键安装",
+  "并发下载与续传：24 线程并发、整本或章节区间导出 TXT、章节级缓存",
+  "AI Agent 集成：内置 SKILL.md，可挂载到 Claude Code、Codex、Cursor 等",
+  "结构化输出：`--json` 管道输出，附带 Shell/Python 集成示例"
+ ],
+ "intro": "番茄CLI（fanqiecli）是一个面向番茄免费小说的阅读与下载工具，提供网页书城阅读器、跨平台单文件命令行工具 `fanqie`，以及可挂载到 AI 编程助手的 `SKILL.md`。项目称接口直出明文，不需要模拟器、App 或字体反混淆。\n\n网页端支持搜书、查看分章目录、书内全文检索、多主题沉浸阅读，以及通过 SSE 推送进度导出 TXT。CLI 支持 macOS、Linux、Windows，可搜索、查看书籍详情与章节、整本或按 `--start`/`--end` 区间并发下载，使用 `./fq_cache` 做章节级断点续传，并提供 `--json` 结构化输出。\n\nAI Agent 方面，安装 CLI 后可用 `fanqie skill --install` 将 Skill 挂载到 Claude Code、Codex、Cursor 等目录，让 Agent 通过自然语言搜书、查目录、读章节或导出区间 TXT。仓库主要包含安装脚本、Skill 定义、调用示例和文档，核心客户端与 Web 源码不在本仓库。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS / Linux 安装：`curl -fsSL https://api.fanqiecli.com/api/cli/install.sh | sh`",
+  "Windows PowerShell 安装：`irm https://api.fanqiecli.com/api/cli/install.ps1 | iex`",
+  "搜索书籍：`fanqie search \"十日终焉\" --pages 2`",
+  "下载整本：`fanqie download 7143038691944959011`",
+  "挂载到 AI Agent：`fanqie skill --install claude`"
+ ],
+ "summary": "番茄CLI 把番茄小说的在线阅读、整本下载和 AI 协作放在同一套工具里：浏览器打开即可搜书、看目录、沉浸阅读并导出 TXT；终端安装单文件 `fanqie` 后可并发下载、断点续传，并用 `--json` 接入脚本；还能把内置 Skill 挂载给 AI 编程助手，让 Agent 直接搜书、读章节或导出指定区间。适合想离线留存网文、或需要把小说内容交给 AI 处理的用户。",
+ "tagline": "番茄小说在线阅读与下载的网页端、单文件 CLI 和 AI Agent Skill"
+}

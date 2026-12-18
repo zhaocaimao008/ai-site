@@ -1,0 +1,21 @@
+{
+ "ai_related": false,
+ "audience": "适合使用 Windows 版 Arturia Augmented Voices 的音乐制作人、声音设计师，以及需要了解版本变化和迁移注意事项的用户。",
+ "date": "2026-12-18",
+ "features": [
+  "整理 Windows 安装指南与版本更新记录",
+  "说明采样人声与合成层的 morph 混合方式",
+  "列出 1.3.0 的自动化通道、采样流式加载等更新",
+  "提供旧版预设迁移与 .avxbank 导出说明",
+  "FAQ 覆盖 MIDI CC、预设兼容与 CPU 占用"
+ ],
+ "intro": "这个仓库是 Arturia Augmented Voices 在 Windows 10/11 上的参考页面，主要整理该插件的安装说明、版本更新记录和常见问题，而不是提供插件源码。README 描述了插件本身的能力：把最多四层采样人声与合成层混合，通过一个 morph 控制进行过渡，并可用 LFO、包络和 mod wheel 在 A 与 B 快照之间变形。\n\n页面还记录了 1.3.0 版本的变化，包括新增 Morph Amount 自动化通道、改进 Choir 与 Whisper 类别的采样流式加载、移除 32 位 VST2 构建，以及 .avxbank 预设格式的导入导出。FAQ 部分回答了 MIDI CC 控制、旧预设迁移和空闲 CPU 占用等问题。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "更新前备份 `Documents\\Arturia\\Augmented Voices\\Presets` 下的预设文件夹",
+  "运行 1.3.0 安装程序覆盖现有安装，保留 bank 与设置",
+  "如需保留旧插件，先导出 .avxbank 文件，更新后在浏览器中通过 Import 按钮导入"
+ ],
+ "summary": "这个仓库是 Arturia Augmented Voices 在 Windows 上的参考页面，汇总安装步骤、版本更新和常见问题。README 说明该插件可将最多四层采样人声与合成层混合，并用 morph 控制在快照间变形，同时记录了 1.3.0 移除 32 位 VST2、新增自动化通道和预设格式迁移等变化。适合想了解插件用法、升级注意事项或排查兼容问题的用户查阅。",
+ "tagline": "Arturia Augmented Voices 的 Windows 安装与更新参考页"
+}

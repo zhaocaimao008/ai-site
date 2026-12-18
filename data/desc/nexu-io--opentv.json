@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望低成本制作竖屏短剧、动态漫画或 AI 视频的创作者，以及想用编码 Agent 和 MCP 自动化视频生产流程的开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "210+ 内置短剧、动态漫画、口型广告与 A/B 模板，可替换角色、画风、声音和语言",
+  "无限画布 DAG、3D 导演台、时间线剪辑与导出分享等创作界面",
+  "通过 49 个 Headless MCP 工具接入 Claude Code、Codex、DeepSeek 等编码 Agent",
+  "本地优先，支持 BYOK 接入多种模型，也可使用 OpenDesign Go 统一订阅",
+  "内置 opentv-director、opentv-short-drama 等制作 Skills 与 MCP Resources",
+  "支持多语言配音、口型同步与 SRT 字幕，面向多个短剧和短视频平台"
+ ],
+ "intro": "OpenTV 是 Higgsfield 与 LibTV 的开源替代方案，定位为本地优先的 AI 视频创作工具，面向竖屏短剧、动态漫画和 AI 影片的制作。它提供无限画布、3D 导演台、时间线剪辑和导出分享等界面，并内置 210+ 可一键改写的短剧、动态漫画与口型广告模板。\n\n项目支持 BYOA（自带 Agent）模式，可通过 MCP 工具让 Claude Code、Codex、DeepSeek 等编码 Agent 直接驱动剧本拆解、关键帧、视频生成、口型同步和 FFmpeg 合成。模型方面支持 BYOK 接入多种多模态模型，也可选择 OpenDesign Go 订阅；README 称其可将制作成本降至约十分之一。\n\n输出内容可面向 ReelShort、DramaBox、PineDrama、红果、TikTok 等平台，并支持多语言配音、口型与 SRT 字幕。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 macOS、Windows 桌面版，或从源码运行：安装 Node.js >= 22.19.0 与 FFmpeg / FFprobe",
+  "git clone https://github.com/nexu-io/opentv.git && cd opentv && npm install && npm run build",
+  "cd desktop && npm install && npm run dev",
+  "npm run setup -- --host codex（也可用 claude、cursor、opencode、workbuddy、deepseek 等）",
+  "npm run mcp:check 验证 MCP 握手，然后在 Agent 中调用 OpenTV MCP 工具开始创作"
+ ],
+ "summary": "OpenTV 是一个本地优先的开源 AI 视频创作工具，面向竖屏短剧和动态漫画制作。它把无限画布、3D 导演台、时间线剪辑与 210+ 可改写模板放在一起，并允许 Claude Code、Codex、DeepSeek 等编码 Agent 通过 MCP 驱动剧本拆解、关键帧、视频生成、口型同步和 FFmpeg 合成。适合想低成本批量产出并多语言分发到短剧与短视频平台的创作者和开发者。",
+ "tagline": "开源本地优先的 AI 短剧与动态漫画制作工具"
+}

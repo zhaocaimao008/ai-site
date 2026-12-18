@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要把 CAD 图纸接入 AI 工作流的开发者、工程算量与审图人员，以及希望免装商业 CAD 做批量图纸处理的团队。",
+ "date": "2026-12-18",
+ "features": [
+  "直接读写 DWG/DXF，无需 AutoCAD 或 ODA",
+  "内置 MCP server，可接入 Claude Code、Cursor、Codex 等 AI 工具",
+  "BOM 算量：递归展开嵌套块、统计块数量与图层长度",
+  "闭合区域面积计算，支持弧、椭圆、样条与间隙容差",
+  "尺寸审计，用于发现被篡改的标注尺寸",
+  "矢量 PDF、图纸对比与 GIS 瓦片输出"
+ ],
+ "intro": "Maiyulao CAD 是一个用 Rust 编写的独立二进制工具，可直接读取和写入 DWG/DXF 图纸，不需要安装 AutoCAD 或 ODA。它同时提供 CLI 和内置 MCP server，可接入 Claude Code、Cursor、Codex、Gemini 等 AI 工具，让代理直接查询图纸几何、测量长度与面积、统计块数量，而不是靠截图猜图。\n\n项目覆盖算量 BOM、闭合面积计算、尺寸审计、矢量 PDF 输出、图纸对比和 GIS 瓦片等场景。README 强调它能在本地离线运行，并支持 Windows、macOS、Linux 与 Android；对嵌套 INSERT、MINSERT、XREF 以及被炸开的符号也有相应处理方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台的 maiyulao-cad 二进制文件",
+  "将项目配置到 Claude Code、Cursor 等 AI 工具中作为 MCP server 或 CLI 工具",
+  "运行 maiyulao-cad render apartment.dwg -o plan.jpg --theme dark --max-px 1000 渲染图纸",
+  "运行 maiyulao-cad measure apartment.dwg --layer AREA --loops --json 进行面积测量",
+  "运行 maiyulao-cad annotate --create examples/apartment.json -o apartment.dwg --json 生成图纸"
+ ],
+ "summary": "这个项目用纯 Rust 单文件直接解析 DWG/DXF，让 AI 代理通过 MCP 或 CLI 读取真实几何数据，而不是依赖截图识别。它适合需要做 BOM 算量、闭合面积统计、尺寸审计和图纸对比的工程场景，也方便在无 AutoCAD、无 ODA 的环境中批量处理图纸。",
+ "tagline": "纯 Rust 单文件读写 DWG/DXF，供 AI 代理算量与审图"
+}

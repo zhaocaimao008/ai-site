@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "希望用自然语言或语音自动化桌面操作的个人用户,以及想把桌面控制能力接入自有智能体的开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "语音或文字下达任务,智能体自动点击、输入完成桌面操作",
+  "支持任意模型,包括 Ollama、LM Studio 本地模型",
+  "提供 MCP server,可被 Claude Code、Codex、Cursor 等客户端驱动",
+  "执行过程在屏幕顶部悬浮条中逐步显示,可随时中止",
+  "跨平台支持 macOS 14+、Windows x64 与 Linux X11"
+ ],
+ "intro": "openSkydive 是一个面向 macOS、Windows 和 Linux 的开源桌面智能体,定位为 OpenAI Skydive 的开源替代方案。用户按下快捷键后说出或输入任务,智能体就会读取应用的辅助功能树和截图,通过原生驱动完成点击和输入,并在屏幕顶部的悬浮条中逐步展示执行过程,按 Esc Esc 可随时中止。\n\n模型可自由选择,既支持 OpenRouter 上的云端模型,也支持通过 Ollama 或 LM Studio 在本地运行;Claude Code、Codex、Cursor 等 MCP 客户端也能调用它。项目以 Python 编写,提供各平台的安装包,也支持从源码启动。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 releases 页面下载对应平台安装包并打开(或执行 git clone https://github.com/ThinkFlowLab/openSkydive && cd openSkydive && scripts/start.sh 从源码运行)",
+  "macOS 上在系统设置中开启 Accessibility 和 Screen Recording 权限,并启用 Jiuwen CUA",
+  "填入模型密钥(默认模型 openrouter/anthropic/claude-haiku-5.5 需要 OpenRouter key),或在设置中选择 Ollama / LM Studio",
+  "按 ⌥Space(Windows 和 Linux 为 Ctrl+Shift+Space),说出或输入任务;按 Esc Esc 停止"
+ ],
+ "summary": "openSkydive 是一个跨平台的桌面智能体,让你用语音或文字描述任务,由智能体读取应用界面并代为点击、输入完成操作。它不绑定特定模型,既可用云端模型,也可用 Ollama、LM Studio 本地运行,还能作为 MCP server 被其他智能体调用,适合想把桌面自动化交给 AI 的个人用户和开发者。",
+ "tagline": "开源桌面智能体,用语音、文字或 MCP 操控电脑"
+}

@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合想用 AI Agent 批量制作无露脸短视频的内容创作者，以及希望把脚本快速变成动画视频的开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "把脚本转成火柴人动画视频",
+  "生成配音、字幕和音效",
+  "提供 20 多种动画风格",
+  "可作为 Claude Code、Codex 等 AI Agent 的 Skill 使用",
+  "面向无露脸 YouTube、Shorts 和 TikTok 内容制作"
+ ],
+ "intro": "Stickman Video Director 是一个面向 AI Agent 的开源 Skill，支持 Claude Code、Codex 等工具。它把一段脚本转成火柴人动画视频，并生成配音、字幕和音效，README 中称可提供 20 多种风格。\n\n项目面向无露脸 YouTube、Shorts 和 TikTok 内容制作，README 给出的流程是：向 Agent 发送一条消息，确认脚本与预览，然后得到成片。项目用 Python 编写，采用 MIT 协议，并提供多语言 README。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个项目是一个 AI Agent Skill，用来把脚本变成火柴人动画视频，并附带配音、字幕和音效。它面向无露脸 YouTube、Shorts 和 TikTok 内容制作，用户可向 Claude Code、Codex 等 Agent 发送消息，确认脚本与预览后得到成片。README 展示了 20 多种风格，适合想低成本、快速产出动画短视频的创作者。",
+ "tagline": "把脚本变成火柴人动画视频的 AI Agent Skill"
+}

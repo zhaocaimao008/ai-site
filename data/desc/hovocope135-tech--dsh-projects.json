@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望用自然语言管理多个 AI 任务、减少上下文搬运的开发者与个人用户，需要本机已安装 DeepSeek Harness 和模型 API key。",
+ "date": "2026-12-18",
+ "features": [
+  "一句话目标自动拆分为项目与任务，并并行执行",
+  "每个任务维护独立的 Goal/Loop 上下文文档",
+  "交付物进入「待你决定」，由你验收或请求修改",
+  "个人助理 Tacit 汇总项目进展、新消息与建议",
+  "基于 Screenpipe 的电脑活动记录时间线，可提问查询",
+  "macOS 上按 ⌥⇧M 截屏框选后直接提问"
+ ],
+ "intro": "DSH-projects 是 DeepSeek Harness 的一个开源插件，目标是让人只需说一句目标，剩下的交给系统：它会追问不清楚的地方，把需求拆成项目与任务，并行执行，最后把完成的交付物放回「待你决定」里等你验收。\n\n它的核心思路是围绕任务属性组织 context，而不是管理一个个 agent：每个任务有自己的长期上下文文档，写清目标、产出、进展和完成标准，模型与 runtime 按任务替换。个人助理 Tacit 负责承接对话、拆分项目、汇总进展，并记住关于你的偏好。\n\n项目还提供基于 Screenpipe 的电脑活动记录时间线，以及 macOS 上的截图提问快捷键。目前只能运行在 DeepSeek Harness 中，界面仅中文，飞书为只读。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 DeepSeek Harness：npm install -g @deepseek-ai/dsh（需要 Node 24 以上和模型 API key）",
+  "安装插件：dsh plugin --profile web add deepseek-harness-projects-plugin@preview",
+  "启动：dsh --profile web，在浏览器打开给出的地址",
+  "首次打开时按引导创建个人助理，设定名字与呼出快捷键",
+  "直接对助理说出目标，例如「帮我建个项目：招聘前端工程师」"
+ ],
+ "summary": "DSH-projects 是 DeepSeek Harness 的开源插件，解决的是多任务协作时上下文来回搬运、agent 配置繁琐的问题。用户只需用一句话说明目标，系统会追问不清楚的地方，把需求拆成项目和任务并行执行，完成后交回待验收。它把上下文按任务组织，每个任务保留目标、产出与完成标准，适合希望用自然语言管理多个 AI 任务、减少手工整理上下文的开发者与个人用户。",
+ "tagline": "围绕任务组织上下文的 DeepSeek Harness 开源插件"
+}

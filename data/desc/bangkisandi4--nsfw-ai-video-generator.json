@@ -1,0 +1,16 @@
+{
+ "ai_related": true,
+ "audience": "适合希望了解或尝试成人向 AI 视频生成的用户，以及关注 Wan 2.2、HunyuanVideo、LTX-Video 本地部署路线的开发者。",
+ "date": "2026-12-18",
+ "features": [
+  "浏览器端生成成人向 AI 短视频",
+  "无需本地 GPU 的在线使用方式",
+  "提供本地路线，涉及 Wan 2.2、HunyuanVideo、LTX-Video",
+  "支持自建 AI 角色相关生成场景"
+ ],
+ "intro": "这是一个面向成人用户的 AI 视频生成项目，描述中称可在浏览器中生成自建 AI 角色的短视频，无需本地 GPU。项目同时提到一条本地路线，涉及 Wan 2.2、HunyuanVideo 和 LTX-Video 等视频模型。\n\n仓库 README 目前只有标题，没有安装步骤、使用说明或代码结构，因此无法确认具体实现方式、模型调用细节和可用性。项目标注为 18+ 内容，相关主题包括成人向图像与视频生成。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "该项目定位为成人向 AI 视频生成工具，主打在浏览器中生成自建 AI 角色的短视频，并声称不需要本地 GPU；同时提到可走本地路线，使用 Wan 2.2、HunyuanVideo 和 LTX-Video 等模型。适合想快速体验此类生成能力，或研究本地视频模型部署的用户。不过仓库目前几乎没有 README 说明，具体安装和使用方式尚不明确。",
+ "tagline": "浏览器端生成成人向 AI 视频，支持本地模型路线"
+}

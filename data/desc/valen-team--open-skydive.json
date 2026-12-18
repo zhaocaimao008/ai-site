@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用语音或文字辅助操作桌面、并关注本地识别与点击确认机制的开发者和普通用户。",
+ "date": "2026-12-18",
+ "features": [
+  "支持英语和普通话语音输入，也支持直接输入文字指令",
+  "本地运行语音识别（ASR）和屏幕文字识别（OCR）",
+  "可连接 DeepSeek Vision、OpenAI 或兼容的自定义视觉模型",
+  "每次点击需用户确认，支持暂停、中断和接管控制",
+  "提供无需 API key 的离线练习画布和本地命令模式",
+  "支持通过 MCP 连接 Claude Code、Codex、Cursor 或 OpenCode"
+ ],
+ "intro": "Open Skydive 是一个开源、跨平台的桌面操控工具，支持 macOS、Windows 和 Linux，可作为 OpenAI Skydive 的替代方案。用户可以用英语或普通话说话，也可以直接输入指令，让程序理解屏幕内容并执行操作。\n\n项目使用本地 ASR 和 OCR 处理语音与屏幕文字，并支持接入视觉模型（如 DeepSeek Vision、OpenAI 或兼容的自定义端点）。每次点击都需要用户确认，也可以暂停或中断控制。README 还提供了无需 API key 的离线练习画布和本地命令模式，方便先熟悉交互方式。\n\n项目基于 Electron 和 JavaScript 开发，提供各平台安装包，也支持从源码运行。文档中说明了模型配置、隐私与数据共享、MCP 集成以及构建方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载对应平台安装包（macOS DMG、Windows EXE 或 Debian/Ubuntu DEB）并安装",
+  "首次启动时选择 Open practice canvas，可离线体验文字练习，无需 API key 或桌面权限",
+  "如需使用视觉模型，在开始界面连接 DeepSeek Vision、OpenAI 或自定义端点",
+  "选择 Single 或 Dual 模式及共享区域，输入指令或下载语音包后点击麦克风说话",
+  "从源码运行：git clone https://github.com/Valen-Team/open-skydive.git && cd open-skydive && npm ci && npx install-electron && npm start"
+ ],
+ "summary": "Open Skydive 是一个跨平台的开源桌面操控工具，让用户通过语音或文字指令操作电脑。它把语音识别和屏幕文字识别放在本地运行，并支持接入视觉模型理解界面；每次点击都需要用户确认，也可以随时暂停或接管。项目提供离线练习画布和本地命令模式，适合想先体验桌面代理交互、又希望保留人工确认环节的用户。",
+ "tagline": "用语音或文字操控桌面，本地语音识别并逐步确认点击"
+}
