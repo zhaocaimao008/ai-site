@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想用 Rust 生态工具替换现有软件的普通用户，以及希望让 AI agent 查询、安装 Rust 应用的开发者。",
+ "date": "2026-12-19",
+ "features": [
+  "按已有程序名搜索 Rust 替代品，并标注替代程度与局限",
+  "一键安装、更新、卸载，下载内容校验 checksum",
+  "原生 GUI 与命令行版本功能一致，支持 Windows、macOS、Linux",
+  "oxidize 与 replace 命令可查找并替换本机已有程序",
+  "提供本地/远程 MCP server、REST API 和 JSON 注册表",
+  "无账号、无遥测、无后台服务，可离线使用"
+ ],
+ "intro": "Rustyard 是一个面向 Rust 应用的免费开源应用商店和包管理器。输入你正在使用的程序名（如 VS Code、grep、TeamViewer），它会列出对应的 Rust 替代品（如 Zed、ripgrep、RustDesk），并说明替代程度以及目前还做不到的地方。\n\n安装包会校验 checksum，安装到用户账户下，卸载时也能清理干净；每个版本都会在 Windows、macOS 和 Linux 上做测试安装。它提供原生 GUI 和功能完整的命令行版本，不依赖 Electron 或浏览器引擎，无需账号、无遥测，可离线使用。\n\n除桌面端外，项目还提供本地与远程 MCP server、REST API 以及以 JSON 形式开放的注册表，方便 AI agent 查询和安装应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS: brew install --cask rustyardorg/tap/rustyard",
+  "仅命令行 (macOS/Linux): curl -fsSL https://rustyard.store/install.sh | sh",
+  "运行 rustyard 打开应用",
+  "rustyard search vscode 查找 Rust 替代品",
+  "rustyard install zed 安装应用"
+ ],
+ "summary": "Rustyard 是一个针对 Rust 编写的软件的开源应用商店和包管理器。用户输入自己正在用的程序名，就能看到对应的 Rust 替代品、替代程度以及尚不支持的功能，并可一键安装、更新和卸载。它同时提供原生桌面界面和命令行工具，覆盖 Windows、macOS 与 Linux，还通过 MCP server 和 REST API 让 AI agent 也能查询和安装应用。适合想尝试 Rust 生态工具、又不想手动折腾安装包的用户。",
+ "tagline": "Rust 应用商店与包管理器，内置 MCP 服务"
+}

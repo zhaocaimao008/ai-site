@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "准备购买 ChatGPT、Claude、Gemini、Grok、Cursor 等 AI 服务的用户，以及需要筛选稳定 API 中转站的开发者和使用 AI 编程助手的重度用户。",
+ "date": "2026-12-19",
+ "features": [
+  "聚合 1,440+ 自助小店与 39,500+ 商品报价，按 75 个标准品类展示有货最低价、质保最低价与中位价",
+  "按 Change-Only 追踪降价、补货、上新、涨价与售罄事件，单品提供 90 天价格历史",
+  "汇总自助小店榜，支持按近 7 日热销、今日热销、累计销量与在售 SKU 排序",
+  "定时只读探测 170+ API 中转站的可达性、延迟、开放注册状态与近 30 天心跳",
+  "提供单文件零依赖 lowb CLI 与 SKILL.md，可接入 Claude Code、Codex、OpenCode、Cursor",
+  "支持 llms.txt 与 Accept: text/markdown 语义直出，便于 AI 检索与 Agent 消费"
+ ],
+ "intro": "Lowb.cc 是一个面向 AI 订阅与 API 采购的行情雷达，聚合 1,440+ 自助小店、39,500+ 在售商品与 170+ API 中转站，覆盖 ChatGPT Plus/Pro/Team、Claude Pro/Max、Gemini、Grok、Cursor、API 额度、海外邮箱与接码服务。它把原始商品整理为 75 个标准品类，对比有货最低价、质保最低价与中位价，并记录 90 天调价轨迹和 30 天中转站心跳可用率。\n\n项目提供 React + Vite 前端和单文件零依赖 CLI，CLI 可接入 Claude Code、Codex、OpenCode、Cursor，在对话中完成比价、筛选质保商品和横向背调。仓库只开放公开前端、本地演示数据层与 CLI 分发文件，后端采集与调度由线上主站独立维护；项目本身不卖货、不收款、不做担保。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/xuliang2024/lowb.git",
+  "cd lowb && npm install",
+  "npm run dev  # 启动本地开发服务器，访问 http://localhost:5185",
+  "curl -fsSL https://lowb.cc/cli/install.sh | sh -s -- --agent claude  # 安装 CLI 并接入 Agent",
+  "lowb catalog --q \"chatgpt\" --stock in_stock --format md  # 查询分类行情基线"
+ ],
+ "summary": "Lowb.cc 把分散在大量自助小店、发卡站和 API 中转站的 AI 商品报价集中起来，按标准品类对比有货最低价与质保最低价，并保留 90 天调价记录和 30 天中转站心跳，帮助买家判断当前价格是否真实、货源是否稳定。它适合准备购买 ChatGPT、Claude、Gemini、Grok、Cursor 等订阅或寻找 API 中转站的用户，也提供 CLI 供 AI 编程助手在对话中直接查询行情。",
+ "tagline": "AI 订阅与 API 中转站行情比价、价格历史与可用率监控"
+}

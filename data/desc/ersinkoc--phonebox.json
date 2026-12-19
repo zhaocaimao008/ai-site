@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想把闲置 Android 手机改造成桌面副屏或控制台的开发者与普通用户，尤其是同时使用多台电脑、关注 AI 编程配额和本地自动化的人群。",
+ "date": "2026-12-19",
+ "features": [
+  "166 个小组件、36 个模板，支持多页面与浏览器可视化编辑",
+  "PC 状态监控：CPU、GPU、内存、磁盘、网络与 ping 图表",
+  "AI 编程配额与会话查看，可在手机上响应权限提示",
+  "触控控制：应用/URL 快捷方式、按键组合、宏、媒体与 OBS 控制",
+  "自动化集成：Webhook、MQTT、Home Assistant 与规则触发",
+  "USB 或 Wi-Fi 配对，支持多手机、多电脑切换，无需 root 与账号"
+ ],
+ "intro": "PhoneBox 由 Android 端全屏应用和桌面端 agent 组成，把闲置的旧 Android 手机（Android 5+）变成 Windows、Linux、macOS 电脑的桌面面板与触控控制台。面板通过浏览器可视化编辑器搭建，支持多页面、实时预览，可同时连接多台手机，或让一台手机在多台已配对电脑之间切换。\n\n面板内容覆盖 PC 监控（CPU、GPU、内存、磁盘、网络、ping）、AI 编程相关（Claude、Codex、GitHub Copilot 等配额与重置时间，本地 Claude Code、Codex、OpenCode、Cursor 等会话，以及权限提示的允许/拒绝操作）、媒体与系统触控、日常信息（天气、日历、Slack 提及、番茄钟等）以及 Webhook、MQTT、Home Assistant 自动化。\n\n连接方式支持 USB（需开启 USB 调试）或 Wi-Fi 配对，不需要 root、账号或云服务。没有 Android 手机时，也可开启浏览器面板，在 iPhone、iPad、旧平板或电脑浏览器中打开。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows 10/11：在 PowerShell 中运行 irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex",
+  "Linux/macOS：运行 curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash",
+  "打开设置页 http://127.0.0.1:8765 配置连接方式",
+  "USB 连接：开启开发者选项与 USB 调试，连接数据线并授权，由安装脚本安装手机应用",
+  "Wi-Fi 连接：在设置中开启 Wi-Fi 连接并重启，选择 Pair a phone over Wi-Fi，扫描二维码并确认校验码"
+ ],
+ "summary": "PhoneBox 让闲置的 Android 手机重新派上用场：在电脑上运行一个小型 agent，手机端打开全屏面板，就能查看 CPU、GPU、内存等系统状态，跟踪 Claude、Codex 等 AI 编程工具的配额和会话，并直接在手机上处理权限提示。它还提供媒体、智能家居、Webhook 与 MQTT 等触控和自动化组件，适合希望用旧手机做桌面副屏、减少切换窗口的开发者。",
+ "tagline": "把旧 Android 手机变成电脑桌面控制面板"
+}

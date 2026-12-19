@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合正在使用或评估 Cartoon Animator 5 Pipeline 的 Windows 动画制作人员，以及需要了解版本变化和迁移步骤的团队。",
+ "date": "2026-12-19",
+ "features": [
+  "整理 5.3.2 至 5.4.2 各版本的更新内容与亮点",
+  "说明基于分层 Photoshop 或矢量 sprite 的角色绑定与骨骼网格求解",
+  "列出 Motion Live 2D、iClone、VML、FBX 等动作捕捉导入方式",
+  "提供从旧版本迁移时的备份、路径设置与预设重导入说明",
+  "FAQ 覆盖团队共享绑定、PSD 图层顺序、订阅到期等常见问题"
+ ],
+ "intro": "这个仓库是 Reallusion 商业软件 Cartoon Animator 5 Pipeline 的参考页面，主要整理该 2D 动画套件在 Windows 10/11 上的版本更新、核心功能、迁移注意事项和常见问题。README 说明它面向 Windows 制作流程，支持基于 sprite 的角色绑定、动作捕捉数据导入，以及团队协作中的资产共享。\n\n内容以文档为主：列出 5.3.2 到 5.4.2 的版本亮点，例如批量动作捕捉重定向、SVG 渐变导入、时间轴拖动性能改进，并说明旧版 SWF 导出已被移除。FAQ 部分回答了多人共享角色绑定、可导入的动作捕捉格式、分层 PSD 图层顺序以及订阅到期后的项目状态等问题。\n\n需要说明的是，仓库本身并未提供可安装的软件或源代码，README 也明确该产品是 Reallusion Inc. 的商业软件，因此这里只能作为参考信息阅读。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是 Reallusion 商业 2D 动画软件 Cartoon Animator 5 Pipeline 的参考页面，汇总了版本更新、核心功能、升级迁移步骤和常见问题。它帮助 Windows 用户了解 sprite 角色绑定、动作捕捉导入、批量渲染和团队资产共享等能力，也说明旧版 SWF 导出已移除、订阅到期后项目会被锁定等注意事项。仓库本身不包含可安装程序或源码。",
+ "tagline": "Reallusion Cartoon Animator 5 的 Windows 参考与更新说明页"
+}

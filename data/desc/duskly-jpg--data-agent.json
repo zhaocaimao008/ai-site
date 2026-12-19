@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想了解 NL2SQL 与 LLM 幻觉治理落地方案的开发者，以及需要搭建指标口径统一、可审计问数 Demo 的数据工程人员。",
+ "date": "2026-12-19",
+ "features": [
+  "自然语言问数，自动生成参数化 SQL 与结论",
+  "ODS→DWD→DWS→ADS 四层视图与 10 个指标口径统一收口",
+  "四道闸 + 三裁判 fail-closed 幻觉治理，拦截结果逐条留痕",
+  "SQLite set_authorizer 内核级只读执行，防越权写操作",
+  "支持排行/对比/趋势等非预设问题的动态 SQL 组合",
+  "本地零凭证可跑，可部署到 Cloudflare D1 + Workers AI + R2"
+ ],
+ "intro": "这是一个业务 DataAgent 演示项目：用户用自然语言提问，系统自动生成 SQL 并给出结论。项目内置 ODS→DWD→DWS→ADS 四层数仓视图和 10 个指标口径，口径统一收口在视图与 metrics.py 中，避免各处重写逻辑导致口径漂移。\n\n为约束大模型输出，项目设计了四道闸与三裁判的 fail-closed 治理链路：静态白名单、字段表校验与 SQLite authorizer 只读执行、基于口径的量级校验，以及意图/口径/结论数字对账三裁判，任一环节不通过即拦截并写入审计表。\n\n本地无需任何云凭证即可运行，使用模拟数据与 SQLite；生产可部署到 Cloudflare D1 + Workers AI + R2。项目也明确说明其边界：只处理结构化业务问题，归因类开放问题会拒答。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "cd data-agent",
+  "python3 gen_data.py",
+  "python3 demo.py",
+  "python3 -m pytest -q"
+ ],
+ "summary": "这个项目演示如何让大模型把自然语言问题转成 SQL 并给出结论，同时用四道闸和三裁判把模型臆造 SQL、越权查询、数字对不上的情况拦下来。它把指标口径统一收口在分层视图里，本地用模拟数据和 SQLite 就能跑通全链路，适合想了解 NL2SQL 与幻觉治理如何落地的开发者参考。",
+ "tagline": "自然语言问数出 SQL 与结论，四道闸三裁判治理幻觉"
+}

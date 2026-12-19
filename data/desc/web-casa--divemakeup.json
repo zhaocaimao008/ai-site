@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "希望获得可控、可审计桌面 AI 助手的开发者，以及需要跨平台语音引导和屏幕标注功能的普通用户。",
+ "date": "2026-12-19",
+ "features": [
+  "实时语音对话与屏幕标注，支持 macOS、Windows、Linux",
+  "BYOK 多模型接入，含 Qwen、Gemini Live、OpenAI 与本地 Ollama",
+  "默认只读权限，写入操作需显式开启并经过独立审批窗口",
+  "MCP 2.0 接口，支持 stdio 与本地 HTTP/SSE",
+  "动作日志、撤销与回放时间线，便于审计",
+  "内置离线沙盒，无需 API Key 即可试用"
+ ],
+ "intro": "Dive Makeup 是一个用 Go 编写的跨平台桌面 AI 助手，定位为 OpenAI Skydive 的开源替代方案，支持 macOS 14+、Windows 10/11 以及 Linux（Wayland 与 X11）。它提供实时语音交互、屏幕标注和可控的 Computer Use 能力，运行时约 30 MB 内存，不依赖 Electron 或 WebView。\n\n项目采用 BYOK 模式，可接入 Qwen Omni、Gemini Live、OpenAI Realtime 等实时模型，也支持本地 llama-server 与 Ollama。默认处于 M1 只读模式，不链接操作系统写入包；需要写入时须显式开启 M1.5，并通过独立进程的审批窗口确认。它还提供 MCP 2.0（stdio 与本地 HTTP/SSE）接口、动作日志撤销和回放时间线。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Dive Makeup 是一个开源的跨平台桌面 AI 助手，面向需要实时语音引导、屏幕标注和可控 Computer Use 的场景。它用 Go 实现，支持 macOS、Windows 和 Linux，可自行接入云端或本地模型；默认只读，写入操作需显式授权，并提供 MCP 接口与操作回放，适合关注权限边界和可审计性的用户。",
+ "tagline": "开源跨平台实时语音桌面助手与 Computer Use 代理"
+}

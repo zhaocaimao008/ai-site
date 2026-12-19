@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要识别香港粤语、粤英夹杂语音的开发者，以及希望在本地或边缘设备部署粤语 ASR 的用户。",
+ "date": "2026-12-19",
+ "features": [
+  "针对香港口语粤语与英文夹杂做微调，输出香港繁体中文",
+  "提供 1.7B 与 0.6B 两种规模，覆盖 BF16、GGUF、FP8、NVFP4 等格式",
+  "支持 llama.cpp / llama-server、transformers、qwen-asr、vLLM 等运行时",
+  "1.7B v2.1 与 0.6B 支持短语音指令和热词上下文偏置",
+  "README 给出多测试集字符错误率与量化版本对比",
+  "提供浏览器端 0.6B int8 ONNX 演示，音频不离开设备"
+ ],
+ "intro": "该项目基于 Qwen3-ASR-1.7B 与 0.6B 做香港口语粤语微调，重点处理粤语与英文夹杂的语音识别。模型输出香港繁体中文，保留说话时常用的粤语字，并让英文词保持英文，以减少原模型输出简体或内地风格文本的问题。\n\n项目提供多种权重格式：1.7B 有 BF16、GGUF、FP8、NVFP4，0.6B 有 BF16 与 GGUF，可分别用于 transformers、qwen-asr、vLLM、llama.cpp 等运行时。README 还给出 FLEURS、Common Voice、MDCC、LegCo、MCE 等测试集的字符错误率对比，以及热词上下文偏置的压力测试结果。\n\n1.7B v2.1 支持短语音指令和热词上下文偏置；0.6B 体积约为三分之一，面向轻量或边缘部署。浏览器演示使用 0.6B 的 int8 ONNX 模型，通过 WebGPU 在本地运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备带 Qwen3-ASR 音频支持的 llama.cpp 构建（README 测试于 commit 78ffbaa）",
+  "下载 GGUF 与 mmproj：hf download koelony/Qwen3-ASR-1.7B-Cantonese-HK-GGUF Qwen3-ASR-1.7B-Cantonese-HK.Q4_K_M.gguf Qwen3-ASR-1.7B-Cantonese-HK.mmproj-Q8_0.gguf --local-dir models",
+  "启动服务：llama-server -m models/Qwen3-ASR-1.7B-Cantonese-HK.Q4_K_M.gguf --mmproj models/Qwen3-ASR-1.7B-Cantonese-HK.mmproj-Q8_0.gguf --host 127.0.0.1 --port 8180 -c 4096 -np 1",
+  "转写音频（需 ffmpeg）：python examples/transcribe.py clip.m4a another.wav",
+  "也可向 http://127.0.0.1:8180/v1/chat/completions 发送 OpenAI 兼容请求"
+ ],
+ "summary": "这个项目把 Qwen3-ASR 微调成更适合香港口语粤语的语音识别模型，重点解决粤语与英文夹杂、以及输出简体或内地风格文本的问题。它提供 1.7B 和 0.6B 两种规模及多种量化格式，可接入 llama.cpp、vLLM 等运行时，适合本地转写香港粤语音频或在边缘设备上部署。",
+ "tagline": "面向香港粤语与中英夹杂的 Qwen3-ASR 微调模型"
+}

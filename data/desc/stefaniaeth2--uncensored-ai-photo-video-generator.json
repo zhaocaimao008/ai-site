@@ -1,0 +1,16 @@
+{
+ "ai_related": true,
+ "audience": "对 AI 图片、视频生成感兴趣，并希望了解无审查或成人内容生成方向的用户。",
+ "date": "2026-12-19",
+ "features": [
+  "声称可免费生成 AI 图片与视频",
+  "描述中强调写实效果与快速生成",
+  "topics 标注成人内容与无审查生成方向",
+  "README 提示查看 about 获取完整评价"
+ ],
+ "intro": "该项目在 GitHub 上以「uncensored-ai-photo-video-generator」为名，描述称其可用于免费生成图片和视频，并强调生成结果写实、速度快，同时提到已有大量用户日常使用。\n\n项目 topics 中包含 adult-api、nudity、uncensored-ai-image-video-generator 等标签，指向成人内容与无审查生成方向。README 内容极少，仅有一行提示查看 about 获取完整评价，未提供安装方式、代码结构或使用说明。\n\n项目描述中附有外部网站链接，实际功能与实现细节无法从仓库内容中确认。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个以 AI 图片和视频生成为主题的 GitHub 仓库，描述称可免费使用、结果写实且生成速度快，标签涉及成人内容与无审查生成。仓库本身几乎没有代码或文档，README 只有一行提示，实际能力需通过其外部链接了解，适合想快速找到相关生成入口的用户。",
+ "tagline": "免费生成图片与视频的 AI 工具入口"
+}

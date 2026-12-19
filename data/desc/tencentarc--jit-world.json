@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合研究世界模型、视频扩散模型与 agent 规划的开发者，以及想体验交互式视频生成的用户。",
+ "date": "2026-12-19",
+ "features": [
+  "用 DeepSeek 规划 3D 盒子世界并录制相机轨迹",
+  "基于 MiniMax-H3 Ref2VA 与 LoRA 权重渲染视频",
+  "一条命令完成规划、首帧生成与视频渲染",
+  "流式扩展 3D 盒子世界，边探索边生成新区域",
+  "闭环后端配合分布式视频模型实时生成画面",
+  "提供多个可直接渲染的示例录制与盒子预览"
+ ],
+ "intro": "JiT-World 是一个 agentic 世界模型：用户探索到哪里，它就在哪里按需构建新区域，并保留交互带来的影响，同时持续更新当前视野之外的世界。\n\n它把 coding agent 与流式视频模型通过 3D 盒子连接起来：agent 指定物体的位置、尺寸和轨迹，世界引擎将其投影为 2D 盒子，视频模型再依据这些盒子、首帧、文本以及按相机位姿检索的历史片段生成画面。这样 agent 负责规划布局与动作，视频模型负责细节几何、外观和运动。\n\n本次发布使用 DeepSeek 进行世界构建，视频渲染使用基于 MiniMax-H3 的 Generated History DMD 模型，覆盖规划录制、渲染、一键全流程、流式扩展 3D 盒子世界以及闭环实时生成等用法。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "conda create -n jit-world -c conda-forge python=3.12 pip \"ffmpeg=*=gpl_*\" -y && conda activate jit-world && python -m pip install -r requirements.txt",
+  "hf download MiniMaxAI/MiniMax-H3 --include \"Ref2VA/*\" --local-dir checkpoints/MiniMax-H3",
+  "hf download TencentARC/JiT-World lora.pt --local-dir checkpoints/JiT-World",
+  "在 config.json 中设置 model_root 与 dmd_checkpoint 路径",
+  "python jit_world.py render --recording examples/recordings/park-lavender-path --output runs/park-lavender-path --config config.json"
+ ],
+ "summary": "JiT-World 是一个按需生长的世界模型：用户走到哪里，系统就在哪里构建新区域，并保留交互影响、持续更新视野外的世界。它让 coding agent 用 3D 盒子规划物体位置与轨迹，再由流式视频模型依据投影后的 2D 盒子、首帧和按相机位姿检索的历史片段渲染画面。适合研究交互式视频生成、世界模型与 agent 规划的开发者试用。",
+ "tagline": "随探索按需生长的智能体世界模型"
+}

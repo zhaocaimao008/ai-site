@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要分析 LLM 智能体评测结果、定位失败原因并建立回归检测的研究人员与评测工程师。",
+ "date": "2026-12-19",
+ "features": [
+  "预检检查：标记智能体绕过评测或篡改评分器的 rollout",
+  "自下而上失败发现：挖掘轨迹中的重复失败机制，生成可复用 Python 检测器",
+  "自上而下分类：用 LLM 或智能体裁判将失败 rollout 映射到固定分类体系",
+  "效率度量：对比正确与错误 rollout 的 token、上下文、轮次、工具使用与成本",
+  "本地失败库与仪表盘：浏览失败卡片、源轨迹和高亮证据，并复用检测器",
+  "支持由 Claude Code 或 Codex 通过 driver skill 驱动整个分析流程"
+ ],
+ "intro": "AutoFA 是 NVIDIA 发布的研究预览工具，用于分析已完成的智能体评测运行。奖励分数只能说明智能体失败了，却无法说明原因；AutoFA 读取本地 NeMo Gym、Harbor 文件夹或远程 EvalRDL 运行记录，从多个角度解释失败。\n\n它提供两条互补路径：自下而上的失败发现，由 Claude Code 或 Codex 挖掘轨迹中的重复失败机制，生成可复用的 Python 检测器并统计覆盖度与证据；自上而下的分类，用 LLM 或智能体裁判把每条失败 rollout 归入固定分类体系中的一种模式，并区分模型问题与 harness 问题。此外还支持预检作弊行为、对比正确与错误 rollout 的 token、上下文、轮次、工具使用和成本，并在本地库中浏览失败卡片与原始轨迹。\n\n结果保存在 ~/.autofa/ 下，可通过本地仪表盘查看，检测器也可发布后复用于新的运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 uv，并登录 Claude Code 或 Codex CLI",
+  "git clone https://github.com/NVIDIA/AutoFA.git && cd AutoFA",
+  "uv sync --python 3.12 --inexact",
+  "uv run --no-sync autofa",
+  "在终端菜单中选择 New analysis、Classify failures by taxonomy 或 Explore failure library；也可用 uv run --no-sync autofa run --config examples/run-configs/frontier-23859c40d27a4c84.yaml 运行批处理"
+ ],
+ "summary": "AutoFA 面向智能体评测场景：评测分数只能告诉你智能体失败了，却说不清原因。它读取 NeMo Gym、Harbor 或 EvalRDL 的运行记录，一方面从轨迹中自下而上挖掘重复失败机制并生成可复用检测器，另一方面按固定分类体系自上而下标注每条失败 rollout，同时对比正确与错误运行的成本和工具使用情况。适合需要定位失败原因、建立回归检测的评测与研究人员。",
+ "tagline": "自动分析模型与智能体评测中的失败原因"
+}

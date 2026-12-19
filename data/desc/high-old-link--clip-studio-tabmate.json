@@ -1,0 +1,23 @@
+{
+ "ai_related": false,
+ "audience": "使用数位屏和 Clip Studio Tabmate 遥控器的数字插画师，以及需要在 Windows 上自定义该设备按键映射的用户。",
+ "date": "2026-12-19",
+ "features": [
+  "将画笔大小、缩放、撤销、重做和图层导航映射到 Tabmate 硬件按键",
+  "按应用程序保存独立按键映射，窗口焦点变化时自动切换",
+  "内置重映射编辑器，支持按键捕获、修饰键组合与重复速率控制",
+  "配置以 JSON 文件导入导出，便于在机器间迁移",
+  "常驻系统托盘，显示连接状态并提供快速配置选择",
+  "通过 USB HID 识别设备，休眠唤醒或重新插拔后自动重连"
+ ],
+ "intro": "这是一个面向 Windows 10/11 的 Clip Studio Tabmate 快捷键遥控器驱动工具，用于把画笔大小、缩放、撤销、重做和图层切换等操作映射到 Tabmate 的硬件按键上。项目自带一套针对 Clip Studio Paint 画笔与画布操作调校的默认按键映射。\n\n驱动支持按应用程序保存独立的按键映射，并在窗口焦点切换时自动切换配置；内置重映射编辑器，可录制按键、设置修饰键组合与重复速率，并支持以 JSON 文件导入导出配置。程序常驻系统托盘，显示连接状态并提供快速切换配置的入口，通过 USB HID 识别设备，在休眠唤醒或重新插拔后自动重连。\n\n2026.3 版本将配置文件从注册表迁移到 %APPDATA%\\ClipStudioTabmate\\profiles\\ 目录，首次启动时会导入旧的单一映射。该项目为独立工具，与 CELSYS 无关。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Windows 10/11 上安装 2026.3 版本（可覆盖安装旧版本）",
+  "打开 Tools > Tabmate Settings，确认导入的 Default 配置是否正确",
+  "在 Tools > Tabmate Settings 中为不同应用创建各自的配置",
+  "如需迁移设置，将 %APPDATA%\\ClipStudioTabmate\\profiles\\ 文件夹复制到另一台机器后从设置窗口导入"
+ ],
+ "summary": "这个项目为 Windows 10/11 上的 Clip Studio Tabmate 遥控器提供驱动，把画笔大小、缩放、撤销、重做和图层切换等操作绑定到硬件按键。它适合使用数位屏作画的插画师，尤其是需要在 Clip Studio Paint 与其他绘图软件之间切换、并希望为每个应用保留不同按键映射的用户。驱动常驻托盘，支持配置导入导出和自动重连。",
+ "tagline": "Windows 上 Clip Studio Tabmate 快捷键遥控器驱动"
+}

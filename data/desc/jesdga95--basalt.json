@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "拥有 NVIDIA Blackwell GPU（含 DGX Spark、RTX Spark）并希望在本地运行大语言模型的开发者与高级用户。",
+ "date": "2026-12-19",
+ "features": [
+  "针对 NVIDIA Blackwell GPU 优化的本地 LLM 推理",
+  "支持 MoE 模型将专家权重放在系统内存，并可多 GPU 扩展",
+  "提供 OpenAI 与 Anthropic 兼容 API 及 Web UI",
+  "支持 Qwen、DeepSeek、Gemma、GLM、Mistral 等多个模型系列",
+  "提供预编译包与 CMake 源码构建，`basalt doctor` 检查运行环境"
+ ],
+ "intro": "Basalt 是一个用 C++ 编写的本地大语言模型推理引擎，专门针对 NVIDIA Blackwell GPU（sm_120）优化，支持 Linux x86-64 与 Windows x64，也支持 DGX Spark、RTX Spark 等 Arm64 平台上的集成 Blackwell GPU。\n\n它支持 Qwen、DeepSeek、Gemma、GLM、Mistral 等多个模型系列，并针对混合专家（MoE）模型做了显存与内存的分层：放不进显存的专家权重可以放在系统内存中，也可以扩展到多张 GPU。服务端提供 OpenAI 与 Anthropic 兼容 API，并附带 Web UI。\n\n项目提供预编译包和源码构建两种方式，`basalt doctor` 可检查驱动、GPU、cuBLAS 与 Python 依赖，`basalt serve` 启动服务。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "解压预编译包或克隆源码后，在项目目录执行 `uv sync` 或 `cmake --workflow --preset release` 完成环境与构建",
+  "运行 `bin/basalt doctor` 检查驱动、GPU、cuBLAS 与 Python 依赖",
+  "用 `uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models` 下载模型包",
+  "在 `basalt_config.json` 中配置模型路径、别名、GPU、KV 精度与端口",
+  "执行 `bin/basalt serve --config basalt_config.json` 启动服务，并通过 `/v1/chat/completions` 发送请求"
+ ],
+ "summary": "Basalt 是一个面向 NVIDIA Blackwell GPU 的本地大模型推理引擎，用 C++ 实现，支持 Linux 与 Windows，也支持 DGX Spark、RTX Spark 等 Arm64 设备。它覆盖 Qwen、DeepSeek、Gemma、GLM、Mistral 等模型，MoE 模型放不进显存的专家权重可放在系统内存，并支持多 GPU 扩展。服务端提供 OpenAI 与 Anthropic 兼容 API，适合希望在本地部署大模型的开发者。",
+ "tagline": "面向 NVIDIA Blackwell 的本地大模型推理引擎"
+}

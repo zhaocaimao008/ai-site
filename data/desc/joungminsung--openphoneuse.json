@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望用自然语言让手机自动完成多步任务的 Android 用户，以及研究移动端 GUI 代理的开发者。",
+ "date": "2026-12-19",
+ "features": [
+  "读取无障碍树与截图，在现有应用内完成点击、输入、滚动和切换",
+  "支持 ChatGPT、Claude、Gemini、Grok 及 OpenAI 兼容服务",
+  "无需 PC、root、ADB 或 Shizuku，仅需开启一个无障碍服务",
+  "支付、安全设置、删除和发送等高风险操作前先请求确认",
+  "内置日历等工具，并支持例程（Routines）与提醒",
+  "聊天中可展开步骤列表，查看代理执行过的每个动作"
+ ],
+ "intro": "OpenPhoneUse 是一个开源 Android 应用，让 AI 代理像人一样操作手机：读取屏幕内容后自行点击、输入、滚动并在应用之间切换。它完全在手机上运行，不需要电脑、root、ADB 或 Shizuku，只需开启一个无障碍服务并登录模型即可使用。\n\n代理同时读取无障碍树和截图，因此游戏、地图、图表等绘制内容也能处理，无需应用提供专门接口。模型方面支持 ChatGPT 套餐、OpenAI API key、Claude、Grok、Gemini 以及任意 OpenAI 兼容服务（如 OpenRouter、Groq、Ollama）。\n\n在支付或修改安全设置前它总会先询问；删除和发送操作也会视情况确认，并且不会替你输入密码，而是把这一步交还给你。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载 OpenPhoneUse.apk 并安装（需 Android 11 及以上）",
+  "在系统设置中开启 OpenPhoneUse 的无障碍服务",
+  "在应用内登录 ChatGPT 套餐或填写 API key，也可选择其他兼容模型",
+  "在聊天框用自然语言描述任务，例如设置暗色模式、闹钟和勿扰模式"
+ ],
+ "summary": "OpenPhoneUse 是一个在 Android 手机上本地运行的 AI 代理，能读取屏幕并代替用户点击、输入、滚动和切换应用，适合用一句话完成设置调整、跨应用查询、地图路线、网页表单等日常多步操作。它不依赖电脑、root 或 ADB，可接入 ChatGPT、Claude、Gemini 等模型，并在支付、删除等敏感操作前先征求确认。",
+ "tagline": "开源 Android AI 手机代理，读屏并代替你操作手机"
+}

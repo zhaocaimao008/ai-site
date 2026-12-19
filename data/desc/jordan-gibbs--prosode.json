@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望让编码代理按个人风格撰写对外文本、并愿意自行训练或接入 MCP 的开发者与写作者。",
+ "date": "2026-12-19",
+ "features": [
+  "在 pre-RLHF Qwen3.5-9B-Base 上训练纯用户写作风格 LoRA",
+  "自动蒸馏 Cloud Voice Playbook，保存结构、示例与自定义规则",
+  "多候选采样 + NLI 语义事实重排，检查锚点与极性",
+  "通过 MCP 和 REST 接口接入 Claude Code、Codex、Cursor 等代理",
+  "提供 cleanroom 数据清洗流程，过滤签名、引用线程等噪声",
+  "支持自托管，README 提及可在 CUDA GPU 上运行"
+ ],
+ "intro": "Prosode 是一个开源写作风格系统，核心是在 pre-RLHF 的 Qwen3.5-9B-Base 上训练纯用户数据的 LoRA 适配器，让模型按你本人的写作风格渲染文本，而不是套用通用默认语气。它同时自动蒸馏一份 Cloud Voice Playbook，记录文章结构、示例和可持久化的自定义规则，供编码代理在生成前加载。\n\n推理阶段会采样多个候选，并用 DeBERTa-v3 / mDeBERTa 的 NLI 模型做语义事实重排与锚点、极性检查，以减少编造内容。项目通过 MCP（Streamable HTTP 与 Stdio）和 REST 暴露模型，可接入 Claude Code、Codex CLI、Cursor、Gemini CLI 等客户端；也提供自托管路径，README 提到可在 CUDA GPU 上运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "claude mcp add --transport http prosode https://prosode.dev/v1/mcp",
+  "codex mcp add prosode --url https://prosode.dev/v1/mcp",
+  "codex mcp login prosode",
+  "gemini extensions install https://github.com/jordan-gibbs/prosode"
+ ],
+ "summary": "Prosode 面向希望让 AI 按自己真实写作风格输出文本的场景。它用个人消息训练纯用户 LoRA，并配合 Voice Playbook 与 NLI 事实校验，让编码代理在保留事实锚点的前提下渲染成稿；可通过 MCP 接入 Claude Code、Codex、Cursor 等工具，也支持自托管。",
+ "tagline": "为编码代理训练个人写作风格 LoRA 的开源工具"
+}

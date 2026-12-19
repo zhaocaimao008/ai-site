@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个 AI 编程 CLI、需要集中查看配额与本地 token 消耗的开发者，以及希望快速生成用量分享卡片的用户。",
+ "date": "2026-12-19",
+ "features": [
+  "统一监控 11 个 AI 编程 CLI 与 2 个桌面助手的配额、余额和本地用量",
+  "Zero-OAuth 读取本地数据，支持文件级增量 token 索引与缓存命中分析",
+  "提供请求速度、TTFT、延迟和小时级明细等离线基准视图",
+  "macOS 菜单栏可显示剩余配额与今日 token 用量",
+  "Share Studio 生成 30D/90D/180D 用量卡片，支持亮色与暗色主题",
+  "支持签名在线自动更新、系统代理检测和低配额提醒"
+ ],
+ "intro": "VibeBar 是一个基于 Rust 与 Tauri v2 的桌面托盘监控工具，用于统一查看多个 AI 编程 CLI 的订阅配额、API 余额和本地 token 用量。它支持 Antigravity、Codex、Claude Code、Grok、Kimi Code、MiniMax、DeepSeek Harness 等来源，并为 CodeBuddy、Qoder、TRAE CLI、Command Code 等提供离线本地用量统计。\n\n项目强调 Zero-OAuth：不要求额外登录授权，而是读取本地 CLI 数据与官方配额信息。它提供文件级增量 token 索引、缓存命中率分析、请求速度与 TTFT 基准、macOS 菜单栏配额显示，以及可导出 1920×1200 PNG 的 Share Studio 用量卡片。\n\n应用支持 macOS、Windows 和 Linux，包含签名自动更新、代理检测、低配额提醒与中英文界面。适合同时使用多个 AI 编程工具、希望集中掌握配额消耗和本地使用情况的开发者。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载并安装对应平台版本：https://github.com/NanmiCoder/VibeBar/releases/latest",
+  "启动 VibeBar，首次安装会显示 Antigravity、Codex、Claude Code 及本地检测到的来源",
+  "在“+ Add more sources”或“Settings → Visible Sources”中添加或隐藏其他 CLI 来源",
+  "在 Overview、Models Detail、Requests 和 Share Studio 中查看配额、用量与请求速度"
+ ],
+ "summary": "VibeBar 面向同时使用多个 AI 编程 CLI 的开发者，把分散在各工具中的订阅配额、API 余额和本地 token 用量集中到一个桌面托盘应用里。它不依赖额外 OAuth 授权，通过读取本地数据提供增量统计、缓存命中率、请求速度与 TTFT 分析，并支持菜单栏显示和用量卡片导出，适合需要持续掌握多工具消耗情况的场景。",
+ "tagline": "零 OAuth 的 AI 编程 CLI 配额与用量桌面监控"
+}

@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "适合希望体验手机端语音代理的 iOS 开发者，以及愿意自行签名 IPA 或从源码构建的 iPhone 用户。",
+ "date": "2026-12-19",
+ "features": [
+  "语音驱动 iPhone 跨 App 执行点击、输入和滑动",
+  "实时转写，句子未说完即可开始安全动作",
+  "模型以动作行流式回复，动作随回复到达即执行",
+  "支持语音打断，stop、home、scroll down 等指令直接执行",
+  "发送、发布、支付、删除等风险操作默认三秒倒计时可取消",
+  "Dynamic Island 显示识别内容、当前动作和停止按钮"
+ ],
+ "intro": "Stardive 是一个运行在 iPhone 上的语音代理应用。用户说出想做的事，它会在各个 App 中执行点击、输入和滑动，并通过 Dynamic Island 显示听到的内容和当前动作。\n\n项目由语音 App 和一个负责读取屏幕、执行操作的 runner 两部分组成，需要 iOS 27 及以上系统。它支持实时转写、流式执行动作、语音打断，并在检测到发送、发布、支付或删除等操作时默认给出三秒取消倒计时。\n\n模型调用通过 OpenRouter 完成，语音输入可选 Soniox，密钥保存在 iPhone Keychain 中，不需要 Stardive 账号。项目目前标记为实验性状态，安装需要自行签名 IPA，或使用 Xcode 27 从源码构建。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从最新 release 下载 Stardive.ipa 和 iCTRLUITests-Runner.ipa，校验后用自己的 Apple 账号签名并安装",
+  "或克隆源码：git clone https://github.com/DanielOu1208/stardive.git && cd stardive",
+  "安装并启动 runner：ICTRL_BUNDLE_PREFIX=com.yourname.stardive make ipa，然后用 xcrun devicectl 安装并启动",
+  "通过 iproxy 转发 8200 和 8201 端口，并运行 python3 vendor/iCTRL/Scripts/ictrl_rpc.py --host 127.0.0.1:8200 pair --name my-mac 完成配对",
+  "在 Config/Local.xcconfig 设置 bundle 前缀和 DEVELOPMENT_TEAM，运行 tools/run_on_phone.sh 安装 App",
+  "在 iPhone 的 Settings 中填入 OpenRouter 密钥，可选填 Soniox 密钥，然后点击 Talk 开始使用"
+ ],
+ "summary": "Stardive 是一个跑在 iPhone 上的语音代理，用户说出目标后，它会在不同 App 里代为点击、输入和滑动，并在 Dynamic Island 中展示识别结果与执行动作。它支持实时转写、流式执行和语音打断，对发送、支付、删除等操作提供取消倒计时。适合想体验手机端语音代理的开发者，但需要 iOS 27、自行签名 IPA 或从源码构建，并配置 OpenRouter 等模型密钥。",
+ "tagline": "在 iPhone 上本地运行的语音操作代理"
+}

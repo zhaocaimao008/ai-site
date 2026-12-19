@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要让 AI 智能体读取网页数据的开发者，以及使用 Claude Code、Codex、Cursor 等 MCP 客户端的用户。",
+ "date": "2026-12-19",
+ "features": [
+  "从网站前端流量学习读取操作，生成可调用的 JSON 接口",
+  "优先使用普通 HTTP，必要时回退到浏览器，并支持站点变化后的自修复",
+  "内置 122 个站点、373 个读取操作和一个写入操作",
+  "支持导入 cookie 或复用 Chrome 登录状态访问已登录站点",
+  "提供 MCP server、CLI 和代码调用方式，可接入多种智能体客户端",
+  "调用在本机执行，不经过共享目录"
+ ],
+ "intro": "API Anything 是一个 TypeScript 工具，用来把没有公开 API 的网站变成智能体可以直接调用的接口。它从网站自身的前端流量中学习一次读取操作，之后就能通过 MCP、CLI 或代码以 JSON 形式调用，而不必每次读取都驱动浏览器。\n\n项目内置了 122 个站点、373 个读取操作和一个写入操作。调用时优先使用普通 HTTP，必要时回退到浏览器；当站点发生变化时，它可以修复已有操作。对于需要登录的站点，它支持导入浏览器 cookie，或在 Chrome 中复用已有登录状态，且不会读写或清除浏览器 cookie。\n\n调用在本机执行，不经过共享目录。它提供 MCP server，可接入 Claude Code、Codex、Cursor、Claude Desktop、Gemini CLI 和 VS Code 等客户端。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx -y api-anything call hacker-news search query=sqlite --fields title,url --max-tier 1",
+  "npx -y api-anything setup",
+  "npx -y api-anything mcp",
+  "npx -y api-anything login linkedin.com"
+ ],
+ "summary": "很多网站没有公开 API，智能体只能靠浏览器逐页操作，速度慢且不稳定。API Anything 从网站自身的前端流量中学习读取操作，把页面数据变成可通过 MCP、CLI 或代码调用的 JSON 接口，并在站点变化时尝试自修复。它适合需要让智能体查询书籍评分、航班、搜索结果或已登录账户数据的场景，调用在本机执行。",
+ "tagline": "把没有 API 的网站变成智能体可调用的接口"
+}

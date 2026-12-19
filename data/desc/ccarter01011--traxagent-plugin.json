@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用多个 AI 工具、需要了解团队 AI 支出或检查 Agent 配置风险的开发者与团队。",
+ "date": "2026-12-19",
+ "features": [
+  "通过 MCP 在 Claude、ChatGPT、Cursor、VS Code 中查询 AI 花费",
+  "按团队、人员、模型、项目统计支出并给出节省建议",
+  "本地离线扫描 Claude Code、Cursor、Windsurf、Gemini CLI 与 MCP 配置",
+  "输出 JSON 和 SARIF 报告，可接入 CI",
+  "提供 Claude Code 插件命令与示例数据免登录试用"
+ ],
+ "intro": "TraxAgent 提供两个面向 AI 开发团队的开源工具。一是 AI 花费查询：通过只读 MCP server 和 Claude Code 插件，在 Claude、ChatGPT、Cursor 或 VS Code 中用自然语言询问各团队、各人员的 AI 支出，并给出按投入成本排序的节省建议。二是 Agent 安全扫描：在本地离线检查 Claude Code、Claude Desktop、Cursor、Windsurf、Gemini CLI 和 MCP 配置，找出可能泄露密钥或权限过大的访问，输出 JSON 与 SARIF 供 CI 使用。\n\n仓库本身是 Claude Code 插件，同一只读 server 也可接入其他 MCP 客户端。README 说明花费数据由 TraxAgent 服务汇总，插件侧提供示例数据供免登录试用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Claude Code 中添加插件市场：/plugin marketplace add ccarter01011/traxagent-plugin",
+  "运行 /traxagent:spend-audit 查看本地 Claude Code 使用成本",
+  "使用示例数据提问：Using TraxAgent demo, what did we spend on AI last week by team?",
+  "按 README 的 Agent Security Scan 章节安装扫描工具并运行本地扫描"
+ ],
+ "summary": "TraxAgent 面向同时使用多个 AI 工具的团队，解决两个问题：一是把分散在 Anthropic、OpenAI、Gemini API 以及 Claude Code、Cursor 等处的花费集中查询，并给出可执行的节省建议；二是在本地离线扫描 Claude Code、Cursor、MCP 等配置，发现密钥泄露或权限过大的风险。适合需要掌握 AI 预算和检查 Agent 安全状况的开发者与团队。",
+ "tagline": "查询 AI 花费并扫描 Agent 安全风险的开源工具"
+}

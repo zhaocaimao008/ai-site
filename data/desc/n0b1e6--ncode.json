@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合已获得书面授权、需要在明确边界内开展渗透测试的安全人员与红队工程师，以及希望研究带门禁与审计的 agent 调度架构的开发者。",
+ "date": "2026-12-19",
+ "features": [
+  "人机协同：主会话或 WebUI 教练通道可随时介入，授权扩项与最终收口由人决定",
+  "强门禁：硬底线与 blocked 永久拒绝，越界尝试全部审计留痕",
+  "双记忆：ncode.db 记录资产/成果/凭证/审计，brief 跨 worker 传承过程与失败尝试",
+  "证据闭环：findings 带验证细节，全量 toolcall 审计可按资产回溯",
+  "双后端：默认 claude，可切 pi 使用原生工具链（bash、http、portscan、dirscan 等）",
+  "知识库与报告：全目录 rg 全文检索，report 从 db 确定性生成资产概览与 findings"
+ ],
+ "intro": "Ncode 是一个单机运行的授权渗透测试 agent，构建在 pi 之上并编进单个二进制。你给出目标与授权边界后，主代理登记资产台账，按台账派发一次性 worker 执行并落库，巡检续派直到出洞即止。它并非无人全自动流水线，授权扩项、进攻节奏与最终验收始终由渗透人员决定。\n\n项目强调门禁与可追溯：硬底线（gov.cn / edu.cn / mil）与 blocked 在所有模式永久拒绝，范围外目标交互确认，全量 toolcall 审计可按资产回溯。记忆分两层，ncode.db 记录资产、成果、凭证与审计，brief 记录过程与失败尝试并在 worker 间传承；报告由 db 确定性生成。\n\n默认使用 claude 后端，也可切换为 pi 后端以使用原生工具链并节省 token。内置知识库全文检索、本机 WebUI 与两套提示词 profile（benchmark / real）。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm install && (cd pi && npm install)",
+  "(cd pi && npm run build:offline)",
+  "python scripts/build_all.py",
+  "解压 zip，运行包内的 pi(.exe)",
+  "在项目目录放置 scope.json（模板 bin/scope.json），按需放置 ncode.config.json（模板 ncode.config.example.json）"
+ ],
+ "summary": "Ncode 面向已获授权的渗透测试场景，把目标与边界交给 agent 后，由主代理维护资产台账并派发一次性 worker 执行，巡检续派直到出洞。它保留人工决策权，授权扩项与最终验收由人把关，同时用代码强制门禁并记录全量工具调用，便于按资产回溯证据。适合需要可控边界与审计留痕的安全测试工作。",
+ "tagline": "单机运行的授权渗透测试 agent，人机协同、强门禁、证据闭环。"
+}
