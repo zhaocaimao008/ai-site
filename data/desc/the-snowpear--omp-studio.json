@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "使用 oh-my-pi（omp）AI 编程 Agent、希望在桌面环境中并行管理多个任务并审查代码改动的开发者。",
+ "date": "2026-12-20",
+ "features": [
+  "可拖拽、吸附、停靠的窗口化工作台，支持多显示器与布局恢复",
+  "多窗口对话与 Agent Hub，集中查看子 Agent 状态、请求数和 Token 用量",
+  "内置 Git / Worktree、终端、文件查看器与聊天浏览器",
+  "支持本地、SSH 和 WSL 2 项目，并提供独立 Web 工作台与局域网手机访问",
+  "能力中心统一管理 Skills、Plugins、MCP 与命令",
+  "Time Travel 按回合保存工作区快照，可预览并恢复代码或对话"
+ ],
+ "intro": "OMP Studio 是 oh-my-pi（omp）AI 编程 Agent 的桌面 GUI 工作台，支持 Windows、macOS 和 Linux。它把对话、Git、终端、浏览器、文件查看等工具放在同一界面中，并允许把对话和工具拖成浮窗、吸附分屏、停靠到侧栏或独立系统窗口，重启后可恢复布局。\n\n工作台覆盖从准备任务到审查改动的流程：草稿式输入与附件、模型与思考强度选择、多场对话并排、Agent Hub 查看子 Agent 状态与用量、按回合检查文件变化，以及 Git / Worktree 和 GitHub / GitLab 阅读。此外还提供 SSH 与 WSL 2 工作区、聊天浏览器、电脑操作、MCP 与 Skills 管理、Time Travel 快照恢复、语音输入和独立 Web 工作台等能力。\n\n应用不内置供应商密钥，需要自行配置模型账户；安装包可从官网或 GitHub Releases 获取。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "前往官方网站下载页或 GitHub Releases 下载对应平台安装包",
+  "Windows 运行 OMP-Studio-Setup-<版本>-windows-x64.exe 安装；macOS 打开 dmg 并将 OMP Studio 拖入「应用程序」；Linux 安装 .deb 或使用 .AppImage",
+  "首次打开后配置自己的模型供应商账户（应用不内置密钥）",
+  "选择本地、SSH 或 WSL 2 项目目录，新建对话开始使用"
+ ],
+ "summary": "OMP Studio 为 oh-my-pi（omp）AI 编程 Agent 提供桌面图形界面，把对话、子 Agent、Git、终端、浏览器和文件查看整合到一个可自由摆放的工作台中。适合需要在本地、SSH 或 WSL 2 项目中并行运行多个 Agent 任务、并逐回合审查代码改动的开发者。",
+ "tagline": "oh-my-pi 编程 Agent 的桌面工作台"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要为 Claude Code、Codex、Cursor 等 Agent 配置记忆检索、文件仓库操作或技能编写流程的开发者，以及希望了解 BUBU Brain 技能体系的用户。",
+ "date": "2026-12-20",
+ "features": [
+  "提供 BITE-to-ReBITE、uMem REST API、BUBU DATA MCP、PIA-mRNA 四个可安装技能包",
+  "SKILL.md 定义触发条件、规则与路由表，按需读取任务专用参考文档",
+  "每个包附带 <name>.lock.json，记录核心与指南文件的 SHA-256 哈希",
+  "提供 Python 校验脚本 lint_skills.py，CI 在推送和 PR 时检查格式与完整性",
+  "支持通过 npx skills add 安装，也可手动复制整个包目录到 Agent 技能目录",
+  "公开目录列出 38 个技能，可通过 GitHub issue 请求发布新技能"
+ ],
+ "intro": "BUBU Brain Agent Skills 是一组面向 AI Agent 的技能包，每个包由 SKILL.md、任务专用参考文档和带版本号的完整性锁文件组成。当前仓库提供四个可直接安装的包：BITE-to-ReBITE 用于跨记录追溯决策，uMem REST API 用于保存对话、搜索记忆并检查账本完整性，BUBU DATA MCP 用于通过 MCP 浏览仓库、上传文件和处理分支，PIA-mRNA Skill System 用于创建、迁移和审计技能及其完整性文件。\n\n每个技能包以精简的 SKILL.md 定义触发条件、规则和路由表，Agent 每轮最多读取一份 references/ 下的任务指南。锁文件记录核心文件与指南的 SHA-256 哈希，仓库自带校验脚本在推送和 PR 时检查格式与完整性。记忆和文件类技能需要先连接对应的 BUBU Brain 或 BUBU DATA 服务并配置凭据，PIA-mRNA 可离线使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在项目目录运行 npx skills add bubu-brain-com/skills --skill pia-mrna-skill-system，按提示选择 Agent 和安装范围（无需服务器即可试用）",
+  "需要记忆或文件访问时，安装对应包：npx skills add bubu-brain-com/skills --skill bubu-brain-recall-workflow、--skill umem-rust-core-rest-api 或 --skill bubu-data-mcp",
+  "手动安装时先克隆仓库并运行 python3 -B scripts/lint_skills.py . 校验（Windows 使用 python -X utf8 -B scripts/lint_skills.py .）",
+  "校验通过后，将 skills/ 下的整个包目录复制到 Agent 的技能目录，例如 .claude/skills/pia-mrna-skill-system/，并重新加载 Agent",
+  "在客户端中单独配置 BUBU Brain 或 BUBU DATA 的凭据与端点"
+ ],
+ "summary": "这个仓库把 Agent 的常用能力拆成可安装的技能包，覆盖记忆检索、文件与仓库操作以及技能编写三类任务。每个包用 SKILL.md 描述触发条件和规则，再按需加载任务指南，并用哈希锁文件校验文件完整性。适合需要让 Agent 按固定流程查询历史决策、操作授权目录或维护技能文件的场景；记忆和文件类技能需先连接对应服务并配置凭据，技能编写类可离线使用。",
+ "tagline": "为 AI Agent 提供记忆检索、文件管理与技能开发的模块化技能包"
+}

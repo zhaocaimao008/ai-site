@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要快速制作游戏特效的美术与独立开发者，也适合想直接在浏览器里试用和导出素材的普通用户。",
+ "date": "2026-12-20",
+ "features": [
+  "在浏览器中离线编辑粒子与 shader 特效，支持 WebGL 2",
+  "导出到 Unreal Engine、Unity、Godot 或透明 PNG flipbook",
+  "内置 240 个部件、72 种组合和 312 个可编辑示例项目",
+  "支持音效混合、WAV 保存与最长 30 秒的视频导出",
+  "可导入 OBJ/GLB 模型与 PNG/WebP/SVG 图像作为素材",
+  "可选通过 MCP 连接 Codex 或 Claude，并支持 AI 音效生成"
+ ],
+ "intro": "TsubuNova 是一个在浏览器中运行的 3D 特效编辑器，可离线使用。它把粒子、烟雾和动态 shader 组合起来，支持环绕预览，并能导出到 Unreal Engine、Unity、Godot，或导出为透明 PNG 序列帧（flipbook）。\n\n项目内置 240 个部件和 72 种组合，每个项目可容纳 24 个图层和 8,192 个粒子。除特效外，还提供音效混合、视频导出、投射物（Cast）预览，以及导入 OBJ/GLB 模型和 PNG/WebP/SVG 图像等功能。\n\nAI 是可选能力：README 说明可通过 MCP 接入 Codex 或 Claude，也支持 ElevenLabs SFX v3 等音效生成服务；不使用 AI 时，编辑器本身仍可完整离线工作。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows x64：解压 ZIP 到本地文件夹，双击 `TsubuNova.cmd`，浏览器会自动打开",
+  "macOS、Linux 或源码运行：需要 Node.js 22.15 或更高版本，在解压目录执行 `node server.mjs`",
+  "打开 http://127.0.0.1:4317/ 进入本地编辑器，使用支持 WebGL 2 的浏览器",
+  "在编辑器中选择 Simple → Browse combinations 开始制作，或打开示例项目后拖拽环绕预览",
+  "完成后选择 Save 保存 JSON，或通过 Export 导出到目标引擎或 PNG flipbook"
+ ],
+ "summary": "TsubuNova 是一个在浏览器里离线运行的 3D 特效编辑器，把粒子、烟雾和动态 shader 组合成游戏特效，并可导出到 Unreal Engine、Unity、Godot 或透明 PNG 序列帧。它内置大量部件与组合示例，还支持音效混合、视频导出和模型、图片导入，适合需要快速制作和预览游戏特效的开发者与美术人员。AI 能力是可选的，可通过 MCP 接入外部模型，不启用时也能完整离线使用。",
+ "tagline": "浏览器中离线制作 3D 游戏特效并导出到主流引擎"
+}

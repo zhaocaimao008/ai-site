@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让 AI Agent 更顺利发现和使用自家产品的开发者、API 与文档维护者，以及需要在 CI 中检查 Agent 就绪度的团队。",
+ "date": "2026-12-20",
+ "features": [
+  "只读的 Agent Readiness CLI，包含 139 项检查，覆盖 HTTP、OpenAPI、OAuth 与 MCP",
+  "GitHub Action 与 baseline 对比，用于在 PR 中捕获评分下降或新增失败项",
+  "输出 markdown、json 或面向 coding agent 的 fix prompt",
+  "被动式跨表面 SDK，用于连接 docs、浏览器、API、MCP 与 CLI 等 Agent 旅程",
+  "自托管的多 harness 产品模拟，用于测试 Agent 使用产品的过程",
+  "支持本地、PR preview 与 localhost 扫描，默认不采集请求/响应体"
+ ],
+ "intro": "Agentrail 是一个开源的 Agent Experience（AX）平台，关注外部 AI Agent 如何发现、选择并使用你的产品。README 指出，Agent 会在 docs、浏览器、认证、API、MCP server 和 CLI 之间移动，常常没有共享 cookie、不执行 JavaScript，并在 OpenAPI schema、llms.txt、OAuth 元数据或 MCP 工具描述发生变化时静默失败。\n\n项目提供只读的本地 Agent Readiness CLI 与 GitHub Action，包含 139 项检查，覆盖 HTTP、OpenAPI、OAuth 和 MCP；还提供被动式跨表面 SDK、确定性的 journey linking，以及自托管的 agent simulations。CLI 支持保存 baseline 以发现回归，并可输出给 coding agent 的修复提示。\n\n默认情况下，`agentrail check` 只访问被扫描的 URL，不发送遥测；开源 SDK 默认被动记录，不采集请求或响应体。项目采用 open-core 模式，部分完整评分能力由 Agentrail Cloud 提供。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx agentrail-cli check https://example.com",
+  "node examples/demo-site/server.mjs &",
+  "npx agentrail-cli check http://127.0.0.1:4321",
+  "npx agentrail-cli check http://127.0.0.1:4321 --format json > baseline.json",
+  "npx agentrail-cli check http://127.0.0.1:4321 --baseline baseline.json"
+ ],
+ "summary": "Agentrail 面向需要被 AI Agent 使用的产品，帮助检查 Agent 能否顺利发现、理解并调用你的站点、API、文档和 MCP 服务。它提供本地只读的 Agent Readiness 检查、CI 回归对比和修复提示，也提供跨表面 SDK 与自托管模拟，适合在发布前排查 Agent 使用过程中的卡点。",
+ "tagline": "开源 Agent Experience 平台：检查并改进 AI Agent 使用产品的体验"
+}

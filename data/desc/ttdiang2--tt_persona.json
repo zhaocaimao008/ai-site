@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想研究或体验本地大模型行为干预的开发者，以及希望在不微调模型的前提下调整模型说话风格的用户。",
+ "date": "2026-12-20",
+ "features": [
+  "用对比提示词生成人格方向向量，支持自定义层与强度 α",
+  "三栏并排对比不同剂量下的模型输出",
+  "观测页把激活投影到人格向量，支持数据体检与剂量扫描",
+  "定位页支持试层选层，以及单个神经元的因果扫描",
+  "支持多个人格按权重组合叠加",
+  "人格可导入导出，并提供 Tauri 桌面版"
+ ],
+ "intro": "TT_Persona 是一个跑在本地的「人格调音台」，基于激活转向（activation steering）技术，让 Qwen3.5-4B 这类本地模型在运行时切换说话风格。它通过几对「同一件事、不同语气」的提示词算出激活均值差，得到一个人格方向向量，存成约 13 KB 的文件，每次前向计算时作为临时偏置注入到指定层。\n\n项目提供实验台、对比、观测、定位、人格库五个页面：可以并排对比不同剂量下的输出，把激活投影到人格向量上做量化观测，也能从零创建新人格或精调单个神经元。偏置只留在内存里，关掉进程即回到出厂状态。\n\nREADME 也说明了边界：它调动的是模型训练时已有的表达能力，剂量窗口较窄，推过头会出现复读或崩坏。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "python -m venv D:/AI/LLM/venv",
+  "D:/AI/LLM/venv/Scripts/python.exe -m pip install -r requirements.txt",
+  "D:/AI/LLM/venv/Scripts/hf download Qwen/Qwen3.5-4B --local-dir D:/AI/LLM/models/Qwen3.5-4B",
+  "cd app/web && npm install && npm run build",
+  "cd app && D:/AI/LLM/venv/Scripts/python.exe server.py"
+ ],
+ "summary": "这个项目面向想在本地大模型上快速切换说话风格的用户，通过激活转向在运行时给指定层注入一个临时偏置，让人格以向量形式保存，进程关闭后即恢复原状。它提供对比、观测、定位等页面，方便试出合适的层与强度，也支持组合多个人格。适合研究模型行为干预、做风格实验或筛查语料的开发者。",
+ "tagline": "给本地大模型换个性格的激活转向调音台"
+}

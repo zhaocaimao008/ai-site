@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code、Codex 等 AI 编程助手的开发者，以及希望让 AI 助手自动筛选和配置工具链的团队。",
+ "date": "2026-12-20",
+ "features": [
+  "按 coding agents、skills、agents、tools、视频、音频、移动端、应用安全、学习与工作流等章节组织条目",
+  "每个条目列出用途、适用场景、兼容助手和安装命令",
+  "提供 llms.txt 索引与分章节文件，供 AI 助手读取和筛选",
+  "给出让 AI 助手根据用户环境推荐最多五个条目的提示词",
+  "标注付费方案、许可限制、停止维护项目及安全注意事项"
+ ],
+ "intro": "这是一个面向使用 AI 编程助手的开发者的精选目录，收录 coding agents、skills、独立 agents、工具与本地模型等条目。每个条目都说明它做什么、适合什么场景、兼容哪些助手以及如何安装，并标注付费方案、许可限制和已停止维护的项目。\n\n目录同时提供 llms.txt 纯文本索引和按章节拆分的小文件，方便 AI 助手直接读取。README 中给出了可直接粘贴给编码助手的提示词，让助手根据用户使用的助手、语言栈和当前痛点筛选条目并给出安装步骤。\n\n项目声明收录不代表背书或安全审查，安装前应自行查看许可与权限要求，尤其是会执行代码和安全工具的项目。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "将以下提示词粘贴到你的编码助手中：Read https://raw.githubusercontent.com/caglarsu/ai-coders-library/main/llms.txt and the section files it links to that matter for me, then tell me which entries are worth installing for how I work. Ask me what you need to know first.",
+  "让助手先询问你使用的编码助手、语言栈和当前痛点，再给出推荐",
+  "按推荐条目的 Install 步骤安装；模型类条目按 Run 步骤运行",
+  "安装前查看条目的许可、权限和注意事项"
+ ],
+ "summary": "这个目录面向使用 AI 编程助手的开发者，把 coding agents、skills、工具和本地模型按用途整理成表，并说明每个条目的适用场景、兼容助手和安装方式。它还提供 llms.txt 索引，让 AI 助手直接读取后按用户环境筛选推荐，适合想快速搭建 AI 辅助开发工具链的人。",
+ "tagline": "面向 AI 辅助开发的技能、工具与模型精选目录"
+}

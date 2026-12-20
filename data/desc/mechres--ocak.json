@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在消费级 AMD 显卡上本地运行 GGUF 模型、并需要兼容 OpenAI/Anthropic API 的开发者与自托管用户。",
+ "date": "2026-12-20",
+ "features": [
+  "自研 Vulkan compute 内核，100+ GLSL shader，无需 CUDA/ROCm/llama.cpp",
+  "支持 GGUF 模型与多种架构，包括 MoE、多模态输入和 23 种 GPU 权重格式",
+  "原生 NextN MTP 投机解码，README 称贪心输出与关闭时一致",
+  "分页 8-bit KV cache、前缀复用和专家溢出到主机内存，支持长上下文",
+  "OpenAI/Anthropic 兼容 API，支持流式、工具调用、JSON 模式和连续批处理",
+  "内置 Web UI、终端监控、Prometheus 指标和 Hugging Face 模型下载页"
+ ],
+ "intro": "Ocak 是一个用 Rust 从零实现的 LLM 推理引擎和 API 服务。它通过自研的 Vulkan compute 内核在 GPU 上运行 GGUF 模型，构建和运行都不依赖 CUDA、ROCm 或 llama.cpp，同时提供可选的 HIP 后端和 x86-64 CPU 回退。\n\n项目主要面向消费级 AMD 显卡，README 说明其在 Ryzen 5 5600 + Radeon RX 6700 XT 12 GB 上开发调优，也验证过 RDNA3 和 NVIDIA 显卡。它支持从 1.7B 到 95B 的多种模型，包括超出显存容量的 MoE 模型，并提供投机解码、长上下文、OpenAI/Anthropic 兼容 API、Web UI 和 GPU 监控等功能。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Ocak 是一个用 Rust 从零实现的本地 LLM 推理引擎，通过自研 Vulkan 计算内核在 GPU 上运行 GGUF 模型，不依赖 CUDA、ROCm 或 llama.cpp。它面向消费级 AMD 显卡，支持多种模型架构和 MoE 模型，并提供 OpenAI/Anthropic 兼容 API、Web UI 与长上下文、投机解码等能力，适合本地部署和自托管推理场景。",
+ "tagline": "用 Rust 从零编写的 Vulkan GPU LLM 推理引擎与 API 服务"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合经常使用 Claude Code、Codex 等编码 Agent，并希望跨会话、跨工具保留工作上下文的开发者。",
+ "date": "2026-12-20",
+ "features": [
+  "本地索引原始对话，保留日期与原文，不依赖 LLM 摘要",
+  "通过 MCP 接入 Claude Code、Codex、Antigravity、pi、opencode 等编码 Agent",
+  "每次回复后自动索引，状态栏显示 mem ✓ 表示保存完成",
+  "多个 Agent 共享同一本地记忆数据库",
+  "搜索时检查后续消息，辅助处理决策反转与更新事实",
+  "无需账号和 API key，数据保存在本机"
+ ],
+ "intro": "memhole 是一个本地运行的 AI 记忆工具，用于解决编码 Agent 在新会话、切换工具或隔天继续工作时丢失上下文的问题。它把历史对话按原始内容建立索引，而不是让 LLM 生成摘要，因此当需要追溯某次尝试、失败原因或已排除的方案时，Agent 可以取回带日期的原始对话。\n\n项目以 MCP server 形式接入 Claude Code、Codex、Antigravity、pi、opencode 等客户端，也支持 Cursor、Claude Desktop 等通用 MCP 客户端。安装后会在每次回复后自动索引对话，并在状态栏显示 mem ✓ 表示已保存；多个 Agent 共享同一个本地数据库。\n\nREADME 还介绍了对决策反转的处理：搜索时会检查同一主题的后续消息，让 Agent 读取带日期的原始记录来判断实际变更，而不是被更新的提问覆盖。项目不需要账号和 API key，数据保存在本机。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "claude plugin marketplace add nanafy/memhole",
+  "claude plugin install memhole@nanafy",
+  "首次启动会下载本地模型并索引已有对话，需要 Node 22 或更高版本",
+  "其他客户端可执行 npm i -g memhole，再按 README 配置 MCP 或 hooks"
+ ],
+ "summary": "memhole 面向使用编码 Agent 的开发者，解决新会话或切换工具后上下文丢失、需要反复解释历史尝试的问题。它在本机索引原始对话而非生成摘要，让 Agent 能按日期取回具体讨论与决策记录，并通过 MCP 接入多种编码客户端，多个 Agent 可共享同一份本地记忆。",
+ "tagline": "为编码 Agent 提供本地长期记忆的 MCP 工具"
+}

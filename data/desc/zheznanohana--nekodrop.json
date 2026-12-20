@@ -1,0 +1,22 @@
+{
+ "ai_related": false,
+ "audience": "适合需要在 Windows 电脑与 iPhone、iPad、Mac 或 Android 手机之间互传文件的用户，尤其是希望不额外购买硬件、不关闭 Wi-Fi 上网的开发者与普通用户。",
+ "date": "2026-12-20",
+ "features": [
+  "使用笔记本自带无线网卡实现原生 AirDrop，Wi-Fi 保持在线",
+  "支持 OPPO Share、Xiaomi Share、Google Quick Share、Huawei Share 与 LocalSend",
+  "基于规则的跨生态中继，可自动接收并转发匹配来源的文件",
+  "Rust + GPUI 原生桌面界面，支持 Mica/Acrylic 与深浅色主题",
+  "安装时按网卡型号获取并校验所需 Wi-Fi 固件"
+ ],
+ "intro": "nekodrop 是一个 Windows 桌面文件互传工具，核心目标是在不关闭 Wi-Fi 上网、不插外接网卡、不装虚拟机或 Mac 的前提下，用笔记本自带的无线网卡实现原生 AirDrop 收发。它通过 AWDL 协议与 iPhone、iPad、Mac 直接互通，对方无需安装任何应用。\n\n除 AirDrop 外，项目还支持 OPPO Share、Xiaomi Share、Google Quick Share、Huawei Share 和 LocalSend 等多种共享协议，并提供基于规则的跨生态中继，让 Windows 电脑可以在不同设备之间自动转发文件。桌面端使用 Rust + GPUI 重写，安装包体积较旧版明显缩小，并支持 Mica/Acrylic 等 Windows 原生界面效果。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 或官网 nekodrop.studiozhe.com 下载安装包",
+  "安装并启动 nekodrop，首次安装时会按网卡型号获取所需 Wi-Fi 固件",
+  "在 iPhone、iPad 或 Mac 上打开 AirDrop，选择 nekodrop 设备发送文件",
+  "在 nekodrop 中确认接收；如需与 Android 设备互传，可在设置中启用对应共享协议"
+ ],
+ "summary": "nekodrop 解决的是 Windows 电脑无法直接与苹果设备使用 AirDrop 互传文件的问题。它利用笔记本自带的无线网卡，在保持 Wi-Fi 正常上网的同时实现原生 AirDrop 收发，并兼容 OPPO、小米、Google Quick Share、华为和 LocalSend 等共享方式，适合在 Windows 与多品牌手机、平板之间频繁传文件的场景。",
+ "tagline": "在 Windows 上使用自带无线网卡原生收发 AirDrop"
+}

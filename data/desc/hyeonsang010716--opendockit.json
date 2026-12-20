@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要为 RAG、Agent 或知识库准备文档数据的 Python 开发者，以及处理韩文 HWP/HWPX 等办公文档的用户。",
+ "date": "2026-12-20",
+ "features": [
+  "支持 PDF、Office、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件和图片等多种格式转 Markdown",
+  "保留表格合并单元格、多栏排版、脚注、图表数据和 LaTeX 公式等结构",
+  "按文件内容而非扩展名识别格式，并给出警告信息",
+  "可选接入 OpenAI、Claude、Gemini 视觉模型描述图片与扫描页",
+  "提供 LangChain、LlamaIndex、LightRAG、MCP、Dify、Open WebUI 等集成",
+  "支持 max_chars 字符预算和 IsolatedConverter 隔离进程处理不可信文件"
+ ],
+ "intro": "OpenDocKit 是一个 Python 文档转换库，支持 PDF、DOCX、PPTX、XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件和图片等格式，输出保留标题、表格、列表、脚注和 LaTeX 公式的 Markdown。它按内容而非扩展名判断文件类型，并对合并单元格、无边框表格、多栏 PDF 等常见复杂结构做了处理。\n\n项目提供 LangChain、LlamaIndex、LightRAG 的 loader，以及 MCP server、Dify 插件、Open WebUI 文档加载器等集成方式。图片和扫描页可以交给 OpenAI、Claude 或 Gemini 的视觉模型描述，转换本身不需要 GPU 或下载模型。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "pip install opendockit",
+  "from opendockit import convert_file",
+  "result = convert_file(\"report.pdf\")",
+  "print(result.text)",
+  "for chunk in result.chunks(1000): ..."
+ ],
+ "summary": "OpenDocKit 面向需要把大量办公文档整理成 LLM 可用文本的场景，例如构建 RAG 知识库或给 Agent 提供文档输入。它把 PDF、Office、HWP/HWPX、EPUB、HTML、邮件和图片统一转成保留标题、表格与公式的 Markdown，并按内容识别真实格式；图片和扫描页可选用视觉模型描述，同时提供 LangChain、LlamaIndex、MCP 等集成。",
+ "tagline": "把多种文档转成干净、可直接喂给 LLM 的 Markdown"
+}

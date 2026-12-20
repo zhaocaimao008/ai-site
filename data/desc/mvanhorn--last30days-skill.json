@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要在会议、销售或调研前快速掌握话题近 30 天社区动态的开发者、研究者与普通用户；以及使用 Claude Code、Cursor、Codex 等 Agent 工具的人。",
+ "date": "2026-12-20",
+ "features": [
+  "并行搜索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 等 15+ 来源",
+  "按 upvotes、likes、views、市场赔率等真实互动信号排序，而非编辑推荐",
+  "AI Agent 将多平台结果综合成一份简报",
+  "支持 Claude Code 插件市场安装，也兼容 50+ Agent Skills 宿主",
+  "Reddit、HN、Polymarket、GitHub 零配置可用，向导可解锁更多来源",
+  "支持按人物或公司主题检索，包含 GitHub PR 动态、专利与招聘页等信号"
+ ],
+ "intro": "last30days 是一个面向 AI Agent 的社交搜索技能，可并行检索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 等 15 个以上来源，再按点赞、浏览、评论、市场赔率等真实互动信号打分，由 AI Agent 汇总成一份简报。\n\n它支持 Claude Code 插件市场安装，也可通过 npx skills 接入 Codex、Cursor、Copilot、Gemini CLI 等 Agent Skills 宿主。Reddit、HN、Polymarket 和 GitHub 开箱即用，首次运行向导可解锁 X、YouTube、TikTok、arXiv、Techmeme 等来源。\n\n适合在见客户、做调研或跟进热点前，快速了解某个话题或人物近 30 天在社区里的真实讨论。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Claude Code 用户：/plugin marketplace add mvanhorn/last30days-skill",
+  "Claude Code 用户：/plugin install last30days",
+  "其他 Agent Skills 宿主：npx skills add mvanhorn/last30days-skill -g",
+  "运行 /last30days <主题或人名> 开始检索，首次运行按向导配置可选来源"
+ ],
+ "summary": "last30days 是一个 AI Agent 技能，用来把分散在 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 等平台的近期讨论汇总起来，按真实用户的点赞、浏览和资金赔率排序，再由 Agent 写成一份简报。适合在见客户、做调研或跟进技术热点前，快速了解某个话题或人物近 30 天的社区声音。",
+ "tagline": "跨平台社交搜索的 AI Agent 技能，按真实互动排序并生成简报"
+}

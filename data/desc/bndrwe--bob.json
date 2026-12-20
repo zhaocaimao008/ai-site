@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让 AI agent 自动完成 3D 建模与渲染的开发者，以及需要快速生成可打印或可导入 Blender 模型的用户。",
+ "date": "2026-12-20",
+ "features": [
+  "单文件静态二进制，无依赖，体积约 1 MB",
+  "面向 agent 的脚本语言，`bob spec` 可查看语法",
+  "每个部件返回封闭性、孔洞、体积、尺寸等检查结果",
+  "CPU 路径追踪渲染，支持 HDRI、物理天空、金属、玻璃与次表面散射",
+  "支持动画输出 PNG 帧、GIF 或视频",
+  "可导出 GLB、STL、OBJ，并可作为 MCP server 使用"
+ ],
+ "intro": "Bob 是一个面向 AI agent 的 3D 建模、布光与渲染引擎，以单个约 1 MB 的静态二进制文件分发，无外部依赖。它使用一门核心语法可在一屏内看完的脚本语言，agent 只需写几行脚本即可构建模型、设置材质与灯光并渲染出图。\n\nBob 的每个部件都会返回紧凑的检查信息，包括是否为封闭实体、孔洞数量、体积、尺寸以及部件是否几乎接触，agent 可据此发现并自行修正错误；报错会给出行列位置与修复建议，`--preview` 可在不完整渲染的情况下检查场景。渲染方面提供 CPU 路径追踪器，支持 HDRI、物理天空、金属、玻璃、次表面散射、景深与镜头效果，并可输出 PNG、GIF、视频以及 GLB、STL、OBJ 模型。\n\nBob 可从命令行或作为 MCP server 使用，原生运行于 Linux，在 macOS 和 Windows 上通过 Docker 或 WSL 运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux/macOS 安装：curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
+  "Windows PowerShell 安装：irm https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.ps1 | iex",
+  "运行 `bob spec` 查看语言说明",
+  "编写脚本后运行：bob eval --json --out plate.glb --render plate.png plate.pipe"
+ ],
+ "summary": "Bob 是一个面向 AI agent 的 3D 建模与渲染引擎，以单个无依赖的二进制文件提供。它让 agent 用简短脚本构建模型、设置材质灯光并渲染，同时返回封闭性、孔洞、体积等检查结果，帮助 agent 发现并修正错误。适合需要自动生成 3D 模型、图片或动画的场景，也可导出 GLB、STL、OBJ 供 Blender 或 3D 打印使用。",
+ "tagline": "面向 AI agent 的 3D 建模、布光与路径追踪引擎"
+}
