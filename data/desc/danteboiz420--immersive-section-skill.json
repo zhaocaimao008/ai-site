@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想快速做出有视觉冲击力的落地页、作品集或产品展示区块的设计师、开发者与独立创作者。",
+ "date": "2026-12-21",
+ "features": [
+  "读取口语化、杂乱的需求描述,自动理解想要的画面与滚动效果",
+  "每个区块围绕一个核心视觉瞬间构建,镜头随滚动在场景间移动",
+  "使用真实光照与材质,避免廉价淡入淡出",
+  "适配手机、键盘操作与 reduced motion 偏好",
+  "交付前尽量截图检查并修正最弱的部分",
+  "文案、产品与链接集中存放,方便改造成客户项目"
+ ],
+ "intro": "这是一个面向 Claude 和 ChatGPT 的 skill,目标是把一张参考图和一段口语化的想法,变成一个带 3D 效果、随滚动推进的网页区块。用户不需要写精细的 prompt,只需描述脑海里的画面和滚动时发生什么,skill 会自行理解意图并生成代码。\n\n它强调每个区块围绕一个让人记住的瞬间来设计,使用真实的光照与材质,让镜头在场景之间移动而不是简单淡入淡出,并兼顾手机、键盘操作和 reduced motion 偏好。交付前会尽量截图自查并修正薄弱部分,文字、产品和链接集中在一处,便于改造成客户项目。\n\n使用时可以下载单个 SKILL.md 拖进对话,也可以把 zip 上传到 Claude 或 ChatGPT 的 Skills 设置,或在 Claude Code、Codex、Cursor 等编码代理中安装。没有项目时输出一个 index.html,双击即可打开,也可部署到 Vercel 分享。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 SKILL.md,和参考图片一起拖进任意 AI 对话即可使用",
+  "或在 Claude 中上传 immersive-section.zip 到 Customize → Skills → Upload a skill",
+  "或在 Claude Code 中执行 /plugin marketplace add DanteboIz420/immersive-section-skill 与 /plugin install immersive-section@oversight",
+  "或在 Codex、Cursor 等代理中执行 npx skills add DanteboIz420/immersive-section-skill",
+  "选一张有氛围、有可动元素的图片,描述滚动时发生什么,再给一轮反馈"
+ ],
+ "summary": "这个 skill 面向想快速做出 3D 滚动网页区块的人:给一张参考图和一段随意的想法,AI 就能生成可运行的页面代码,不需要精心撰写 prompt。它适合落地页、作品集和产品展示等需要视觉记忆点的场景,也支持在 Claude、ChatGPT 以及 Claude Code、Cursor 等编码代理中安装使用。",
+ "tagline": "用一张参考图和一段想法,让 AI 生成 3D 滚动驱动网页区块"
+}

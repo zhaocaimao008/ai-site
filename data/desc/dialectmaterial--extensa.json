@@ -1,0 +1,25 @@
+{
+ "ai_related": true,
+ "audience": "希望在显存有限的笔记本或台式机上本地运行大模型、并接入编码代理的开发者；也适合需要 OpenAI/Anthropic 兼容本地服务的用户。",
+ "date": "2026-12-21",
+ "features": [
+  "在 8 GB 显存 GPU 上运行 Qwen4-35B-A3B，支持 1M 上下文",
+  "直接加载原始 Hugging Face safetensors，无需 GGUF 转换",
+  "三级内存层次：显存、主机内存与 NVMe 流式读取",
+  "GPU 与 CPU 并行执行 MoE 专家计算，配合 DFlash2 投机解码",
+  "提供 OpenAI 与 Anthropic 兼容 API，并内置编码代理配置助手",
+  "支持 Linux 与 Windows MSVC，覆盖 Pascal 到 Blackwell 的 NVIDIA GPU"
+ ],
+ "intro": "Extensa 是一个用 C++20 和 CUDA 编写的本地 LLM 推理引擎，目标是在 8 GB 显存的笔记本 GPU 上运行 Qwen4-35B-A3B 这类约 36 GB 活跃权重的 MoE 模型，并支持 1M 上下文。它直接读取原始 Hugging Face safetensors，无需 GGUF 转换或重新打包，运行时不需要 Python。\n\n项目通过三级内存层次把稠密层、KV cache 和部分热专家放在显存，其余专家放在主机内存，嵌入表从 NVMe 流式读取；同时利用 GPU 与 CPU 并行计算 MoE 专家，并配合 DFlash2 投机解码。服务端提供 OpenAI 与 Anthropic 兼容接口，内置对 Pi、Claude Code、Codex CLI、OpenCode 等编码代理的配置助手。\n\nREADME 中的基准数据来自单台 RTX 5060 Laptop 8 GB 设备，项目也说明目前没有 GPU CI，GPU 数据仅来自这一台笔记本。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/dialectmaterial/extensa.git && cd extensa",
+  "python3 configure.py --models=qwen4_moe && ninja",
+  "hf download RadixArk/Qwen4-35B-A3B-NVFP4 --local-dir ~/.local/share/models/qwen4-35b-a3b-nvfp4",
+  "hf download RadixArk/Qwen4-35B-A3B-Dflash2 --local-dir ~/.local/share/models/qwen4-35b-a3b-dflash2",
+  "./build/extensa serve ~/.local/share/models/qwen4-35b-a3b-nvfp4 --dflash ~/.local/share/models/qwen4-35b-a3b-dflash2 --ctx 131072 --idle-sleep 300",
+  "./build/extensa setup --list"
+ ],
+ "summary": "Extensa 面向显存只有 8 GB 的本地设备，尝试运行参数量远超显存容量的 MoE 大模型。它把部分专家和 KV cache 放在显存，其余专家放在主机内存，嵌入表从 NVMe 流式读取，并让 GPU 与 CPU 并行计算专家。项目提供 OpenAI 与 Anthropic 兼容接口，适合想把本地模型接入编码代理的开发者。",
+ "tagline": "在 8GB 显存笔记本 GPU 上运行 35B MoE 模型"
+}

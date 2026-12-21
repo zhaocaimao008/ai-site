@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 macOS 上结合 AI 代理进行编曲、录音和 MIDI 创作的开发者与音乐制作爱好者。",
+ "date": "2026-12-21",
+ "features": [
+  "多轨编曲与钢琴卷帘编辑，支持 16 小节时间线",
+  "通过 Codex、Claude Code 或本地 Ollama 代理生成和修改音乐",
+  "语音哼唱转旋律、MIDI 键盘演奏与人声录制",
+  "本地语音听写，用于向聊天代理输入提示词",
+  "Studio Link 让外部编码代理读取项目快照并提交修改计划",
+  "支持保存 .tempu 项目及打开旧版 .relay 文件"
+ ],
+ "intro": "TEMPU 是一款面向 macOS 的开源数字音频工作站（DAW），把多轨编曲界面与聊天式 AI 代理放在一起。你可以用语音哼唱旋律、连接 MIDI 键盘演奏，或录制人声，再在钢琴卷帘中编辑音符和音频片段。\n\n项目支持通过 Codex、Claude Code 或本地 Ollama 模型生成贝斯线等音乐内容，也提供 Studio Link 让外部编码代理读取项目状态并提交修改计划。录音、音高修正和语音输入都在本机处理，语音识别使用 macOS 的本地模型。\n\nREADME 还介绍了人声录制、硬调音、MIDI 映射、会话保存以及打开旧版 .relay 项目等流程。项目使用 MIT 协议，主要面向 macOS 用户。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Applications 安装后，运行 `python3 /Applications/TEMPU.app/Contents/Resources/studio_link.py state` 查看 Studio Link 状态",
+  "在仓库目录中运行 `python3 studio_link.py state`，或运行 `python3 studio_link.py --review state` 查看 TEMPU Review 状态",
+  "使用 `python3 studio_link.py score --track 9` 检查指定轨道（轨道编号从 0 开始）",
+  "将 JSON 修改计划通过管道传给 `python3 studio_link.py propose` 提交预览",
+  "读取 `receipt` 并再次检查 `state`，确认预览后再决定是否保留修改"
+ ],
+ "summary": "TEMPU 是一款 macOS 开源 DAW，把多轨编曲界面和聊天式 AI 代理结合起来。用户可以哼唱旋律、连接 MIDI 键盘或录制人声，再在钢琴卷帘里编辑音符与音频片段；也能让 Codex、Claude Code 或本地 Ollama 模型协助生成和修改音乐。它适合希望在本地完成编曲、录音，并借助编码代理处理音乐素材的 macOS 用户。",
+ "tagline": "macOS 开源 DAW，用编码代理辅助编曲"
+}

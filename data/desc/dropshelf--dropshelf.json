@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望把 AI agent 生成的页面和报告留在自有基础设施内、并需要团队评审与版本管理的开发者和团队。",
+ "date": "2026-12-21",
+ "features": [
+  "支持从 dashboard、CLI、MCP 或 REST API 发布内容",
+  "每次发布生成版本，支持草稿预览与回退",
+  "可在页面具体位置钉住评论并标记修改请求",
+  "通过 dropshelf.js 提供访客身份、实时同步数据和文件上传",
+  "管理员可配置 Postgres、Snowflake 与 MCP server 连接器",
+  "提供成员、权限、限额、保留策略和连接器的管理面板"
+ ],
+ "intro": "dropshelf 是一个自托管的发布平台，用来存放 AI agent 生成的 dashboard、报告和原型。它运行在你自己的服务器上，使用你的数据库和对象存储，支持 Claude Code、Codex、Cursor、OpenCode 以及任何 MCP 客户端发布内容。\n\n每次发布都会生成版本，可以上传草稿、在独立地址预览、正式发布，也能回退到旧版本。同事可以在页面的具体位置钉住评论并标记为修改请求，agent 读取后发布修复版本并解决评论。分享范围可按成员或指定查看者、编辑者控制。\n\n页面还能通过 dropshelf.js 获取访客姓名、同步共享数据和处理文件上传，无需自己写后端。管理员可以配置 Postgres、Snowflake 和 MCP server 连接器，让页面查询公司数据，凭据保留在服务端。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/dropshelf/dropshelf && cd dropshelf",
+  "make compose-dex",
+  "访问 http://drop.localhost:8080，用 admin@example.com 和密码 123 登录",
+  "在 dashboard 中把 test/fixtures/site 文件夹拖入并发布",
+  "在 dashboard 选择 Connect，按提示让 agent 连接并发布内容"
+ ],
+ "summary": "dropshelf 解决的是 AI agent 生成的 dashboard、报告和原型散落各处、难以共享和迭代的问题。它把这类产物集中到一个自托管平台，数据留在自己的服务器和存储中，任何 agent 和模型都能通过 MCP、CLI 或 REST API 发布。适合需要团队评审、版本回退和权限控制的内部场景。",
+ "tagline": "为 AI agent 产物提供自托管发布与协作平台"
+}

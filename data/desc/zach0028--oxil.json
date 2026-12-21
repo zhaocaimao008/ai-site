@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Apple Silicon Mac 上本地部署大模型、运行长上下文编码 agent 或需要音频/视频分析的开发者。",
+ "date": "2026-12-21",
+ "features": [
+  "纯 Rust + Direct Metal 4 实现，不依赖 libmlx",
+  "支持 Mistral 5 Nano 95B-A7B、Qwen4-35B-A3B 等模型与多种量化包",
+  "长上下文与 KV 缓存管理，支持约 1M token 上下文及冷启动 SSD 恢复",
+  "连续批处理、HotSessionPool 与 HotFork 等会话复用机制",
+  "原生音频与带音频视频分析（Cohere Transcribe 2.0 Nano）",
+  "提供 `oxil bench` 评测分享与 `oxil quantize` GPU 量化 CLI"
+ ],
+ "intro": "OXIL 是一个面向 Apple Silicon 的 LLM/VLM 推理引擎，使用纯 Rust 编写并直接调用 Metal 4 kernel，不依赖 libmlx。项目针对在 64 GB Mac 上本地运行长上下文编码 agent 时遇到的内存占用、首 token 延迟和通用算子调度开销问题，提供原生实现。\n\n当前版本支持 Mistral 5 Nano 95B-A7B、Qwen4-35B-A3B，以及 Muse Glimmer 1.5 和 Qwen3-4B 等模型，包含量化包、MTP、连续批处理、HotSessionPool 与 HotFork 等机制；还提供 Cohere Transcribe 2.0 Nano 用于音频与带音频视频分析，并附带 `oxil bench` 评测分享和 `oxil quantize` GPU 量化 CLI。\n\nREADME 中的基准数据均在 2021 款 M1 Max（64 GB）上测得，覆盖吞吐、长上下文、冷启动恢复等场景，并给出与 oMLX 0.8.5 的对比及方法说明。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "OXIL 面向 Apple Silicon Mac 本地运行大模型和长上下文编码 agent 的场景，用纯 Rust 与 Direct Metal 4 直接实现推理，重点处理 64 GB 内存下的 KV 缓存占用、首 token 延迟和算子调度开销。它支持 Mistral 5 Nano 95B、Qwen4-35B 等模型，并提供量化、批处理、会话复用以及音频与视频分析能力。",
+ "tagline": "纯 Rust + Direct Metal 4 的 Apple Silicon 本地推理引擎"
+}

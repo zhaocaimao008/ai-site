@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "已经在使用 Hermes Agent、希望并行处理编码任务并精细控制模型选择的开发者；也适合想在本地模型上运行编码智能体的用户。",
+ "date": "2026-12-21",
+ "features": [
+  "按工作类别为每条通道配置模型链与推理强度，失败时自动顺延",
+  "Agents、DAG、Persistent 三种多智能体协作模式",
+  "长期记忆需写明保留或拒绝理由，并按 token 预算生成召回包",
+  "按需路由加载一百多个 omh-* 专家技能",
+  "LSP 工具支持基于语义的定义、引用与重命名",
+  "针对本地模型做调优，并区分计划、编码、测试验证等状态"
+ ],
+ "intro": "oh-my-hermes（OMH）是运行在 Hermes Agent 之上的操作层，不修改也不替换 Hermes 本身，而是以插件和技能层的方式叠加。它为每条工作通道分配独立的技能与模型，并支持并行执行。\n\n项目提供 Agents、DAG 和 Persistent 三种协作方式：Agents 把独立任务分给多个智能体并行处理；DAG 会先补全缺失信息、规划步骤、并行执行就绪节点并验证结果；Persistent 则持续朝目标推进，在修复反复失败时尝试不同方案。每条通道按工作类别（如 ultrabrain、deep、visual-engineering、quick）选择模型链与推理强度，模型被拒绝时会顺延到下一个。\n\n此外还包含可审计的长期记忆、按需加载的 omh-* 专家技能、默认关闭的 LSP 工具、面向本地模型的调优（支持 Ollama、llama.cpp、LM Studio、vLLM/MLX），以及 omher 桌面应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "curl -fsSL https://omher.app/install | sh",
+  "omh setup",
+  "omh model",
+  "在 TUI 中输入 /agents <task> 或 /dag <目标>"
+ ],
+ "summary": "oh-my-hermes 是 Hermes Agent 的插件与技能层，不修改 Hermes 核心。它把编码任务拆成多条并行通道，每条通道按工作类别匹配模型链，并提供 Agents、DAG、Persistent 三种协作方式，配合可审计的长期记忆和按需加载的专家技能。适合已使用 Hermes Agent、需要并行推进编码任务并控制模型选择的开发者。",
+ "tagline": "为 Hermes Agent 打造的多智能体编码框架"
+}

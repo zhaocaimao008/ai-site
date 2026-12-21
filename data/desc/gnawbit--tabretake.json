@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要为开源项目 README 或产品演示制作 GIF 与竖屏视频的开发者，以及希望让 AI 编码代理自动生成演示素材的团队。",
+ "date": "2026-12-21",
+ "features": [
+  "录制一次 Web 操作流程并保存为可重放的步骤文件",
+  "UI 改动后按原步骤重放，支持定位移动后的控件",
+  "本地导出 README GIF、16:9 与 9:16 MP4 及 PNG 封面",
+  "提供 Agent Skill，可在 Claude Code、Codex、Cursor 中调用",
+  "支持登录态保存、变量复用、文件上传等流程配置",
+  "可对已有 MP4/WebM 录屏添加缩放与字幕"
+ ],
+ "intro": "TabRetake 是一个本地运行的 CLI 工具，用于录制 Web 应用的操作流程，并在界面改动后按保存的步骤重新执行，生成 README GIF、16:9 或 9:16 的 MP4 以及 PNG 封面。它基于 Playwright 驱动浏览器，在 Windows、macOS 和 Linux 上本地录制与渲染。\n\n录制时通过 `tabretake capture` 走一遍流程并保存为 JSON 步骤文件，之后可用 `tabretake run` 重放。项目还提供 Agent Skill，可在 Claude Code、Codex 或 Cursor 中让 AI 编码代理调用该工具完成录制与导出。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 CLI：npm install --global --include=optional @gnawbit/tabretake@0.7.3",
+  "运行内置示例：tabretake demo --preset daylight，查看 demo/demo.gif 与 demo/demo-9x16.mp4",
+  "录制自己的应用：tabretake capture --url http://localhost:3000 --out demo.json --run --readme --vertical",
+  "UI 改动后重放：tabretake run --config demo.json --readme --vertical --out take-2",
+  "在 Claude Code、Codex 或 Cursor 中安装技能：npx skills@1.9.0 add \"https://github.com/gnawbit/tabretake.git#v0.7.3\" --skill tabretake"
+ ],
+ "summary": "TabRetake 解决的是 Web 演示素材难以维护的问题：录一次操作流程并保存为步骤文件，界面改版后按原步骤重放，即可重新导出 README GIF 和 16:9、9:16 视频。它适合需要为开源项目或产品页面制作演示动图的开发者，也提供 Agent Skill 让 AI 编码代理代为录制和导出。",
+ "tagline": "录制一次 Web 演示，UI 改动后重放并导出 GIF 与竖屏视频"
+}

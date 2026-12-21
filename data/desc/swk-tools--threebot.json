@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望自托管个人 AI 助手、沿用现有 AI 订阅或本地模型的开发者与普通用户，也适合在 Mac mini、家庭服务器或 VPS 上长期运行 Bot 的场景。",
+ "date": "2026-12-21",
+ "features": [
+  "每个 Bot 是一个长期 T3 线程，支持 Markdown 记忆与定时例程",
+  "使用已有 Claude、Codex、Gemini 订阅或本地模型，不转售 AI",
+  "加密登录保险库、连接应用与多 Bot Rooms",
+  "可安装到手机的消息应用，支持 8 种语言",
+  "默认仅本机访问，可选 Tailscale、Cloudflare Tunnel 等远程访问",
+  "提供一行安装脚本、Windows 安装包与源码运行方式"
+ ],
+ "intro": "Threebot 是一个开源、自托管的个人 AI Agent 应用，构建在 T3 Code 之上。每个 Bot 对应一个长期存在的 T3 线程，拥有头像、纯 Markdown 记忆、定时例程、交互式 HTML 可视化、加密登录保险库、已连接应用、多 Bot 房间，以及可安装到手机上的消息应用。\n\n它不转售 AI 服务，Bot 直接使用 T3 Code 已支持的提供商，例如 Claude、Codex、Gemini 或本地模型，因此可以沿用已有订阅，无需额外按 token 付费。默认只监听本机 127.0.0.1:3780，不依赖云端账号；匿名使用统计默认关闭，发送前会完整展示内容。\n\n项目提供 macOS/Linux 一行安装脚本、Windows 安装包与 PowerShell 脚本，也支持从源码运行。远程访问可通过 Tailscale、Cloudflare Tunnel 或 Cloudflare Access 配置，适合在个人电脑、Mac mini、家庭服务器或 VPS 上长期运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux 执行：curl -fsSL https://threebot.dev/install.sh | sh",
+  "Windows 可从 releases 下载 Threebot-Setup-<version>.exe，或执行：irm https://threebot.dev/install.ps1 | iex",
+  "安装后运行 threebot up，按浏览器中的首次运行向导登录 Claude、Codex、Gemini 等提供商",
+  "从源码运行：git clone https://github.com/swk-tools/threebot.git && cd threebot && npm run setup",
+  "复制 .env.example 为 .env，生成 T3_TOKEN 后执行 npm start"
+ ],
+ "summary": "Threebot 把个人 AI 助手做成自托管应用：每个 Bot 是一个长期 T3 线程，带 Markdown 记忆、定时例程、登录保险库和手机端消息界面。它直接使用你已有的 Claude、Codex、Gemini 订阅或本地模型，不额外转售 AI 服务，默认只在本机运行。适合想在自己的电脑、Mac mini 或服务器上长期运行个人 Agent、又希望保留数据控制权的用户。",
+ "tagline": "基于 T3 Code 的自托管个人 AI Agent 应用"
+}

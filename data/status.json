@@ -1,10 +1,14 @@
 {
- "date": "2026-12-20",
- "errors": [],
- "generated": 13,
+ "date": "2026-12-21",
+ "errors": [
+  "zjmdong/studypal: JSONDecodeError Extra data: line 2 column 1 (char 409)"
+ ],
+ "generated": 21,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1448,
- "skipped": [],
- "todo": 13
+ "repos": 1450,
+ "skipped": [
+  "chen9965/shift"
+ ],
+ "todo": 23
 }

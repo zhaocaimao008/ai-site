@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望把网站文档整理成知识文件、用于自定义 GPT 或 API 助手的开发者，以及需要本地或容器化抓取网站文本的用户。",
+ "date": "2026-12-21",
+ "features": [
+  "按起始 URL、链接匹配规则和 CSS 选择器抓取指定页面文本",
+  "支持设置最大页数、输出文件名、资源排除、文件大小与 token 上限",
+  "本地运行后生成 output.json 知识文件",
+  "提供 Docker 容器运行方式",
+  "提供 Express API，可通过 POST /crawl 提交配置并查看 Swagger 文档",
+  "生成文件可上传至自定义 GPT 或 OpenAI Assistants"
+ ],
+ "intro": "GPT Crawler 是一个网页抓取工具，可以把一个或多个网站 URL 上的内容收集成知识文件，用于准备自定义 GPT 或可通过 API 访问的助手所需的网站文档。\n\n使用时在 config.ts 中配置起始 URL、链接匹配规则和文本选择器，运行后会在项目根目录生成 output.json。配置项还包括最大抓取页数、输出文件名、资源排除、文件大小与 token 上限等，便于控制抓取范围和输出体积。\n\n项目同时提供 Docker 容器运行方式和 Express API：启动服务后向 /crawl 提交配置 JSON 即可执行抓取，/api-docs 提供 Swagger 文档。生成的文件可上传到 ChatGPT 的自定义 GPT 的 Knowledge 区域，或上传到 OpenAI Assistants 页面。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 16 或更高版本",
+  "git clone https://github.com/builderio/gpt-crawler && cd gpt-crawler",
+  "npm i",
+  "在 config.ts 中配置起始 URL 和选择器",
+  "npm start，生成 output.json"
+ ],
+ "summary": "GPT Crawler 用于把网站内容整理成可上传的知识文件，解决自定义 GPT 或 API 助手缺少站点文档的问题。它按起始 URL、链接规则和选择器抓取页面文本，输出 JSON 文件，并支持 Docker 与 Express API 方式运行。适合需要为产品文档、帮助中心等站点构建问答助手的开发者。",
+ "tagline": "抓取网站文本生成知识文件，供自定义 GPT 或助手使用"
+}

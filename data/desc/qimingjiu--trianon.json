@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合想参考 AI 编程助手界面设计的前端与产品设计者，以及希望在此基础上对接真实后端的开发者。",
+ "date": "2026-12-21",
+ "features": [
+  "单文件 HTML 原型，离线打开即可交互，无需后端",
+  "覆盖对话、工具调用、审批、diff、卷宗等完整界面状态",
+  "支持通过 URL 片段直接跳转到指定场景，如 #empty、#approval",
+  "提供 window.__eng、window.__files 等桥接 API，便于对接自定义后端",
+  "可通过 Python 脚本从源码重新构建，输出可复现"
+ ],
+ "intro": "Trianon 是一套为 AI 编程智能体设计的桌面端界面概念稿，把对话、工具调用、文件、搜索、终端、内置浏览器和设置分别做成信笺、票根、卷宗与档案夹，整体采用雾蓝、银蓝与奶白的配色。\n\n它只有前端：打开 dist/trianon.html 就是一个可点击的单文件原型，图片和字体全部内嵌，离线即可运行，页面数据均为内置 mock。项目包含开场动画、空白页、流式对话、审批便条、diff 校样、右侧卷宗、会话抽屉、模型选择、文件面板、设置、搜索、内置浏览器、收藏和终端等页面，并给出引擎启动、断线与崩溃状态。\n\n各层通过 window.__eng、window.__files 等桥接对象与后端通信，但对话主线目前仍是写死的演示时间线，尚未接入真实后端。项目为非官方社区作品，与 Moonshot AI 无关。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "用 Chrome 或 Edge 直接打开 dist/trianon.html",
+  "在地址栏末尾加场景名跳转，例如 dist/trianon.html#empty 或 #approval",
+  "如需从源码构建：pip install -r requirements.txt",
+  "运行 python3 build.py，输出 dist/trianon.html"
+ ],
+ "summary": "Trianon 是一套面向 AI 编程助手的桌面端界面概念稿，用洛可可风格的配色与信笺、票根、卷宗等元素重新组织对话、工具调用、文件、搜索、终端和浏览器等界面。它只包含前端，打开单个 HTML 文件即可离线体验全部页面与状态，数据均为内置示例。适合作为界面设计参考，或作为对接真实后端前的原型基础。",
+ "tagline": "洛可可风的 AI 编程助手桌面端前端概念稿"
+}

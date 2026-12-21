@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "想让 AI agent 制作解说视频、短视频、广告和动态图形的创作者，以及使用 Claude Code、Codex 或 Cursor 的开发者。",
+ "date": "2026-12-21",
+ "features": [
+  "收录 110 个视频剪辑技能，分为 13 个类别",
+  "每个技能提供循环预览和实际示例，安装前可查看",
+  "纯文本技能文件，安装前校验 sha256，不执行代码",
+  "支持 Claude Code、Codex、Cursor 和 Subclip 应用",
+  "提供命令行安装、列表浏览和更新命令",
+  "结果构建在可编辑的 Subclip 时间线上，片段、字幕和动效可继续修改"
+ ],
+ "intro": "这是一个面向 AI agent 的视频剪辑技能目录，收录了 110 个技能，覆盖 explainers、motion graphics、3D、pixel art、字幕、音乐等 13 个分类。每个技能都教 AI agent 在可编辑的 Subclip 时间线上完成一种视频制作方式，并附带循环预览和实际示例。\n\n技能以纯文本形式提供，安装前会校验 sha256，不会执行任何代码，由 agent 先审阅文件。技能适配 Claude Code、Codex、Cursor 和 Subclip AI 视频编辑器，改编自其他项目的技能会保留原作者署名与许可证。\n\n安装方式包括在 Subclip 应用内浏览社区技能、使用命令行工具，或直接粘贴技能页面链接。安装后向 agent 描述想要的视频，它会按技能在时间线上生成结果，并在任何付费步骤前告知所需 credits。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Subclip 应用中打开 Skills，进入 Browse Community 安装技能",
+  "或使用终端安装单个技能：npx @subclip/community-skills install earshot",
+  "安装全部技能：npx @subclip/community-skills install --all --yes",
+  "向 agent 描述想要的视频，它会按技能在 Subclip 时间线上生成"
+ ],
+ "summary": "这个项目把视频制作经验整理成 AI agent 可用的技能目录，让 Claude Code、Codex、Cursor 等工具按现成流程生成解说、动态图形、广告、字幕等视频。每个技能都有循环预览和示例，安装前可查看，结果落在可编辑的 Subclip 时间线上，适合想用 agent 做视频又希望保留后期修改空间的创作者。",
+ "tagline": "面向 AI agent 的视频剪辑技能目录，含预览与一键安装"
+}

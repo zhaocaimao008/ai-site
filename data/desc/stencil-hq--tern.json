@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要长时间保持终端会话、经常在本地与远程主机之间切换，并希望把终端、编辑器和常用工具整合到一个原生窗口里的开发者。",
+ "date": "2026-12-21",
+ "features": [
+  "基于 session daemon 的会话持久化，关闭窗口或重启后恢复所有 pane 及其目录、屏幕和回滚内容",
+  "桌面端、移动端和浏览器标签页共享同一会话，支持 QUIC 远程连接与 `tern remote` 命令",
+  "通过 Tern Surface Protocol 在终端内原生渲染 Mermaid、TeX 数学公式、diff 和网页",
+  "73 个 command lens 将 `git`、`cargo`、`docker`、`kubectl`、`terraform plan` 等输出转为表格、树和徽章",
+  "内置 Markdown 编辑、带语言服务器的代码编辑器、图片/PDF/3D 模型预览等块",
+  "提供 Rust、Python、Go、TypeScript SDK 和 Luau 插件，可扩展块、命令、主题和键位"
+ ],
+ "intro": "Tern 是一个用 Rust 编写的原生终端与工作区，界面基于 Stencil 自研的 UI 栈（retained DOM、CSS 引擎、文本排版和 GPU 渲染器），不依赖 web view 或 Chromium。它把终端、编辑器、文件预览和各种应用块整合在同一个窗口里。\n\n每个 pane 运行在按用户隔离的 session daemon 中，关闭窗口、退出程序甚至重启后，所有 pane 都能恢复到原目录并保留屏幕与回滚内容。macOS、Windows、Linux、iPhone、iPad、Android 以及浏览器标签页可以连接到同一个会话，通过 QUIC 传输，并支持 `tern remote serve` 和 `tern remote setup` 连接远程主机。\n\nTern 还提供 Tern Surface Protocol，让程序在 pane 内绘制 Mermaid、TeX 数学公式、diff 和实时网页等原生 UI；配合 shell 集成，73 个 command lens 可以把 `git`、`cargo`、`docker`、`kubectl` 等命令输出转成表格、树和徽章。底层兼容 kitty 协议，并支持 tmux control mode。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS / Linux 安装：`curl -fsSL https://stencil.so/tern.sh | sh`",
+  "Windows PowerShell 安装：`irm https://stencil.so/tern.ps1 | iex`",
+  "在远程主机安装：`tern remote setup user@host`",
+  "从仓库安装示例插件：`tern plugin install github.com/stencil-hq/tern/sdk/plugins/examples/jsonx`"
+ ],
+ "summary": "Tern 是一个 Rust 编写的原生终端工作区，把终端、编辑器、文件预览和常用应用块放在同一个窗口里，界面不依赖 Chromium 或 web view。它的 pane 运行在独立的 session daemon 中，关闭窗口或重启后可以恢复原目录、屏幕和回滚内容；桌面、手机和浏览器标签页也能连接到同一会话。适合需要长期保持终端会话、在本地与远程主机间切换，并希望减少多窗口切换的开发者。",
+ "tagline": "Rust 原生多路复用终端，会话跨设备持续运行"
+}

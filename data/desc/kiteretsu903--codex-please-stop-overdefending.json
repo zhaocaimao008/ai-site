@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Codex、Claude Code 等编码代理的开发者，以及希望约束代理生成代码风格、减少冗余防御逻辑的团队。",
+ "date": "2026-12-21",
+ "features": [
+  "提供 997 词的 `AGENTS.md` / `CLAUDE.md` 指令，可直接追加或放入仓库",
+  "针对 Codex 与 Claude Code 的过度防御代码问题，保留真实安全检查",
+  "按数据来源划分信任边界，区分外部不可信输入与本地可信调用",
+  "强调每个不变量只校验一次、同步真实并发、清晰暴露失败",
+  "要求测试真实行为，避免合成状态和重复同层测试",
+  "README 给出 168 次离线基准运行及 CWEval、上游 PR 测试套件的验证结果"
+ ],
+ "intro": "这个项目提供一份可直接使用的 997 词 `AGENTS.md` / `CLAUDE.md` 指令文件，目标是让 Codex 和 Claude Code 在写代码时少做无谓的防御性包装、错误吞没和冗余 shim，同时保留真正需要的安全检查。README 称其在 168 次离线基准运行中验证，覆盖 GPT-6.3 Astra、GPT-6.1 Sol 和 Claude Opus 5.5，并保持 CWEval 与上游 PR 测试套件的通过率。\n\n指令内容围绕工程原则展开：先理解再修改、选择最简单的完整方案、按数据来源而非项目规模决定信任边界、每个不变量只校验一次、清晰暴露失败、保持改动聚焦、测试真实行为等。它区分外部不可信数据与本地可信调用方，要求保留参数化查询、参数数组执行、输出编码和租户级授权等安全措施。\n\n使用方式有两种：把文件追加到全局的 `~/.codex/AGENTS.md` 或 `~/.claude/CLAUDE.md`，或复制到仓库根目录并在 `CLAUDE.md` 中引用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "将 AGENTS.md 追加到 Codex 全局配置：`mkdir -p ~/.codex && cat AGENTS.md >> ~/.codex/AGENTS.md`",
+  "将 AGENTS.md 追加到 Claude Code 全局配置：`mkdir -p ~/.claude && cat AGENTS.md >> ~/.claude/CLAUDE.md`",
+  "或在仓库根目录放置 AGENTS.md，并在 CLAUDE.md 中引用该文件"
+ ],
+ "summary": "编码代理常会写出层层防御的代码：吞掉错误、加冗余 shim、反复校验同一条件，测试全过却掩盖问题。这个项目给出一份 997 词的 AGENTS.md / CLAUDE.md 指令，按数据来源划分信任边界，要求每个不变量只校验一次、清晰暴露失败并测试真实行为，同时保留参数化查询、输出编码等必要安全措施。适合用 Codex 或 Claude Code 写代码、希望减少过度防御逻辑的开发者。",
+ "tagline": "一份 997 词的 AGENTS.md/CLAUDE.md 指令，抑制编码代理的过度防御代码"
+}

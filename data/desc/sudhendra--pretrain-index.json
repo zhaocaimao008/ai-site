@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合研究或工程人员查阅预训练技术细节、排查训练问题，也适合 AI Agent 通过 API 或 MCP 检索和组合技术方案。",
+ "date": "2026-12-21",
+ "features": [
+  "354 条预训练技术条目，附代码与论文差异、可调参数和 100 步冒烟测试",
+  "1,450 条类型化轻量图谱边，支持技术栈冲突检查与谱系追踪",
+  "24 个前沿实验室档案，记录加速器集群、互联拓扑与训练故障处理",
+  "39 个端到端组合配方与 14 个症状驱动的排查手册",
+  "1,104 个经实时校验的原始来源，证据按 T1–T5 分层",
+  "提供 REST API、Scalar 文档、本地 CLI 与 MCP 服务（13 个只读工具）"
+ ],
+ "intro": "pretrain-index 是一个以 Markdown 为主体的基础模型预训练技术知识库，覆盖 8 大支柱、27 个类别、9 种模态以及从 <500M 到 100B+ 的不同规模区间。每条技术条目都引用可公开访问的原始文献，并标注参数规模、token 预算与收益是否随规模变化。\n\n项目用四类 YAML 边（requires、synergizes_with、conflicts_with、evolved_from）构建轻量图谱，编译为 SQLite 边表与 graph.json，用于技术栈冲突检查和历史谱系追踪。证据按 T1–T5 分层，区分可复现消融、前沿生产采用、实践经验和未验证假设。\n\n它同时提供静态 JSON/JSONL 索引、SQLite FTS5 REST API、Scalar OpenAPI 文档、本地 CLI 以及支持 stdio 和 Streamable HTTP 的 MCP 服务，方便 Agent 直接检索与诊断。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm install",
+  "npm run check",
+  "npm test",
+  "npm run verify:sources",
+  "npm start"
+ ],
+ "summary": "pretrain-index 把基础模型预训练中的技术方法整理成可检索的 Markdown 知识库，并用类型化边记录技术之间的依赖、协同、冲突和演化关系。它面向需要快速查证预训练细节、排查训练症状或比较不同模型配方的开发者与研究者，也提供 REST API、CLI 和 MCP 接口供 AI Agent 调用。",
+ "tagline": "面向 AI Agent 的基础模型预训练技术索引与轻量知识图谱"
+}

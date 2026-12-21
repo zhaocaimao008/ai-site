@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 TypeScript 构建 AI 应用、聊天界面或 Agent 的前端与 Node.js 开发者。",
+ "date": "2026-12-21",
+ "features": [
+  "统一的多提供商模型调用 API，支持 AI Gateway 与直连 provider",
+  "使用 generateText 生成文本，配合 Output.object 与 zod schema 生成结构化数据",
+  "ToolLoopAgent 将模型、系统指令与工具组合成 Agent",
+  "AI SDK UI 提供聊天与生成式界面 hooks，支持 Next.js、React、Svelte、Vue",
+  "为 Claude Code、Cursor 等编码 Agent 提供可添加的 skill"
+ ],
+ "intro": "AI SDK 是一个面向 TypeScript 开发者的开源工具包，提供统一的 API 来调用 OpenAI、Anthropic、Google 等不同模型提供商，默认通过 Vercel AI Gateway 使用模型字符串，也可以安装对应 provider 包直连。\n\n它覆盖文本生成、基于 schema 的结构化数据输出，以及把模型、系统指令和工具组合起来的 ToolLoopAgent。UI 部分提供面向聊天机器人和生成式界面的 hooks，文档中列出 Next.js、React、Svelte、Vue 等集成方式。\n\n项目由 Vercel 与 Next.js 团队成员创建，并接受社区贡献。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 22 或更高版本及 npm 等包管理器",
+  "运行 npm install ai 安装 SDK",
+  "如需直连提供商，运行 npm install @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google",
+  "在代码中调用 generateText 并传入 model 与 prompt 生成文本",
+  "如需聊天界面，安装对应框架包，例如 npm install @ai-sdk/react"
+ ],
+ "summary": "这个项目为 TypeScript 开发者提供统一的模型调用接口，让同一套代码可以对接 OpenAI、Anthropic、Google 等不同提供商，并支持文本生成、结构化数据输出和带工具的 Agent。它还提供聊天与生成式界面的 hooks，适合在 Next.js、React、Svelte、Vue 或 Node.js 中快速搭建 AI 应用。",
+ "tagline": "面向 TypeScript 的模型无关 AI 应用与 Agent 工具包"
+}

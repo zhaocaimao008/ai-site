@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要跨语言会议字幕、希望数据留在本机并避免订阅费用的 macOS 用户与开发者。",
+ "date": "2026-12-21",
+ "features": [
+  "实时语音转写与双语字幕，支持 Cohere Transcribe 2.0 等本地模型",
+  "本地翻译引擎：Hy-MT3 1.8B、Ollama、Apple Offline Translation 等",
+  "本地 Micro-RAG 知识库，可索引文件夹与历史会议",
+  "基于完整对话上下文的 AI 问答与联网搜索",
+  "Stealth Mode 窗口保护、全局快捷键与悬浮面板",
+  "会议分轨音频、时间戳转写与结构化摘要本地保存"
+ ],
+ "intro": "Meeting Me 是一款用 Swift 编写的原生 macOS 应用，面向跨语言会议场景：实时转写语音并生成双语字幕，支持在本地运行语音识别、翻译和问答模型，也可以接入云端服务。\n\n它提供悬浮面板与 Stealth Mode 窗口保护，可在会议中随时回看字幕；当轮到自己发言时，可用快捷键结合完整对话上下文、本地 Micro-RAG 知识库或联网搜索生成回答草稿。会议结束后，分轨音频、带时间戳的转写和结构化摘要会保存在本机。\n\n项目强调离线可用：可搭配 Apple Speech 或 MLX GPU 转写、Hy-MT3 1.8B、Ollama、Apple Offline Translation 等翻译引擎，以及本地 GGUF/Ollama RAG 和本地 LLM，无需订阅。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载最新版本并安装 Meeting Me",
+  "在 Settings → General 中选择界面语言",
+  "在 Settings → Translate 中选择翻译引擎，可下载 Hy-MT3 1.8B 或配置 Ollama",
+  "在设置中配置语音识别、AI 回复语言及可选的本地 RAG 知识库",
+  "开始会议后使用悬浮面板查看实时双语字幕，并通过快捷键生成回答"
+ ],
+ "summary": "Meeting Me 是一款原生 macOS 会议助手，主要解决跨语言会议中实时字幕、翻译和发言辅助的问题。它把语音转写、双语翻译、本地知识库检索和 AI 问答整合在一个小体积应用里，支持离线运行，也允许接入云端模型。适合需要长时间跨语言通话、希望会议内容留在本机且不想支付订阅费用的用户。",
+ "tagline": "原生 macOS 本地实时双语翻译与 AI 会议助手"
+}
