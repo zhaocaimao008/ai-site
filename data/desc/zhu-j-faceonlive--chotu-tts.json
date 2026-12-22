@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要低延迟、离线语音输出的 LLM 语音代理开发者、边缘设备与嵌入式开发者，以及希望在网页中本地朗读的普通用户。",
+ "date": "2026-12-22",
+ "features": [
+  "0.99 MB 单文件 ONNX 模型，无需 GPU 与 API key",
+  "流式文本输入与音频输出，首音频延迟约 5 毫秒",
+  "单 CPU 核心约 100 倍实时速度",
+  "8 个内置英语音色，支持按权重混合",
+  "Python、命令行、浏览器 WebAssembly 及 OpenAI 兼容服务示例",
+  "完全离线运行，文本与音频不离开设备"
+ ],
+ "intro": "Chotu-TTS 是一个面向英文的微型神经语音合成模型，包含声码器在内的整个模型是一个 0.99 MB 的 ONNX 文件。它不需要 GPU，在单个 CPU 核心上约以 100 倍实时速度运行，并且支持流式输出：文本逐词输入、音频逐块返回，首批音频延迟约 5 毫秒。\n\n项目提供 Python 接口、命令行工具、浏览器端 WebAssembly 方案，以及兼容 OpenAI 的 `/v1/audio/speech` 服务示例。模型内置 8 个美式与英式英语男女声，每个音色是一个 896 字节向量，可按权重混合生成新音色。\n\n由于完全离线、体积小，它适合 LLM 语音代理、设备端助手、嵌入式与边缘设备，以及网页中的离线朗读场景。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/zhu-j-faceonlive/Chotu-TTS.git",
+  "cd Chotu-TTS",
+  "pip install -r requirements.txt",
+  "python chotu_tts.py \"The voice you are hearing right now fits inside one megabyte.\" -o hello.wav"
+ ],
+ "summary": "Chotu-TTS 是一个约 1 MB 的英文流式语音合成模型，解决在无 GPU、离线环境下快速生成语音的问题。它把模型和声码器打包成单个 ONNX 文件，在单核 CPU 上以约百倍实时速度运行，并支持边输入文本边输出音频，适合 LLM 语音代理、设备端助手、边缘设备和浏览器离线朗读等场景。",
+ "tagline": "0.99 MB 流式英文语音合成，单核 CPU 离线运行"
+}

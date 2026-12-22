@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想快速接入数字人视频生成的开发者，以及需要在网页或脚本中批量生成说话头像的普通用户。",
+ "date": "2026-12-22",
+ "features": [
+  "单张人像加语音生成口型同步的说话视频，支持表情与身体动作",
+  "支持文本提示词与时间线控制动作和镜头",
+  "提供 Python、JavaScript、REST/cURL、MCP 四种集成方式及可运行示例",
+  "附带浏览器演示页，支持录音、音频转 WAV 与队列状态查看",
+  "可通过公共 Space API 调用，无需本地 GPU",
+  "提供自托管指南，覆盖权重、CLI 命令与硬件要求"
+ ],
+ "intro": "Vidu S3 Avatar 是一个非官方社区分支，围绕 Vidu S3 模型提供把单张人像和一段语音合成为说话视频的完整接入方案。输入一张肖像作为首帧、1 到 10 秒语音，再配合文本提示词，即可生成带口型同步、面部表情和身体动作的 24 fps MP4 视频。\n\n项目提供 Python、JavaScript、REST/cURL 和 MCP 四种调用路径，以及可直接运行的示例脚本；同时附带一个静态演示页面，支持浏览器内录音、音频转 WAV、提示词时间线校验和队列状态查看。README 还说明了模型结构：backbone 以半秒为单位生成动作，refiner 提升分辨率，VAE 解码为视频帧。\n\n默认路径通过公共 Hugging Face Space 调用 Avatar Mini，无需本地 GPU；自托管、长片段、Pro 模型和实时流式场景则需要多卡 NVIDIA GPU。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "pip install gradio_client",
+  "from gradio_client import Client, handle_file",
+  "client = Client(\"hugging-apps/vidu-s3-avatar\")",
+  "video_path = client.predict(image=handle_file(\"portrait.png\"), audio=handle_file(\"speech.wav\"), prompt=\"A woman in a blue sweater talks to the camera with a warm smile.\", duration=6, seed=42, api_name=\"/generate\")",
+  "python examples/avatar_api.py --duration 6 --output avatar.mp4"
+ ],
+ "summary": "这个项目把 Vidu S3 的说话头像能力整理成可直接调用的接入方案：上传一张人像和一段语音，配合文本提示词，就能生成口型同步、带表情和动作的视频。它提供 Python、JavaScript、REST 和 MCP 多种调用方式与示例脚本，默认走公共 Space API，不需要本地 GPU，适合快速做原型或集成到应用中；需要私有数据、长片段或 Pro 模型时再考虑自托管。",
+ "tagline": "一张照片加一段语音，生成口型同步的说话视频"
+}

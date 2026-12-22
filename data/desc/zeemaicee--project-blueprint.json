@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code、Cursor、Codex 等 AI 编程工具的开发者、技术负责人和产品团队，尤其是希望在动手写代码前先理清需求、架构与安全边界的项目。",
+ "date": "2026-12-22",
+ "features": [
+  "生成 14 份项目文档（BRD、PRD、SRS、SAD、HLD、LLD、DDD、API 规范等）及索引",
+  "生成 AGENTS.md 和 21 份 vibe coding agent 文档包，含标记规范与项目记忆",
+  "分阶段执行计划，任务可追溯，含测试优先顺序、检查点和 MVP 切片",
+  "文档校验脚本：歧义检查、跨文档一致性检查、文档到代码收敛检查",
+  "强制安全门与部署前/后检查清单，含恢复演练和监控要求",
+  "支持 Full、Lean、Custom subset 三种模式，并兼容已有设计、文档和代码库"
+ ],
+ "intro": "Project Blueprint 是一个可移植的 Agent Skill（SKILL.md），适用于 OpenCode、Claude Code、Codex、Cursor、GitHub Copilot 等支持该格式的 AI 编程工具。它在写代码之前，把项目想法或已有的设计、架构、代码库整理成一套完整文档和可顺序执行的计划。\n\n它会生成 14 份项目文档、面向 AI agent 的 AGENTS.md、21 份 vibe coding agent 文档包、范围契约、执行前检查清单、带证据链接的项目记忆，以及带强制安全门的分阶段执行计划，并检查文档中的歧义、跨文档一致性和文档与代码的收敛情况。\n\n项目支持全新项目和已有项目：已有设计、品牌规范、架构文档或仓库会被记录为事实来源并在此基础上扩展，而不是重新设计或重建。提供 Full、Lean 和 Custom subset 三种文档模式，生成语言跟随用户输入语言。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在支持 SKILL.md 的 AI 编程工具中加载该 Skill，或按 README 说明安装",
+  "在提示中描述项目想法，或说明已有的设计、文档、代码库",
+  "在 Discovery Round 0 选择 Full blueprint、Lean mode 或 Custom subset",
+  "按阶段完成文档澄清与校验，例如运行 validate-docs.sh --stage <N>",
+  "执行前运行 preflight.sh 检查就绪状态，再按阶段计划推进"
+ ],
+ "summary": "很多项目在动手写代码前缺少清晰的需求、架构和安全边界，导致 AI 编程时反复返工。Project Blueprint 是一个可移植的 Agent Skill，能在编码前把项目想法或已有资产整理成完整文档、AGENTS.md、分阶段执行计划和安全门，并检查文档一致性与歧义。它适合使用 Claude Code、Cursor、Codex 等工具的团队，也支持在已有设计或代码库上扩展。",
+ "tagline": "在写代码前把项目想法变成可执行文档与分阶段计划"
+}

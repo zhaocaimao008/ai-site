@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要处理模糊 bug、希望并行比较多个修复方案并保留测试证据的开发者，以及想把编码任务调度到不同模型或本地 CLI 的团队。",
+ "date": "2026-12-22",
+ "features": [
+  "Fast Arena：一个模型分派并行任务，两个 worker 独立修复，第三个独立设计测试，judge 对比 diff 与测试证据",
+  "支持 --tier fast 与 --tier full 两种并行策略，full 增加第三个实现与差分测试作者",
+  "在独立 Git worktree 中隔离并发写入，便于审查 diff 和测试输出",
+  "提供 CLI、MCP server、本地 Web 工作区与 Electron 桌面端多种使用方式",
+  "MCP 提供 shift_arena_solve、shift_parallel_run、shift_run_status、shift_connections 四个工具",
+  "Employee 式 Skill 系统与内置 Skill Market，可从 skills.sh、GitHub 或本地目录安装技能"
+ ],
+ "intro": "Shift 是一个开源的 coding agent harness，面向 Claude Code、Codex、终端或本地工作区。它针对同一个 bug 并行产出多个候选补丁，并让独立的 worker 只根据需求设计测试，再由 judge 对比 diff 与测试证据，从而区分看似都通过现有用例的修复方案。\n\n并发写入时，Shift 会在独立的 Git worktree 中隔离运行，并提供 CLI、MCP server、本地 Web 工作区和 Electron 桌面端。MCP 暴露 shift_arena_solve、shift_parallel_run、shift_run_status、shift_connections 四个工具，可把任务调度到更便宜的模型或本地 Ollama。\n\n项目还提供基于 Employee 的 Skill 系统与内置 Skill Market，可从 skills.sh、GitHub 仓库或本地目录安装技能，并组合多个专家角色并行工作。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 24+ 与 Git，并配置模型（如 DEEPSEEK_API_KEY、OPENROUTER_API_KEY、OPENAI_API_KEY，或使用已登录的原生 CLI / 本地 Ollama）",
+  "安装可移植 Skill：npx skills add chen9965/shift",
+  "连接 MCP server：claude mcp add shift -- npx -y https://github.com/chen9965/shift/releases/download/v0.3.0/shift-run-cli-0.3.0.tgz mcp",
+  "直接运行 Arena：npx -y https://github.com/chen9965/shift/releases/download/v0.3.0/shift-run-cli-0.3.0.tgz arena \"Fix retry backoff edge case\" --tier fast",
+  "启动本地 Web 工作区：npx -y https://github.com/chen9965/shift/releases/download/v0.3.0/shift-run-cli-0.3.0.tgz"
+ ],
+ "summary": "Shift 是一个开源的编码 Agent 框架，用来处理同一个 bug 存在多种合理修复的情况。它并行生成多个候选补丁，让独立 worker 只依据需求设计测试，再由 judge 对比 diff 和测试证据，避免补丁都通过现有用例却漏掉边界条件。并发任务在独立 Git worktree 中隔离，可通过 CLI、MCP、本地 Web 或桌面端使用，适合需要比较修复方案并保留测试依据的开发者。",
+ "tagline": "开源编码 Agent 框架：并行生成补丁、独立设计测试并对比 diff"
+}

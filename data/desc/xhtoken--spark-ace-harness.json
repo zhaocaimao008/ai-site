@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在 16GB 笔记本等边缘设备上离线运行本地 Agent、处理办公文档并保护数据隐私的开发者与用户。",
+ "date": "2026-12-22",
+ "features": [
+  "面向 1.7B 本地模型的端侧执行 harness，支持 docx、xlsx、pptx、pdf 等办公文件并做磁盘验证",
+  "声明式 Skills：云端编译验证复杂工作流，边缘离线重复执行",
+  "同基座本地脱敏网关，在需要云端协作前处理敏感实体",
+  "解码护栏，降低小模型输出异常",
+  "支持 macOS Metal 与 Windows iGPU Vulkan / DSpark 加速",
+  "提供 Spark-ACE OfficeBench V1.1 可复现办公 Agent 基准"
+ ],
+ "intro": "SparkACEHarness 是一个面向 1.7B 级本地小模型的端侧 Agent 运行时。项目认为，把云端 Agent 那套长试错链、开放式规划和高频工具调用直接搬到边缘设备上，小模型很难稳定完成任务，因此需要专门为边缘硬件设计的 harness。\n\n它提供解码护栏、声明式 Skills、端侧脱敏网关和 OfficeBench 评测。复杂工作流可以在云端编译并验证为带确定性脚本的 Skill，之后在本地离线重复执行；超出范围的任务需要云端协作时，先由同基座本地脱敏模型处理敏感信息。运行时面向 macOS Metal 与 Windows iGPU Vulkan / DSpark，无需独立显卡。\n\n项目附带 Spark-ACE OfficeBench V1.1 多格式办公基准，覆盖文档合成、表格计算、幻灯片审阅、跨格式政策问答和本地文件操作，并以磁盘产物验证结果。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "克隆仓库：git clone https://github.com/XHToken/spark-ace-harness",
+  "按 README 的 Quick Start 章节准备 Spark-X2.6-1.7B（Q4_K_M）模型与本地运行时",
+  "在 macOS Metal 或 Windows Vulkan 环境下启动本地 Agent 运行示例任务",
+  "参考 benchmarks/officebench/README.md 复现 OfficeBench 评测"
+ ],
+ "summary": "SparkACEHarness 针对的是本地小模型跑 Agent 不稳定的问题：云端 Agent 依赖长链试错和高频工具调用，直接搬到边缘设备上效果很差。这个项目为 1.7B 级模型提供端侧运行时，把复杂流程预先编译成带确定性脚本的 Skill 后离线执行，并在需要云端协作时先用本地模型做敏感信息脱敏。适合想在笔记本上离线处理办公文档、又在意数据不出本地的场景。",
+ "tagline": "面向 1.7B 本地小模型的端侧 Agent 运行时"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "想让 AI 代理直接操作 Android 手机或模拟器的开发者，以及希望用语音/文字远程控制手机的进阶用户。",
+ "date": "2026-12-22",
+ "features": [
+  "零转码 WebRTC 推流：手机端硬件编码 H.264，直接打包为 RTP 发送",
+  "按屏幕分辨率自适应缩放，支持横竖屏、折叠屏切换与多设备并发",
+  "语音或文字指令实时操控手机，支持电脑麦克风或手机麦克风输入",
+  "一键安装 Agent Skill 与 MCP，接入 Codex、Claude Code、Cursor 等",
+  "`skyphone doctor --json` 自检并给出可执行的修复命令",
+  "提供单文件 CLI 与 Tauri 桌面应用（菜单栏/托盘 + 实时预览）"
+ ],
+ "intro": "skyphone 是一个用 Rust 编写的单文件 CLI（另有 Tauri 桌面版），通过 WebRTC 把 Android 手机或模拟器的屏幕画面推送给 ChatGPT 的 Skydive 实时 computer-use 引擎，再用语音或文字下达指令，由模型在手机上执行点击、滑动等操作。画面由手机端 MediaCodec 硬件编码 H.264，skyphone 直接打包成 RTP 发送，不做转码。\n\n它支持按屏幕分辨率自适应缩放、横竖屏与折叠屏切换，也能同时驱动多台设备；还提供 `skyphone skill install` 和 `skyphone mcp install`，一步接入 Codex、Claude Code、Cursor 等 AI Agent，并可用 `skyphone doctor --json` 自检连接。\n\n需要注意：实时 Skydive 控制需要有效的付费 ChatGPT 订阅（Plus、Pro 或 ProMax），且运行需要 adb；项目没有确认提示、应用白名单或速率限制，只应在自己拥有或获授权的设备与账号上使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 adb 并开启手机 USB 调试；从 Releases 下载预编译二进制，或克隆仓库后执行 `cargo install --path .` 从源码构建",
+  "执行 `skyphone login` 登录（或 `skyphone login --import-codex` 复用 Codex 登录）",
+  "执行 `skyphone run` 开始对话控制手机，或 `skyphone up --voice` 一步完成登录、启动 adb 与语音模式",
+  "需要接入 AI Agent 时执行 `skyphone skill install` 或 `skyphone mcp install`"
+ ],
+ "summary": "skyphone 把 Android 手机或模拟器的屏幕通过 WebRTC 实时传给 ChatGPT 的 Skydive 引擎，让模型根据语音或文字指令在手机上完成点击、滑动等操作。画面由手机硬件编码后直接发送，不做转码，并支持分辨率自适应和多设备并发。适合想让 AI 代理直接操作手机、或想用语音远程控制设备的开发者，但实时控制需要付费 ChatGPT 订阅。",
+ "tagline": "用 Rust 写的 CLI，把手机屏幕接到 ChatGPT Skydive 实时操控"
+}

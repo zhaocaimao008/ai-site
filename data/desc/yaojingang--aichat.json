@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合需要自托管 AI 客服、官网获客留资或人机协同工作台的企业技术团队与运营人员，也适合希望研究多站点 RAG 客服架构的开发者。",
+ "date": "2026-12-22",
+ "features": [
+  "三种访客触点：Shadow DOM 页内浮窗、SSR 双栏独立对话页、多站点 FAQ 帮助中心",
+  "Hybrid RAG：pgvector 向量检索、全文检索与已发布 FAQ 联合召回",
+  "双模式 AI Agent：客服解答与营销留电引导，支持提示词中心与置信度护栏",
+  "人机协同工作台：坐席接管、AI Copilot 草稿、内部备注与实时同步",
+  "线索管理：多渠道采集、AI 清洗与意向评分、去重归并和 CSV 导出",
+  "omnidesk CLI 与 Agent Skill：设备配对、细粒度权限、零停机热发布与回滚"
+ ],
+ "intro": "AIChat 是一套可自托管的企业级多站点 AI Agent 客服平台，采用 npm workspaces 与 Python FastAPI 的全栈 Monorepo 架构。它用同一套中台驱动页内 Shadow DOM 悬浮挂件、独立双栏 AI 对话页和多站点 FAQ 帮助中心，支持按站点切换纯客服、客服+营销双模或营销获客模式。\n\n后端由 NestJS 11 与 FastAPI 组成：前者负责会话状态机、线索归因、FAQ 工作流和热发布，后者提供多供应商模型网关、Hybrid RAG 检索、AOP 业务流程护栏、线索清洗与自动质检。知识库支持 PDF/DOCX/Markdown 解析，并通过 PostgreSQL pgvector 向量检索、全文检索和已发布 FAQ 联合召回。\n\n系统还提供坐席实时接管、AI Copilot 草稿、跨端无损会话接力，以及通过 omnidesk CLI 和 Agent Skill 完成的零停机热发布与秒级回滚。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "AIChat 面向需要自建 AI 客服的企业，把网页浮窗、独立对话页和 FAQ 帮助中心统一到一套多站点中台，并用 pgvector 混合检索约束回答依据。它同时提供客服与营销留电两种接待模式、坐席接管和线索清洗，适合官网咨询、广告落地页获客及知识库问答等场景。",
+ "tagline": "开源企业级多站点 AI Agent 智能客服与人机协同系统"
+}

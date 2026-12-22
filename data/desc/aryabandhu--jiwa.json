@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 或 macOS 上尝试语音桌面自动化的开发者与普通用户，尤其是使用印地语、英语或 Hinglish 的用户。",
+ "date": "2026-12-22",
+ "features": [
+  "用印地语、英语或 Hinglish 语音控制 Windows PC 和 Mac",
+  "打开应用、滚动页面、定位并点击按钮、输入文字",
+  "排列窗口、保存截图等桌面自动化操作",
+  "支持本地命令模式，以及 Gemini、OpenRouter、OpenAI 等模型接入",
+  "Windows 上支持本地“Hey Jiwa”唤醒词，Ctrl + Space 切换悬浮栏，Esc 停止任务",
+  "可选使用统计默认关闭，API key 加密保存在本机"
+ ],
+ "intro": "Jiwa 是一个开源的桌面语音助手，支持 Windows 和 macOS，可以用印地语、英语或 Hinglish 通过语音打开应用、点击按钮、输入文字、排列窗口和截图。它被定位为 ChatGPT Skydive 的开源替代方案，基于 Electron 构建。\n\n项目提供本地命令模式，无需 API key 即可执行“打开 Chrome”“向下滚动”等基础操作；也可以接入 Gemini、OpenRouter 或 OpenAI 的 API key 来使用实时 AI 语音能力。Windows 上支持本地识别的“Hey Jiwa”唤醒词，唤醒前音频不会离开本机。\n\nREADME 同时说明了隐私与安全边界：API key 保存在本机系统安全存储中，屏幕和语音只会在会话运行时发送给所选 AI 提供商；免手操作可能误判请求或点错控件，用户可随时按 Esc 停止，并在 Connections → Approvals 中设置执行前确认。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载 Windows 安装包或 Apple silicon Mac 的 DMG",
+  "在 Connections → Add API key 中添加 API key 并选择模型；也可以先使用无需 key 的本地命令",
+  "在 Voice → Audio input 选择麦克风，点击 Test microphone 测试",
+  "Windows 上在 Voice → Start AI voice after wake 中启用“Hey Jiwa”唤醒",
+  "按 Ctrl + Space 切换悬浮栏，按 Esc 停止当前任务"
+ ],
+ "summary": "Jiwa 是一个面向 Windows 和 macOS 的开源语音桌面助手，用户可以用印地语、英语或 Hinglish 说出指令，让电脑打开应用、点击按钮、输入文字、排列窗口或截图。它既支持无需 API key 的本地基础命令，也可以接入 Gemini、OpenRouter、OpenAI 等模型获得实时语音能力。适合想用语音完成日常桌面操作、又希望控制数据发送范围和 API key 存放位置的用户。",
+ "tagline": "用印地语、英语或 Hinglish 语音操控 Windows 和 Mac 桌面"
+}

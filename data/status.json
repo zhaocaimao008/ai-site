@@ -1,14 +1,12 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "errors": [
-  "zjmdong/studypal: JSONDecodeError Extra data: line 2 column 1 (char 409)"
+  "Hajimi0721owo/HachiMic: JSONDecodeError Extra data: line 2 column 1 (char 409)"
  ],
- "generated": 21,
+ "generated": 24,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1450,
- "skipped": [
-  "chen9965/shift"
- ],
- "todo": 23
+ "repos": 1451,
+ "skipped": [],
+ "todo": 25
 }

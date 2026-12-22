@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望用自然语言或语音操作桌面应用的开发者与普通用户，以及需要让编码助手访问桌面的用户。",
+ "date": "2026-12-22",
+ "features": [
+  "用语音或文字控制桌面应用，支持读取窗口、点击控件、跨应用切换和输入",
+  "支持 ChatGPT（Codex）、Gemini Live 以及 Ollama 与 Whisper 离线模型",
+  "提供 Dry run、Background、Drive、Guide 四种桌面伴侣模式",
+  "本地 MCP server 可让编码助手连接桌面，操作需逐次批准",
+  "支持动作预览与审核、会话历史记录、语音中断和浏览器任务",
+  "提供 Windows、macOS、Linux 安装包及多语言文档"
+ ],
+ "intro": "OpenDive 是一个面向 Windows、macOS 和 Linux 的开源桌面代理。你可以用语音或文字提出请求，让它读取窗口、点击控件、在应用之间切换并输入内容。简单命令在本地执行；较长任务可连接 ChatGPT（通过 Codex）、Gemini Live，或使用 Ollama 与 Whisper 离线运行。\n\n桌面伴侣提供四种模式：Dry run 预览动作、Background 针对单个窗口、Drive 前台控制、Guide 提供视觉帮助。它还提供本地 MCP server，可通过 stdio 让编码助手连接桌面，每次屏幕截图和桌面操作都需要单独批准。\n\n项目由 Cua Driver 驱动，支持动作审核、会话历史、浏览器任务和语音中断等能力，并附有安装包、设置指南与多语言文档。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在桌面伴侣中选择 Skip for now，输入 `label Hello` 并按 Enter，再试 `open downloads`，无需账号即可运行",
+  "打开 Settings → Connection，选择模型并检查 Permissions 后再发出请求",
+  "选择 Dry run 预览动作，确认后切换到 Drive 发送输入",
+  "如需连接 ChatGPT，在 Settings → Connection → ChatGPT subscription · Codex 中连接账号，需要 Codex CLI 和具备 Codex 访问权限的计划"
+ ],
+ "summary": "OpenDive 是一个开源桌面代理，让用户用语音或文字指挥电脑上的应用完成操作，例如读取窗口、点击控件、跨应用切换和输入内容。它支持 Windows、macOS 和 Linux，简单命令本地执行，复杂任务可接入 ChatGPT、Gemini Live 或本地 Ollama 与 Whisper。适合希望用自然语言操作桌面、又关注开源与本地运行的用户。",
+ "tagline": "开源桌面 AI 代理，用语音或文字操控 Windows、macOS 和 Linux 应用"
+}

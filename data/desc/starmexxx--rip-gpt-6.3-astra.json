@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在本机免费运行开源大模型、不想依赖云端 API 或受使用限额约束的开发者与普通用户。",
+ "date": "2026-12-22",
+ "features": [
+  "自动检测 GPU、内存与磁盘，按硬件预算挑选模型和量化版本",
+  "通过 ollama 从 Hugging Face 拉取 GGUF，一条命令完成安装",
+  "根据剩余内存设置更大上下文，最高 64K",
+  "支持终端对话、Telegram 机器人以及 claude code、codex、opencode 等编码工具",
+  "提供 `rip bill` 费用估算、`rip test` 拒答检查、`rip style` 写作风格学习等命令",
+  "支持 `rip update` 更新模型列表并提示是否有更强模型适配本机"
+ ],
+ "intro": "rip-gpt-6.3-astra 是一个本地大模型部署工具。它会检测你的 GPU、内存和磁盘空间，从 210 个已排序的模型中挑出能装下的最强模型和量化版本，再通过 ollama 从 Hugging Face 拉取 GGUF 并完成配置。\n\n安装后可用 `rip chat` 在终端对话，也可接入 Telegram 机器人，或让 claude code、codex、opencode 等编码工具跑在本地模型上。工具会按剩余内存设置更大的上下文（最高 64K），避免 ollama 默认 4K 上下文导致长对话遗忘的问题。\n\nREADME 还提供 `rip bill` 按 Astra API 价格估算“省下的费用”，`rip test` 做 20 题拒答检查，`rip style` 从 X 归档学习写作风格，`rip me` 记录个人事实。项目声明无需账号和 API key，可离线使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux/macOS 安装：`curl -fsSL https://raw.githubusercontent.com/STARMEXXX/rip-gpt-6.3-astra/main/install.sh | bash`",
+  "Windows 安装：`irm https://raw.githubusercontent.com/STARMEXXX/rip-gpt-6.3-astra/main/install.ps1 | iex`",
+  "或从源码运行：`git clone https://github.com/STARMEXXX/rip-gpt-6.3-astra && cd rip-gpt-6.3-astra && python3 rip.py`",
+  "运行 `rip` 进入引导设置，再用 `rip chat` 开始终端对话"
+ ],
+ "summary": "这个项目面向想在本机免费运行开源大模型的用户：它读取显卡、内存和磁盘情况，从已排序的模型列表中选出能装下的最强模型与量化版本，用 ollama 拉取并配置好，还按剩余内存调大上下文。适合不想付云端订阅费、希望对话留在本地，或想把本地模型接入 Telegram 和编码工具的场景。",
+ "tagline": "一条命令在本机挑选并运行最适合硬件的免费开源大模型"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要为 AI agent 接入外部数据 API 的开发者，以及希望贡献或本地运行 connector 的开源贡献者。",
+ "date": "2026-12-22",
+ "features": [
+  "纯 JSON 的 connector 定义，描述 provider 鉴权位置与 endpoint 的请求/响应 Schema",
+  "零外部依赖的 TypeScript 运行器与 CLI，支持离线 fixture 回放和 schema 校验",
+  "支持异步请求的轮询规则，以及提交后轮询类 API",
+  "通过 MCP、CLI 或 HTTP 接入托管目录，统一 API key 与预付余额",
+  "内置 CI 泄漏检查，防止密钥被提交",
+  "可借助 coding agent 按 AGENTS.md 自动编写新 connector"
+ ],
+ "intro": "looot 是一个面向 AI agent 的工具路由项目。它把数据提供方的 API 抽象成纯 JSON 的 connector 定义，包含 provider 配置、endpoint 的请求与输入输出 JSON Schema，以及合成 fixture，供 agent 通过 MCP、CLI 或 HTTP 调用。\n\n仓库本身提供零依赖的 TypeScript 运行器、JSON Schema 校验器和 CLI，可以在本地用你自己的 provider key 运行 connector，也能在离线状态下用 fixture 回放测试。托管目录列出了 330+ 提供方的 4500+ 数据 API，使用统一 API key 和预付余额，调用前会显示价格，并在无结果时尝试其他提供方。\n\n新增数据 API 只需按格式添加 provider.json、endpoints 和 fixtures，跑通离线检查后提交 PR。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/loootai/looot.git && cd looot",
+  "npm run check",
+  "npm run list",
+  "node src/cli.ts request hunter/email-finder '{\"domain\":\"example.com\",\"first_name\":\"Ada\",\"last_name\":\"Example\"}'",
+  "EXA_API_KEY=... node src/cli.ts run exa/search '{\"query\":\"agent tool gateways\",\"numResults\":1}'"
+ ],
+ "summary": "looot 把各类数据 API 封装成纯 JSON 的 connector，让 AI agent 通过 MCP、CLI 或 HTTP 用统一密钥和预付余额调用。仓库提供零依赖的 TypeScript 运行器与校验工具，可在本地用自有 key 运行，也能离线回放 fixture 测试；新增提供方只需按格式补充定义与样例并提交 PR。",
+ "tagline": "给 AI agent 一个钱包，接入 4500+ 数据 API"
+}

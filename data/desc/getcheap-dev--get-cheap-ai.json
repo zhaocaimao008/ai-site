@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要选择 AI API 中转站、比较线路质量与费用的开发者，以及想了解各模型实测表现的中文用户。",
+ "date": "2026-12-22",
+ "features": [
+  "按模型型号查看中转站实测推荐，列出可用率、稳定性与探针一致率",
+  "提供跨模型选线路工具，按偏好筛选线路",
+  "按输入和输出 Token 用量估算 API 费用",
+  "提供模型能力详解与官方订阅价对比页面",
+  "公开每日数据快照（JSON），并说明各项指标的含义",
+  "关联 Folkbench、Get Cheap GPT、Get Cheap Claude 等评测工具"
+ ],
+ "intro": "Get Cheap AI 是一个面向中文用户的 AI 中转站测评与推荐网站，按模型型号汇总各中转站的实测表现。每个型号列出综合推荐的前 3 家，并给出可用率、稳定性、探针一致率及样本数，数据来自 Folkbench 的公开实测。\n\n除榜单外，网站还提供按偏好选线路、按输入和输出 Token 用量估算 API 费用、模型能力详解以及官方订阅价对比等工具。README 说明了如何读懂可用率、数据安全等级和探针一致率等指标，并提示暂无结果不等于 0%。\n\n项目本身是 Astro 构建的站点，仓库中提供每日公开数据快照和开发说明。数据来自 Folkbench，原榜可能含合作档位和运营加分，部分外链含返佣。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "访问官网 https://getcheapai.dev/ 查看按型号整理的实测推荐",
+  "在 https://getcheapai.dev/#tool 按偏好选择线路",
+  "在 https://getcheapai.dev/prices/ 按 Token 用量估算 API 费用",
+  "查看 https://getcheapai.dev/models/ 了解模型能力，并参考 https://getcheapai.dev/official-prices/ 对比官方订阅价",
+  "如需本地开发或数据更新，参考仓库中的 DEVELOPMENT.md 与 snapshot.json"
+ ],
+ "summary": "这个项目按模型型号汇总 AI 中转站的实测表现，帮助用户在选择 API 线路前先看可用率、稳定性和探针一致率，再结合数据安全等级与 Token 用量估算费用。适合需要比较 Claude、GPT、Gemini 等模型中转线路的开发者，也适合想了解各线路实测差异的普通用户。数据来自 Folkbench 的公开实测，网站同时提供选线路和费用估算工具。",
+ "tagline": "AI 中转站实测测评与 API 费用估算导航"
+}

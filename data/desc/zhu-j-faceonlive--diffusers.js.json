@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在浏览器端实现本地 AI 生成、避免服务端成本的 Web 开发者，以及熟悉 Diffusers 想迁移到前端的开发者。",
+ "date": "2026-12-22",
+ "features": [
+  "通过 WebGPU 在浏览器本地运行扩散模型，无需后端服务",
+  "支持文生图、图像编辑、图像放大、文生视频和文生音乐",
+  "沿用 Diffusers 风格 API，便于从 Python 代码迁移",
+  "提供单文件 CDN 示例、npm 包和 9 篇集成指南",
+  "支持进度回调、取消操作、内存与性能调优等实践",
+  "附带在线演示和可运行示例页面"
+ ],
+ "intro": "Diffusers.js 是一个基于 TypeScript 的社区分支项目，让扩散模型直接在用户设备的 GPU 上通过 WebGPU 运行，不需要服务器、API key 或按张计费。模型权重从 Hugging Face Hub 下载并由浏览器缓存，提示词和生成结果都留在本地。\n\n它沿用了 Diffusers 的 API 风格，如 from_pretrained、num_inference_steps、guidance_scale 和 Generator().manual_seed()，Python 代码可以较直接地迁移。功能覆盖文生图、图像编辑、放大、文生视频和文生音乐，并提供可运行示例、集成指南和在线演示。\n\n项目提供单 HTML 文件引入 CDN 和 npm 安装两种使用方式，可与 Vite、webpack、Next.js、Nuxt、SvelteKit 等框架配合。需要注意，库本身采用 Apache-2.0，但各模型有各自的许可，部分为非商用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "单文件方式：将 README 中的 index.html 示例保存后，通过 localhost 或 HTTPS 在 Chrome/Edge 中打开",
+  "或使用 npm 安装：npm install --save-exact @huggingface/diffusers@preview",
+  "在代码中导入：import { DiffusionPipeline, Generator } from \"@huggingface/diffusers\"",
+  "加载模型并生成：const pipe = await DiffusionPipeline.from_pretrained(\"prism-ml/bonsai-image-ternary-4B-mlx-2bit\")",
+  "调用 pipe({ prompt, height, width, generator }) 获取 images，并在结束后执行 await pipe.dispose() 释放 GPU"
+ ],
+ "summary": "这个项目把扩散模型推理搬到浏览器里，借助 WebGPU 直接使用用户自己的 GPU，模型权重从 Hugging Face Hub 下载并缓存，提示词与结果不离开设备。它覆盖文生图、图像编辑、放大、文生视频和文生音乐，API 风格接近 Diffusers，适合想在前端做本地生成、又不想维护后端服务的开发者。",
+ "tagline": "在浏览器里用 WebGPU 运行扩散模型生成图像、视频和音乐"
+}

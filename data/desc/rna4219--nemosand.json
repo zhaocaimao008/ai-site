@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合研究 LLM 条件记忆、跨模型权重复用和 llama.cpp 侧车部署的开发者与研究者。",
+ "date": "2026-12-22",
+ "features": [
+  "零拷贝跨 tokenizer 的因果 UTF-8 后缀桥接，按需重分词尾部字节",
+  "基于共享词表锚点的跨模型投影对齐，合并为单个运行时投影矩阵",
+  "llama.cpp 侧车运行时，支持 Q8_0 权重 mmap 与批量预读",
+  "SHUFFLED_HASH 因果负对照，用于区分真实检索与通用扰动",
+  "提供适配器训练脚本与预训练 M4-Sparse 适配器发布包"
+ ],
+ "intro": "NemoSand 是一个 Python 包与 CLI，用于把 donor 模型预训练的 Conditional Memory（Engram）查找表直接嫁接到结构完全不同的冻结接收模型上。README 中的示例是把 DeepSeek-V4.1 的 196.6B Engram 表接到 NemoChonk-Nano-95B MoE 模型，不修改两个 GGUF 文件的任何字节，仅增加约 153 MiB 显存。\n\n项目通过因果 UTF-8 后缀桥接不同 tokenizer，用共享词表锚点对齐跨模型投影，并提供 llama.cpp 侧车运行时、Q8_0 权重 mmap 读取和 SHUFFLED_HASH 负对照验证。仓库包含适配器训练脚本、C++ 补丁和验证数据集，模型权重需从 Hugging Face 另行下载。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/RNA4219/NemoSand.git && cd NemoSand",
+  "python -m pip install -e .",
+  "nemosand hash-demo --pieces attribute - specifier - sequence --pretty",
+  "nemosand audit-results --results-dir results --pretty",
+  "下载 donor 与接收模型 GGUF 后，按 README 应用 llama.cpp 补丁并运行 deploy/run_nemosand_server.sh"
+ ],
+ "summary": "NemoSand 解决的是如何把一个大模型预训练好的 Engram 条件记忆表，直接复用到 tokenizer 和架构都不同的另一个冻结模型上。它不重写 GGUF 权重，而是通过 UTF-8 后缀桥接和共享词表锚点完成对齐，并以 llama.cpp 侧车方式在推理时读取记忆表。适合想研究跨模型记忆迁移、或在有限显存下增强 MoE 模型事实检索能力的开发者。",
+ "tagline": "把预训练 Engram 条件记忆表零拷贝嫁接到异构冻结 LLM"
+}

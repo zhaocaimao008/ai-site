@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在 macOS 上快速查词、翻译文本或识别屏幕文字的开发者与普通用户，尤其是希望同时使用传统词典和 AI 翻译服务的人。",
+ "date": "2026-12-22",
+ "features": [
+  "自动语言检测，支持 52 种翻译语言",
+  "悬停查词图标或快捷键翻译选中文本",
+  "截图翻译，或将 OCR 识别文本复制到剪贴板",
+  "支持 20 多种服务，包括系统词典、在线翻译和本地 AI 模型",
+  "支持多种文本转语音服务朗读文本",
+  "支持 Apple Dictionary、MDict、Apple Translate 等系统与本地词典"
+ ],
+ "intro": "Easydict 是一款面向 macOS 的免费开源词典与翻译应用，开箱即用并自动检测语言。你可以直接输入单词、划选文本，或用 OCR 截取屏幕文字，在同一个窗口里对比词典释义、翻译结果和 AI 解释。\n\n它支持 20 多种服务，包括 Apple Dictionary、MDict、有道词典、Apple Translate、DeepL、Google、Bing，以及 OpenAI、Gemini、Claude、DeepSeek 等 AI 服务；也可以通过 Ollama 运行本地模型，或连接 Codex、Claude Code 等命令行工具。应用提供 52 种翻译语言、划词翻译、截图翻译、静默 OCR 和文本朗读等功能。\n\n项目使用 Swift 编写，要求 macOS 13 或更高版本，可通过 Homebrew 或下载 release 安装。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确保系统为 macOS 13 或更高版本",
+  "使用 Homebrew 安装：brew install --cask easydict",
+  "或从 GitHub Releases 下载最新版本手动安装",
+  "按 ⌥ + A 输入文本并回车翻译，选中文本后按 ⌥ + D 划词翻译",
+  "按 ⌥ + S 截图翻译，按 ⌥ + ⇧ + S 进行静默 OCR 并复制文本"
+ ],
+ "summary": "Easydict 是 macOS 上的开源词典与翻译工具，解决查词、划词翻译和屏幕文字识别分散在多个应用中的问题。它把系统词典、在线翻译服务和 AI 模型集中在一个窗口里对比结果，支持输入、划选和截图 OCR 等方式，适合日常阅读、写作和学习时快速获取释义与翻译。",
+ "tagline": "免费开源的 macOS 词典与翻译应用，支持 OCR 和 AI 翻译"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合已在 Google Antigravity 中使用 /swarm、并拥有多个模型订阅或 API key 的开发者，用于需要多模型并行编码与交叉验证的任务。",
+ "date": "2026-12-22",
+ "features": [
+  "一条 /all-in-1-swarm 命令调度多个模型并行协作",
+  "复用 Codex、Claude、Grok 等官方 CLI 登录与 API key",
+  "每个 worker 在隔离工作区副本中编辑，并通过消息板汇报",
+  "支持指定模型分工、独立审查与真实测试验证",
+  "preflight 自动跳过不可用服务商，并回退到原生 /swarm",
+  "Rolecast 保存可复用的多阶段分工，支持 evolve / optimize 子命令"
+ ],
+ "intro": "all-in-1-swarm 是一个面向 Google Antigravity 的插件，把原生的 /swarm 命令扩展成多模型协作团队。它复用你已有的订阅与登录状态，可调用 OpenAI Codex、Claude、Grok、Cursor Agent CLI、Devin CLI、GLM、MiniMax、DeepSeek、Kimi、Qwen、MiMo、Hy4、OpenRouter 以及自定义 Anthropic 兼容服务商，无需 OAuth 代理，也没有 npm 依赖。\n\n安装后通过 /all-in-1-swarm 发起任务，各模型在隔离的工作区副本中并行修改，并通过 Swarm Message Board 汇报进度；支持指定分工、独立审查与真实测试验证。每次运行前会做 preflight，跳过未登录或缺少密钥的服务商，若没有可用外部服务商则回退到原生 /swarm。\n\nv2.0.0 统一了 /all-in-1-swarm:<subcommand> 入口，新增 Rolecast 可复用分工记忆、非阻塞异步桥接任务，以及 evolve / optimize 等子命令。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Git 与 Node.js 20+，并登录计划使用的官方 CLI（如 codex login、claude login、grok login）",
+  "macOS / Linux 执行：curl -fsSL https://raw.githubusercontent.com/MaxInGaussian/all-in-1-swarm/main/install.sh | bash",
+  "Windows PowerShell 执行：irm https://raw.githubusercontent.com/MaxInGaussian/all-in-1-swarm/main/install.ps1 | iex",
+  "重启或重新加载 Antigravity，使插件与 Swarm skills 被发现",
+  "在 Antigravity 中运行：/all-in-1-swarm Refactor auth + billing, add unit tests"
+ ],
+ "summary": "这个项目把 Google Antigravity 自带的 /swarm 扩展成多模型协作团队，直接复用你已有的 Codex、Claude、Grok 等订阅或 API key，让不同模型在隔离工作区里并行改代码、互相审查。适合已经使用 Antigravity 且手上有多个模型账号的开发者，用来处理需要分工与交叉验证的编码任务。",
+ "tagline": "为 Google Antigravity 的 /swarm 接入多模型协作团队"
+}

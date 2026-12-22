@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "同时使用多个编码 Agent 的开发者，以及希望统一管理 Agent 记忆并增加命令安全防护的用户。",
+ "date": "2026-12-22",
+ "features": [
+  "多个编码 Agent 共享同一笔记库与 hot.md 记忆",
+  "危险命令守卫，在执行 shell 命令前检查",
+  "Agent 之间可互相发送消息",
+  "通过 MCP 暴露记忆，供 MCP 客户端访问",
+  "可选 qmd 关键词/向量搜索与高级语义搜索、知识图谱",
+  "可选手机访问，将笔记库同步到私有 GitHub 仓库"
+ ],
+ "intro": "ECX 是一个面向编码 Agent 的共享记忆与安全工具。它让 Claude Code、Codex、Cursor、Antigravity、OpenCode 等 Agent 读取同一个笔记库（vault）和同一份 hot.md，并看到其他 Agent 的最新消息，从而在一个工具里开始的任务可以在另一个工具里继续，不必重复说明背景。\n\n项目还提供危险命令守卫，在每条 shell 命令执行前进行检查；Agent 之间可以互相发消息，记忆可通过 MCP 客户端访问，笔记也能在笔记本关闭时从手机访问。安装脚本会询问笔记位置和姓名，并备份它修改的设置文件，可重复运行。\n\n记忆检索分为基础、关键词/向量搜索和高级语义搜索加知识图谱几档，按需通过安装参数启用。项目本身不是技能包，可与 Superpowers 等技能包并行使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Claude Code 中执行：/plugin install ecx --marketplace saksham10arora-dotcom/ecx",
+  "在 Claude Code 中输入 /ecx:setup 完成其余安装",
+  "或在终端执行：git clone https://github.com/saksham10arora-dotcom/ecx ~/ecx && cd ~/ecx && ./install.sh",
+  "按需添加参数，例如：./install.sh --vault ~/vault --name Ada --with-search smart --with-mcp --with-phone"
+ ],
+ "summary": "ECX 解决多个编码 Agent 各自为政、上下文无法共享的问题：它让 Claude Code、Codex、Cursor 等工具读写同一个笔记库和共享记忆，并互相看到最新消息，使任务可以跨工具接续。它还提供 shell 命令危险守卫、Agent 间消息、MCP 记忆访问和手机端笔记同步，适合同时使用多个编码 Agent、希望统一记忆并降低误操作风险的开发者。",
+ "tagline": "为多个编码 Agent 提供共享记忆与危险命令防护"
+}
