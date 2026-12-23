@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在手机上用语音驱动 AI 代理完成跨应用操作、并愿意自行配置模型 API 的 Android 用户和开发者。",
+ "date": "2026-12-23",
+ "features": [
+  "实时语音控制，可在悬浮虚拟屏中执行跨应用任务",
+  "支持 BYOK，可接入 DeepSeek、Claude、Gemini、Qwen、OpenAI API 或本地模型",
+  "语音控制与 Codex 聊天之间可一键交接任务和屏幕上下文",
+  "设备端 Codex CLI 与 Dot 云端伴侣",
+  "Android 10–17 无需 root 或 PC，另有 iOS 与 HarmonyOS 版本"
+ ],
+ "intro": "codex go 是一个面向移动端的 AI 代理应用，主要运行在 Android 10–17 上，无需 root 或电脑。它把实时语音交互与隔离的悬浮虚拟屏结合起来：在虚拟屏里执行跨应用任务时，主屏仍可正常使用。\n\n项目不强制依赖 ChatGPT 官方登录，支持自带 API Key 接入 DeepSeek、Claude、Gemini、Qwen、OpenAI API 或本地模型，也提供内置试用额度。除语音控制外，还包含设备端 Codex CLI、语音到 Codex 聊天的任务交接，以及 Dot 云端伴侣。README 提到 iOS 与 HarmonyOS 也有对应版本，但虚拟屏任务仅限 Android。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 Android ARM64 APK（Build 1093）并安装",
+  "启动应用，选择内置试用额度或填入自己的模型 API Key",
+  "开启实时语音，说出任务指令，例如“打开抖音”",
+  "在悬浮虚拟屏中查看执行过程，主屏可继续使用",
+  "需要更复杂任务时，使用“Send to Chat”将任务和屏幕上下文交给 Codex 聊天"
+ ],
+ "summary": "codex go 把实时语音助手和隔离的悬浮虚拟屏放到 Android 手机上，让 AI 在后台虚拟屏里操作其他应用，同时不占用主屏。它不要求 ChatGPT 官方登录，可自带 DeepSeek、Claude、Gemini、Qwen 等模型 API Key，也支持本地模型，并能在语音控制与 Codex 聊天之间交接任务。适合想在手机上用语音完成跨应用操作、又希望自由选择模型的用户。",
+ "tagline": "安卓端实时语音与虚拟屏 AI 代理，支持任意模型"
+}

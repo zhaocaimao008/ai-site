@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Mac 上用语音完成日常操作、并愿意自行选择 AI 模型的开发者与普通用户。",
+ "date": "2026-12-23",
+ "features": [
+  "语音控制 Mac 应用、窗口、标签页和媒体播放",
+  "通过 AI 模型执行文件整理、文档处理、网页操作等复杂任务",
+  "支持 Claude、OpenAI、OpenRouter 和本地模型",
+  "通过 macOS Accessibility 读取界面并规划多步操作",
+  "发送、付款或删除前先询问，并支持撤销最近任务",
+  "支持自定义例程、扫描文档文字识别和 Chrome 辅助程序"
+ ],
+ "intro": "Wingsuit 是一个面向 Mac 的开源语音控制与 AI 代理应用。按住快捷键说话，名为 Wilco 的助手会在真实应用和浏览器里完成操作，并在发送、付款或删除前先询问。它支持 Claude、OpenAI、OpenRouter 或本地模型，也可作为 OpenAI Skydive 的开源替代。\n\n日常命令如打开应用、移动窗口、切换标签页和输入文字可即时识别，不需要 AI 模型；较复杂的任务则通过 macOS Accessibility 读取按钮和输入框，规划多步操作并检查屏幕结果。项目还提供撤销、鼠标使用提示、扫描文档文字识别和自定义例程等功能。\n\n运行需要 Apple silicon Mac 和 macOS 26 或更高版本，可从发布页下载 DMG，或使用命令行工具自行构建。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 Wingsuit.dmg，打开后拖入 Applications 文件夹",
+  "首次启动时选择模型、颜色和所需权限，也可选择观看演示",
+  "按住 ⌃⌥Space 说话，松开后执行命令",
+  "尝试“Open Safari”或“Put this window on the left”等无需模型的命令",
+  "按两次 Esc 可停止当前操作"
+ ],
+ "summary": "Wingsuit 是一个开源 Mac 语音控制与 AI 代理工具，用户按住快捷键说出需求，助手即可在真实应用和浏览器中执行操作。简单命令无需模型即可即时完成，复杂任务可交给 Claude、OpenAI、OpenRouter 或本地模型处理，并在发送、付款或删除前先询问。适合希望在 Mac 上通过语音完成日常操作的用户。",
+ "tagline": "开源 macOS 语音控制与 AI 代理，用说话操作你的 Mac"
+}

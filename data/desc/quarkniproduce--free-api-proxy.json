@@ -1,0 +1,16 @@
+{
+ "ai_related": true,
+ "audience": "需要代理池进行网页抓取、接口测试或自动化流量路由的开发者。",
+ "date": "2026-12-23",
+ "features": [
+  "通过 RESTful API 获取代理端点",
+  "支持 HTTP、HTTPS、SOCKS4、SOCKS5 四种代理协议",
+  "提供自动轮换的代理端点",
+  "可用于匿名网页抓取、测试与自动化流量路由"
+ ],
+ "intro": "Free API Proxy 是一个轻量级网络中间件工具，通过 RESTful API 调用提供自动轮换的 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理端点。它面向匿名网页抓取、测试和自动化流量路由等场景，让调用方无需自行维护代理池即可按需获取代理。\n\n项目 README 未提供安装或使用说明，因此具体部署方式与 API 细节需以仓库内容为准。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Free API Proxy 是一个轻量级网络中间件，通过 RESTful API 返回自动轮换的 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理端点。它适合需要匿名网页抓取、接口测试或自动化流量路由的开发者，调用方无需自己维护代理池。README 未给出安装与调用示例，具体用法需查看仓库。",
+ "tagline": "通过 RESTful API 获取轮换代理端点"
+}

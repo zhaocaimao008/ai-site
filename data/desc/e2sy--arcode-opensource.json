@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在桌面端使用 AI 编程会话、同时需要终端和文档预览的开发者；也适合关注 Electron 桌面应用开源构建方式的用户。",
+ "date": "2026-12-23",
+ "features": [
+  "AI 会话：接入 OpenCode 引擎，支持流式回复、工具调用、会话历史和模型切换",
+  "终端：基于 Ghostty 与 node-pty，支持标签、分屏和 ANSI 颜色",
+  "文档预览：在应用内预览和编辑 .docx、.xlsx、.pptx",
+  "Diff 与 Git：工作区内置 diff 查看器和 Git 状态",
+  "25 套主题：17 套深色与 8 套浅色配色",
+  "开源可读：无激活、无授权服务，主包即源码，可复现构建"
+ ],
+ "intro": "Arcode 是一个面向代码与 AI 会话的桌面工作区，使用 Electron 封装开源 OpenCode 引擎，并内置终端、文档预览、diff 查看器、Git 状态和 25 套主题。项目说明称其可在未安装 Node.js 的干净机器上直接运行。\n\n此仓库是去掉授权限制后的开源版本：无需 license key、激活或试用计时，不联系授权服务，源码可读且可复现构建。支持 Windows x64 以及 Linux x64/arm64，Linux 版本提供无 root 安装脚本、桌面入口和 AppStream 元数据。\n\n主要功能包括流式 AI 回复、工具调用、会话历史与模型切换；Ghostty 终端支持标签和分屏；可在应用内预览和编辑 .docx、.xlsx、.pptx；还提供 diff/Git 集成、Egress Shield 路由和离线辅助工具。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台安装包并启动",
+  "Linux 用户可使用 installer/linux/install.sh 进行无 root 安装",
+  "从源码构建 Linux 版本：bash scripts/build-linux.sh",
+  "构建后运行验证：bash scripts/verify-linux.sh",
+  "如需检测并安装 stock-engine service shim：node scripts/apply-opensource-patch.mjs build/linux/arcode"
+ ],
+ "summary": "Arcode 是一个把 AI 编程会话、终端、文档预览和 Git 工具整合在一起的桌面工作区，底层使用 OpenCode 引擎。它适合想在本地桌面环境中边写代码边与 AI 协作的开发者，也适合需要离线运行、不依赖 Node.js 环境的用户。此开源版本移除了授权激活和试用限制，并提供 Windows 与 Linux 构建。",
+ "tagline": "基于 OpenCode 引擎的开源桌面 AI 编程工作区"
+}

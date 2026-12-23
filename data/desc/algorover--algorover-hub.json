@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 AI 编程助手中研究、回测和验证交易策略的量化研究者与开发者，也适合需要本地运行和自行管理 API 密钥的交易用户。",
+ "date": "2026-12-23",
+ "features": [
+  "内置 4,000+ 策略库，支持按资产、来源、时间周期筛选并一键安装",
+  "通过 AI 对话调整策略规则、参数、市场与风险限制",
+  "使用公开市场数据进行可复现的历史回测，并查看手续费、滑点、回撤等报告",
+  "支持交易所模拟盘与需用户确认的自动化实盘交易",
+  "API 密钥与数据保留在本地，Runtime 可部署在个人电脑或自有云服务器",
+  "提供 Codex、Claude Code、Cursor 等 AI 工作区的插件安装方式"
+ ],
+ "intro": "AlgoRover 是 AlgoRover 官方插件分发仓库，用于在 Codex、Claude Code、Cursor 等 AI 工作区中接入量化策略研究、可复现回测与本地执行工具。插件库包含 4,000+ 策略，可按资产、来源和时间周期筛选，查看规则与历史证据，并一键安装。\n\n用户可以通过自然语言对话修改交易规则、参数、市场与风险限制，也可以引入外部策略，并用包含手续费和滑点的历史回测验证自己的版本。AlgoRover Live 使用公开市场数据完成策略发现、配置、比较与回测，数据与报告保留在本地；连接自己的交易所 API 后可进行模拟盘和自动化实盘交易，实盘执行前需要用户确认策略与风险设置。\n\nAPI 密钥保存在本地，Runtime 可运行在个人电脑或自有云服务器上。插件清单、配置与文档采用 Apache-2.0 许可，Runtime 单独分发。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 AI 助手中粘贴安装提示：Please add the plugin marketplace https://github.com/AlgoRover/algorover-hub and install AlgoRover Live for me. When it is installed, give me the exact first message to send in a new chat.",
+  "Codex 用户执行：codex plugin marketplace add AlgoRover/algorover-hub --ref main，然后执行 codex plugin add algorover@algorover",
+  "Claude Code 用户执行：claude plugin marketplace add AlgoRover/algorover-hub@main，然后执行 claude plugin install algorover@algorover",
+  "Cursor 用户将 plugins/cursor/algorover 复制到本地插件目录（macOS/Linux 为 ~/.cursor/plugins/local/，Windows 为 %USERPROFILE%\\.cursor\\plugins\\local\\），然后新建对话",
+  "安装完成后新建对话，按 README 的 Start your first session 发送首条消息，选择运行位置并下载 Runtime"
+ ],
+ "summary": "AlgoRover 把自然语言对话接入本地量化研究工具，让用户在 Codex、Claude Code、Cursor 等 AI 工作区里筛选策略、修改参数并运行可复现回测。它提供 4,000+ 策略库，支持查看规则与历史证据，也可连接自己的交易所 API 做模拟盘和需确认的实盘交易。数据与密钥保留在本地，适合想用 AI 辅助研究交易策略、又希望自行掌控运行环境的用户。",
+ "tagline": "在 AI 编程助手中做量化策略研究与回测的插件"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 ComfyUI 进行 AI 视频生成、希望在有限显存下制作多段续接视频或 MV 的创作者与开发者。",
+ "date": "2026-12-23",
+ "features": [
+  "三采工作流，可在 6GB 显存 GPU 上生成高清视频",
+  "多段无缝续接，支持多段播放与整片预热",
+  "音频驱动、多图驱动的一键 MV 生成",
+  "Director Studio 导演台、Desk 与 Media Rack 参考素材管理",
+  "换脸、超分与插帧等后处理节点",
+  "Omni Model Loader 统一加载 UNet、CLIP、视频 VAE 与音频 VAE"
+ ],
+ "intro": "这是一个面向 MiniMax H3 模型的 ComfyUI 自定义节点包，核心是“三采”工作流，目标是在 6GB 显存的 GPU 上也能生成高清视频。插件提供多段无缝续接、Director Studio 导演台、AI Producer Hub、pin-frame 漂移控制、显存管理，以及文本和字幕工具。\n\n功能上还包含音频驱动与多图驱动的一键 MV、换脸、超分和插帧。仓库内附带三个可直接导入 ComfyUI 的工作流 JSON，分别对应标准三采流程、Tela 三采引擎流程和 ACE Music 一键流程。\n\n安装时把仓库放入 ComfyUI/custom_nodes/ComfyUI-Banzhang-All 并完全重启 ComfyUI，Python 依赖见 requirements.txt。模型权重、NVIDIA VFX/DLSS/Topaz 引擎和字体不随仓库分发，需按各自许可自行获取；缺少这些引擎时相关节点不可用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "将仓库放入 ComfyUI/custom_nodes/ComfyUI-Banzhang-All",
+  "完全重启 ComfyUI（仅刷新网页不够）；若修改了 js/ 下的文件，再按 Ctrl+F5",
+  "按 requirements.txt 安装 Python 依赖",
+  "从 workflows/ 下载 JSON 工作流并拖入 ComfyUI 使用"
+ ],
+ "summary": "这个插件把 MiniMax H3 视频生成接入 ComfyUI，重点解决显存有限时如何产出高清视频的问题：通过三采流程在 6GB 显存 GPU 上运行，并支持多段无缝续接、音频或多图驱动的一键 MV，以及换脸、超分、插帧等后处理。适合在 ComfyUI 中制作多段续接视频或 MV 的创作者。模型权重与部分第三方引擎需自行按许可获取。",
+ "tagline": "MiniMax H3 视频生成 ComfyUI 插件，支持多段续接与低显存高清"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "同时使用多个 AI 编程工具、需要跨工具复用和管理 agent skills 的开发者，以及希望把技能库备份到多台设备的个人用户。",
+ "date": "2026-12-23",
+ "features": [
+  "统一技能库：从 Git 仓库、本地目录、压缩包和 skills.sh 市场安装技能",
+  "多工具同步：通过 symlink 或复制一键同步到 50+ 编程工具，并显示每个 agent 的同步状态",
+  "Preset 预设：把技能分组，一键为当前 agent 补齐或移除整组技能",
+  "Global / Project / Linked Workspace：查看和管理全局、项目级及自定义目录的技能",
+  "更新追踪与预览：检查 Git 技能的上游更新，在应用内阅读 SKILL.md 并对比版本",
+  "备份与多设备同步：连接私有 GitHub 仓库或任意 Git remote，自动备份并合并变更"
+ ],
+ "intro": "Skills Manager 是一个基于 Rust 与 Tauri 的轻量桌面应用，用来集中管理 AI 编程工具中的 agent skills。它把来自 Git 仓库、本地文件夹、.zip / .skill 压缩包以及 skills.sh 市场的技能统一收进一个中央库（默认 ~/.skills-manager，可在设置中修改），再按需分发到 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等 50 多个工具。\n\n应用提供 Global Workspace、Project Workspace 和 Linked Workspace 等视图，可以查看每个 agent 实际可见的技能目录，通过 symlink 或复制一键同步，并用 Preset 把一组技能批量应用到指定 agent。它还支持标签筛选、批量操作、上游更新检查、SKILL.md 预览与版本对比，以及连接私有 GitHub 仓库实现备份和多设备同步。\n\n此外，应用内置 CLI，允许 agent 自身调用 Skills Manager 来安装或部署技能，从而保留来源、预设和更新追踪等状态。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS 使用 Homebrew 安装：brew install --cask skills-manager",
+  "Windows 可用 Scoop 安装：scoop bucket add extras && scoop install extras/skills-manager",
+  "从本地文件夹、Git 仓库、压缩包或市场安装技能到中央库",
+  "在侧边栏打开 Global Workspace，选择目标 agent（如 Claude Code）",
+  "点击 Preset 或 + Add Skills，为所选 agent 启用技能"
+ ],
+ "summary": "如果你同时在 Claude Code、Cursor、Codex 等多个 AI 编程工具里使用 agent skills，技能文件往往散落在各自目录，难以统一维护。Skills Manager 用一个桌面应用把这些技能收进中央库，再按 agent 或项目分发，支持预设分组、更新检查、版本对比和基于 Git 的多设备备份，适合需要跨工具复用技能并保持各端一致的开发者。",
+ "tagline": "统一管理、同步 AI Agent 技能库的桌面应用"
+}

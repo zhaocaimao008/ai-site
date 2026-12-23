@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合准备技术岗校招与社招的求职者，以及希望基于简历做针对性模拟面试和复盘的人群。",
+ "date": "2026-12-23",
+ "features": [
+  "四步定制开练：上传简历，选择岗位方向、目标企业与 JD，支持混合面与专项专场",
+  "多阶段仿真面试：围绕简历项目动态追问，支持文字与语音作答",
+  "在线手撕算法：Monaco 编辑器支持 Python/Java/C++/Go，函数与 ACM 双模式，含随机对拍判题",
+  "真实面试复盘：网页录音、音频上传、逐字稿粘贴及 MCP 导入钉钉闪记",
+  "五维能力报告与成长档案：雷达图、逐题反馈、Word/PDF 导出",
+  "Multi-Agent 编排与 GraphRAG 三图检索，支持 SSE 流式输出与会话断点恢复"
+ ],
+ "intro": "OfferBuddy 是面向校招与社招技术求职者的 AI 模拟面试平台。它从候选人上传的 PDF 简历出发，结合目标岗位、目标企业与岗位 JD 定制题单，在模拟面试中围绕简历项目逐层追问架构取舍与边界问题，并支持在线手撕算法。\n\n面试流程还原「自我介绍 → 项目深挖 → 技术问答 → 手撕算法 → 综合/HR」的节奏，由 Multi-Agent 拆分出题、追问、评分与终评等角色，并用 GraphRAG 的 Metadata Graph、Scene Graph 与 Trace Graph 完成选题召回和追问经验复用。\n\n此外，平台支持网页录音、音频上传、逐字稿粘贴以及通过 MCP 同步钉钉闪记等材料，对真实面试进行逐题拆解，输出五维能力报告与成长档案，支持导出 Word/PDF。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/nickhuuu/OfferBuddy.git",
+  "cd OfferBuddy",
+  "./deploy/start-local.sh",
+  "打开 http://127.0.0.1:8080，注册账号并在「模型设置」填写个人 API Key",
+  "上传简历或启用内置示例简历，开始模拟面试"
+ ],
+ "summary": "OfferBuddy 针对技术求职备考中刷题脱离个人简历、缺少真实追问、面试录音难以复盘的问题，提供从简历定制开练、多阶段模拟面试、在线手撕算法到真实面试录音逐题拆解的完整流程。它适合准备技术岗面试的求职者，用 Multi-Agent 与 GraphRAG 组织出题和追问，并沉淀五维能力报告与成长记录。",
+ "tagline": "基于 Multi-Agent 与 GraphRAG 的 AI 技术面试与复盘平台"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在本地生成中文配音、复刻音色的内容创作者，以及希望给自己的 AI Agent 加上语音输出能力的开发者。",
+ "date": "2026-12-23",
+ "features": [
+  "网页端逐句配音：A/B 对比试听、单句重配、插入留白",
+  "音色复刻：录制或导入 3–20 秒已授权单人录音",
+  "导出整段 WAV、分句音频、SRT 字幕与脚本",
+  "命令行接口，可由本机 Agent 调用生成语音",
+  "接入 AI Agent 实现语音对话，支持 Esc 停播与追问",
+  "本地推理，参考录音与声纹不离机"
+ ],
+ "intro": "HachiMic（哈基麦）是一个本地运行的声音工作室，提供网页界面和命令行两种使用方式。它基于 Qwen3-TTS 模型，在 Apple 芯片 Mac 上使用 MLX 1.7B，在 Windows 上使用 CPU 或 CUDA 0.6B，支持用预设音色或自己录制的 3–20 秒单人录音生成语音。\n\n在「文字配音」中，你可以逐句生成候选版本、A/B 对比试听、只重配某一句并插入留白，最后导出整段 WAV、分句音频、SRT 字幕和脚本。也可以把指令发给本机 Agent，让它通过命令行生成语音，或接入自己的 AI 实现语音提问与回答。\n\n配音和听写推理都在本机完成，参考录音与声纹不会离开设备；对话部分由你接入的 Agent 回答，确认发送的文字可能交给云端模型。项目暂不支持 Intel Mac 和 Windows ARM。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Mac：双击「安装声音工作室.command」，或执行 ./voice plan、./voice doctor、./voice setup、./voice open",
+  "Windows：双击 voice.cmd，普通电脑选 CPU 0.6B，兼容 NVIDIA 显卡可选 CUDA 0.6B",
+  "在「文字配音」输入一句，选预设音色「哈基米」，点「生成配音」下载 WAV",
+  "命令行试听：./voice start --json 后执行 ./voice verify --voice kimi --bundled --out ~/Hi.wav --json",
+  "批量生成候选：./voice batch docs/example.json --voice kimi --takes 2 --out narration.zip --json"
+ ],
+ "summary": "HachiMic 把语音合成做成本地工具：在网页里逐句配音、对比试听、单句重配，并导出音频与字幕；也能用自己录制的短录音复刻音色。它同时提供命令行接口，让本机 Agent 生成语音或接入对话，适合需要中文配音和给 AI 加声音的场景。推理在本机完成，参考录音与声纹不外传。",
+ "tagline": "面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与语音对话"
+}

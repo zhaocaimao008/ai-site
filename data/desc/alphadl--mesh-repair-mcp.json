@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要把 CAD 导出网格交给 3D 打印或下游流程的工程师，以及希望让 AI 助手在本地检查、修复 STL 的开发者。",
+ "date": "2026-12-23",
+ "features": [
+  "通过 MCP 服务器、CLI 或 Python 检查 STL 网格几何与尺寸",
+  "在副本上预览修复，并重新检查导出的文件",
+  "Auto 模式去除重复面、修正面朝向并重新打开文件验证",
+  "按图纸公差判定，超差时阻止交付并输出测量报告",
+  "支持 Blender、OBJ 工作流，可接入 Cursor、VS Code、Codex、Claude 等客户端",
+  "提供浏览器 playground、Colab 示例和 GitHub Actions 检查方式"
+ ],
+ "intro": "Mesh Repair MCP 是一个本地运行的 MCP 服务器，同时提供 CLI 和 Python 接口，用于检查 CAD 导出的 STL 网格几何与尺寸，并在副本上预览修复结果，再对导出的文件做复查。它支持 Blender 和 OBJ 工作流，可接入 Codex、Claude、Cursor、VS Code 等 MCP 客户端。\n\n项目提供 Auto 模式：先去除重复面、修正面朝向，再重新打开保存后的文件进行验证；若孔位超出公差，则阻止交付并在报告中给出测量误差，提示回到 CAD 源文件修正。README 还给出了两孔安装板示例，演示从 40.50 mm 间距被拦截到修正参数后 40.00 mm 通过检查的流程。\n\n此外，项目提供浏览器 playground、Colab 示例、Hugging Face Space 以及 GitHub Actions 中检查 STL 的用法，方便在不安装本地环境的情况下试用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 uv，并确保其在 PATH 中",
+  "在解压后的示例目录运行：uvx --from mesh-repair-mcp==0.6.0 mesh-repair auto bracket.stl --contract drawing.json",
+  "打开生成的 bracket-review/report.html 查看修复前后视图",
+  "查看同目录下的 report.json 和已验证的 repaired.stl",
+  "在 Cursor、VS Code、Codex 或 Claude 中按 README 的安装链接配置 MCP 服务器"
+ ],
+ "summary": "这个项目面向 CAD 导出后的 3D 网格检查与修复场景：它作为本地 MCP 服务器运行，也可通过 CLI 或 Python 调用，用来检查 STL 的几何与尺寸、在副本上预览修复并复查导出文件。它适合把网格交给 3D 打印或下游流程前做验证，也适合让 AI 助手在本地完成检查与修复，并在孔位超差时阻止交付。",
+ "tagline": "本地 MCP 服务检查并修复 CAD 导出的 3D 网格"
+}

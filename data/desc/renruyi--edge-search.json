@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Cloudflare 生态中构建搜索功能的开发者，以及希望用对象存储替代常驻搜索集群、控制成本的团队。",
+ "date": "2026-12-23",
+ "features": [
+  "统一 SearchIndex 接口，支持内存、D1/Durable Object SQLite 与 R2 不可变分段",
+  "BM25 全文检索，含字段权重、过滤、分面、多键排序、地理查询与高亮",
+  "拼写容错、did you mean、前缀 typeahead、同义词与 CJK/泰文分词",
+  "Zero-Worker CDN 模式，浏览器端直接查询 R2 分段",
+  "混合检索：Vectorize、Workers AI 或自定义 embedding 加 RRF",
+  "可部署的搜索 Worker，支持 API Key、RPC、Queues 写入与维护 cron"
+ ],
+ "intro": "edge-search 是一个用 TypeScript 编写的全文搜索库，可在 Cloudflare Workers、Node.js 和浏览器中运行，索引规模从 1,000 到 1 亿以上文档。它不依赖常驻搜索服务器，索引存放在 R2、D1 或 Durable Object SQLite 中，查询在 Worker 内或浏览器端通过 R2 自定义域名 CDN 执行，空闲时只产生对象存储费用。\n\n项目提供统一的 SearchIndex 接口，可按规模选择内存索引、SQLite FTS5 或不可变 R2 分段，并支持 BM25、字段权重、过滤、分面、多键排序、地理查询、同义词、拼写容错、前缀补全、高亮、CJK/泰文分词和深度游标。另有 @edge-search/hybrid 包，结合 Vectorize、Workers AI 或自有 embedding 做关键词与向量混合检索，并提供可部署的搜索 Worker 与 MCP Server。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm install @edge-search/sqlite @edge-search/core",
+  "定义 SearchSchema，指定 id、字段权重、可过滤字段、分面与可排序字段",
+  "在 Worker 中用 d1Driver(env.DB) 创建 SqliteIndex 实例",
+  "调用 jobs.search({ q, filters, facets, highlight }) 返回结果",
+  "通过 jobs.upsert(docs) 与 jobs.remove(ids) 维护数据，并用 cron 调用 refreshTerms/refreshStats"
+ ],
+ "summary": "edge-search 把全文搜索做成可嵌入的 TypeScript 库，索引放在 R2、D1 或 Durable Object SQLite 中，查询在 Cloudflare Worker 或浏览器里完成，不需要常驻搜索服务器。它覆盖 BM25 检索、过滤分面、排序、拼写容错、高亮与混合向量检索，适合在 Cloudflare 生态里为中小到超大规模文档集提供搜索，并希望按对象存储计费控制成本的场景。",
+ "tagline": "面向 Cloudflare Workers 与浏览器的无服务器全文与混合搜索"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code 或其他 AI 编程助手、希望让助手理解教程视频、会议录像或 bug 录屏的开发者。",
+ "date": "2026-12-23",
+ "features": [
+  "提供 /watch 命令，支持 YouTube 链接、Loom 链接和本地视频文件",
+  "回答附带时间戳，便于核对视频中的具体位置",
+  "YouTube 字幕和 Loom 转写在本机获取，无需账号登录",
+  "本地视频使用设备端语音模型转写，并提取关键片段与截图",
+  "将视频转换为 AREC（Markdown）文件，可交给其他工具读取",
+  "支持 Claude Code、Codex、Cursor、Windsurf 和 OpenCode"
+ ],
+ "intro": "Claude Code 本身无法打开 YouTube 链接或播放视频文件。这个项目提供一个 /watch 命令：把 YouTube 视频、Loom 链接或本地视频文件转成带时间戳的转写文本和关键片段，Claude 基于这些内容回答问题，并给出可核对的时间戳。\n\nYouTube 字幕和 Loom 转写在本机获取，本地视频文件使用设备端语音模型转写，无需账号或登录。转换结果是一个 AREC 文件，本质上是 Markdown 格式的转写、关键片段和截图链接，因此比直接处理原始视频更省 token。\n\n项目本身是安装脚本、文档和测试组成的安装套件，/watch 插件位于 Clipy 仓库中。除 Claude Code 外，也支持 Codex、Cursor、Windsurf 和 OpenCode。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS、Linux 或 WSL 安装：curl -fsSL https://raw.githubusercontent.com/clipy-recorder/claude-watch-video/main/install.sh | bash",
+  "Windows PowerShell 安装：irm https://raw.githubusercontent.com/clipy-recorder/claude-watch-video/main/install.ps1 | iex",
+  "重启 Claude Code",
+  "在会话中使用：/watch <YouTube 链接 | Loom 链接 | 视频文件路径> <你的问题>"
+ ],
+ "summary": "Claude Code 等 AI 编程助手无法直接打开视频链接或播放本地视频。这个项目通过 /watch 命令，把 YouTube、Loom 或本地视频转成带时间戳的转写和关键片段，让助手据此回答问题并标注出处。适合需要从教程、会议录像或 bug 录屏中提取信息的场景，转写在本机完成，无需登录。",
+ "tagline": "让 Claude Code 等 AI 编程助手通过 /watch 命令观看视频并带时间戳回答"
+}

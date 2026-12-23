@@ -1,0 +1,21 @@
+{
+ "ai_related": true,
+ "audience": "希望在手机上使用或远程操作 DeepSeek Harness 会话的开发者,以及需要移动端 AI 编码助手的用户。",
+ "date": "2026-12-23",
+ "features": [
+  "在手机上原生运行 DeepSeek Harness(Flutter 实现)",
+  "远程控制电脑上的 DSH 会话",
+  "提供 DSH 插件与 TUI 适配",
+  "Android 优先,iOS 亦有版本",
+  "Telegram 群组提供免费 beta 通道"
+ ],
+ "intro": "dsh-Go 是一个面向移动端的 DeepSeek Harness 客户端,目标是让 DSH 能在手机上直接运行,同时也能远程控制电脑上正在进行的 DSH 会话。项目以 Android 为主,iOS 也有可用版本,界面基于 Flutter 实现。\n\n除移动端应用外,项目还提供 DSH 插件与 TUI 适配,方便把手机端接入已有的 DSH 工作流。README 给出的快速开始方式是克隆仓库后执行 `python -m dsh_go scan`。\n\n项目在 Telegram 群组中提供免费 beta 通道,并持续发布新版本。README 中的自测数据(如手机安装通过率)为作者自行测量,实际结果会因设备 ROM 不同而有差异。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/yyexee/dsh-go",
+  "cd dsh-go",
+  "python -m dsh_go scan"
+ ],
+ "summary": "dsh-Go 把 DeepSeek Harness 搬到手机上:既能直接在手机端运行 DSH,也能远程控制电脑上已开启的 DSH 会话,并附带 DSH 插件与 TUI 适配。适合想脱离电脑、在移动设备上继续 AI 编码会话的开发者,Android 为主,iOS 也有版本。",
+ "tagline": "在手机上运行 DeepSeek Harness,或远程控制电脑上的 DSH 会话"
+}

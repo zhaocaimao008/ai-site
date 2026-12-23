@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code 进行日常开发的个人开发者和团队,尤其是关注 token 消耗与 API 成本的用户。",
+ "date": "2026-12-23",
+ "features": [
+  "减少后台请求,如提示建议、自动会话标题和空闲回顾",
+  "移除很少使用的工具条目,缩短重复的 skill 描述",
+  "尽量避免意外使 prompt cache 失效",
+  "基于本地日志生成用量与成本报告,支持 --card 卡片输出",
+  "安装时备份现有配置,支持一键卸载",
+  "无遥测,开源 MIT 协议"
+ ],
+ "intro": "Claude Lean 是一个开源的 Claude Code 优化工具,针对的是那些你没有明确要求、却仍在消耗 token 的部分:下一句提示建议、自动生成的会话标题、空闲时的回顾,以及反复加载的工具与 skill 元数据。它通过减少后台请求、移除一个很少使用的工具条目、缩短重复的 skill 描述,并尽量避免意外导致 prompt cache 失效,来降低这部分隐藏开销。\n\n安装时会备份你现有的配置,skill 的完整内容在需要时仍会加载,安装可逆。项目还提供本地日志分析命令,可以查看 Claude Code 的使用成本构成,例如输出、读取上下文、长时间间隔、网页搜索等各占多少。README 给出了在 SWE-bench Verified 等任务上的测试结果,但作者也说明结果会随工作负载、模型和 Claude Code 版本变化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx claude-lean init",
+  "npx claude-lean doctor",
+  "npx claude-lean report",
+  "npx claude-lean report --card",
+  "npx claude-lean uninstall"
+ ],
+ "summary": "Claude Code 在正常编码之外,还会因提示建议、自动会话标题、空闲回顾和重复的工具与 skill 元数据而消耗 token。Claude Lean 用一条命令安装,削减这些后台请求和重复的提示开销,同时保留原有工作流,并可用本地日志报告查看成本构成。适合希望控制 Claude Code 使用成本的开发者。",
+ "tagline": "减少 Claude Code 后台请求与提示开销的 token 优化工具"
+}

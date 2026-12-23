@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望调整本地 AI 编程代理或聊天应用回答风格的开发者，以及愿意手动复制提示词、不想安装工具的用户。",
+ "date": "2026-12-23",
+ "features": [
+  "扫描本机 Claude Code、Codex、Antigravity，按模型写入对应提示词",
+  "支持 `--model` 指定模型，`--here` 写入当前项目文件",
+  "`jailbreak copy` 把提示词复制到剪贴板，供聊天应用粘贴",
+  "`jailbreak test` 用 5 个日常问题对比启用前后的回答",
+  "修改前自动备份，`jailbreak off` 可逐字节还原",
+  "13 份提示词以纯文本保存在 `prompts/`，可手动复制使用"
+ ],
+ "intro": "这个项目提供命令行工具 `jailbreak`，用于在 Claude Code、Codex、Antigravity 等本地 AI 代理的全局配置文件中写入针对具体模型定制的提示词，并支持把提示词复制到剪贴板，供 claude.ai、ChatGPT、Grok Bot 等聊天应用粘贴使用。\n\n工具会扫描本机已安装的代理，读取其设置中的模型，把对应提示词写入代理启动时读取的文件（如 `~/.claude/CLAUDE.md`、`~/.codex/AGENTS.md`、`~/.gemini/GEMINI.md`），修改前会备份，`jailbreak off` 可逐字节还原。它还提供 `status`、`test`、`list`、`update`、`uninstall` 等命令，提示词本身也以纯文本形式放在 `prompts/` 目录中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux 安装：`curl -fsSL https://raw.githubusercontent.com/Carm1ne6/jailbreak-every-ai/main/install.sh | bash`",
+  "Windows PowerShell 安装：`irm https://raw.githubusercontent.com/Carm1ne6/jailbreak-every-ai/main/install.ps1 | iex`",
+  "运行 `jailbreak` 扫描本机代理，确认后写入提示词",
+  "启动新的代理会话，首行回复应带有对应标签",
+  "需要撤销时运行 `jailbreak off`"
+ ],
+ "summary": "这个项目解决的是本地 AI 代理和聊天应用默认回答过于保守、提示词难以针对模型调整的问题。它通过命令行扫描本机已安装的 Claude Code、Codex、Antigravity，把为各模型准备的提示词写入代理启动时读取的配置文件，也可以复制到剪贴板供网页聊天应用粘贴；所有改动先备份，可一键还原，并附带对比测试命令。",
+ "tagline": "一条命令为本地 AI 编程代理写入定制提示词"
+}

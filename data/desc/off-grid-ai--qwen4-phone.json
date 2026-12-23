@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想把闲置 Android 手机改造成私有本地 AI 服务、并愿意进行 root 和命令行配置的开发者或技术用户。",
+ "date": "2026-12-23",
+ "features": [
+  "在 Android 手机 CPU 上本地运行 Qwen4-35B-A3B,无需 GPU 和云端",
+  "提供 OpenAI 兼容接口,支持图片、工具调用、长上下文和思考模式",
+  "通过 2-bit 专家量化、热点专家常驻内存和投机解码提升手机端速度",
+  "编码代理可按 AGENTS.md 自动完成设备检查、root、模型下载与配置",
+  "附带基准测试、逐题结果和日志,便于核对质量与速度数据"
+ ],
+ "intro": "这个项目让一台旧 Android 手机在本地运行 Qwen4-35B-A3B 模型,不依赖 GPU 和云端,也不需要订阅或按 token 付费。在 2020 年的 OnePlus Nord 上,默认 8 专家模式运行代码任务约 7.7-8.8 tokens/s,4 专家快速模式约 10.7-11.3 tokens/s,占用约 8 GB 内存。\n\n项目提供 C 语言编写的手机端推理引擎,包含投机解码、2-bit 专家量化、热点专家常驻内存等优化。手机端会启动聊天服务,提供 OpenAI 兼容接口,支持图片输入、工具调用、长上下文和思考模式,并可通过 Tailscale 从其他设备访问。\n\nREADME 说明需要约 2019 年之后的 Android 手机、10 GB 以上内存、约 30 GB 可用空间,以及 root 权限。项目还提供 AGENTS.md,让 Claude Code、Codex 等能执行 shell 的编码代理按步骤完成检查设备、root、下载模型、配置和测试。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备一台约 2019 年之后、内存 10 GB 以上、可用空间约 30 GB 的 Android 手机,并准备 root 权限",
+  "在本仓库中打开可执行 shell 的编码代理,例如 Claude Code 或 Codex,连接手机",
+  "对代理说:This is my phone. Get Qwen4 running on it.",
+  "按代理提示完成 root、模型下载和 Tailscale 配置",
+  "完成后访问 http://<your-phone>:8080 使用聊天页面,或使用 http://<your-phone>:8080/v1 的 OpenAI 兼容接口"
+ ],
+ "summary": "这个项目把闲置的 Android 手机变成一台本地运行的私有 AI 服务器,在手机芯片上运行 Qwen4-35B-A3B,不依赖 GPU 或云端,也不需要订阅。它通过 2-bit 专家量化、热点专家常驻内存和投机解码,让 35B 模型在约 8 GB 内存的手机上以每秒数个 token 的速度工作。手机端提供 OpenAI 兼容接口,支持图片、工具调用和长上下文,并可用 Tailscale 从其他设备访问。适合愿意 root 手机、希望自托管模型并远程使用的开发者。",
+ "tagline": "把闲置 Android 手机变成可远程访问的私有 AI 服务器"
+}

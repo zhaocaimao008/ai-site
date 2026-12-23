@@ -1,0 +1,24 @@
+{
+ "ai_related": false,
+ "audience": "适合需要构建流程图、BPMN 编辑器、节点式应用或实时可视化仪表盘的前端开发者。",
+ "date": "2026-12-23",
+ "features": [
+  "统一数据模型，画布交互可实时更新关联图表",
+  "提供 React、Angular、Vue、Svelte 及原生 JS/TS 集成",
+  "基于 SVG 与 HTML 构建高性能交互式节点和图表",
+  "内置 BPMN 图形库与力导向、层级等多种自动布局",
+  "支持柱状图、桑基图、饼图、环形图等实时图表",
+  "可通过 CSS 完全定制主题，并支持扩展自定义形状与连接器"
+ ],
+ "intro": "VisuallyJs 是一个用于构建交互式节点应用、图表和实时仪表盘的 JavaScript 库。它基于 SVG 绘制高性能图形，并允许在节点内使用 HTML 承载富交互内容，适合制作流程图、BPMN 编辑器、云基础设施图等可视化界面。\n\n该库提供统一的数据模型，画布上的节点移动或连线变化可以即时驱动关联图表更新。它内置 BPMN 图形库、多种自动布局（如力导向、层级布局）以及柱状图、桑基图、饼图等图表类型，并支持通过 CSS 定制主题。\n\nVisuallyJs 为 React、Angular、Vue 3、Svelte 5 以及原生 JavaScript/TypeScript 提供集成包，同时支持自定义连接器、形状、布局和图表类型。需要注意，它是商业软件，商业使用需要授权，非商业用途可免费使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "根据所用框架安装对应包，例如 React：npm install @visuallyjs/browser-ui-react",
+  "Angular：npm install @visuallyjs/browser-ui-angular",
+  "Vue：npm install @visuallyjs/browser-ui-vue",
+  "Svelte：npm install @visuallyjs/browser-ui-svelte",
+  "原生 JS/TS：npm install @visuallyjs/browser-ui，并参考对应框架的 quickstart 文档"
+ ],
+ "summary": "VisuallyJs 面向需要在网页中搭建节点式可视化界面的开发者，可用于流程图、BPMN 编辑器、云基础设施图以及实时仪表盘等场景。它用统一的数据模型把画布与图表连接起来，画布上的操作能即时反映到图表中，并提供 BPMN 图形库、自动布局和多种图表类型。项目为 React、Angular、Vue、Svelte 及原生 JS/TS 提供集成包，商业使用需授权。",
+ "tagline": "基于 SVG 的交互式节点图与实时图表库"
+}
