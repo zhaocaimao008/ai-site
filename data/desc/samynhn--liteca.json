@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在不重新训练模型的前提下降低扩散模型推理显存占用、加速图像或视频生成的开发者与研究者。",
+ "date": "2026-12-24",
+ "features": [
+  "基于 AdaLN 门控低秩结构的特征缓存压缩，可配置 gate_rank 控制缓存内存",
+  "Test-Time Correction（TTC）在全计算步骤拟合缓存权重，改善生成质量",
+  "支持 reuse、taylor、hermite、ema 多种特征预测器",
+  "提供固定、手动和动态缓存调度，可按步骤或块输出决定刷新时机",
+  "AutoRank 与 per_stream 秩预算，可自动选择有效秩",
+  "提供 Diffusers 补丁接口、命令行运行脚本与 ComfyUI 节点"
+ ],
+ "intro": "LiteCa 是一个免训练、即插即用的特征缓存框架，用于加速扩散模型推理。它利用 Adaptive Layer Normalization（AdaLN）门控的低秩时间结构，在每个保留的锚点步骤上只存储一个残差缓存和 K 个门控加权特征缓存；K=0 时退化为残差缓存，增大 K 则更接近模块级缓存，用户可自行权衡缓存内存。\n\n项目还提供 Test-Time Correction（TTC），在宿主调度中已有的全计算步骤上自动拟合各聚合特征缓存的贡献权重，并在后续跳过步骤中应用。README 称在图像与视频实验中，相对模块级缓存可减少 90–99% 的特征缓存内存。\n\n代码以 Python 实现，提供 Diffusers 集成接口、命令行脚本和 ComfyUI 节点，支持 FLUX.1-dev、Qwen-Image-2512、Wan 2.1、HunyuanVideo 1.0 等模型。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "python -m pip install -e '.[diffusers,presets]'",
+  "python run.py --model flux --prompt 'A cute kitten in a cap labeled \"LiteCa\" with a vintage camera around its neck.' --output flux.png",
+  "在 Diffusers 中构造 LiteCaConfig，并用 apply_patch(pipe, config) 包裹推理调用"
+ ],
+ "summary": "LiteCa 面向扩散模型推理中的特征缓存显存开销问题：传统模块级缓存需要保存大量中间特征，而残差缓存虽省内存但近似精度有限。它利用 AdaLN 门控的低秩结构，用残差缓存加少量门控加权缓存来近似完整特征，并允许通过秩参数在内存与质量之间取舍；配合测试时校正，可在已有全计算步骤上拟合权重。适合需要降低显存占用、加速图像或视频扩散生成的场景。",
+ "tagline": "免训练、低内存的扩散模型特征缓存加速框架"
+}

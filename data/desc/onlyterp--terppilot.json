@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上用语音操作应用、并愿意尝试早期开源工具的开发者与普通用户。",
+ "date": "2026-12-24",
+ "features": [
+  "语音控制 Windows 应用：点击真实按钮、切换标签页、填写表单",
+  "在屏幕上画图并讲解，例如画图表、圈出按钮",
+  "把任务交给其他 AI agent，或向它们询问构建失败原因",
+  "支持例程、提醒和“照我做的来”式操作录制",
+  "可接入 Claude、ChatGPT、API key，或本地 Ollama/LM Studio/llama.cpp/vLLM 模型",
+  "发送、发布、购买、安装、删除等操作前先请求确认"
+ ],
+ "intro": "TerpPilot 是一个面向 Windows 的开源语音助手。说出你的需求后，它会在后台回答、点击已打开应用和标签页里的真实按钮、在屏幕上画图讲解，并把任务转交给其他 AI agent 处理，同时不占用你的鼠标。\n\n它支持多种推理后端：Claude 或 ChatGPT 订阅、API key，或通过 Ollama、LM Studio、llama.cpp、vLLM 在本机显卡上运行自己的模型；语音也可以选择本地识别。发送、发布、购买、安装、删除等操作会先征求你的确认。项目提供安装脚本、健康检查和更新/卸载脚本，并附有命令说明、隐私说明与测试记录。\n\n项目仍处于早期阶段，README 中的效果数据来自单台电脑和练习页面，并明确列出了尚不能完成的事情。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 PowerShell 中运行：irm https://raw.githubusercontent.com/OnlyTerp/TerpPilot/main/get.ps1 | iex",
+  "或下载 ZIP 解压后双击 install.cmd",
+  "按安装向导选择运行方式（Claude/ChatGPT 订阅、API key 或本地模型）并完成健康检查",
+  "运行 start.cmd，按 Ctrl+Alt+L 开始说话，再按一次挂断"
+ ],
+ "summary": "TerpPilot 是一个 Windows 开源语音助手，让你用语音操作已打开的应用和标签页，在屏幕上画图讲解，并把任务交给其他 AI agent。它支持 Claude、ChatGPT 或本地模型，敏感操作会先征求确认，适合想用语音处理桌面任务、又关注数据是否离开本机的用户。",
+ "tagline": "Windows 开源语音助手，用语音操作你的电脑应用"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望把 AI 辅助开发方法接入 Java / Spring Boot 项目的开发者，以及需要明确角色分工与验证证据的研发团队。",
+ "date": "2026-12-24",
+ "features": [
+  "20 份 Agent 角色说明，覆盖需求、方案、实现、验证、审查、诊断与交付等职责",
+  "Standards / Tools / Skill / Agent / Workflow / Loop / Graph 分层组装与模板",
+  "可运行的 Spring Boot 批量归档案例，含 14 项测试与负控制对照",
+  "证据采集、SQL 查询审查、结论反证等专项 Skill 与离线案例",
+  "统一 CLI：doctor、choose、run、status、resume，支持跨进程续作"
+ ],
+ "intro": "这是一个面向 Java / Spring Boot 业务开发的 AI 研发框架，用 Agent、Skill 和可接续的工作流组织需求澄清、编码、测试、审查与交付。仓库提供 20 份 Agent 职责说明、原子规则（Standards）、执行工具（Tools）、Skill 以及 Workflow / Loop / Graph 三层组织模板，并附带可运行的 Spring Boot 案例。\n\n框架的组装关系为 Standards 与 Tools 平级，向上依次组合为 Skill、Agent、Workflow、Loop、Graph，由 Brain 负责逐轮路由与接续。README 明确说明这些是方法与调用约定，现有 CLI 不会自动读取 Brain 路由或拦截调用者身份，模板也不会自动变成可运行配置。\n\n仓库还提供统一命令脚本，支持 doctor、choose、run、status、resume，并复用五个白名单案例；运行目录位于仓库外。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认环境：JDK 17+ 与 Maven 3（运行 Spring Boot 案例）",
+  "运行案例：按 examples/design-to-spring/README.md 执行批量归档示例",
+  "检查环境：python3 -B scripts/workflow.py doctor",
+  "选择目标：python3 -B scripts/workflow.py choose --goal challenge",
+  "查看 agents/README.md 与 brain/README.md，按需选用角色或工作流"
+ ],
+ "summary": "这个项目把 AI 辅助开发拆成可复用的角色、规则与流程，面向 Java / Spring Boot 业务开发，覆盖需求澄清、方案设计、编码实现、测试验证、代码审查到交付的多个阶段。它提供 20 个 Agent 职责说明、分层组织模板和可运行的 Spring Boot 案例，适合希望把 AI 研发方法接入已有工程、并保留验证证据的团队参考。",
+ "tagline": "面向 Java/Spring Boot 业务开发的 AI 研发工作流框架"
+}

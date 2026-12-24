@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本机处理语音内容、重视隐私与数据不出设备的创作者、配音和有声书制作者，以及需要自建 TTS/STT 接口的开发者。",
+ "date": "2026-12-24",
+ "features": [
+  "文本转语音：支持长文本分块合成、语速与停顿调节，以及 19 种表达标签",
+  "零样本声音克隆：可从文件、麦克风或系统音频回环采集参考音频",
+  "音色设计：用文本描述生成角色音色，并试听、锁定参考样本",
+  "长音频转写与字幕：本地 Whisper 转写，支持导出 SRT、WebVTT、JSON",
+  "视频配音：按 SRT 时间轴同步配音，可导出 MP4 或配音音轨",
+  "多说话人对话与分章节 M4B 有声书制作"
+ ],
+ "intro": "Voice Studio Pro Max 是一个本地优先的开源语音工作台，定位为 ElevenLabs 的替代方案。它基于 Tauri v2 + Rust 桌面壳与 React 19 界面，内置 Rust 编排引擎和原生 worker，并可用 uv 隔离管理 Python 环境，在 Apple Silicon、NVIDIA、AMD 及现代 CPU 上本地运行 Hugging Face 上的 TTS/STT 模型。\n\n功能覆盖文本转语音、零样本声音克隆、文本描述生成音色、长音频转写与字幕导出、按 SRT 时间轴同步的视频配音，以及多说话人对话和分章节 M4B 有声书制作。项目还提供 OpenAI 兼容的 REST API 与 MCP 服务，便于接入其他应用或 AI Agent。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Voice Studio Pro Max 面向不想把录音、脚本和视频上传云端、也不愿受订阅和字数限制的用户，把文本转语音、声音克隆、音色设计、长音频转写、视频配音和有声书制作集中到一个本地桌面应用里。它支持在本机运行 Hugging Face 语音模型，并提供 OpenAI 兼容 API 与 MCP 服务，方便接入自有工具或 AI Agent。",
+ "tagline": "本地优先的开源语音工作室，支持克隆、配音与转写"
+}

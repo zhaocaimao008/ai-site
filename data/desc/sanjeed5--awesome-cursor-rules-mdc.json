@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望为多个技术库批量准备 Cursor 规则、并愿意配置 Exa 与 LLM API Key 的开发者。",
+ "date": "2026-12-24",
+ "features": [
+  "从 rules.json 批量生成库对应的 MDC 规则文件",
+  "使用 Exa 语义搜索收集最佳实践，再由 LLM 生成结构化内容",
+  "支持并行处理、进度追踪与中断后续跑",
+  "默认只处理上次失败的库，可指定标签、单个库或全量重生成",
+  "通过 config.yaml 调整速率限制、输出目录与模型选择"
+ ],
+ "intro": "这是一个社区驱动的工具，用于从结构化的 JSON 文件批量生成 Cursor 的 MDC 规则文件。脚本读取 rules.json 中的库信息，借助 Exa 做语义搜索收集最佳实践，再调用 LLM（Gemini、OpenAI 或 Anthropic）生成结构化的规则内容。\n\n项目支持并行处理、进度追踪与断点续跑，默认只重试上次失败的库，也可以通过命令行参数按标签、指定库或全量重新生成。新增库只需在 rules.json 中追加条目后重新运行脚本。\n\n需要说明的是，该项目与 Cursor 官方无关联，属于社区自发项目。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/sanjeed5/awesome-cursor-rules-mdc.git && cd awesome-cursor-rules-mdc",
+  "uv sync",
+  "在项目根目录创建 .env 文件，填入 EXA_API_KEY 以及 GEMINI_API_KEY（或 OPENAI_API_KEY、ANTHROPIC_API_KEY）",
+  "uv run src/generate_mdc_files.py",
+  "如需全量重新生成：uv run src/generate_mdc_files.py --regenerate-all"
+ ],
+ "summary": "这个项目面向使用 Cursor 的开发者，解决为各类技术库编写规则文件费时的问题。它读取 rules.json 中的库列表，先用 Exa 做语义搜索收集实践资料，再交给 LLM 生成 MDC 规则文件，并支持并行、断点续跑和按标签或单个库筛选。适合想批量维护 Cursor 规则、且能提供 Exa 与 LLM API Key 的用户。",
+ "tagline": "用 Exa 搜索与 LLM 自动生成 Cursor MDC 规则文件"
+}

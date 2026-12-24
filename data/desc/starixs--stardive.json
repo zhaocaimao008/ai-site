@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望用中文语音操作电脑的 macOS 和 Windows 用户，以及想研究或二次开发桌面 GUI Agent 的开发者。",
+ "date": "2026-12-24",
+ "features": [
+  "中文语音或文字指令控制桌面，支持连续语音与随时打断",
+  "指导、预演、后台、前台四种操作模式，可先看标注再决定是否授权执行",
+  "接入豆包 Seed 进行屏幕理解与操作规划，可选 Qwen3-ASR 等本机语音转写",
+  "支持 macOS 与 Windows，另有 Linux 命令行预览版",
+  "提供 MCP 服务，可被其他 Agent 调用",
+  "任务记录可搜索、复制结果并核对已批准的操作"
+ ],
+ "intro": "StarDive 是一个面向 macOS 和 Windows 的中文语音桌面助手，基于 Freefall 独立开发，针对中文语音识别、屏幕理解和桌面操作做了优化。你可以用语音或文字让它指出按钮、预演操作步骤，也可以在授权后让它实际点击和输入。\n\n官方发行版通过锐识调用字节跳动豆包 Seed 模型理解共享画面并规划操作；想把录音留在本机，可选用阿里通义千问 Qwen3-ASR 转写语音。自行从源码打包时，也可以使用自己的 API Key 或本机 Ollama，无需登录锐识。\n\n项目提供指导、预演、后台、前台四种工作模式，并支持通过 MCP 接入其他 Agent。源码公开，新增部分限非商用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/starixs/StarDive.git",
+  "cd StarDive",
+  "make app-adhoc",
+  "make open",
+  "在首次设置中选择「自有密钥 / 本地模型」或登录锐识账号，并限定共享的应用范围"
+ ],
+ "summary": "StarDive 让你用中文语音或文字指挥电脑：先让它指出按钮、预演步骤，确认后再授权它点击和输入。它针对中文语音识别和屏幕理解做了优化，支持 macOS 与 Windows，并提供指导、预演、后台、前台四种模式，适合想用语音完成日常桌面操作、又希望保留控制权的用户。",
+ "tagline": "用中文语音控制 Mac 和 Windows 的桌面 AI 助手"
+}

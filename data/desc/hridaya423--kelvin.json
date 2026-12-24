@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 KiCad 做 PCB 设计的硬件工程师，以及希望在终端中让 AI agent 辅助编辑和检查电路板项目的开发者。",
+ "date": "2026-12-24",
+ "features": [
+  "直接读写 KiCad 10 项目文件，兼容快捷键、配色与元件库",
+  "原理图、PCB、Gerber、3D 等六种视图同窗口切换与分屏",
+  "支持差分对布线、长度调节、铺铜、SPICE 仿真与设计规则检查",
+  "内置插件：LCSC 器件导入、过孔缝合、拼板、Blender 导出",
+  "提供本地 MCP 服务器，供 Claude Code、Codex 等 agent 操作项目",
+  "支持从 Altium、Eagle、EasyEDA 等多种格式导入设计"
+ ],
+ "intro": "Kelvin 是一个用 Rust 编写的开源 PCB 设计编辑器，可直接打开和保存 KiCad 10 项目文件。它把原理图、PCB、Gerber、3D 等六种视图放在同一个窗口中，支持在原理图里选中器件后切换到板图定位同一元件，也支持分屏边布线边查看 3D 装配效果。\n\n除基础编辑外，Kelvin 提供差分对布线、长度调节、铺铜、SPICE 仿真、设计规则检查、Gerber 预览和交互式装配清单，并可通过内置插件导入 LCSC 器件、做接地过孔缝合、拼板或在 Blender 中打开板子。它还支持从 Altium、Eagle、EasyEDA 等格式导入设计。\n\n项目内置本地 MCP 服务器，可让 Claude Code、Codex 等 AI agent 在终端中编辑项目、运行检查并渲染结果；在 Review 模式下，每项改动需人工确认后才会应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台的 Kelvin 0.2.3 beta 安装包并安装",
+  "macOS 将应用拖入 Applications；Windows 解压后运行 Kelvin.exe；Linux 解压后运行 Kelvin/kelvin",
+  "打开 Demo projects 中的 pic_programmer 示例项目体验原理图与 PCB 联动",
+  "在 macOS 上运行 /Applications/Kelvin.app/Contents/MacOS/kelvin ax setup --install claude-code 连接 Claude Code 的 MCP 服务",
+  "用 kelvin version 确认 CLI 版本为 0.2.3"
+ ],
+ "summary": "Kelvin 是一个用 Rust 编写的开源 PCB 设计编辑器，可直接打开和保存 KiCad 10 项目，把原理图、PCB、Gerber 和 3D 等视图整合在一个窗口中。它提供布线、仿真、设计规则检查、装配清单等功能，并内置 MCP 服务器，让 AI agent 能在终端中编辑项目、运行检查并渲染结果，适合硬件工程师和希望用 agent 辅助电路板设计的开发者。",
+ "tagline": "用 Rust 编写的开源 KiCad 10 PCB 设计工具，内置 MCP 服务器"
+}

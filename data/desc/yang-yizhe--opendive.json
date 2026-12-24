@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Apple Silicon Mac、希望通过语音操作桌面并愿意自行配置模型 API 的开发者与进阶用户。",
+ "date": "2026-12-24",
+ "features": [
+  "本地四层语音链路：AEC、LocalVQE、Silero VAD 与 Paraformer-large-zh 流式识别",
+  "Smart Turn v3.2 CoreML 语义断句，短停顿不会提前截断说话",
+  "本地快速路径处理打开应用、滚动、翻页、音量与停止词等高频操作",
+  "云端 CUA 结合辅助功能树与 Set-of-Mark 截图执行跨应用桌面任务",
+  "幂等锁、动作后等待窗口、过期动作失效与步数限制等执行保护",
+  "BYOK 接入 DeepSeek、OpenRouter 或 OpenAI 兼容端点，密钥存于 Keychain"
+ ],
+ "intro": "OpenDive 是一个用 Swift 6 编写的 macOS 桌面 AI 操作工具，用户通过语音下达指令，由本地语音链路完成识别与断句，再驱动桌面执行操作。项目强调不依赖 Python、Node.js、Electron 或本地 WebSocket 服务，安装包面向 Apple Silicon 的 macOS 14+。\n\n语音部分在设备端运行：麦克风音频经 VoiceProcessingIO AEC、LocalVQE、Silero VAD 与 Paraformer-large-zh（CoreML INT8 ANE）流式识别，Smart Turn v3.2 CoreML 判断一句话是否说完。识别出的指令先走本地快速路径处理打开应用、滚动、翻页、音量等操作，未命中时再交给云端 CUA 模型，结合辅助功能树和 Set-of-Mark 截图执行点击、输入、快捷键等跨应用任务。\n\n模型接入采用 BYOK，支持 DeepSeek Official、OpenRouter 或任意 OpenAI 兼容端点，API Key 存放在 macOS Keychain。执行侧带有幂等锁、动作后等待窗口、过期动作失效和步数限制等保护措施，界面通过刘海/灵动岛区域和字幕面板显示状态，不抢占当前应用焦点。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 页面下载 Apple Silicon 安装包（.pkg 或 .zip），当前版本为 v0.2.0",
+  "安装并启动 OpenDive，在设置中配置 DeepSeek Official、OpenRouter 或其他 OpenAI 兼容端点的 API Key",
+  "授予应用所需的 macOS 权限后，通过语音下达指令；如需语音回复可在设置中开启 TTS"
+ ],
+ "summary": "OpenDive 是一个面向 macOS 的原生语音桌面操作工具，用 Swift 6 实现，不依赖 Python 或 Electron。它在本地完成语音识别和断句，把打开应用、滚动、音量等常见操作交给本地快速路径，复杂任务再交给云端模型结合辅助功能树与截图执行。适合希望用语音控制 Mac、并愿意自行配置模型 API 的用户。",
+ "tagline": "原生 Swift 6 的 macOS 语音桌面操作助手"
+}

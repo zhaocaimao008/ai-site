@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 macOS 上用语音操作电脑、并愿意自行配置 AI 后端的开发者与普通用户。",
+ "date": "2026-12-24",
+ "features": [
+  "按住右 Option 键说话，AI 执行点击、输入和滚动",
+  "通过 macOS Accessibility 读取控件名称，按需请求截图",
+  "支持 Claude 计划、ChatGPT 计划、本地模型和 API key 多种后端",
+  "语音识别默认在本机完成，可选接入外部语音模型",
+  "提供 Support/install 安装脚本与自动更新",
+  "支持菜单栏常驻模式，并提供早期 Windows 版本"
+ ],
+ "intro": "OsmoDive 是一个面向 macOS 的语音控制 computer-use agent。按住右 Option 键（或自定义快捷键）说出需求，松开后 AI 会替你点击、输入和滚动；也可以开启免提模式直接说话。它通过 macOS Accessibility 读取按钮、输入框和列表项的名称，必要时才请求截图，简单指令甚至不调用 AI。\n\nAI 后端可选用已有的 Claude 计划、ChatGPT 计划、本地模型（Ollama、LM Studio）或 API key。语音识别默认留在本机，只有自行接入 Google、ElevenLabs 或 OpenAI 的语音模型时才会上传。项目提供安装脚本、自动更新和菜单栏常驻模式，并附带早期 Windows 版本。\n\nREADME 明确说明这是早期版本，可能出错，网页文字也可能误导 AI，建议在信任前保持“Ask before risky steps”开启。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在项目目录中运行 Support/install 完成安装",
+  "按 macOS 提示授予 Accessibility、麦克风与语音识别权限",
+  "在 OsmoDive 窗口的 AI Model 中选择并配置 Claude、ChatGPT、本地模型或 API key",
+  "Apple silicon 上可在首页点击 Set Up 安装 Parakeet 语音识别（约 2.5 GB）",
+  "按住右 Option 键说出指令，松开后由 AI 执行操作"
+ ],
+ "summary": "OsmoDive 让 macOS 用户通过语音指挥电脑：按住快捷键说出需求，AI 会代为点击、输入和滚动，也可开启免提模式。它优先读取系统控件名称，必要时才看截图，简单指令不调用 AI。后端可接 Claude、ChatGPT、本地模型或 API key，语音默认留在本机。适合想用语音完成桌面操作、又希望自选 AI 服务的用户，但项目仍处早期，需谨慎授权。",
+ "tagline": "macOS 语音控制电脑操作的开源 AI 代理"
+}

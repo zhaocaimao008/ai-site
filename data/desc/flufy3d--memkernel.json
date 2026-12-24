@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合需要长期记忆的 AI Agent、聊天与编码助手开发者，以及希望降低长对话 Token 成本的工程团队。",
+ "date": "2026-12-24",
+ "features": [
+  "固定字节记忆存储，默认 128 KB，可配置 32 KB 至 4 MB",
+  "每轮只注入约 1.2–1.6K Token 的相关记忆，而非完整历史",
+  "信任隔离：用户规则不会被工具或助手输出覆盖",
+  "纯 C++ 核心，无需数据库和 PyTorch，支持 Windows/Linux/macOS",
+  "兼容 DeepSeek、OpenAI 兼容 API、llama.cpp 与 vLLM",
+  "提供 DeepSeek Harness 插件，为每个项目提供长期记忆"
+ ],
+ "intro": "MemKernel 是一个用 C++ 实现的 AI Agent 长期记忆内核。它不把整段聊天历史反复塞进上下文，而是维护一个固定大小的记忆存储（默认 128 KB，可配置 32 KB 到 4 MB），每轮只读取与当前问题相关的内容。项目称在 100 道长记忆问题上，DeepSeek 的答案正确数与完整历史相同，而平均输入 Token 从 108,106 降到 1,567。\n\n它针对长对话中的几个问题：历史越长每轮成本越高、摘要压缩会丢失端口和路径等精确事实、新会话需要重新说明偏好、旧决策会干扰当前判断。实现上采用固定字节分区、语义分页和信任隔离（用户规则不会被工具输出覆盖），不依赖数据库和 PyTorch，支持 Windows、Linux、macOS 与 CPU/GPU，可对接 DeepSeek、OpenAI 兼容 API、llama.cpp 和 vLLM。\n\nREADME 也说明：128 KB 仅指记忆存储，embedding 与 reranker 模型需单独运行；写入记忆会额外调用模型；基准数据来自作者自己的测试。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行 `memkernel serve` 启动服务",
+  "在 DeepSeek Harness 中安装 `integrations/dsh` 插件，为项目启用长期记忆",
+  "按 `docs/dsh.md` 查看配置方式与数据外发说明"
+ ],
+ "summary": "MemKernel 解决的是 AI 长对话中历史越长越贵、摘要压缩丢失细节的问题。它用固定大小的记忆库替代反复读取完整聊天记录，每轮只取与问题相关的内容，适合长期运行的聊天助手和编码 Agent。项目以 C++ 实现，不依赖数据库和 PyTorch，可接入 DeepSeek、OpenAI 兼容接口及 llama.cpp 等推理后端。",
+ "tagline": "用固定字节记忆库替代长上下文，降低 AI 输入 Token"
+}
