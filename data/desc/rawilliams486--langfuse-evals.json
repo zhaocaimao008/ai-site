@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "想了解 Langfuse Evals 实际使用流程的 LLM 应用开发者、ML 平台工程师，以及需要做 prompt 版本与数据集对比评估的团队。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 Langfuse Evals 的日常评估工作流",
+  "覆盖数据集创建、JSONL 导入与 prompt 版本关联",
+  "说明 Experiments 视图中的运行对比与 trace 查看",
+  "介绍 Score Configs 中评分细则的检查与调整",
+  "提供对比 CSV 导出与结果交接的做法",
+  "附有若干关于评分、数据集规模和 prompt 版本管理的经验观点"
+ ],
+ "intro": "这个仓库是一个面向 Windows 10/11 的 Langfuse Evals 参考页面，内容以一位使用 Langfuse Evals 约一年的 ML 平台工程师的访谈形式呈现，围绕 LLM 评估的日常工作流展开。\n\n访谈覆盖了从创建数据集、导入 JSONL、关联 prompt 版本、设置评分标准，到在 Experiments 视图中对比两次运行、查看 trace、检查 Score Configs 中的评分细则，以及导出对比 CSV 交接结果等环节。页面还给出了一些经验性观点，例如给每个 prompt 打版本标签、数据集规模不必过大、LLM-as-a-judge 保持默认设置等。\n\n需要说明的是，README 中明确声明该页面是独立撰写的参考内容，与 Langfuse 项目及其维护者没有关联，也未获其认可。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个以访谈形式介绍 Langfuse Evals 使用方式的参考页面，内容围绕一位 ML 平台工程师的日常评估流程展开：创建数据集、关联 prompt 版本、设置评分标准，再在 Experiments 中对比运行结果并查看 trace。适合想了解 LLM 评估工作流和评分细则管理的开发者参考，页面本身并非 Langfuse 官方内容。",
+ "tagline": "Langfuse Evals 的 Windows 参考页与使用访谈"
+}

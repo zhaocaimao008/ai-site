@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在文本和图片上构建搜索能力的机器学习工程师，以及希望了解 Marqo 实际使用流程的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "支持文本与图片的多模态索引和检索",
+  "提供关键词与 embedding 结合的混合搜索",
+  "可通过 tensor_fields 指定参与向量化的字段",
+  "支持 TENSOR、LEXICAL、HYBRID 多种搜索方式",
+  "支持本地运行与 Marqo Cloud 部署"
+ ],
+ "intro": "Marqo 是一个开源张量搜索引擎，支持向量检索与多模态检索，可对文本和图片建立索引，并提供关键词与 embedding 结合的混合搜索。项目以 Rust 编写，README 中展示了在 Windows 10/11 上使用 Marqo 的参考页面。\n\nREADME 以一位计算机视觉工程师的使用经验为主线，介绍了从创建索引、设置 tensor_fields 与 modelProperties，到批量写入文档、调整 search 的 hybridParameters 和 alpha 值，以及对比 TENSOR、LEXICAL、HYBRID 三种搜索方式的工作流程。文中还提到本地运行适合排查问题，需要共享时可迁移到 Marqo Cloud。\n\n需要注意的是，这份 README 主要是经验访谈形式的参考内容，并未给出完整的安装命令或部署步骤，具体用法应以官方文档为准。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Marqo 是一个开源张量搜索引擎，用于文本和图片的向量检索与混合搜索。它适合需要让用户用一句话或一张图搜索商品目录等场景，也适合希望把关键词匹配与 embedding 排序结合起来的检索应用。README 以工程师访谈形式介绍了创建索引、写入文档、调节混合搜索参数等日常流程，但未提供完整安装步骤。",
+ "tagline": "面向文本与图像的多模态张量搜索引擎"
+}

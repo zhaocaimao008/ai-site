@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Python 中构建检索或对话助手、需要在本地记录并评估 LLM 调用效果的开发者，尤其是使用 Windows 工作站的 ML 工程师。",
+ "date": "2026-12-25",
+ "features": [
+  "记录 LLM 调用链路，支持 TruSession、TruChain、TruRecorder 等封装方式",
+  "使用 feedback functions 对记录进行打分，包括 relevance、grading、groundedness 等指标",
+  "提供本地 dashboard，用于查看记录和对比不同运行结果",
+  "支持导出应用记录或将 TruSession 数据序列化，便于分享评审",
+  "面向 Windows 10/11 本地工作流，README 提供参考页面入口"
+ ],
+ "intro": "Trulens 是一个用于 Python 应用的 LLM 可观测性与评估库，主要面向在 Windows 10/11 本地环境工作的开发者。它通过记录 LLM 调用链路，并用 feedback functions 对结果打分，帮助使用者查看模型在具体任务中的表现。\n\nREADME 以一位 ML 工程师的日常工作为例，介绍了典型用法：用 TruSession、TruChain 或 TruRecorder 包裹应用入口，运行一批 prompt，然后在本地 dashboard 中查看记录，重点检查 relevance、grading、groundedness 等得分较低的样本。稳定后可以导出记录或把 TruSession 数据序列化，便于团队评审。\n\n项目页面还给出了一些使用建议，例如从少量可信的 feedback function 开始、每天查看 dashboard、优先关注 groundedness，以及先精简 trace 深度再阅读记录。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目参考页面：https://kofingo6701.github.io/trulens/",
+  "用 TruSession 和 TruChain 包裹应用入口，或先用 TruRecorder 包裹正在调试的 chain",
+  "从 trulens_eval 的 feedback library 中选择两三个 feedback functions 并附加到运行中",
+  "运行一批 prompt，在本地 dashboard 查看记录与 feedback 得分",
+  "稳定后从 dashboard 导出记录，或将 TruSession 数据序列化到文件"
+ ],
+ "summary": "Trulens 面向在 Python 中开发检索或对话助手的场景，帮助记录 LLM 调用链路，并用 feedback functions 为结果打分。它适合在 Windows 本地工作站上反复调试 prompt 和检索器：先包裹应用入口跑一批请求，再在 dashboard 中查看低分记录，对比不同运行，最后导出结果用于评审。",
+ "tagline": "面向 Python 应用的 LLM 可观测性与评估工具"
+}

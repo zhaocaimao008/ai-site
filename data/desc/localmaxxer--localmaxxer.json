@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想在普通消费级显卡上离线使用大模型、并希望模型能直接操作本机应用的开发者和普通用户。",
+ "date": "2026-12-25",
+ "features": [
+  "在 8 GB 显存 GPU 上本地运行 Qwen 4，支持 NVIDIA 和 AMD 显卡",
+  "Rust 引擎，提供 Windows 与 Linux 安装包及终端一键安装脚本",
+  "PC Maxxer：通过无障碍层读取窗口控件，让模型操作本机应用，支持文字与语音",
+  "敏感操作前确认，可随时按 Esc 或点击 Stop 中止",
+  "视频生成：模型编写动画程序，由引擎渲染并合成音效",
+  "可选加密聊天，完全离线运行"
+ ],
+ "intro": "LocalMaxxer 是一个用 Rust 编写的本地大模型运行工具，目标是在常见消费级显卡上离线运行 Qwen 4（35B-A3B）。README 给出的数据是：在 8 GB 显存的 RTX 3050 上，输出约 70 tok/s、prompt prefill 约 240 tok/s，显存更大时速度更高。项目提供 Windows 和 Linux 安装包，支持 NVIDIA 与 AMD 显卡，最低要求 4 GB 显存、8 GB 内存和 AVX2 CPU。\n\n除聊天外，它还包含 PC Maxxer 功能：通过系统无障碍层读取当前窗口的控件列表，由模型决定下一步操作，再由引擎用原生鼠标键盘输入执行，不依赖截图和视觉模型；支持文字和语音两种方式，执行删除、发送、安装等操作前会先询问，按 Esc 可随时停止。README 还提到视频生成和图像生成，其中视频由模型编写动画代码、引擎逐帧渲染。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows：下载 LocalMaxxer-Win64-Setup.exe，打开后选择文件夹并点击 Install",
+  "Linux：下载后在终端运行 sh LocalMaxxer-linux-x64.run",
+  "或使用终端一键安装：Windows PowerShell 运行 irm https://github.com/LocalMaxxer/LocalMaxxer/raw/main/install.ps1 | iex",
+  "Linux 终端运行 curl -fsSL https://github.com/LocalMaxxer/LocalMaxxer/raw/main/install.sh | sh",
+  "macOS 暂无安装包，需按 README 从源码构建"
+ ],
+ "summary": "LocalMaxxer 面向只有 4~8 GB 显存普通显卡的用户，用 Rust 引擎在本地离线运行 Qwen 4，并给出不同显卡上的输出与 prefill 速度参考。除聊天外，它还能通过系统无障碍接口读取窗口控件，让模型直接点击、输入来操作本机应用，并支持语音交互。适合希望数据不出本机、又不想依赖云端服务的场景。",
+ "tagline": "在 8 GB 显卡上本地运行 Qwen 4 的 Rust 推理引擎"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Windows 上快速整理开放网络信息并输出带引用简报的分析、销售或研究岗位人员。",
+ "date": "2026-12-25",
+ "features": [
+  "多步网络搜索并汇总为研究报告",
+  "报告附带引用面板与 References 来源列表",
+  "Source Trace 视图可剔除弱来源或重复来源",
+  "Task Queue 支持追加子问题并重跑指定分支",
+  "支持导出 Markdown 与 PDF",
+  "可设置引用格式与默认搜索深度"
+ ],
+ "intro": "Gpt Researcher 是一个面向 Windows 10/11 的独立桌面应用，用于把开放网络上的问题转化为带引用的研究简报。用户输入问题后，工具会执行多步网络搜索，并在报告中附带引用面板与 References 标签页，便于核对来源链接。\n\nREADME 以一位竞争情报分析师的日常使用为例，介绍了新建 Research Task、设置搜索深度、在 Source Trace 视图中剔除弱来源或重复来源、在 Task Queue 中追加子问题并只重跑受影响分支，以及导出 Markdown 或 PDF 的流程。文中也提到可在 Preferences 中预先设定引用格式与默认搜索深度。\n\n项目仓库语言标注为 Rust，README 未给出源码构建或命令行安装方式，仅提供指向参考页面的下载入口。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的参考页面链接，获取 Windows 10/11 版本",
+  "在 Preferences 中设置引用格式与默认搜索深度",
+  "新建 Research Task，粘贴问题并选择搜索深度",
+  "运行后查看 Source Trace，剔除弱来源或重复来源",
+  "在 Citation Footnotes 模式下导出 Markdown 或 PDF"
+ ],
+ "summary": "Gpt Researcher 是一款 Windows 桌面研究工具，针对需要把开放网络问题整理成可核查简报的场景。它执行多步网络搜索，生成带引用面板和来源列表的报告，并允许在 Source Trace 中剔除弱来源、在 Task Queue 中追加子问题后只重跑相关分支，最后导出 Markdown 或 PDF。",
+ "tagline": "Windows 桌面端 AI 研究助手，多步搜索并生成带引用的报告"
+}

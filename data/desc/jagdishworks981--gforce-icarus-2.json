@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "想了解 Gforce Icarus 2 工作流的声音设计师和电子音乐制作人，尤其是 Windows 平台用户。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 Gforce Icarus 2 的日常音色设计流程",
+  "说明 mod matrix、双振荡器与 analog-style filter 的配合思路",
+  "给出预设导出与渲染测试的注意事项",
+  "列出作者对预设、混响、振荡器同步等主题的看法",
+  "提供面向初学者的上手建议"
+ ],
+ "intro": "这个仓库是一份关于 Gforce Icarus 2 复音合成器插件的独立参考页面，面向 Windows 10/11 用户。README 以一位自由声音设计师的使用访谈为主线，介绍日常如何从空白实例开始搭建音色：先布置 mod matrix 的调制路由，再设计振荡器与滤波器的原始声音，最后整理调制范围并导出预设。\n\n内容还包括作者对预设、mod matrix、sub oscillator、reverb、osc sync 等主题的个人看法，以及给初学者的建议，例如把每条调制路由的深度设小、及时保存预设、保留一个实验用预设。页面明确声明与厂商无关，行为可能因插件版本和宿主软件而异。\n\n仓库本身没有提供插件源码或安装包，主要作为文字参考与经验分享。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份关于 Gforce Icarus 2 复音合成器插件的独立参考页，通过一位声音设计师的访谈，讲述在 Windows 上如何从空白实例开始搭建音色、布置 mod matrix 调制路由、整理并导出预设。适合想了解该插件实际工作流程和调制思路的电子音乐制作人阅读，页面也声明与厂商无关。",
+ "tagline": "Gforce Icarus 2 合成器插件的 Windows 使用参考页"
+}

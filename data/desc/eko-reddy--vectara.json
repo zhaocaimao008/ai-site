@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合正在构建 RAG 检索问答应用的后端开发者，以及需要核查回答引用来源的团队。",
+ "date": "2026-12-25",
+ "features": [
+  "文档索引与带引用的 grounded 回答 API",
+  "按 corpus 创建与限定 API key 的访问方式",
+  "Query 端点支持调整 reranker 与 lambda 参数",
+  "控制台提供查询日志、检索摘要与 retrieval debug 视图",
+  "可导出查询结果 JSON 并附引用列表用于评审",
+  "建议在索引前确定 metadata schema 以支持后续过滤"
+ ],
+ "intro": "Vectara 是一个面向 RAG 应用开发者的 API 平台：索引文档后，通过 API 返回有依据、带引用的回答。项目描述强调 grounded answers with citations，即回答附带可核查的引用来源。\n\n本仓库是一份面向 Windows 10/11 的参考页面，内容以一位使用 Vectara 两年多的后端工程师的问答形式呈现，涉及在控制台创建 corpus、按 corpus 限定 API key、上传样本并读取返回的 document ID、通过 Query 端点调整 reranker 与 lambda 参数、对比引用结果，以及导出查询结果为 JSON 等日常工作流程。\n\n页面还给出若干经验性建议：分块保持默认、尽早学习 reranking、重视 filters、在索引前确定 metadata schema，并提醒摘要内容需要自行核对。页面声明为独立撰写，与厂商无关。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Vectara 控制台为文档集合创建一个 corpus",
+  "创建仅作用于该 corpus 的 API key",
+  "先上传小样本，读取返回的 document ID",
+  "在索引前确定 metadata schema",
+  "通过 Query 端点运行查询并对比返回的引用结果"
+ ],
+ "summary": "这个项目围绕 Vectara 的 RAG 问答 API 展开，说明如何索引文档并返回带引用的回答。内容以工程师日常使用视角，介绍创建 corpus、限定 API key、上传样本、调整 reranker 与 lambda 参数、对比引用结果以及导出查询结果的做法，适合需要构建可核查检索问答系统的开发者参考。",
+ "tagline": "面向 RAG 应用的文档索引与带引用回答 API 平台"
+}

@@ -1,0 +1,16 @@
+{
+ "ai_related": true,
+ "audience": "适合想了解 LangChain 实际使用体验、尤其是 Windows 用户快速浏览相关话题的读者；不适合作为安装或 API 参考文档。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 LangChain 的日常使用流程",
+  "覆盖 chains、agents、retrieval、memory 等主题",
+  "给出 prompt template、tracing 等实践上的个人建议",
+  "明确标注为独立非官方内容，并提示以官方文档为准"
+ ],
+ "intro": "这是一个面向 Windows 10/11 用户的 LangChain 参考页面，内容以一位独立 AI 顾问的访谈形式呈现，讨论日常使用 LangChain 搭建检索、agent、memory 和 prompt template 的工作方式。\n\n页面围绕几个问题展开：如何从一个小脚本起步、调试上下文时关注什么、如何交付项目，以及作者对 agents、retrieval、memory、prompt templates 和 tracing 的个人看法。页面明确说明自己是独立、非官方的整理，与 LangChain 项目方无关。\n\n需要注意，README 中并未提供安装命令或可运行代码，页面上的“Start the Installer”按钮指向的是该参考页面本身，而不是软件下载。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个页面以访谈形式记录一位 AI 顾问使用 LangChain 的日常工作：从单个 prompt template 和检索调用起步，逐步拆分出 chains，调试时关注检索结果、token 数量和 tracing 输出，最后冻结模板并交付。它适合想了解 LangChain 实际使用节奏和常见坑的读者，但页面本身是独立整理，不含安装步骤或可运行代码，实际开发仍需参考官方文档。",
+ "tagline": "面向 Windows 10/11 的 LangChain 参考页面"
+}

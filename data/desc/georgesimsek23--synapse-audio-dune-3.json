@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Dune 3 实际使用流程的电子音乐制作人和声音设计师，也适合作为入门前的参考阅读。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍 Dune 3 的 wavetable 与 subtractive 合成器定位",
+  "记录从 init patch 开始的音色设计流程",
+  "说明 modulation matrix、unison 与 LFO 的常见用法",
+  "列出关于 unison、wavetable、preset 等主题的个人观点",
+  "提供指向参考页面的下载按钮链接"
+ ],
+ "intro": "这个仓库是一个面向 Windows 10/11 的 Synapse Audio Dune 3 参考页面，内容以一位使用该插件约四年的声音设计师访谈为主，讨论日常音色设计流程。\n\n访谈涉及从 init patch 起步、在 oscillator 页切换 wavetable、调整 pulse width 与 phase、通过 modulation matrix 将包络路由到 filter cutoff 和 unison detune、用 LFO 调制 wavetable position，以及交付前检查 filter mix 等做法。页面还给出若干个人观点，例如 unison 值得尽早学习、每个 patch 的 wavetable 最好控制在两个、preset 只是起点。\n\nREADME 说明 Dune 3 是 Synapse Audio 的产品，文中提到的功能名称和菜单标签可能随版本变化。仓库本身没有提供插件安装包或可运行代码。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个围绕 Synapse Audio Dune 3 的参考页面，以访谈形式记录一位声音设计师的日常工作流：从 init patch 起步，在 oscillator 页调整 wavetable、pulse width 和 phase，用 modulation matrix 和 LFO 做调制，并在交付前检查 filter mix。适合想了解该插件实际使用方式的人阅读，页面本身不提供插件或可运行代码。",
+ "tagline": "Synapse Audio Dune 3 合成器插件的参考页面"
+}

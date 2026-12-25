@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Korg SDD-3000 延迟插件在 Windows 上实际使用思路的吉他手与混音工程师,以及寻找相关参考资料的读者。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 SDD-3000 在吉他、合成器铺底和人声上的实际用法",
+  "说明 Preamp 面板的 tap 设定延迟时间与 Input Gain 调节思路",
+  "讨论 Modulation Depth 与 Rate 对重复声抖动的影响",
+  "提供打印前检查干声对齐、实时 bounce 尾音等工作流建议",
+  "列出预放大增益、BBD 模式、调制深度等话题的简短观点"
+ ],
+ "intro": "这个仓库是一个关于 Universal Audio Korg SDD-3000 Digital Delay 的独立参考页面,主要面向 Windows 10/11 用户。README 以一位使用该插件约四年的吉他手兼混音工程师的访谈形式,介绍它在实际工作中的用法:把插件放在 send 上,用 Preamp 面板的 tap 设定延迟时间,调节 Input Gain 让重复声开始轻微失真,再通过 Modulation Depth 和 Rate 控制重复声的抖动。\n\n页面还讨论了预放大增益、BBD 模式、调制深度、长延迟和 tap tempo 等话题,并给出打印前检查干声对齐、实时 bounce 延迟尾音等建议。仓库语言为 Rust,但 README 中未提供安装包、构建命令或代码使用说明。页面声明 Universal Audio 与 Korg 为各自所有者的商标,本页为独立撰写,与两家公司无关联。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个围绕 Universal Audio Korg SDD-3000 Digital Delay 的独立参考页面,以访谈形式记录一位吉他手兼混音工程师的日常用法:在 send 上加载插件,用 tap 设定延迟时间,调节预放大增益让重复声略带失真,再用调制参数控制抖动。内容偏经验分享,适合想了解该延迟插件在 Windows 上如何用于吉他、合成器铺底和人声的读者。",
+ "tagline": "面向 Windows 的 Korg SDD-3000 机架延迟模拟参考页"
+}

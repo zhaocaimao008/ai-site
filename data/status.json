@@ -1,12 +1,10 @@
 {
- "date": "2026-12-24",
- "errors": [
-  "yahorbarkouski/bodylang: JSONDecodeError Extra data: line 1 column 437 (char 436)"
- ],
- "generated": 13,
+ "date": "2026-12-25",
+ "errors": [],
+ "generated": 83,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1453,
+ "repos": 1483,
  "skipped": [],
- "todo": 14
+ "todo": 83
 }

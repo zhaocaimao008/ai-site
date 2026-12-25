@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合准备在 Python 或 TypeScript 项目中接入 Claude API、想先了解基本调用与流式处理方式的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "提供 Python 与 TypeScript 客户端接入 Claude Messages API 的参考说明",
+  "介绍 client.messages.stream 流式响应与事件迭代的用法",
+  "演示用环境变量中的 API key 初始化客户端并发送首条消息",
+  "给出流式、类型、重试、token 计数等方面的实践建议",
+  "提供 Windows 10/11 下的安装入口与参考页面链接"
+ ],
+ "intro": "这个仓库是一个以 Windows 10/11 为目标的 Anthropic SDK 参考页面，内容围绕如何用 Python 和 TypeScript 客户端接入 Claude 的 Messages API 展开。README 以开发者访谈的形式，记录了从初始化客户端、发送第一条消息做冒烟测试，到使用 client.messages.stream 处理流式响应和 tool-use 块的日常流程。\n\n页面还给出了若干实践建议，例如尽早采用流式接口、把类型化响应对象当作 API 契约、在交接时固定 SDK 版本。仓库本身标注为 Reference 类型，并声明与 Anthropic 官方无关联，属于独立整理的内容。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目主页 https://jian-app-90.github.io/anthropic-sdk/ 查看参考页面",
+  "从环境变量读取 API key 并实例化客户端",
+  "调用 messages.create 发送一条消息，确认鉴权与连通性",
+  "改用 client.messages.stream 迭代事件，处理文本增量与 tool-use 块"
+ ],
+ "summary": "这个项目是一份面向 Windows 的 Anthropic SDK 参考页面，内容围绕用 Python 和 TypeScript 客户端调用 Claude Messages API 展开。它通过开发者访谈的形式，说明如何初始化客户端、发送首条消息验证鉴权，以及用流式接口迭代事件并处理 tool-use 块，适合刚接触 Claude API、想先了解基本调用流程和流式写法的开发者参考。",
+ "tagline": "面向 Windows 的 Claude SDK 参考页与安装入口"
+}

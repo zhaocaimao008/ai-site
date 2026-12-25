@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Windows 上编排多智能体 LLM 工作流、自动生成并执行代码的开发者与自动化工程师。",
+ "date": "2026-12-25",
+ "features": [
+  "工作流图编辑器，可视化连接 user proxy、assistant、code executor 等节点",
+  "支持 GroupChat 等智能体对话框架与 speaker selection 规则配置",
+  "CodeExecution 节点可暂停并预览生成的脚本",
+  "图与智能体配置可导出为单个 bundle，并通过 CLI headless 运行",
+  "支持 transcript 日志记录，便于查看智能体对话过程"
+ ],
+ "intro": "Autogen 是一个面向 Windows 10/11 的多智能体 LLM 工作流构建工具，用 Rust 编写。它提供工作流图编辑器，可以拖入 user proxy、assistant、code executor 等节点并连线，在写提示词之前先看清各智能体之间的交接点。\n\n项目支持智能体对话框架、可自定义的工作流图和自动化代码执行。README 中的使用场景提到，可以在 CodeExecution 节点暂停并预览生成的脚本，再决定是否写入文件系统；也可以把图与智能体配置导出为单个 bundle，通过 CLI 以 headless 方式运行，确认脱离编辑器后行为一致。\n\nREADME 还建议尽早开启 transcript 日志、为代码执行配置沙箱执行器，并按任务拆分图文件以便调试。页面声明这是独立撰写的介绍，与 Autogen 维护者无关。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目主页 https://cli-red.github.io/autogen/ 查看参考页面",
+  "在 Windows 10/11 上启动工作流图编辑器",
+  "拖入 user proxy、assistant、code executor 三个节点并连线",
+  "运行图并在 CodeExecution 节点暂停，检查生成的脚本",
+  "导出图与智能体配置为 bundle，用 CLI 以 headless 方式运行验证"
+ ],
+ "summary": "这个项目面向 Windows 10/11，提供多智能体 LLM 工作流构建能力：用图编辑器把 user proxy、assistant、代码执行器等节点连起来，配置对话框架与终止条件，并在执行代码前暂停预览。适合需要编排智能体、自动生成并运行脚本的开发者，也支持导出配置后用 CLI 无界面运行。",
+ "tagline": "面向 Windows 的多智能体 LLM 工作流与代码生成工具"
+}

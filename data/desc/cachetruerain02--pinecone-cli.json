@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要在终端或脚本中管理 Pinecone 索引和记录、维护 RAG 或语义检索数据管道的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "在终端列出、创建和查看 Pinecone 索引（`pc index list`、`pc index create`、`pc index describe`）",
+  "从 JSONL 批量写入记录，并按 ID 获取或删除记录（`pc records upsert`、`pc records fetch`、`pc records delete`）",
+  "用测试向量查询记录（`pc records query`）",
+  "将命名空间导出为 JSONL 文件（`pc records export`）",
+  "通过 `pc config` 为不同环境配置 profile"
+ ],
+ "intro": "Pinecone Cli 是一个用 Rust 编写的命令行客户端，用于在终端中管理 Pinecone 向量数据库的索引和记录。README 以一位检索工程师的日常使用视角介绍它：用 `pc index list` 查看索引，用 `pc index create` 在脚本中固定维度和度量方式创建索引，用 `pc records upsert` 从 JSONL 批量写入记录，再用 `pc records fetch`、`pc records delete` 抽查和清理数据。\n\n收尾时可以用 `pc records export` 把命名空间导出为带日期的 JSONL 文件，并用 `pc index describe` 查看统计信息。README 还提到用 `pc config` 为不同环境设置 profile，避免误操作生产环境。页面声明这是独立整理的内容，与 Pinecone 官方无关联。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "查看当前索引：`pc index list`",
+  "在脚本中创建索引并固定维度与度量：`pc index create`",
+  "从 JSONL 批量写入记录：`pc records upsert`",
+  "用测试向量查询记录：`pc records query`",
+  "导出命名空间：`pc records export`"
+ ],
+ "summary": "这个项目是一个面向 Pinecone 向量数据库的命令行客户端，让开发者不必打开控制台，就能在终端里创建和查看索引、批量写入与删除记录、用测试向量查询，并把命名空间导出为 JSONL 文件。它适合需要反复重建索引、清理数据或维护 RAG 与语义检索管道的场景，也便于把索引配置写成可重复执行的脚本。",
+ "tagline": "在终端管理 Pinecone 向量数据库索引与记录的命令行工具"
+}

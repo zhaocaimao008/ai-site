@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在单张消费级或工作站 NVIDIA GPU 上本地运行大参数稀疏 MoE 模型的开发者与高级用户。",
+ "date": "2026-12-25",
+ "features": [
+  "在单张 NVIDIA GPU 上运行稀疏 MoE 模型，热点专家驻留显存，其余从内存或 NVMe 流式读取",
+  "支持 CUDA 与 Vulkan 后端，提供 Windows 和 Linux 预编译二进制",
+  "安装脚本自动检测后端并校验下载文件的 SHA-256",
+  "`chonk run` 启动器可自动下载模型文件并启动服务，`--preset auto` 按 GPU 选择设置",
+  "支持 Hy4.1-flash、NemoChonk-95B、GLM-5.4、Qwen4-35B-A3B 等标准 GGUF 模型",
+  "支持投机解码草稿模型，如 DFly2.1 与 MTP"
+ ],
+ "intro": "chonk.cpp 是一个面向稀疏 MoE 模型的本地推理引擎，目标是在单张 NVIDIA GPU 上运行标准 GGUF 模型。它把热点专家常驻显存，其余专家从系统内存或 NVMe 流式读取，并同时支持 CUDA 与 Vulkan。\n\n项目提供 Windows 与 Linux 预编译二进制，安装脚本会自动检测 CUDA 或 Vulkan 并校验下载文件的 SHA-256。启动器可从 Hugging Face 下载缺失文件并启动服务，`--preset auto` 会根据 GPU 选择上下文和内存设置。\n\nREADME 列出的模型库覆盖 Hy4.1-flash 220B、NemoChonk-95B、GLM-5.4 754B 和 Qwen4-35B-A3B，并给出 12 到 48 GB 显存 NVIDIA GPU 的对应配置；也支持用 `chonk serve MODEL.gguf` 或 `chonk -hf OWNER/REPO:QUANT` 运行自己的 GGUF。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows PowerShell：`Invoke-WebRequest https://raw.githubusercontent.com/V3sr/chonk.cpp/v2.4.0/scripts/install.ps1 -UseBasicParsing -OutFile install.ps1 -ErrorAction Stop`，然后执行 `powershell -NoProfile -File install.ps1 -Version v2.4.0`",
+  "Linux Bash：`curl -fLO https://raw.githubusercontent.com/V3sr/chonk.cpp/v2.4.0/scripts/install.sh && bash install.sh --version v2.4.0`",
+  "打开新终端运行 `chonk run hy41flash` 或 `chonk run nemochonk`，启动器会下载缺失文件并启动服务",
+  "服务就绪后，访问 8080 端口的 `GET /health` 应返回 HTTP 200"
+ ],
+ "summary": "chonk.cpp 解决的是在单张 NVIDIA GPU 上运行大参数稀疏 MoE 模型的问题：热点专家放在显存，其余专家从系统内存或 NVMe 流式加载，从而用标准 GGUF 跑起 Hy4.1-flash、NemoChonk、GLM-5.4、Qwen4 等模型。它同时支持 CUDA 与 Vulkan，提供 Windows/Linux 预编译包和自动下载模型的启动器，适合想在本地单卡环境部署 MoE 模型的开发者。",
+ "tagline": "单张 NVIDIA GPU 上的稀疏 MoE 推理引擎，支持标准 GGUF"
+}

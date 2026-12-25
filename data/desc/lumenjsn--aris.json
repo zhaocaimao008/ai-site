@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 macOS 上用自然语言或语音驱动桌面操作、并愿意自行选择 AI 模型的开发者和普通用户。",
+ "date": "2026-12-25",
+ "features": [
+  "刘海交互:按住 ⌥ Space 说话或点击刘海输入指令",
+  "跨应用操作:在多个 App 中点击、输入并完成任务",
+  "多模型接入:支持 Claude Code、Codex、Gemini、API key 与本地模型",
+  "安全确认:发送、写入、删除前显示确认卡片",
+  "语音听写:按住右侧 ⌥ 可在任意应用中听写",
+  "侧边刘海面板:查看历史、用量、待办与日历"
+ ],
+ "intro": "Aris 是一个用 Swift 编写的 macOS 桌面 AI 代理,常驻在 MacBook 的刘海区域。用户按住快捷键说话或直接输入,它就能在多个应用之间点击、输入并执行任务,例如查资料、改代码、发消息。\n\n它不绑定单一模型:可以接入 Claude Code、Codex、Antigravity,也可以填写自己的 API key,或使用 Ollama、LM Studio 等本地模型。所有操作都经过本机安全检查,读取类动作直接执行,而发送、写入、删除前会弹出确认卡片,由用户决定是否继续。\n\n项目支持 macOS 14 及以上版本,Apple silicon 与 Intel 均可运行,并提供 Homebrew 安装方式。README 也提醒这是个人项目,授予权限前应阅读其安全模型说明。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载最新 Aris-<version>.dmg 并拖入 Applications 目录",
+  "或使用 Homebrew 安装:brew tap lumenjsn/tap && brew trust lumenjsn/tap && brew install --cask aris",
+  "首次启动若被系统拦截,在“隐私与安全性”中点击“仍要打开”",
+  "在 Settings › AI services 中登录 Claude Code、Codex、Antigravity,或添加 API key / 本地模型",
+  "按住 ⌥ Space 说话,或点击刘海输入指令"
+ ],
+ "summary": "Aris 是一个常驻 Mac 刘海的开源桌面代理,用户通过语音或文字下达指令,它便能在多个应用里点击、输入并完成任务。项目支持接入 Claude、Codex、Gemini、自有 API key 或本地模型,并在发送、写入、删除前要求用户确认。适合希望用自然语言操作 Mac、同时想自由选择模型来源的用户。",
+ "tagline": "住在 Mac 刘海里的开源 AI 桌面代理"
+}

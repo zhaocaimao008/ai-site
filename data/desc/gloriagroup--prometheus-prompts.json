@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "维护团队提示词模板、需要版本管理与复用链的开发者、提示词工程师，以及使用 Windows 10/11 的 AI 工作流搭建者。",
+ "date": "2026-12-25",
+ "features": [
+  "版本化提示词模板，支持版本历史、diff 对比与回滚",
+  "变量替换面板，运行前调整模板变量",
+  "Chain Builder 构建多阶段可复用链并命名输出变量",
+  "Export 面板将链导出为 JSON bundle，便于团队导入共享",
+  "Batch Runner 用真实输入批量验证整条链的行为"
+ ],
+ "intro": "Prometheus Prompts 是一个面向 AI 工作流的结构化提示词库，README 将其定位为 Windows 10/11 上的参考型工具。它围绕版本化模板、变量替换和可复用链组织提示词，并提供 Template Editor、Chain Builder、Export 面板和 Batch Runner 等界面。\n\nREADME 以一位后端工程师的使用经历介绍典型流程：从提示词库取出模板并调整变量，在链中串联多个阶段并命名输出变量，通过版本历史和 diff 视图对比、回滚模板，最后把链导出为 JSON bundle 交给同事导入。作者建议从第一天起就给每次修改打版本标签。\n\n需要注意，README 中关于功能与界面的描述来自作者个人经验，并注明可能随版本变化；项目信息中的 Rust 语言与 README 的 Windows 参考页定位并不一致，实际形态需以仓库内容为准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的参考页链接：https://gloriagroup.github.io/prometheus-prompts/",
+  "在提示词库中选取模板，通过变量替换面板调整变量后运行",
+  "在 Chain Builder 中新建链，添加阶段并命名输出变量",
+  "在 Template Editor 中查看版本历史与 diff，必要时回滚",
+  "在 Export 面板导出 JSON bundle，并用 Batch Runner 做最终验证"
+ ],
+ "summary": "这个项目把提示词当作可管理的资产：模板带版本记录，变量可替换，多个步骤能串成可复用的链，并支持导出 JSON 在团队间共享。适合需要长期维护一批提示词、希望改动可追溯并能回滚的开发者与提示词工程师，也适合用批量运行验证整条链在真实输入下的表现。",
+ "tagline": "面向 AI 工作流的结构化提示词库，支持版本化模板与可复用链"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要复刻参考短视频的创作者，以及使用 Claude Code、Codex 等支持 SKILL.md 的 Agent 的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "用 ffprobe/ffmpeg 测量画幅、时长、帧率、切点与音轨",
+  "用 10% 网格读取构图坐标和画面瑕疵",
+  "提供微生理档、强动词档与干净首帧三套提示词模板",
+  "输出 I2V 首帧驱动与 T2V 纯文直出两套复刻方案",
+  "整理 Muse 的 5 个工程硬坑与复核清单",
+  "成片跑偏时给出只改 1–2 段的定向返工指令"
+ ],
+ "intro": "这是一个面向 Meta Muse Video 的 Agent skill，用来把一条参考短视频拆解成可直接用于复刻的提示词包。它先用 ffprobe/ffmpeg 测量画幅、时长、帧率、切点和音轨，再用 10% 网格读取构图坐标与画面瑕疵，避免让模型凭语义摘要“盲猜”提示词。\n\n拆解完成后，它会按景别选择微生理档或强动词档模板，输出 I2V 首帧驱动提示词、T2V 提示词以及需要时的干净首帧生图提示词，并附上终检清单。README 还整理了 Muse 的 5 个工程硬坑，以及成片跑偏时只改 1–2 段的定向返工指令。\n\n项目适合单人或少人、10 秒上下的短视频复刻，例如近景自拍、全身舞、变装卡点和产品展示；不适合大段中文口播、复杂多人群舞长镜或原生 4K 60fps 商用交付。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Jasper1277/muse-video-replica.git ~/.claude/skills/muse-video-replica",
+  "确保本地已安装 ffmpeg 与 ffprobe（Mac 可用 brew install ffmpeg）",
+  "在 Agent 中输入：用 muse-video-replica 拆这条：/path/to/source.mp4",
+  "成片跑偏时输入：用定向返工指令：原片 /path/a.mp4，成片 /path/b.mp4，问题是第 4 秒镜头自己前推"
+ ],
+ "summary": "这个项目把参考短视频拆成 Meta Muse Video 可执行的复刻提示词包：先用 ffprobe/ffmpeg 测量规格与切点，再用 10% 网格读构图，按景别套用提示词模板，并附上工程硬坑与定向返工指令。适合手上有原片、想复刻 10 秒上下单人短视频的创作者，不适合口播、复杂群舞长镜或 4K 商用交付。",
+ "tagline": "把参考短视频拆成 Meta Muse Video 可执行的复刻提示词包"
+}

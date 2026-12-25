@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合在小型作坊里制作定制机架、传感器盒等硬件的制作者，以及需要把装配流程交给他人执行的团队。",
+ "date": "2026-12-25",
+ "features": [
+  "Project Wizard 按物料清单生成占位步骤并分组为阶段",
+  "Step Editor 拖拽零件、附加照片与扭矩说明",
+  "Step Preview 慢速回放与 Interactive Mode 高亮装配位置",
+  "Checklist Validator 检查缺失扭矩值或零件的步骤",
+  "导出 Guided Build 包或打印 PDF，并支持 revision tag 版本标记"
+ ],
+ "intro": "Bolt Diy 是一款面向硬件 DIY 制作者的 Windows 10/11 应用，用来把零散的装配笔记整理成一步步的引导式构建说明，方便客户或工人照着做，不必反复打电话询问。\n\nREADME 以一位小型作坊用户的访谈形式介绍工作流程：用 Project Wizard 先导入物料清单，按零件生成占位步骤，再分组为阶段；在 Step Editor 中把零件拖到步骤上，附上照片和扭矩说明；用 Step Preview 慢速回放，Interactive Mode 高亮螺栓位置；最后用 Checklist Validator 检查缺少扭矩值或对应零件的步骤，导出 Guided Build 包或打印 PDF，并打上 revision tag 保留旧版本步骤。\n\n项目以 Rust 为主要语言，仓库描述称其为 Windows 应用，README 中未提供源码构建或安装命令。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Bolt Diy 面向自己动手做硬件的制作者，把装配笔记转成带步骤的引导式说明，让客户或雇工能照着完成组装。它从物料清单出发生成步骤，支持拖拽零件、附加照片与扭矩说明、慢速回放预览，并在交付前检查遗漏项、导出或打印指南。适合小型作坊制作定制机架、传感器盒等场景。",
+ "tagline": "把装配步骤变成引导式交互说明的 Windows 工具"
+}

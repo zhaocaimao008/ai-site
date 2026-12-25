@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合正在了解或上手 LlamaIndex、准备在 Windows 上搭建 RAG 系统的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍 LlamaIndex 的文档索引、检索管线与查询引擎等核心概念",
+  "以访谈形式展示 RAG 项目的实际开发与调优流程",
+  "提供 Windows 10/11 安装指南入口",
+  "讨论分块大小、重排序、元数据过滤等实践要点",
+  "说明索引持久化与将流水线封装为服务的做法"
+ ],
+ "intro": "这是一个以 LlamaIndex 为主题的独立参考页面，内容围绕 RAG 流水线展开：文档索引、检索管线、查询引擎与 agent 工作流。页面以一位使用 LlamaIndex 约两年的后端工程师访谈为主线，介绍从 SimpleDirectoryReader 读取样本文件、构建 VectorStoreIndex，到调优分块与重排序、持久化索引并封装成服务的日常工作流程。\n\n页面还给出 Windows 10/11 的安装指南入口，并附有关于 chunk size、reranking、metadata filters 等话题的经验性观点。作者在文末注明该页面为独立撰写，与 LlamaIndex, Inc. 无关联。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个页面围绕 LlamaIndex 的 RAG 开发流程展开，用访谈形式讲清从读取文档、构建向量索引到调优检索、持久化并封装服务的完整思路，同时提供 Windows 10/11 的安装指南入口。适合想了解 RAG 管线实际做法、或准备在 Windows 上动手的开发者参考。",
+ "tagline": "面向 Windows 的 LlamaIndex RAG 参考页与安装指南"
+}

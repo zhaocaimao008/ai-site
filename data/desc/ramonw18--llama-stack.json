@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "想在 Windows 上运行本地模型推理、需要统一 API 层和 agent 工具调用的开发者，以及刚开始接触 Llama Stack 的读者。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍在 Windows 10/11 上搭建 Llama Stack 的 setup scripts 用法",
+  "说明 provider abstraction：同一 API 下按请求切换本地或托管模型",
+  "讨论 tool calling 循环与工具调用日志的排查方式",
+  "介绍 eval workflow：用固定提示集对比不同 provider 的得分",
+  "建议将 stack config 纳入版本库以便团队交接"
+ ],
+ "intro": "这个仓库是一份关于 Llama Stack 的独立参考页面，重点介绍在 Windows 10/11 上搭建本地推理 API 层的做法。README 以一位独立 ML 工程师的访谈形式，讲述如何用统一的 provider API 把本地模型和托管模型接到同一套客户端代码后面，从而在不改应用代码的情况下切换 provider。\n\n内容围绕日常工作流展开：先用 Windows setup scripts 搭建环境，在 stack config 中定义 provider，再处理 tool calling 循环并记录每次工具调用，最后用 eval workflow 跑固定提示集、对比不同 provider 的分数。作者建议把 provider 配置作为文件放进仓库，而不是依赖每台机器的本地设置。\n\n页面明确说明这是独立撰写的资料，与项目维护者无关，Windows 脚本和 provider 集成可能随版本变化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 README 中的参考页面链接查看完整设置指南",
+  "使用仓库提供的 Windows setup scripts 搭建环境",
+  "在 stack config 中定义 provider 列表",
+  "运行 eval workflow 对比不同 provider 的结果"
+ ],
+ "summary": "这份资料面向在 Windows 上使用 Llama Stack 的开发者，以访谈形式说明如何用统一的 provider API 把本地与托管模型接到同一客户端后面，并覆盖环境搭建、tool calling 调试和 eval 对比等日常环节。适合想了解本地推理 API 层实际工作方式、或准备在 Windows 上起步的人阅读。",
+ "tagline": "面向 Windows 的本地推理统一 API 层参考指南"
+}

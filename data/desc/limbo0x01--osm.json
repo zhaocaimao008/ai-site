@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合做 bug bounty、渗透测试和 CTF 的安全研究人员，以及希望在本地或自有环境中使用 AI 代理进行授权测试的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "自动侦察：从单个域名扩展到相关域名、网络和主机，并记住每个目标的进度",
+  "证据化验证：IDOR、越权写、XSS、SSRF/XXE 和 CTF flag 均由 osm 自行核验",
+  "沙箱与 scope 限制：文件只读、隐藏 home 目录，网络仅限已声明的目标范围",
+  "四种运行模式，可控制是否在每条命令或变更操作前询问",
+  "最多 4 个辅助代理并行分工，各自拥有独立上下文和可选模型",
+  "支持 Caido、nuclei，以及通过 MCP 接入 Burp、IDA 等工具"
+ ],
+ "intro": "osm 是一个运行在终端里的开源 AI 漏洞赏金代理，面向 bug bounty、渗透测试和 CTF 场景。给定一个在授权范围内的目标后，它会执行真实命令、读取返回结果并持续推进，完成域名、主机、端口等侦察，再爬取和测试目标。\n\n它强调用证据证明漏洞，而不是让模型自行判断：IDOR 和越权访问通过测试账号读取他人私有数据来验证，XSS 在真实浏览器中执行脚本，SSRF/XXE 通过目标服务器回连一次性地址确认，CTF flag 则必须出现在真实命令输出中。此外内置 94 个 playbook 覆盖 SQLi、SSTI、JWT、OAuth、请求走私、竞态等，这类结果会作为线索交由用户确认。\n\n每条命令都在沙箱中运行，文件只读、隐藏 home 目录，网络在指定 scope 前关闭，之后也仅能访问 scope 内目标。支持 Claude、GPT、Gemini、OpenRouter 或本地模型，并可接入 Caido、nuclei 及通过 MCP 连接 Burp、IDA 等工具。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Limbo0x01/osm.git",
+  "cd osm/agent && ./setup.sh",
+  "mkdir -p ~/hunts/acme && cd ~/hunts/acme && osm",
+  "在 osm 中执行 /connect 选择模型提供商并粘贴密钥",
+  "执行 /scope app.acme.test 设置允许访问的范围，再用 /mode auto 选择运行模式"
+ ],
+ "summary": "osm 是一个终端里的 AI 漏洞赏金代理，给定授权范围内的目标后，它会自动做侦察、爬取和测试，并尝试用真实证据证明 IDOR、XSS、SSRF 等问题。它把命令放在沙箱中执行，网络只能访问声明的 scope，适合在 bug bounty、渗透测试和 CTF 中辅助安全研究人员推进授权测试。",
+ "tagline": "终端里的 AI 漏洞赏金代理，自动侦察并验证漏洞"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要在终端或自动化脚本中调用 Replicate 模型的后端工程师与开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "通过 `replicate run` 在终端运行模型并将输出写入文件",
+  "通过 `replicate predict` 提交单次预测并读取 JSON 响应",
+  "使用 `--stream` 流式查看生成进度",
+  "支持仓库根目录的 `.replicate` 配置文件保存默认模型与 token 引用",
+  "适合封装为脚本，记录模型版本与输入哈希以便复现"
+ ],
+ "intro": "Replicate Cli 是一个命令行客户端，用于在终端或脚本中调用 Replicate 平台上的模型并执行预测。README 以一位后端工程师的使用场景为例，介绍了日常流程：用 `replicate run` 运行已知模型并把输出写入文件，用 `replicate predict` 调整输入参数并查看 JSON 响应，用 `--stream` 在长时间生成时观察部分输出。\n\n项目强调脚本化与可复现：在仓库根目录放置 `.replicate` 配置文件保存默认模型和 token 引用，把最终调用封装成脚本，将结果写入带日期的目录并记录模型版本与输入哈希。README 还建议始终固定模型版本、优先用环境变量存放 token、把 JSON 输出交给管道处理。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在仓库根目录创建 `.replicate` 配置文件，写入默认模型和 token 引用",
+  "用环境变量保存 token，避免在命令行参数中明文传递",
+  "运行 `replicate run` 执行模型，并用 `--output ./results` 指定输出目录",
+  "需要调整参数时使用 `replicate predict`，配合 `--stream` 观察部分输出"
+ ],
+ "summary": "这个项目是一个命令行客户端，让开发者直接在终端或脚本里调用 Replicate 平台上的模型并执行预测。它适合把图像、文本等模型的调用接入批处理任务、快速原型和内部工具流水线，通过配置文件、流式输出和脚本封装，让每次运行的结果更容易复现和交付。",
+ "tagline": "在终端运行 Replicate 模型并流式输出结果"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Runpod 上跑 GPU 训练或推理、希望用终端替代网页控制台的 ML 工程师和 DevOps 人员。",
+ "date": "2026-12-25",
+ "features": [
+  "通过命令行创建、查看、停止和删除 GPU pod",
+  "按 templateId 复用模板启动 pod",
+  "管理网络卷并搬运 checkpoint 等数据",
+  "使用 `runpodctl ssh` 进入 pod 排查问题",
+  "提供 Windows 10/11 下载入口与参考页面"
+ ],
+ "intro": "Runpod Cli 是一个面向 Windows 10/11 的命令行工具，用于管理 Runpod 上的 GPU 云工作负载。它把创建 GPU pod、部署模板、操作网络卷等日常任务放进终端，适合需要反复启动训练任务、在任务之间搬运 checkpoint 的场景。\n\nREADME 以一位平台工程师的访谈形式介绍了典型用法：用 `runpodctl pod list` 查看现有 pod，用 `runpodctl create pod --templateId` 按模板启动任务，用 `runpodctl get pod` 和 `runpodctl ssh` 查看状态或进入 pod，用 `runpodctl volume` 相关命令处理卷，最后用 `runpodctl delete pod` 清理资源。\n\n页面同时说明这是独立撰写的介绍，与 Runpod 官方无关联，命令行为可能随版本变化，需以官方文档为准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从项目主页 https://linhnet1992.github.io/runpod-cli/ 获取 Windows 10/11 版本",
+  "运行 `runpodctl pod list` 查看当前 pod",
+  "运行 `runpodctl create pod --templateId` 按模板创建 pod",
+  "运行 `runpodctl get pod` 查看状态，必要时用 `runpodctl ssh` 进入 pod",
+  "任务结束后用 `runpodctl delete pod` 删除 pod，用 `runpodctl get volume` 确认卷中数据"
+ ],
+ "summary": "这个项目提供一个在 Windows 上使用的命令行工具，用来管理 Runpod 的 GPU 云资源。它把 pod 的创建、查看、停止、删除，以及模板启动和网络卷操作集中到终端，适合需要频繁起停训练任务、在任务间转移 checkpoint 的工程师，避免重复点击网页控制台。README 以访谈形式给出常见命令流程，并提示命令可能随版本变化。",
+ "tagline": "在 Windows 上管理 Runpod GPU 云资源的命令行工具"
+}

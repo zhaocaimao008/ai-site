@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合想了解 Qdrant 向量检索工作流程的开发者，以及需要在 Windows 上参考相关使用经验的用户。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍 Qdrant 中 collection 的创建与向量配置",
+  "说明 payload 索引与过滤搜索的使用方式",
+  "涉及 HNSW 参数（m、ef_construct、ef）的调优",
+  "介绍 snapshot API 与数据交接流程",
+  "提供 Windows 10/11 参考页面入口"
+ ],
+ "intro": "这是一个面向 Windows 10/11 用户的 Qdrant 参考页面，内容以一位机器学习工程师的访谈形式呈现，介绍 Qdrant 向量数据库和相似度搜索引擎的日常使用方式。\n\n页面围绕实际工作流程展开：创建 collection 时指定向量维度和距离度量，为计划用于过滤的字段建立 payload 索引，通过 Web UI 或 REST 调用测试带条件的过滤搜索，调整 HNSW 的 m、ef_construct 与查询时的 ef 参数，并用 snapshot API 导出快照完成交接。\n\n页面明确说明，Qdrant 由 Qdrant Solutions GmbH 开发和维护，本页是面向 Windows 用户的独立整理，并非官方发布，版本行为可能有所不同。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个页面以访谈形式记录了一位机器学习工程师使用 Qdrant 的日常经验，涉及创建 collection、建立 payload 索引、编写带过滤条件的相似度搜索、调整 HNSW 参数以及用快照完成交接。它适合想了解向量检索实际工作流程、尤其是计划在 Windows 上使用 Qdrant 的开发者参考；页面本身并非官方文档。",
+ "tagline": "面向 Windows 的 Qdrant 向量数据库参考页面"
+}

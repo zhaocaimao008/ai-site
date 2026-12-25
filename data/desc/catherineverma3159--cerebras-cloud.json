@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合想了解 Cerebras Cloud 在 Windows 上如何接入和使用的开发者，以及需要参考用量跟踪与日志导出做法的应用机器学习工程师。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式说明 Cerebras Cloud 在 Windows 上的日常使用流程",
+  "介绍项目 key 创建、环境变量配置与模型列表接口调用",
+  "展示 completions 接口批量处理长文档与流式 token 输出",
+  "说明 per-request usage tracking 与运行日志导出",
+  "给出流式、用量检查、token 上限等实践建议"
+ ],
+ "intro": "这个仓库是一份面向 Windows 10/11 开发者的 Cerebras Cloud 参考页面，内容以一位使用 Cerebras Cloud 约八个月的应用机器学习工程师的访谈形式呈现，介绍日常使用中的工作流程。\n\n页面围绕几个具体环节展开：在 dashboard 创建项目 key 并放入环境变量、先调用模型列表接口确认可用的 Wafer Scale Engine 模型、通过 completions 接口批量处理长文档并观察流式 token 返回、借助 per-request usage tracking 查看请求 ID 与 token 数量，以及导出运行日志用于内部工单和预算核对。\n\n页面还给出了一些实践建议，例如尽早熟悉流式输出、每周而非每月检查用量、在客户端配置中设置单请求 token 上限。README 同时说明 Cerebras Cloud 与 Wafer Scale Engine 是 Cerebras Systems 的商标，用量限制、模型可用性和接口行为由厂商决定并可能随版本变化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 dashboard 创建项目 key，并写入环境变量供 Windows 开发 shell 读取",
+  "调用模型列表接口，确认当前可用的 Wafer Scale Engine 模型",
+  "通过 completions 接口发送请求，并在客户端中接收流式 token",
+  "在客户端配置中设置单请求 token 上限，并定期查看 usage 视图"
+ ],
+ "summary": "这是一份面向 Windows 开发者的 Cerebras Cloud 使用参考页，以工程师访谈的形式记录从创建项目 key、确认可用模型、流式调用 completions 接口，到查看 per-request 用量和导出运行日志的完整流程。适合想了解该服务日常接入方式、并需要参考用量跟踪与预算控制做法的开发者。",
+ "tagline": "面向 Windows 开发者的 Cerebras Cloud 推理接入参考页"
+}

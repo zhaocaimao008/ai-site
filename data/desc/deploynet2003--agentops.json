@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合调试多步 Agent 运行的 ML 工程师和 AI 产品团队，尤其是需要在发布前维护回归测试、排查工具调用链问题的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "Trace Explorer：按 token 成本与错误标记筛选 Agent 运行记录",
+  "Session Replay：逐条消息回放运行过程，查看工具输入输出",
+  "Span 时间线：展示各步骤耗时，辅助定位延迟来源",
+  "回归测试套件：从失败 trace 生成测试，断言预期工具调用与最终答案",
+  "环境标签与采样规则：区分 staging 与 prod 的 trace 采集",
+  "运行 bundle 导出：从 trace 视图一键导出供团队或评审查看"
+ ],
+ "intro": "Agentops 是一个 AI Agent 可观测性与评测平台，README 将其定位为 Windows 10/11 上的 Agent 可观测性工作台。它围绕 trace 日志、Session Replay 和回归测试套件展开，帮助团队查看多步 Agent 运行的执行过程。\n\nREADME 以访谈形式描述了典型用法：在 Trace Explorer 中按 token 成本和错误标记筛选运行记录，打开 trace 查看 span 时间线定位问题；在 Session Replay 中逐条消息回放，包括工具输入与输出；把失败的 trace 拉进测试套件，设置预期工具调用和最终答案作为断言，再对新构建运行测试。项目还提到通过 SDK 接入 Agent 入口、在 dashboard 创建项目并按 staging/prod 打环境标签，以及配置采样规则和导出运行 bundle。\n\n需要注意，README 目前主要是产品介绍与使用场景访谈，没有给出安装命令或代码示例，具体接入方式需参考其主页。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Agentops 面向需要调试多步 AI Agent 的团队，提供 trace 日志、会话回放和回归测试套件。工程师可以按 token 成本和错误标记筛选运行记录，用 span 时间线定位延迟，逐条回放工具调用，并把失败案例转成带断言的测试，在发布前验证新构建。README 以访谈形式介绍工作流，未提供安装命令。",
+ "tagline": "面向 Windows 的 AI Agent 可观测性与评测工作台"
+}

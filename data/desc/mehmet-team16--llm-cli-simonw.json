@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要在 shell 脚本、定时任务或 CI 中调用 LLM API 的后端开发者，以及希望用命令行批量处理文本的用户。",
+ "date": "2026-12-25",
+ "features": [
+  "发送提示词并流式输出回复到 stdout",
+  "在 stderr 打印 token 用量统计",
+  "通过 simonw.toml 配置默认模型、temperature 和 provider profile",
+  "支持从文件读取提示词并以 JSONL 格式输出结果",
+  "提供 --dry-run 预检参数与解析后的模型"
+ ],
+ "intro": "Llm Cli Simonw 是一个用 Rust 编写的命令行工具，面向需要在脚本中调用 LLM API 的开发者。它把提示词发送、流式回复和 token 用量统计放在同一条命令里完成，回复输出到 stdout，token 计数输出到 stderr，方便脚本读取结果、人工查看用量。\n\n工具支持通过 simonw.toml 配置默认模型、temperature 和按 provider 划分的 profile，避免重复输入参数；也支持从文件读取提示词、以 JSONL 格式写出结果，以及用 --dry-run 预检参数和解析后的模型。README 中的使用场景包括批量摘要、日志分诊，以及在定时任务和 CI 步骤中调用 API。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在仓库中创建 simonw.toml，配置默认模型、temperature 和 provider profile",
+  "运行 simonw prompt --stream 从文件管道输入提示词并查看流式回复",
+  "加上 --usage 查看 token 用量，用 --dry-run 确认参数与模型",
+  "使用 simonw prompt -o out.jsonl --json 将每条回复写成一行 JSON"
+ ],
+ "summary": "这个项目是一个命令行工具，用于在脚本中调用 LLM API：发送提示词、流式接收回复，并把 token 用量单独打印出来。它适合批量摘要、日志分诊等需要在 shell 脚本、定时任务或 CI 中稳定调用模型的场景，配置文件可保存默认模型与 provider 参数。",
+ "tagline": "面向脚本化调用的 LLM 命令行工具，支持流式输出与 token 统计"
+}

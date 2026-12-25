@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在每次修改 prompt 或切换模型后做回归测试的开发者，以及关注 LLM 安全、需要做红队扫描的 AI 安全团队。",
+ "date": "2026-12-25",
+ "features": [
+  "用 YAML 配置测试用例，支持 contains、llm-rubric、similar、javascript 等断言评分",
+  "通过 promptfoo eval 运行测试套件并查看通过率与失败用例",
+  "在 providers 中配置多个模型，进行并排对比与 diff 查看",
+  "使用 promptfoo redteam 对 prompt 执行红队漏洞扫描",
+  "导出评测结果与 viewer 输出，便于评审和分享",
+  "配置文件可纳入版本库，供团队重复运行同一套测试"
+ ],
+ "intro": "Promptfoo 是一个面向 LLM 的评测与红队命令行工具。用户用 YAML 配置文件组织测试用例，每个用例包含 prompt 和至少一条断言（如 contains、llm-rubric、similar、javascript），通过 promptfoo eval 运行并查看通过率与失败详情。\n\n它支持在 providers 中列出多个模型进行并排对比，用 diff 视图比较不同模型的输出差异；也提供 promptfoo redteam 对 prompt 做漏洞扫描。评测结果和 viewer 输出可以导出用于评审，配置文件可提交到仓库，方便团队重复运行同一套测试。\n\nREADME 以一位使用该工具约两年的 AI 安全工程师的访谈形式呈现，介绍了日常工作流和若干使用建议，并说明该页面是独立撰写的参考页，而非官方厂商页面。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "按 README 中的文档链接获取 YAML 配置示例，先写少量 tests，每个 test 包含 prompt 和至少一条断言",
+  "在配置中通过 providers 指定要测试的模型",
+  "运行 promptfoo eval 执行评测",
+  "在 viewer 中查看失败用例，或使用并排对比视图比较多个模型的输出",
+  "如需上线前检查，运行 promptfoo redteam 并导出结果"
+ ],
+ "summary": "Promptfoo 是一个命令行工具，用来对 LLM 的输出做自动化评测和红队扫描。它把测试用例写在 YAML 里，用断言给输出打分，还能把多个模型放在一起并排比较。适合在每次改 prompt 或换模型后跑一遍回归测试，也适合上线前做安全检查。",
+ "tagline": "用 YAML 配置测试 LLM 输出并做红队扫描的命令行工具"
+}

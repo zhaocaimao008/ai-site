@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Windows 上使用 Milvus 构建 RAG 或图像相似度检索的机器学习工程师，以及想了解 Milvus 日常工作流的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍 Milvus 在 Windows 10/11 上的使用参考",
+  "以访谈形式说明 collection schema、索引与检索工作流",
+  "涵盖 upsert、search、query 与过滤表达式的日常用法",
+  "提及快照导出、Parquet 导出和 docker compose 复现方式",
+  "给出索引选择、schema 设计等实践建议"
+ ],
+ "intro": "这是一个围绕 Milvus 向量数据库的 Windows 10/11 参考页面。Milvus 用于存储和索引 embedding，支持相似度查询，常作为 RAG 流水线和图像相似度检索的后端。\n\n页面以一位使用 Milvus 约两年的机器学习工程师的访谈形式，介绍日常使用流程：显式定义 collection schema、选择 HNSW 索引、用 Python 脚本执行 upsert，并在 notebook 中对照 search 与 query 的结果、调试过滤表达式。\n\n内容还涉及项目交接时的快照导出、Parquet 导出，以及用 docker compose 在 Windows 上复现服务。页面提示 Windows 行为与客户端库版本可能存在差异，应以对应版本的官方文档为准。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个页面以访谈形式介绍 Milvus 向量数据库在 Windows 10/11 上的实际使用方式，内容围绕存储和索引 embedding、执行相似度查询展开。它描述了显式定义 schema、选择 HNSW 索引、用 Python 脚本写入数据，以及在 notebook 中对照 search 与 query 结果、调试过滤表达式的流程，适合准备搭建 RAG 或图像检索后端的开发者参考。",
+ "tagline": "面向 Windows 的 Milvus 向量数据库参考页"
+}

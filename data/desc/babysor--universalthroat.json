@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合对语音合成、物理建模、WebGPU 音频和 Rust 开发感兴趣的开发者，以及想体验浏览器端离线语音克隆与 3D 声道编辑的用户。",
+ "date": "2026-12-25",
+ "features": [
+  "基于 FDTD 的实时物理声道合成，支持 96–192 kHz 气道求解",
+  "浏览器端 WebGPU 声音克隆，输出 87 参数 .voice.json 解剖配置",
+  "支持 EN、ZH、JA、IPA 语音与 5 种情绪",
+  "支持歌声、beatbox 和 8 种动物的跨物种合成",
+  "提供 3D Studio、Rust CLI、OpenAI 兼容 REST API 与音频插件"
+ ],
+ "intro": "Universal Throat 是一个用 Rust、WASM SIMD128 和 WebGPU 实现的实时 3D 物理声道项目。它不依赖波形或离散 token 的统计式 TTS，而是模拟肺、声门、软组织壁、舌、下颌和嘴唇等发声器官，通过 96–192 kHz 的分支交错网格 FDTD 气道实时求解，从而生成语音。\n\n项目支持英语、中文、日语和 IPA 语音，提供 5 种情绪、歌声、beatbox 以及 8 种动物的跨物种合成；还能在浏览器中基于 5–15 秒音频克隆声音，生成约 700 字节的 87 参数 .voice.json 声道解剖配置。提供浏览器 3D Studio、Rust CLI、OpenAI 兼容 REST API 以及 CLAP/VST3/AU 插件。\n\nREADME 强调浏览器端可离线运行，音频线程零分配，并给出 UTMOSv2 与 Seed-TTS-Eval 等基准数据。项目采用 MIT 协议，v1 的 PyTorch 代码保留在 v1-legacy 分支。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "浏览器直接打开 https://noizai.github.io/universal-throat/ 使用 3D Studio",
+  "本地运行：cd web && bun install && bun run dev",
+  "运行测试：bun run test",
+  "CLI 合成：cargo run --release -p chimera-cli -- render text \"Every sound comes from air and geometry.\" --conformer --out speech.wav",
+  "启动 REST API：python3 tools/api-server/server.py --host 0.0.0.0 --port 8780"
+ ],
+ "summary": "这个项目用物理建模的方式模拟人类和动物的发声器官，在浏览器或本地实时生成语音、歌声、beatbox 与动物叫声，而不是依赖传统波形统计模型。它适合想研究语音合成原理、在 WebGPU 上做离线音频实验，或需要可编辑声道解剖配置的开发者与创作者。",
+ "tagline": "用物理声道实时合成语音、歌声与动物叫声"
+}

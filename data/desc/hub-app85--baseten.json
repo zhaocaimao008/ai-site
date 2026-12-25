@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "想了解 Baseten 推理平台实际使用方式的开发者，以及需要向客户交付模型 endpoint 的工程人员。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 Baseten 的日常使用流程",
+  "说明本地模型部署到专用 endpoint 的步骤",
+  "涉及 GPU 选择、autoscaling 与最小副本配置",
+  "介绍请求日志、p95 延迟与请求检查器的排查方式",
+  "提及 Windows 客户端负责鉴权与 endpoint 路由",
+  "包含 autoscaling、冷启动、版本管理等经验性建议"
+ ],
+ "intro": "这个仓库是一份关于 Baseten 模型推理平台的独立参考页面，内容以访谈形式记录了一位使用 Baseten 约两年的后端工程师的日常工作流程。页面覆盖了从本地模型文件到线上专用 endpoint 的部署过程、GPU 类型选择、autoscaling 配置、请求日志与延迟排查，以及 Windows 客户端如何负责鉴权和 endpoint 路由。\n\nREADME 中给出了几条经验性建议，例如为客户端依赖的 endpoint 从一开始就设置最小副本数为 1 以规避冷启动，以及先看请求日志再调整其他参数。页面同时声明这是独立撰写的内容，与厂商无关，功能和行为可能随版本变化。仓库本身以 Rust 为主要语言，但 README 未提供安装或运行方法。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份关于 Baseten 模型推理平台的独立参考页面，通过访谈形式描述一位后端工程师如何部署专用推理 endpoint、配置 GPU 与 autoscaling、排查请求日志和延迟问题，并用 Windows 客户端完成鉴权与路由。适合想了解该平台日常使用流程和运维经验的开发者阅读，但页面本身不提供安装或运行方法。",
+ "tagline": "面向 Windows 的 Baseten 模型推理平台参考页"
+}

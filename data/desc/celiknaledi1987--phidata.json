@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Windows 上本地开发、调试 AI Agent 的 Python 开发者，以及需要把模型与工具连接起来做内部机器人的后端工程师。",
+ "date": "2026-12-25",
+ "features": [
+  "用 `Agent` 类组合模型、system prompt 与工具列表",
+  "`memory=True` 跨运行保留对话上下文",
+  "根据工具函数 docstring 生成工具 schema",
+  "支持 `SqliteStorage` 等存储以持久化历史",
+  "支持在本地运行单个 Agent 或 Agent 团队",
+  "面向 Windows 10/11 的本地开发流程"
+ ],
+ "intro": "Phidata 是一个 Python 框架，用于构建带记忆和知识的 AI Agent。开发者可以把模型与工具连接起来，在本地运行单个 Agent 或 Agent 团队，README 特别面向 Windows 10/11 环境。\n\nREADME 以一位后端开发者的访谈形式介绍日常用法：用 `Agent` 类传入模型、system prompt 和 `tools=[...]` 列表，通过 `run()` 查看输出；开启 `memory=True` 可跨运行保留对话上下文；工具函数的 docstring 会被用来生成 schema，因此写清楚 docstring 很关键。需要持久化时，可把默认存储换成 `SqliteStorage`，重启后确认历史仍在。\n\n项目页面还提到 Agent teams、本地调试工具调用等使用场景，并提醒不同版本行为可能有差异，应查看对应版本的 release notes。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "用 `Agent` 实例化，传入模型、system prompt 和 `tools=[...]` 列表",
+  "调用 `run()` 查看输出，确认工具 schema 是否正确",
+  "需要跨会话记忆时设置 `memory=True`",
+  "需要持久化时改用 `storage=SqliteStorage(...)`，重启后验证历史是否保留"
+ ],
+ "summary": "Phidata 是一个 Python 框架，用来构建带记忆和知识的 AI Agent。开发者可以把模型与工具连接起来，在本地运行单个 Agent 或 Agent 团队，README 重点介绍 Windows 10/11 上的使用方式。适合需要调试工具调用、跨会话保留对话上下文，或把历史持久化到 SQLite 的场景。",
+ "tagline": "在 Windows 上本地运行带记忆与工具的 AI Agent 框架"
+}

@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "想了解 OpenAI Agents SDK 在 Python 中如何组织 agent、工具与 handoff 的开发者，尤其是需要参考实际调试经验的入门者。",
+ "date": "2026-12-25",
+ "features": [
+  "提供 Windows 10/11 场景的安装入口链接",
+  "以访谈形式记录 Agent 定义与工具绑定的实际用法",
+  "介绍多智能体 handoff 的调试与 trace 阅读方法",
+  "提及 guardrail 与 FastAPI 端点集成经验",
+  "给出新手建议：尽早开启 tracing、从单个小 agent 起步"
+ ],
+ "intro": "这个仓库是一个围绕 OpenAI Agents SDK 的独立参考页面，标题标注为 Windows 10/11 上的多智能体编排框架，页面提供安装入口链接，并声明与 OpenAI 无关联，行为与要求可能随 SDK 版本变化。\n\nREADME 主体是一篇访谈式记录：一位物流初创公司的后端工程师用 Python 构建内部支持机器人，让 agent 分类工单、调用订单数据库工具并把问题升级到人工队列。内容涉及 Agent 定义、工具绑定、handoff 调试、runner trace 阅读、guardrail 设置，以及把最终响应接入 FastAPI 端点等实践。\n\n需要注意，仓库语言标注为 Rust，但 README 讨论的是 Python 用法；页面本身更像经验分享与入口页，而非完整的 SDK 源码或文档。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个围绕 OpenAI Agents SDK 的独立参考页面，面向 Windows 用户提供安装入口，并用访谈形式记录一位后端工程师用 Python 构建工单分类、调用订单工具、升级人工队列的支持机器人的经验。内容侧重 Agent 定义、工具绑定、handoff 调试与 trace 阅读，适合想了解多智能体编排实际工作方式的开发者参考。",
+ "tagline": "面向 Windows 的 OpenAI Agents SDK 参考页与安装入口"
+}

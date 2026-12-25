@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Windows 上使用单张消费级显卡做 LoRA 微调、想了解 Unsloth 常规工作流的开发者与个人爱好者。",
+ "date": "2026-12-25",
+ "features": [
+  "以问答形式梳理 Unsloth 微调的实际工作流程",
+  "介绍 4-bit 加载、LoRA 挂载与 UnslothTrainer 训练步骤",
+  "说明 LoRA 权重合并与 GGUF 导出方式",
+  "给出 rank、packing、save_steps 等参数的经验建议",
+  "提醒 chat template 与模型许可证等注意事项"
+ ],
+ "intro": "这个仓库是一份面向 Windows 10/11 的 Unsloth 使用参考页，内容以问答形式记录一位个人开发者在单张 12GB 消费级显卡上微调 7B、8B 模型的实际流程。页面覆盖从加载 4-bit 基础模型、挂载 LoRA、训练中调整学习率与 rank，到合并权重、导出 GGUF 的完整环节。\n\n文中还给出若干经验性建议，例如优先确认 chat template、短样本开启 packing、保留 adapter 作为备份，以及从 rank 16 起步。仓库本身标注为 Reference 类型，并非可直接安装的软件包。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份关于 Unsloth 的 Windows 参考页，用问答方式记录在 12GB 显卡上微调 7B、8B 模型的日常流程：4-bit 加载、LoRA 训练、调整超参、合并权重与导出 GGUF。适合想了解低显存微调实际操作步骤的个人开发者，页面本身是经验整理而非可安装软件。",
+ "tagline": "Unsloth：低显存大模型微调参考页"
+}

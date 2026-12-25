@@ -1,0 +1,16 @@
+{
+ "ai_related": true,
+ "audience": "适合想在 Windows 上了解 DeepSpeed 分布式训练工作流和常见配置取舍的开发者参考。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 DeepSpeed 在 Windows 上的日常使用流程",
+  "讨论 ZeRO stage、offload、checkpoint 合并等配置与操作经验",
+  "提供指向外部参考页面的安装指南入口",
+  "说明页面为独立用户内容，与官方项目无关联"
+ ],
+ "intro": "这是一个以访谈形式撰写的 DeepSpeed 参考页面，内容围绕在 Windows 10/11 上使用 DeepSpeed 进行分布式训练展开。页面通过一位资深机器学习工程师的问答，介绍了日常使用流程：检查 ds_config.json 中的 ZeRO stage、用 deepspeed 启动器做小规模试跑、监控吞吐与显存、保存并合并分片权重等。\n\n页面还给出了一些经验性建议，例如初期把 zero_optimization stage 设为 2、谨慎使用 CPU offload、频繁保存 checkpoint。README 明确说明该页面是独立的用户访谈，与 Microsoft 或 DeepSpeed 项目无关，行为可能因版本而异。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个项目是一个面向 Windows 用户的 DeepSpeed 参考页面，用访谈形式讲述如何配置 ZeRO stage、用启动器试跑、监控显存与吞吐，以及保存和合并分片权重。它更像经验分享而非官方文档，适合想了解分布式训练日常操作与配置取舍的开发者阅读，页面也声明与官方项目无关。",
+ "tagline": "面向 Windows 的 DeepSpeed 分布式训练参考页"
+}

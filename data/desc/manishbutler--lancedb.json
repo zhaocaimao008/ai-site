@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上了解或搭建本地语义检索、RAG 检索管线的开发者与机器学习工程师。",
+ "date": "2026-12-25",
+ "features": [
+  "向量相似度检索与 SQL 风格过滤结合",
+  "本地 Lance 文件存储与列式存储",
+  "通过 create_table 显式定义 schema",
+  "使用 create_index 构建 ANN 索引",
+  "表压缩、快照导出与版本化检出"
+ ],
+ "intro": "这个仓库是一个以 Windows 10/11 为目标的 LanceDB 参考页面，内容围绕本地向量检索工作流展开。README 以一位机器学习工程师的访谈形式，介绍如何用 LanceDB 存储嵌入向量、执行带 SQL 风格 where 条件的向量查询，以及如何创建表、建立 ANN 索引、压缩表并导出快照。\n\n页面强调本地 Lance 文件存储、显式定义 schema、保留稳定的文档 ID 列，以及在过滤查询变慢时先检查过滤条件是否足够窄。仓库本身主要提供说明与下载入口，并非完整的库源码。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目主页 https://manishbutler.github.io/lancedb/ 查看参考页面",
+  "使用 db.create_table 显式定义向量维度与元数据列",
+  "批量导入 embeddings 后运行一次测试查询确认结果",
+  "用 create_index 构建 ANN 索引并对比暴力检索的召回",
+  "交付前压缩表并导出 Lance 快照目录"
+ ],
+ "summary": "这是一个面向 Windows 用户的 LanceDB 参考页面，用访谈形式展示本地向量检索的日常流程：显式建表、批量导入嵌入、结合 SQL 风格过滤做向量查询、建立 ANN 索引并压缩导出快照。适合想了解本地语义搜索与 RAG 检索管线搭建方式的开发者参考，但页面本身以说明和下载入口为主。",
+ "tagline": "面向 Windows 的 LanceDB 向量检索与 SQL 过滤参考页"
+}

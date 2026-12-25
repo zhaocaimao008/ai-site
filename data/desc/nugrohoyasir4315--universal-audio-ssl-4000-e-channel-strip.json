@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 SSL 4000 E 通道条使用思路的混音初学者，以及寻找 Windows 平台相关参考资料的音频工作者。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 SSL 4000 E 通道条的实际混音流程",
+  "涵盖输入增益、EQ、动态处理和 console saturation 的使用思路",
+  "提供关于预设、门限、高通、饱和与压缩器的简短观点",
+  "说明输出 trim 与旁通对比的检查习惯",
+  "明确标注为独立参考页面，与厂商无关联"
+ ],
+ "intro": "这个仓库是一个关于 Universal Audio SSL 4000 E Channel Strip 的独立参考页面，主要面向 Windows 10/11 用户。README 以一位混音工程师的使用访谈为主线，介绍如何用输入增益、EQ、动态处理和 console saturation 处理人声与鼓组信号。\n\n内容围绕实际工作流程展开：先设置输入增益并让变压器饱和轻微工作，再用高通和 EQ 塑形，随后根据素材决定是否启用压缩器或扩展器门。页面还给出关于预设、门限、高通、饱和和压缩器的简短观点，并提醒输出 trim 与旁通对比。\n\n仓库标注语言为 Rust，但 README 未提供安装、构建或使用方法，也未说明插件实现细节。页面声明与 Universal Audio、SSL 无关联，相关名称为各自所有者的商标。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个围绕 Universal Audio SSL 4000 E Channel Strip 的独立参考页面，用混音工程师的访谈说明如何从输入增益开始，逐步使用 EQ、动态处理和轻微饱和来塑造人声与鼓组。它更适合想了解该通道条实际工作流程的初学者，而不是寻找安装包或源码的开发者。",
+ "tagline": "面向 Windows 的 SSL 4000 E 通道条插件参考页"
+}

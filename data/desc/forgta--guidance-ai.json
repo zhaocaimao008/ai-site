@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合需要编写和维护内部流程、SOP 的运营与生产团队，以及希望保留清晰修订记录的文档负责人。",
+ "date": "2026-12-25",
+ "features": [
+  "Draft Editor 编辑草稿，Step Splitter 将段落拆分为可核对的步骤",
+  "Procedure Library 提供模板复用，并在头部字段中指定负责人与修订日期",
+  "Walkthrough 视图审阅，配合 Clarify 标记与 verification checklist 检查遗漏",
+  "Consistency Check 一致性检查，Publish 面板导出 PDF 与分享链接",
+  "旧版本自动归档到 Archive，保留修订轨迹"
+ ],
+ "intro": "Guidance AI 是一款面向运维与生产团队的 Windows 10/11 桌面应用，用来把草稿整理成可执行的步骤化指南，并在流程变化时持续维护。README 以一位食品加工厂运营负责人的使用经历为主线，介绍了从 Procedure Library 选取模板、在 Draft Editor 中编辑、用 Step Splitter 把段落拆成可核对步骤的流程。\n\n在审阅环节，它提供 Walkthrough 视图、Clarify 标记和右侧的 verification checklist，用于在离开工位前发现遗漏的安全提示；完成后可运行 Consistency Check，再通过 Publish 面板导出 PDF 和可分享链接，旧版本自动进入 Archive，便于保留修订记录。\n\n需要注意，该页面是用户经验记录，作者声明与软件发布方无关，产品细节以厂商文档为准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Windows 10/11 上打开 Guidance AI，进入 Procedure Library 选择最接近的现有指南作为模板",
+  "在 Draft Editor 中清理草稿，并用 Step Splitter 将段落拆成编号步骤",
+  "在 Walkthrough 视图中审阅，用 Clarify 标记存疑步骤，并查看右侧 verification checklist",
+  "运行 Consistency Check 并修正提示的问题，再通过 Publish 面板导出 PDF 或分享链接"
+ ],
+ "summary": "Guidance AI 是一款 Windows 桌面应用，面向需要编写内部流程文档的运营团队。它把零散草稿整理成编号步骤，支持从已有指南复用模板、在审阅时标记存疑步骤并检查遗漏项，发布时导出 PDF 与分享链接，旧版本自动归档。适合生产现场等需要持续维护 SOP 并保留修订记录的场景。",
+ "tagline": "Windows 上的流程文档编写与 SOP 管理桌面应用"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合构建 RAG 管线、需要在发布前评估检索与生成质量的机器学习工程师和 LLM 应用开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "用 EvaluationDataset 和 SingleTurnSample 组织问题、标准答案与检索上下文",
+  "通过 evaluate() 对检索与生成质量按指标打分",
+  "支持替换生成模型后在同一数据集上重跑并对比分数",
+  "关注 faithfulness、answer relevancy、context precision、context_recall 等指标",
+  "可将分数表导出为 CSV，用于发布前回归检查"
+ ],
+ "intro": "Ragas 是一个用于评测 LLM 应用的框架，核心思路是用测试数据集对检索和生成质量打分。README 以一位机器学习工程师的日常工作为例，说明如何用 Ragas 在每次发布前评估 RAG 管线的效果。\n\n工作流程从构建 EvaluationDataset 开始：把问题、标准答案和检索到的上下文整理成 JSONL，用 SingleTurnSample 加载，并保持数据集规模较小。之后通过 evaluate() 接入各项指标，替换生成模型后在同一数据集上重跑并对比分数，常见关注点包括 faithfulness、answer relevancy、context precision 和 context_recall。\n\nREADME 还提到，评测结果可导出为 CSV 并附在 pull request 中，便于审阅者定位回归样本。文中建议先固定测试数据集再谈指标，并提示指标名称和结果格式可能随版本变化，需要固定版本以保证可复现。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备一个 JSONL 测试数据集，包含问题、标准答案和检索到的上下文",
+  "用 SingleTurnSample 加载样本并构建 EvaluationDataset",
+  "调用 evaluate() 并配置所需指标，对数据集打分",
+  "替换生成模型后重跑同一数据集，对比各项指标分数",
+  "将结果导出为 CSV，附在 pull request 中查看回归样本"
+ ],
+ "summary": "Ragas 是一个评测 LLM 应用的框架，用测试数据集给检索和生成质量打分。它适合在 RAG 管线发布前做回归检查：固定一份小规模 JSONL 数据集，接入 faithfulness、answer relevancy 等指标，替换模型后重跑并对比分数，找出退化的样本。",
+ "tagline": "面向 LLM 应用的检索与生成质量评测框架"
+}

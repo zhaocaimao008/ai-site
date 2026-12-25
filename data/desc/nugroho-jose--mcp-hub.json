@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在本地把多个 MCP 服务器接入桌面 AI 客户端、并管理各客户端工具权限的开发者与个人用户。",
+ "date": "2026-12-25",
+ "features": [
+  "Servers 面板查看 MCP 服务器运行状态并手动重启",
+  "Connections 标签添加服务器配置，按客户端保存 workspace profile",
+  "Tool Activity 日志记录工具调用来源与参数",
+  "Tool Registry 管理工具启用与禁用",
+  "将 workspace 导出为单个配置包，便于交付",
+  "支持将常用工具固定到工具栏"
+ ],
+ "intro": "Mcp Hub 是一个本地桌面应用，用于在 Windows 10/11 上管理 Model Context Protocol（MCP）服务器，并把 AI 客户端连接到这些服务器。它把服务器状态、连接配置和工具权限集中在一个窗口里，方便查看哪些 MCP 服务器正在运行、每个客户端指向哪个端点。\n\nREADME 以一位自由职业数据分析师的使用场景展开：在 Servers 面板检查并重启服务器，在 Connections 标签添加服务器配置并按客户端命名 workspace，在 Tool Activity 日志中查看工具调用来自哪个服务器、传入了什么参数，在 Tool Registry 中禁用临时工具，最后把 workspace 导出为单个配置包交给客户。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从项目主页 https://nugroho-jose.github.io/mcp-hub/ 获取 Windows 安装向导",
+  "在 Connections 标签中添加 MCP 服务器配置",
+  "为每个 AI 客户端单独命名 workspace，使其与服务器配对",
+  "在 Tool Registry 中启用或禁用工具，并在 Tool Activity 中查看调用记录",
+  "项目结束时将 workspace 导出为单个配置包"
+ ],
+ "summary": "Mcp Hub 是一个本地桌面应用，用来把 AI 客户端连接到 Model Context Protocol 服务器，并在一个窗口里管理服务器状态、连接配置和工具权限。它适合在本地运行多个 MCP 服务器、需要按客户端区分可用工具并查看工具调用记录的场景，也支持把 workspace 导出为配置包用于交付。",
+ "tagline": "本地桌面端 MCP 服务器与工具管理工具"
+}

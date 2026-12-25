@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Cherry Audio Mg 1 Plus 使用流程和音色设计思路的音乐制作人、键盘手与合成器爱好者。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 Minimoog 模拟软件的音色制作流程",
+  "说明 Oscillator Bank、Mixer、Ladder Filter 与 Contour 的使用顺序",
+  "分享保存 init 快照、命名和导出音色库的实践建议",
+  "提供指向独立参考页面的链接",
+  "明确声明与 Cherry Audio 无关联或背书关系"
+ ],
+ "intro": "这个仓库是一个关于 Cherry Audio Mg 1 Plus 的独立参考页面，内容以访谈形式记录一位键盘手兼音色设计师使用该软件制作 bass 和 lead 音色的日常流程。页面介绍了从空白 patch 开始，依次设置 Oscillator Bank、Mixer 和 Ladder Filter，再调整 Contour 与滤波包络的做法，并提到保存快照、导出音色库等习惯。\n\nREADME 同时说明该页面并非 Cherry Audio 官方内容，也未获其认可或背书。仓库语言标注为 Rust，但材料中没有给出可运行的软件代码或安装方法，页面主要提供文字参考与外部链接。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个围绕 Cherry Audio Mg 1 Plus 的独立参考页面，用访谈形式讲述一位键盘手如何从空白 patch 出发，依次调整振荡器、混音器和梯形滤波器，制作并保存 bass 与 lead 音色。页面还给出保存初始快照、控制效果器使用时机等经验，并声明与 Cherry Audio 无官方关联。适合想了解该软件工作流程的合成器用户阅读。",
+ "tagline": "Minimoog 合成器模拟软件的独立参考页面"
+}

@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合正在或准备用 Groq SDK 构建 LLM 应用的 Python/TypeScript 开发者，尤其是需要流式输出和工具调用的场景。",
+ "date": "2026-12-25",
+ "features": [
+  "Python 与 TypeScript 两种客户端的使用经验介绍",
+  "chat completions 单次请求与流式响应（stream=True）的实践说明",
+  "tool calling 及流式 delta 中工具调用参数的调试方法",
+  "用 pytest 保存录制响应、减少重复调用配额的做法",
+  "模型名与 temperature 集中配置、客户端显式设置 timeout 的建议"
+ ],
+ "intro": "该项目自称是 Groq SDK 的参考页面，面向在 Windows 10/11 上使用 Python 和 TypeScript 开发 LLM 应用的开发者。README 以一位后端工程师的访谈形式，介绍日常使用 client.chat.completions.create() 调整 system prompt、检查 tool calling 是否按预期执行，以及通过 stream=True 处理流式响应、观察 tool call 参数以 delta 形式返回的经验。\n\n文中还提到一些实践建议：新项目先跑通单次非流式请求，再逐步加入工具调用和流式；在 REPL 中对比同一 prompt 的流式与非流式输出；用 pytest 保存录制响应以便团队复跑；把模型名和 temperature 固定在配置中；并在构造客户端时显式设置 timeout。\n\n需要说明的是，README 主要是经验访谈和参考页面，并未给出安装命令、API 示例代码或完整文档；页面也声明这是独立撰写的内容，与厂商无关联。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份以访谈形式撰写的 Groq SDK 使用参考，围绕 Python 与 TypeScript 客户端，讲开发者如何调用 chat completions、处理流式响应和 tool calling。内容偏经验分享，例如先跑通非流式请求再加工具、在 REPL 中对比流式输出、用 pytest 保存录制响应、固定模型与 temperature 并显式设置 timeout。适合想了解实际工作流和常见坑的开发者，但页面未提供安装命令和完整示例。",
+ "tagline": "面向 Python 与 TypeScript 的 Groq 低延迟推理客户端"
+}

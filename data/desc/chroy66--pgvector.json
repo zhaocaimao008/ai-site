@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Postgres 上搭建向量检索或 RAG 管线的后端工程师，以及想了解 Pgvector 索引调优流程的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍在 Postgres 中启用 vector 扩展并定义 vector(1536) 列的基本流程",
+  "说明 HNSW 与 IVFFlat 两种索引的选择思路及参数调优方法",
+  "演示通过 SET hnsw.ef_search 对比召回率与查询延迟",
+  "提供 pg_dump --schema-only 导出 schema 与索引定义的做法",
+  "给出归一化、显式设置 ef_search、记录模型名等实践建议"
+ ],
+ "intro": "这个项目是一个面向 Windows 10/11 的 Pgvector 参考页面，围绕在 Postgres 中存储 embedding、建立向量索引并执行相似度搜索的日常工作流展开。README 以问答形式描述了一位后端工程师的典型一天：检查新一批 embedding 的召回效果、用 psql 跑最近邻查询、对比标注结果，并决定是否重建 HNSW 索引。\n\n内容重点放在索引调优环节，包括调整 IVFFlat 的 lists、HNSW 的 m 与 ef_construction，以及通过 SET hnsw.ef_search 在召回率和速度之间做对比。页面还给出了几条实践建议，例如插入前先做归一化、尽早显式设置 hnsw.ef_search、在向量列旁记录 embedding 模型名称，以及用 pg_dump --schema-only 导出 schema 和索引定义。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "启用扩展：CREATE EXTENSION vector;",
+  "定义向量列：vector(1536)",
+  "插入数据后先测量精确搜索耗时，再决定使用 HNSW 还是 IVFFlat",
+  "按需调整 IVFFlat 的 lists 或 HNSW 的 m、ef_construction 并重建索引",
+  "在连接中显式设置 hnsw.ef_search，对比召回率与延迟"
+ ],
+ "summary": "这个页面以问答形式记录在 Windows 上使用 Pgvector 的日常流程，重点是如何在 Postgres 中存储 embedding、选择并调优 HNSW 或 IVFFlat 索引，以及通过 ef_search 在召回率和延迟之间做权衡。适合正在搭建文档检索或 RAG 管线、需要了解索引参数调整思路的后端开发者参考。",
+ "tagline": "在 Windows 上使用 Postgres 向量相似度搜索的参考页面"
+}

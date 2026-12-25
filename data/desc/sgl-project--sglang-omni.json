@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要部署多模态对话、语音识别与语音合成服务的后端与推理基础设施开发者，以及希望本地使用语音输入工具的 Mac 用户。",
+ "date": "2026-12-25",
+ "features": [
+  "多阶段运行时：将生成拆分为预处理、编码器、自回归引擎、解码器、vocoder 等阶段并统一编排",
+  "阶段专用调度：不同阶段使用与其计算模式匹配的调度器，自回归部分可复用 SGLang",
+  "传输感知执行：控制面协调请求，数据面支持共享内存、NCCL、NIXL、Mooncake 等后端",
+  "OpenAI 兼容 API：提供多模态对话、语音生成、批量与流式语音、上传音色、转写等端点",
+  "模型接入层：支持 Qwen3-Omni、MiniCPM-o 4.5、Ming-Omni 等 omni 与语音模型",
+  "附带 Voxt：面向 Mac 的开源语音输入工具，结合 ASR 与 LLM 文本修正"
+ ],
+ "intro": "SGLang-Omni 是一个面向 omni、语音与 TTS 模型的多阶段推理服务运行时。它把生成过程拆成预处理、编码器、自回归引擎、talker、解码器、vocoder 和聚合器等阶段，由运行时统一管理流水线拓扑、阶段生命周期、阶段间传输以及模型家族接入层。\n\n每个阶段可以运行在与其负载匹配的调度器后面，例如由 SGLang 支撑的自回归调度，或轻量的预处理与流式 vocoder 循环。控制面负责协调请求，数据面通过共享内存、NCCL、NIXL 和 Mooncake 等后端搬运张量数据。对外提供 OpenAI 兼容接口，覆盖多模态对话、语音生成、批量语音、流式语音、上传音色和转写等能力。\n\n项目还包含面向 Mac 的开源语音输入工具 Voxt，可结合 ASR 与 LLM 文本修正实现本地或远程的语音输入。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装：uv pip install --prerelease=allow \"sglang-omni==0.3.0\"",
+  "参考官方文档 Installation 页面完成环境配置：https://sgl-project.github.io/sglang-omni/get_started/installation.html",
+  "按 Cookbook 中对应模型的示例启动服务，例如 Qwen3-Omni：https://sgl-project.github.io/sglang-omni/cookbook/qwen3_omni.html",
+  "通过 OpenAI 兼容端点调用多模态对话或 /v1/audio/speech 等语音接口"
+ ],
+ "summary": "SGLang-Omni 解决的是语音与多模态模型推理链路复杂、各阶段计算模式差异大的问题。它把生成过程拆成多个阶段，由运行时统一管理拓扑、调度与阶段间数据传输，并对外提供 OpenAI 兼容接口，适合需要部署 omni 对话、语音识别和语音合成服务的场景。",
+ "tagline": "面向多模态与语音模型的多阶段推理服务运行时"
+}

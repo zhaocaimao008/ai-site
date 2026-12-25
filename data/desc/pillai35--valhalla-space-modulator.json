@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Valhalla Space Modulator 使用思路的音频工程师和音乐制作人，尤其是 Windows 用户。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式记录插件在混音中的实际用法",
+  "介绍 Mix、Mode、Depth、Rate、Sync 等参数的使用思路",
+  "给出 flanger 与 chorus 场景下的调整建议",
+  "提供交付前的电平匹配与单声道检查提示",
+  "提供指向独立参考页面的链接"
+ ],
+ "intro": "这个仓库是一份关于音频插件 Valhalla Space Modulator 的独立参考页面，面向 Windows 10/11 用户。README 以一位混音工程师的访谈形式，记录了该插件在日常工作中的使用方式：它基于单条调制延迟线，可做出 flanger 和 chorus 类效果。\n\n内容主要围绕实际操作习惯展开，例如先把 Mix 调低到 15% 至 25% 左右，再逐个试听 Mode；效果不对时优先调整 Depth 和 Rate，而不是延迟时间；以及检查 Sync 是否与工程速度匹配。文末还提到交付前做旁通电平匹配和单声道检查。\n\n页面明确说明这是独立撰写的资料，与 Valhalla DSP 及 Microsoft 均无关联。仓库本身没有提供可安装的软件或源码，README 中也没有安装与运行命令。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份关于音频插件 Valhalla Space Modulator 的独立参考页面，用访谈形式记录混音工程师的日常用法。内容集中在如何设置 Mix、Mode、Depth、Rate 和 Sync，以及如何避免调制过重、在单声道下检查效果。适合想了解该插件实际使用思路的音频工程师和制作人，页面本身不提供软件下载或安装步骤。",
+ "tagline": "Valhalla Space Modulator 的 Windows 参考与使用笔记"
+}

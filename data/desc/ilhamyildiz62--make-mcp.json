@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "在 Windows 上开发 MCP 服务器、需要把内部工具暴露给 AI 助手的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "从 JSON 工具定义生成 tool schema，并支持预览",
+  "stdio 传输检查器，可查看原始帧以排查调用问题",
+  "resource 路由与路由审计视图，列出重叠和缺少处理函数的模式",
+  "`mcpmake init` 初始化配置与 manifest",
+  "导出时将 manifest 与编译后的 schema 打包到一个文件夹"
+ ],
+ "intro": "Make Mcp 是一个面向 Windows 10/11 的 Model Context Protocol（MCP）服务器工具包，用 Rust 编写。它围绕 MCP 服务器开发中的几个环节提供支持：从普通 JSON 工具定义生成 tool schema、通过 stdio 传输与客户端通信，以及管理 resource 路由。\n\nREADME 以一位集成顾问的日常工作视角介绍使用流程：用 `mcpmake init` 初始化配置和 manifest，在 schema 编辑器中预览客户端将看到的内容，借助 stdio 传输检查器排查请求与响应，最后用路由审计视图检查资源模式的重叠与缺失处理函数，并导出打包结果。\n\n项目页面同时说明，Make 与 Model Context Protocol 仅作为描述性名称被提及，该页面是独立撰写的内容，与相关商标所有者无关联。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行 `mcpmake init` 初始化配置和 manifest",
+  "在 schema 编辑器中定义工具并预览客户端看到的内容",
+  "用 stdio 传输检查器调试工具调用与响应",
+  "运行路由审计视图检查资源模式重叠与缺失处理函数",
+  "执行导出步骤，将 manifest 与编译后的 schema 打包"
+ ],
+ "summary": "Make Mcp 面向在 Windows 上开发 MCP 服务器的场景，把工具 schema 生成、stdio 传输调试和 resource 路由管理放在同一套工具里。它适合需要把内部工具接入 AI 助手、又希望快速定位路由冲突和调用无响应问题的开发者。",
+ "tagline": "Windows 桌面上的 MCP 服务器工具包"
+}

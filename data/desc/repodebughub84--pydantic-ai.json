@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要构建 LLM 智能体、且对输出结构有严格要求的 Python 开发者，尤其是后端工程师。",
+ "date": "2026-12-25",
+ "features": [
+  "用 BaseModel 定义输出结构，保证类型安全与校验",
+  "输出不符合 schema 时自动重试并回传校验错误",
+  "通过 RunResult 查看消息历史与 usage",
+  "使用 RunContext 注入依赖",
+  "支持工具调用与流式输出"
+ ],
+ "intro": "Pydantic AI 是一个 Python 智能体框架，用于构建由 LLM 驱动的应用，并以 Pydantic 模型保证结构化输出的类型安全与校验。开发者先定义输出用的 BaseModel，再用该结果类型实例化 Agent 并指定模型，模型返回不符合 schema 时框架会自动把校验错误回传给模型重试。\n\n运行结果以 RunResult 形式提供，可查看消息历史与 usage，便于定位工具调用异常；依赖可通过 RunContext 注入。README 以一位物流 SaaS 后端工程师的视角，介绍了发票解析、调度分诊等场景下的日常使用方式，并建议先写好严格的输出模型，把它当作契约。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "定义一个 BaseModel 作为智能体的输出类型",
+  "用该结果类型实例化 Agent，并指定所用模型",
+  "运行模块进行测试，观察校验结果",
+  "检查 RunResult 的消息历史与 usage，必要时调整 retries"
+ ],
+ "summary": "这个项目面向需要用 LLM 构建应用的 Python 开发者，重点解决模型输出格式不可靠的问题：先定义 Pydantic 输出模型，再由框架校验结果，不符合时自动重试。适合发票解析、任务分诊等对字段类型敏感的后端场景，也便于通过运行结果排查工具调用问题。",
+ "tagline": "基于 Pydantic 的类型安全 LLM 智能体框架"
+}

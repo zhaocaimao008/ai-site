@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合想在 Windows 上了解或自托管 Weaviate 的开发者，以及对语义搜索、混合搜索和 RAG 数据管理感兴趣的技术读者。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍 Weaviate 在 Windows 10/11 上的自托管部署场景",
+  "说明 nearVector 与 hybrid 混合搜索的日常使用方式",
+  "描述通过 REST API 定义 collection schema 的流程",
+  "提及批量导入、batch delete 与 backup API 等操作",
+  "整理 schema、vectorizer 配置、分块和备份方面的经验建议"
+ ],
+ "intro": "这个仓库以参考页的形式介绍 Weaviate 在 Windows 10/11 上的自托管使用方式，内容围绕向量数据库、语义搜索和混合搜索展开。README 以一位在 Windows 上运行 Weaviate 的后端工程师的访谈为主线，描述日常使用流程：在浏览器中查看 collection 统计、运行 nearVector 与 hybrid 查询、通过 REST API 推送 schema、批量导入数据，以及用 backup API 做快照备份。\n\n文中还给出了一些经验性建议，例如显式定义 schema 和 vectorizer 模块配置、尽早学习 hybrid search、谨慎选择分块策略，以及在使用前测试备份 API。仓库本身更像一份使用参考与经验记录，而非完整的软件源码说明。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这份材料以访谈形式记录了一位在 Windows 上长期运行 Weaviate 的后端工程师的工作方式，涉及 collection 统计查看、nearVector 与 hybrid 查询、schema 定义、批量导入和备份等环节。它适合想了解 Weaviate 在本地自托管场景下如何被实际使用的开发者，但内容偏经验参考，并未提供完整的安装命令或代码示例。",
+ "tagline": "面向 Windows 的开源向量数据库参考页"
+}

@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Windows 上使用 Redis 做语义搜索、商品相似度或 RAG 检索的后端开发者，以及想了解 Redis 向量能力工作流程的读者。",
+ "date": "2026-12-25",
+ "features": [
+  "在 Redis 中同时存储向量 embedding、JSON 与 hash 数据",
+  "使用 `FT.CREATE` 创建 HNSW 向量索引并指定维度与距离度量",
+  "通过 `FT.SEARCH` 执行 `KNN` 相似度查询并结合过滤条件",
+  "用 `FT.INFO` 查看索引进度与文档数量",
+  "提供面向 Windows 10/11 的参考页面与设置助手入口"
+ ],
+ "intro": "Redis Vector 是一个面向 Windows 10/11 的参考页面，介绍 Redis 内置的向量索引与搜索能力：在同一个存储里同时保存向量 embedding、JSON 和 hash 数据，并执行相似度查询。页面以一位后端工程师的日常工作为线索，说明从建索引到调优查询的完整流程。\n\n内容围绕实际工作流展开：用 `FT.CREATE` 定义 schema 并选择 HNSW 索引、向量维度和距离度量，用脚本写入 hash 数据让索引自动收录，再用带 `KNN` 和过滤条件的 `FT.SEARCH` 查询，配合 `FT.INFO` 观察索引进度与文档数量。\n\n页面还给出若干经验性建议，例如先记录 embedding 维度和距离度量再建索引、尽早学习混合过滤、在需要之前就把重建索引自动化。需要说明的是，该页面是独立撰写，与 Redis Ltd. 无关，也未获其认可。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开参考页面：https://pixeldev52.github.io/redis-vector/",
+  "用 `FT.CREATE` 定义 schema，指定向量字段的 `DIM` 与 `DISTANCE_METRIC` 并建立 HNSW 索引",
+  "用脚本写入 hash 或 JSON 数据，索引会自动收录新文档",
+  "用带 `KNN` 和过滤条件的 `FT.SEARCH` 查询，并用 `FT.INFO` 查看索引状态"
+ ],
+ "summary": "这个项目是一个面向 Windows 10/11 的参考页面，介绍 Redis 内置的向量索引与搜索能力：在同一存储中保存 embedding、JSON 和 hash 数据，并执行相似度查询。内容以工程师日常工作流为主线，覆盖建索引、写入数据、KNN 查询与调优，适合做语义搜索、商品相似度或 RAG 检索的开发者参考。",
+ "tagline": "在 Windows 上用 Redis 做向量检索与 JSON 存储"
+}

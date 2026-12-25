@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要离线处理 PDF 的个人用户、法务与办公文档工作者，以及希望通过 CLI 或 MCP 让 AI 代理操作 PDF 的开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "直接编辑 PDF 内容流中的现有文字与嵌入图片，而非白块遮盖",
+  "纯 Rust 导出 Word (.docx)、Markdown、HTML 与 150 DPI PNG/JPEG",
+  "0–100 打印与归档预检，检查字体嵌入、图片分辨率、元数据等",
+  "像素与文本视觉差异对比，生成差异 PNG 与增删文本行",
+  "Bates 编号、页眉页脚、压缩、AES-256 加密、脱敏与 AcroForms",
+  "桌面 Studio、CLI 与 22 工具 stdio MCP 服务器共用同一 Rust 引擎"
+ ],
+ "intro": "Paperbat 是一个用纯 Rust 实现的离线 PDF 工具集，包含桌面版 PDF Studio、命令行工具和内置 MCP 服务器。它不依赖 C/C++ 的 PDFium 或 Poppler，核心库在编译期禁止 unsafe，并宣称零遥测、无需账号。\n\n桌面端基于 Tauri 2 与 Leptos WASM，提供 PDF 阅读、页面整理、直接编辑内容流中的文字与嵌入图片、导出 Word/Markdown/HTML、打印预检、视觉差异对比、Bates 编号、压缩、加密和 AcroForms 等功能。CLI 提供多条子命令，MCP 服务器则把 PDF 操作暴露给 AI 代理。\n\n项目强调离线与轻量：Windows 安装包约 5 MB 级别，CLI 与 MCP 为单个可执行文件，适合不希望上传文档到云端的个人和团队。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台的桌面安装包或独立 CLI/MCP 可执行文件",
+  "安装或解压后启动 Paperbat Desktop Studio，打开本地 PDF 文件",
+  "在 All Tools 目录中选择所需工具，例如导出、压缩、预检或差异对比",
+  "如需自动化，使用随附 CLI 子命令处理文件；如需接入 AI 代理，启动内置 stdio MCP 服务器"
+ ],
+ "summary": "Paperbat 面向不想把文档上传到云端、又需要比普通阅读器更多编辑能力的用户。它把 PDF 文字与图片的直接修改、Office 导出、打印预检、差异对比、Bates 编号、压缩加密等流程放在本地完成，并同时提供桌面界面、命令行和可供 AI 代理调用的 MCP 接口。适合法务、办公文档处理以及需要自动化 PDF 操作的开发场景。",
+ "tagline": "纯 Rust 离线 PDF 工作室、CLI 与 MCP 服务器"
+}

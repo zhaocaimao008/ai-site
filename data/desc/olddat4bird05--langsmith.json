@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "适合想了解 Langsmith 在 LLM 与 agent 调试、评估中如何使用的开发者，以及需要参考实际工作流程的团队。",
+ "date": "2026-12-25",
+ "features": [
+  "以问答形式介绍 Langsmith 的日常使用流程",
+  "说明 trace 视图筛选、嵌套 span 查看与问题定位",
+  "介绍数据集、evaluator 与实验对比的做法",
+  "提到反馈收集、标注队列与结果导出",
+  "面向 Windows 10/11 的参考页面，附在线访问链接"
+ ],
+ "intro": "这个仓库是一份面向 Windows 10/11 的 Langsmith 参考页面，内容以问答形式记录一位平台工程师使用 Langsmith 的日常流程：在 trace 视图中筛选报错或反馈分低的运行，逐层查看嵌套 span 与 prompt、工具调用，定位出问题的步骤。\n\n页面还描述了项目搭建与实验对比的做法，例如先建立数据集并加入历史失败样本、配置 evaluator，再在两次实验之间对比同一批数据行的输出，把失败 trace 加回数据集，最后导出 CSV 或分享过滤后的 trace 链接。\n\nREADME 明确说明 Langsmith 是 LangChain, Inc. 的产品，页面中的界面、面板和 evaluator 名称来自作者个人经验，可能随版本变化。仓库本身提供的是文档与参考内容，而非可安装的软件。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份关于 Langsmith 的中文读者可参考的页面，用问答方式呈现一位平台工程师在 agent 流水线中排查问题的过程：从 trace 视图筛选异常运行，查看嵌套 span 和工具调用，再借助数据集、evaluator 与实验对比验证改动。适合想了解 LLM 追踪与评估实际工作方式的开发者阅读，但它是经验性文档，不是可运行的工具。",
+ "tagline": "Langsmith 的 Windows 参考页：LLM 追踪与评估"
+}

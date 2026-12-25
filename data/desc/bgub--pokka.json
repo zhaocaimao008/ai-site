@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地或端侧部署语音合成的开发者，以及需要多语言朗读、无障碍或语音助手功能的普通用户。",
+ "date": "2026-12-25",
+ "features": [
+  "25 种语言的流式文本转语音，支持 Metal、WebGPU、CPU 和浏览器 WASM 后端",
+  "零样本声音克隆：用约 5 秒音频克隆音色，并支持跨语言使用",
+  "内置 40 个录音室音色，可按 ID、语言或地区变体选择",
+  "提供 Pokka 与 Pokka Mini 两个 Q8 量化版本，以及 PyTorch FP32 权重",
+  "包含文本规范化、英文 POS 异读词标注和发音词典的前端处理",
+  "提供 CLI 与 Python API，支持 generate 和 stream 流式输出"
+ ],
+ "intro": "Pokka 是一个紧凑、快速、支持流式输出的多语言文本转语音（TTS）项目，覆盖 25 种语言，支持零样本声音克隆，并内置 40 个录音室音色。推理由统一的 Rust 运行时完成，可在 Apple Silicon 的 Metal、WebGPU、CPU SIMD 和浏览器 WASM 上运行，不依赖 PyTorch 或 MLX 做推理。\n\n项目提供两个 Q8 量化版本：Pokka（421M，25 种语言，497 MB）和 Pokka Mini（91M 主干 / 120M 含声码器，15 种语言，162 MB），另有 PyTorch FP32 权重和独立的流式 Pokka Vocos 声码器。README 说明它面向本地日常朗读、语音助手、无障碍和端侧应用，不追求戏剧化情绪控制、全双工语音对话或超长单次提示。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装预编译包：pip install pokka-tts",
+  "命令行合成语音：pokka \"In 2026, lightweight speech models can finally run locally at real-time speed.\" -o out.wav",
+  "使用 Pokka Mini 和指定音色：pokka --mini -v en-gb-m \"Hello from Pokka Mini.\" -o mini.wav",
+  "用 3–5 秒音频克隆声音：pokka -v my_voice.wav \"Hello in my cloned voice!\" -o cloned.wav",
+  "在 Python 中加载模型并生成语音：tts = PokkaTTS.from_pretrained(\"bgub/pokka\", variant=\"pokka\")"
+ ],
+ "summary": "Pokka 是一个可在本地运行的多语言文本转语音项目，覆盖 25 种语言，支持流式输出和基于约五秒音频的零样本声音克隆。它用统一的 Rust 运行时适配 Apple Silicon、CPU、WebGPU 和浏览器 WASM，推理不依赖 PyTorch 或 MLX，并提供体积较小的 Mini 版本。适合需要离线朗读、语音助手、无障碍或端侧语音合成的场景。",
+ "tagline": "本地运行的多语言流式语音合成与五秒声音克隆"
+}

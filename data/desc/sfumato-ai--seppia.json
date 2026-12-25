@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 NVIDIA 消费级或工作站 GPU 上本地部署大模型、追求低依赖和高吞吐的开发者与高级用户。",
+ "date": "2026-12-25",
+ "features": [
+  "单二进制 C++20/CUDA 推理引擎，无 Python 与 PyTorch 依赖",
+  "支持 Qwen4、Qwen3.6、NemoChonk、Muse-Glimmer、Inkling 等模型",
+  "支持 NVFP4、FP8、GGUF、Safetensors、EXL3 等多种量化格式",
+  "支持 Vision 多模态、长上下文 KV Cache 与多线程批处理",
+  "支持 DFlash2、Native MTP 等投机解码加速",
+  "提供 `seppia serve` 服务模式与内置 Chat UI"
+ ],
+ "intro": "seppia 是一个用 C++20 和 CUDA 编写的 LLM 推理引擎，以单个二进制文件发布，不依赖 Python、PyTorch 或外部运行时栈。它面向 NVIDIA RTX 30/40/50 系列 GPU，支持 Qwen4-35B-A3B、Qwen3.6-35B-A3B、NemoChonk-Nano-95B-A7B、Muse-Glimmer-1.5-30B 和 Inkling-2-Mini 等模型，覆盖 NVFP4、FP8、GGUF、Safetensors、EXL3 等量化格式。\n\n项目提供 `seppia serve` 服务模式、内置 Chat UI、KV Cache 与批处理能力，并支持 Vision 多模态输入和 DFlash2、Native MTP 等投机解码。README 给出在 24 GiB 显存 GPU 上运行长上下文与视觉模型的示例，以及不同显卡和量化配置下的吞吐与显存占用数据。\n\n项目目前处于 beta 阶段，作者提示可能引入回归问题。许可为 BUSL-1.1，个人、学术、评估及年收入或融资低于 100 万美元的商业使用免费，达到该门槛或提供托管 API 需另行授权。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认使用受支持的 NVIDIA RTX 30/40/50 系列 GPU",
+  "安装 release 安装包，或从源码构建（DGX Spark 使用 `--preset sm121`）",
+  "运行 `seppia serve nvidia/Qwen4-35B-A3B-NVFP4 --drafter hybrid --drafter-path ./Qwen4-35B-A3B-DFlash2 --quant dense=fp8,kv=fp8 --ctx 140000`",
+  "显存有限时可改用 GGUF 并设置 `--vram-budget 12gb --quant kv=seal2 --embed-host --ctx auto`"
+ ],
+ "summary": "seppia 是一个用 C++20 和 CUDA 实现的本地大模型推理引擎，以单二进制形式运行，不依赖 Python 或 PyTorch。它支持多种 MoE 与视觉语言模型，提供量化、长上下文、投机解码和批处理能力，适合在 RTX 30/40/50 系列显卡上部署本地推理服务，也适合需要低运行时依赖和高吞吐的场景。",
+ "tagline": "纯 C++20/CUDA 的本地 LLM 推理引擎，单二进制、零 Python"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在本地或服务端以命令行/API 方式运行 MiniMax-H3、Ideogram 等生成模型的开发者，以及显存有限、需要低显存推理与放大的用户。",
+ "date": "2026-12-25",
+ "features": [
+  "零 Python 单二进制 C++20/CUDA 推理引擎，提供 CLI、OpenAI 兼容 HTTP 服务与 ComfyUI 节点",
+  "支持 MiniMax-H3 视频/音频模型与 Ideogram 4.6 文生图、多参考图编辑和掩码重绘",
+  "内置 SageAttention、FlashAttention-2、SpargeAttn、TeaCache、LiteCa、Spectral Tracing 等加速",
+  "提供 INT8、INT4（W4A8）与 NVFP4 量化，以及约 3 GB 显存的流式加载方案",
+  "内置 RelayVSR、SeedVR2、TaoMate-RefVSR 等 2D/3D 放大能力",
+  "支持 Plato Keys 动态文本编码器替换，降低显存与磁盘占用"
+ ],
+ "intro": "tela 是一个用 C++20 和 CUDA 编写的单二进制推理引擎，不依赖 Python 节点图，通过 CLI 参数、OpenAI 兼容 HTTP 服务、ComfyUI 节点和 agent skill 来驱动生成任务。它支持 MiniMax-H3 系列视频与音频模型（Ref2VA、FL2VA、MiniMax-H3-Image、FastH3 Omni、pi-H3、Viggle Remake）、Ideogram 4.6 dev 的文生图与多参考图编辑，以及 RelayVSR、SeedVR2 等 2D/3D 放大模型。\n\n项目强调显存与速度优化：内置 SageAttention、FlashAttention-2、SpargeAttn、TeaCache、LiteCa 步缓存和 Spectral Tracing 等加速手段，并提供 INT8、INT4（W4A8）与 Blackwell NVFP4 量化路径。README 称其可通过 VRAM 流式加载与 NVMe 分片溢出，在约 3 GB 显存下运行完整模型栈，并支持原生 4–16 MP 静图、局部重绘、视频续写与配音等功能。\n\n项目目前处于 beta 阶段，README 明确提示可能存在 bug 与回归问题；支持 RTX 20/30/40/50 系列，A100（sm_80）不受支持。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux (x86_64) 安装：curl -fsSL https://raw.githubusercontent.com/sfumato-ai/tela/main/install.sh | sh",
+  "Windows (x86_64, PowerShell) 安装：irm https://raw.githubusercontent.com/sfumato-ai/tela/main/install.ps1 | iex",
+  "安装脚本会部署 sm_86/sm_89/sm_120 发布 fatbin 并运行 tela doctor 检查环境",
+  "Turing/T4 等架构需从源码以 -DCMAKE_CUDA_ARCHITECTURES=75 构建，详见 README 的 Getting Started"
+ ],
+ "summary": "tela 把 MiniMax-H3 视频音频生成、Ideogram 4.6 图像编辑和 2D/3D 放大整合进一个 C++20/CUDA 单二进制程序，用命令行参数或 HTTP 接口替代手工连线的 Python 节点图。它内置多种注意力与步缓存加速、INT8/INT4/NVFP4 量化以及显存流式加载，适合显存有限、希望以脚本或服务方式批量跑生成任务的开发者。",
+ "tagline": "面向 MiniMax-H3 与 Ideogram 的 C++20/CUDA 推理引擎"
+}

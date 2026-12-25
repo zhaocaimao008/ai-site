@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在 Windows 上本地运行大模型、注重隐私的开发者与普通用户，以及需要角色对话或程序化调用模型的场景。",
+ "date": "2026-12-25",
+ "features": [
+  "加载 GGUF、GPTQ、EXL2 等格式的本地模型",
+  "Chat 与 Character 标签页，支持角色预设和示例对话",
+  "在 Parameters 中调整 temperature、top_p 等生成参数并重新生成",
+  "保存与恢复会话，导出对话为 JSON",
+  "支持 LoRA 微调模型",
+  "提供 OpenAI 兼容 API 供程序调用"
+ ],
+ "intro": "Text Generation Webui 是一个面向 Windows 10/11 的本地 LLM 推理与聊天界面，用 Rust 编写。它支持加载 GGUF、GPTQ 和 EXL2 格式的模型，并提供 Chat、Character、Model、Parameters 等标签页，用于切换模型、设置上下文长度、调整 temperature 与 top_p 等生成参数。\n\n项目支持角色预设与 LoRA 微调模型，可保存会话以便下次恢复，也能把对话导出为 JSON。除图形界面外，它还暴露 OpenAI 兼容 API，便于脚本或程序调用同一份已加载的模型。README 以一位自由技术写作者的日常使用为例，说明了从创建角色预设、加载模型到导出对话的流程。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目主页 https://bumorales.github.io/text-generation-webui/ 查看 Windows 使用说明",
+  "在 Model 标签页选择并加载本地 GGUF、GPTQ 或 EXL2 模型",
+  "在 Chat 或 Character 标签页开始对话，按需创建角色预设",
+  "在 Parameters 标签页调整生成参数，并保存会话以便恢复"
+ ],
+ "summary": "这个项目为 Windows 用户提供本地大模型聊天与推理界面，可加载 GGUF、GPTQ、EXL2 模型，通过角色预设和参数调节完成对话，并支持会话保存与导出。它还提供 OpenAI 兼容 API，适合注重数据隐私、希望在本地处理文本并兼顾图形界面与程序调用的场景。",
+ "tagline": "Windows 上本地运行大模型的聊天与推理界面"
+}

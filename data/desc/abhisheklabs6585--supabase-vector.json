@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Supabase/Postgres 上构建检索、RAG 或文档问答功能的后端与 AI 应用开发者。",
+ "date": "2026-12-25",
+ "features": [
+  "基于 pgvector 的 embedding 存储与相似度检索",
+  "通过 match_documents RPC 组合相似度查询、元数据过滤与行数限制",
+  "HNSW 与 IVFFlat 索引选择建议",
+  "支持混合搜索（hybrid search）",
+  "建议用小型评测集评估阈值与索引调整效果",
+  "以 Postgres 函数封装查询逻辑，便于应用端调用"
+ ],
+ "intro": "Supabase Vector 是面向 AI 应用开发者的向量数据库工具包，基于 Supabase 与 Postgres 的 pgvector 扩展，用于存储 embedding 并进行相似度检索。README 以一位后端工程师的日常工作视角，介绍了文档问答类检索功能的实际使用方式。\n\n内容围绕建表与查询展开：先启用 vector 扩展，定义带 embedding vector(1536) 列和元数据列的表，再通过 match_documents RPC 把相似度查询、元数据过滤和返回行数限制放在一起。索引方面提到 HNSW 适合对延迟敏感的场景，IVFFlat 适合大表且较少重建的情况；元数据过滤建议下推到 SQL 中，并提到混合搜索值得较早引入。\n\nREADME 还建议在调参前先建立一个小型评测集，用真实查询和期望文档 ID 来评估阈值与索引设置的变化，并把迁移脚本和种子脚本一并导出。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Supabase 项目中启用 vector 扩展",
+  "创建包含 embedding vector(1536) 列及元数据列的表",
+  "编写 match_documents 函数，将相似度查询、元数据过滤和行数限制封装为 RPC",
+  "用 explain analyze 检查相似度查询，并按需选择 HNSW 或 IVFFlat 索引",
+  "准备约二十条带期望文档 ID 的查询作为评测集，对比调参前后的结果"
+ ],
+ "summary": "这个项目围绕 Supabase 与 Postgres 的 pgvector 扩展，说明如何存储 embedding 并做相似度检索。README 以工程师日常视角给出建表、match_documents RPC、索引选择和元数据过滤的实践建议，适合正在为文档问答或 RAG 类应用搭建检索层、需要调优召回效果的开发者参考。",
+ "tagline": "基于 pgvector 的向量检索工具包，支持相似度查询与混合搜索"
+}

@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合正在使用或考虑使用 Synapse Audio Dune 4 的声音设计师与音乐制作人，作为工作流程参考。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式记录 Dune 4 音色设计工作流程",
+  "介绍双层振荡器与 wavetable、虚拟模拟音色的搭配方法",
+  "说明 modulation matrix 中 LFO 到 wavetable position、filter cutoff 的路由",
+  "分享 unison、voice count 与混响处理的个人经验",
+  "提供指向参考页面的链接"
+ ],
+ "intro": "这是一个围绕 Windows 合成器 Synapse Audio Dune 4 的独立参考页面，内容以一位自由声音设计师的访谈形式呈现，介绍他在制作 pad、bass 和 lead 音色时的实际工作流程。\n\n页面讨论了从 init patch 起步、在 Layer A 使用 wavetable 并在 Layer B 保留虚拟模拟锯齿波、通过 layers 面板调整混合比例的做法，也谈到用 modulation matrix 将 LFO 映射到 wavetable position 和 filter cutoff，以及用 velocity 控制层混合。\n\n文末还给出了关于预设、unison、混响和交付 24 bit WAV 干声分轨的个人看法，并声明该页面与厂商无关。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个页面以访谈形式记录一位声音设计师使用 Synapse Audio Dune 4 的日常做法：从 init patch 开始，用 wavetable 与虚拟模拟锯齿波双层叠加，再通过 modulation matrix 让音色产生动态变化。内容偏经验分享，适合想了解该合成器实际音色设计流程的制作者参考。",
+ "tagline": "Synapse Audio Dune 4 合成器使用经验与参考页面"
+}

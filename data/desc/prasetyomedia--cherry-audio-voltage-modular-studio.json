@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "想了解 Cherry Audio Voltage Modular Studio 工作方式的声音设计师和模块化合成爱好者。",
+ "date": "2026-12-25",
+ "features": [
+  "介绍虚拟机架、跳线与模块库的基本概念",
+  "记录从零搭建 patch 并保存为模板的工作流程",
+  "说明调制源接入滤波器截止频率与音高的用法",
+  "提供预设浏览与命名、标签管理的建议",
+  "给出 Windows 10/11 的页面入口链接"
+ ],
+ "intro": "这个仓库是一个面向 Windows 10/11 的参考页面，介绍 Cherry Audio Voltage Modular Studio 这款虚拟模块化合成环境。页面内容包括一位声音设计师的使用访谈，涉及从零搭建 patch、使用虚拟跳线连接振荡器与滤波器、加入 LFO 和随机调制源、保存 rack 模板以及通过预设浏览器管理预设等流程。\n\nREADME 明确说明该页面是独立撰写的资料，与 Cherry Audio 及 Microsoft 无关联，也未获其认可。仓库本身以 Rust 标记语言，但页面内容主要是文字说明和安装入口链接，没有提供软件源码或可执行的安装步骤。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个介绍 Cherry Audio Voltage Modular Studio 的独立参考页面，面向 Windows 用户。内容以访谈形式讲述如何从零搭建虚拟模块机架、用跳线连接振荡器与滤波器、加入调制源，并把 patch 保存为模板和预设。它适合想先了解该软件工作流程再决定是否上手的人，页面本身不提供软件下载或源码。",
+ "tagline": "Cherry Audio Voltage Modular Studio 的 Windows 参考页"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要调试检索 agent、聊天管线等 LLM 应用的开发者，尤其是使用 MLflow 的 ML 平台工程师。",
+ "date": "2026-12-25",
+ "features": [
+  "记录 LLM 与 agent 运行中的步骤、输入和输出",
+  "通过 span 树查看嵌套调用，定位检索或工具调用问题",
+  "支持按耗时、错误状态等条件筛选运行记录",
+  "可用 `mlflow.update_current_trace` 给 trace 打标签",
+  "可用 `mlflow.search_traces` 将匹配的运行拉取为 DataFrame"
+ ],
+ "intro": "Mlflow Tracing 是一个面向 LLM 和 agent 应用的可观测性库，用于记录每次运行的步骤与输入输出，方便开发者检查并调试。README 以一位在 Windows 上使用该工具调试检索 agent 和聊天管线的 ML 平台工程师视角，介绍了日常使用方式：在 trace viewer 中按耗时或错误状态筛选运行，通过 span 树定位出问题的文档检索或工具调用。\n\n文中提到，入口处用 `mlflow.set_experiment` 指定实验，再给顶层 agent 函数加 `@mlflow.trace` 装饰器，被调用函数和 LLM 客户端的 span 会自动嵌套；调试时可查看 span 详情面板中的输入输出，并用 `mlflow.update_current_trace` 打标签以便筛选。\n\n需要说明的是，README 主体是访谈式经验分享和参考页链接，并未给出完整的安装与运行说明。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在入口处调用 `mlflow.set_experiment(\"doc-agent\")` 指定实验",
+  "给顶层 agent 函数添加 `@mlflow.trace` 装饰器",
+  "在 trace viewer 中按耗时或错误状态筛选运行并查看 span 树",
+  "用 `mlflow.update_current_trace` 在分支点打标签",
+  "用 `mlflow.search_traces` 拉取匹配的运行做复盘"
+ ],
+ "summary": "这个项目围绕 MLflow Tracing 记录 LLM 与 agent 应用的运行过程，帮助开发者在检索链或聊天管线出现异常时，通过 span 树和记录的输入输出定位问题。README 以访谈形式展示了一位 Windows 用户的日常调试流程，包括筛选运行、查看 span 详情和打标签。适合想了解如何用 trace 排查 LLM 应用问题的开发者参考。",
+ "tagline": "记录 LLM 与 agent 运行步骤的可观测性工具"
+}

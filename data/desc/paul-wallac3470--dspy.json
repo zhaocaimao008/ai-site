@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合想了解 DSPy 工作方式、尤其是使用 Windows 环境构建 LLM 流水线的开发者参考。",
+ "date": "2026-12-25",
+ "features": [
+  "以访谈形式介绍 DSPy 的日常使用流程",
+  "说明 Signature、示例与编译优化的先后顺序",
+  "提及 BootstrapFewShot 与 MIPROv2 两种优化器",
+  "介绍用 trace 检查与评测指标定位问题",
+  "说明编译产物可用 program.save() 保存为 JSON",
+  "提及 OpenAI 与本地 Ollama 端点等模型来源"
+ ],
+ "intro": "这是一个以 Windows 10/11 为背景的 DSPy 参考页面，内容围绕用声明式方式构建 LLM 流水线展开。页面通过一位合同 ML 工程师的访谈，介绍日常使用 DSPy 的流程：先写 Signature，再准备少量示例，用 BootstrapFewShot 或 MIPROv2 编译并观察指标变化。\n\n文中强调先建立小型评测集，再编写 Signature；调试时查看 trace，而不是反复修改提示词。编译后的程序以 JSON 形式保存，模型切换后建议重新编译。页面还提到 OpenAI 与本地 Ollama 端点等使用场景。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个页面以访谈形式介绍 DSPy 在 Windows 上的实际使用方式，重点讨论如何从 Signature 和少量示例出发，通过编译与评测指标迭代 LLM 流水线。它适合想了解声明式提示优化流程、并希望用 trace 和评测集排查问题的开发者参考。",
+ "tagline": "面向 Windows 的 DSPy 提示优化框架参考页"
+}

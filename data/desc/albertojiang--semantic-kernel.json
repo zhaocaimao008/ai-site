@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望把大模型接入现有业务应用的 .NET/C# 开发者，以及想了解 Semantic Kernel 实际工作流程的架构师。",
+ "date": "2026-12-25",
+ "features": [
+  "构建 AI agent 并将大语言模型接入应用",
+  "插件（plugin）注册与函数调用编排",
+  "通过向量存储连接器提供记忆支持",
+  "支持 planner 与手写编排两种请求路由方式",
+  "跨平台 SDK，示例以 C# 与 Windows 场景为主"
+ ],
+ "intro": "Semantic Kernel 是微软维护的开源 SDK，用于构建 AI agent，并把大语言模型接入现有应用。它提供插件编排、函数调用和记忆（memory）支持，面向 Windows 与跨平台开发者。\n\n这个仓库的 README 是一篇以解决方案架构师视角写成的实践笔记：作者用 C# 创建 kernel、注册插件、接入 Azure OpenAI 或本地连接器，并通过 planner 或手写编排来路由请求。文中还提到用向量存储连接器添加记忆、把配置移到 appsettings、用环境变量或 Key Vault 保存密钥等做法。\n\n页面明确说明这是独立撰写的参考内容，与微软无关，也未获微软认可。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "新建 console 或 minimal API 项目",
+  "添加 Semantic Kernel NuGet 包",
+  "创建 Kernel builder 并注册一个 chat completion 服务",
+  "先让一个插件函数能通过 kernel 被调用，验证函数调用链路",
+  "把配置移入 appsettings，密钥放在环境变量或 Key Vault"
+ ],
+ "summary": "这个仓库围绕微软开源的 Semantic Kernel 展开，介绍如何用它在应用中构建 AI agent、注册插件并编排函数调用。README 以架构师视角记录了日常开发流程：创建 kernel、接入 Azure OpenAI 或本地连接器、调试 planner 路由、用向量存储添加记忆，以及把配置和密钥从代码中分离。适合想把大模型接入现有 Windows 业务应用的开发者参考。",
+ "tagline": "微软开源 SDK，用于构建 AI agent 并集成大模型"
+}
