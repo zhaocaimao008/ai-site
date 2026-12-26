@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地运行大语言模型的爱好者，以及需要把本地模型接入自定义脚本或应用的开发者。",
+ "date": "2026-12-26",
+ "features": [
+  "加载 GGUF 量化模型进行本地推理",
+  "支持 CPU 与 GPU 层数卸载调节",
+  "内置 Kobold Lite 网页对话界面",
+  "提供 OpenAI 兼容 API 服务",
+  "支持保存和复用启动预设",
+  "可在 Windows 与 Linux 上运行"
+ ],
+ "intro": "Koboldcpp 是一个面向 Windows 和 Linux 的单文件 GGUF 大语言模型推理引擎。用户可以直接加载量化后的 GGUF 模型，在本地运行推理，并通过 GPU 层数滑块把部分计算卸载到显卡，其余部分留在 CPU 上执行。\n\n项目自带 Kobold Lite 网页界面，可用于对话、调整采样参数、保存聊天记录和预设；同时提供 OpenAI 兼容的 API 服务，方便自定义脚本或其他程序调用本地模型。README 中的使用案例展示了启动器、GPU 层数、上下文长度和预设保存等日常操作流程。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目主页或下载 Windows 安装包",
+  "启动 Koboldcpp 启动器并选择 GGUF 模型文件",
+  "设置 GPU 层数与上下文长度，保存为预设",
+  "启动服务后通过 Kobold Lite 网页界面或 OpenAI 兼容 API 使用模型"
+ ],
+ "summary": "Koboldcpp 让用户在本地加载 GGUF 量化模型并运行推理，可通过 GPU 层数设置把部分计算交给显卡，其余由 CPU 完成。它自带网页对话界面，也提供 OpenAI 兼容 API，适合日常写作辅助、本地对话测试，以及让脚本调用本地模型等场景。",
+ "tagline": "单文件 GGUF 本地大模型推理引擎，支持 CPU/GPU 卸载与 OpenAI 兼容 API"
+}

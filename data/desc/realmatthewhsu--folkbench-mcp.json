@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code、Codex、Cursor 或 VS Code 的开发者，以及需要比较 AI API 中转站稳定性与成本的用户。",
+ "date": "2026-12-26",
+ "features": [
+  "8 个只读 MCP 工具，覆盖日报、榜单、对比、报价、探针与研究检索",
+  "3 个开箱即用的 Agent Skills",
+  "零第三方依赖，Node.js 22.18+ 直接运行 src/server.ts",
+  "支持 Claude Code、Codex、Cursor、VS Code 等 MCP 客户端",
+  "按模型与分组查询可用率、稳定性、首字延迟和降智检测记录",
+  "按 token 用量估算中转站费用并做价格对比"
+ ],
+ "intro": "Folkbench MCP 是一个本地运行的 Model Context Protocol 服务器，把 Folkbench 每日实测的 AI API 中转站数据接入 Claude Code、Codex、Cursor 和 VS Code。它提供 8 个只读工具，覆盖每日日报、模型榜单、中转站对比、分组报价、直连探针记录和研究内容检索，并附带 3 个 Agent Skills。\n\n项目用纯 Node.js 实现，无需 npm install 或构建，通过 stdio 与客户端通信，再以 HTTPS 访问 Folkbench MCP API。它只查询已发布的公开数据，不代发模型推理请求，也不修改线路配置；接入只需一把 Folkbench MCP 密钥，你自己的模型商 API Key 留在本地客户端。返回结果带有日期、快照版本和来源链接，便于核对与复现。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备 Node.js 22.18+ 或 24 LTS，并获取一把 Folkbench MCP 密钥",
+  "在 MCP 客户端中配置 folkbench-mcp 为 stdio 服务器，并设置环境变量 FOLKBENCH_MCP_KEY",
+  "直接运行 src/server.ts，无需 npm install 或构建",
+  "在对话中让助手调用工具，例如查询某模型各中转站分组的可用率与报价"
+ ],
+ "summary": "这个项目把 Folkbench 每日实测的 AI API 中转站数据做成 MCP 服务器，让 Claude Code、Codex、Cursor 等编程助手在对话中直接查询榜单、可用率、首字延迟、分组报价和直连探针记录，并按 token 用量估算费用。适合需要在中转站之间比较稳定性与成本、又不想手动翻网页的开发者。",
+ "tagline": "让 AI 编程助手实时查询 API 中转站评测与报价"
+}

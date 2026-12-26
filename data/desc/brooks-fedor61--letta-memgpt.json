@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地（尤其是 Windows）构建带长期记忆的 LLM Agent 的开发者，以及需要跨会话记住用户历史的客服、工单类应用场景。",
+ "date": "2026-12-26",
+ "features": [
+  "分层记忆管理与持久化记忆存储",
+  "可自编辑的记忆块（memory blocks）",
+  "工具调用（tool calling）支持",
+  "支持 SQLite 或 Postgres 作为记忆后端",
+  "面向 Windows 10/11 的本地部署说明",
+  "agent 配置与记忆存储的导出与交接流程"
+ ],
+ "intro": "Letta MemGPT 是一个开源 Agent 框架，用于构建带持久记忆的有状态 LLM Agent。它支持分层记忆管理、可自编辑的记忆块（memory blocks）以及工具调用，并面向 Windows 10/11 提供本地部署方式。\n\nREADME 以一位后端工程师的使用经验为主线，介绍了实际工作流程：从复制 agent 配置文件、把记忆块精简为 persona 和 human、指定 SQLite 或 Postgres 存储开始，到运行中观察记忆压力和工具调用轨迹，再到导出 agent 配置与记忆存储以便交接。文中还提到，为记忆块设置字符上限、先调好 embedding 模型再优化归档召回等实践建议。\n\n需要注意，该页面是独立撰写的参考文档，与 Letta 官方项目无关联，也不代表官方背书；项目信息中的协议标注为 NOASSERTION，而 README 徽章显示 MIT，两者不一致。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "复制一份可用的 agent 配置文件，将记忆块精简为 persona 和 human",
+  "指定新的 SQLite 或 Postgres 存储，并先设置好归档记忆（archival memory）后端",
+  "用少量样本数据做一次短时间试运行，观察记忆块的自编辑行为",
+  "运行中关注记忆压力与工具调用轨迹，必要时收紧核心记忆块的字符上限",
+  "结束时同时导出 agent 配置与记忆存储，并回放固定批次数据验证召回效果"
+ ],
+ "summary": "这个项目面向需要让 LLM Agent 跨会话记住信息的场景，提供分层记忆管理、可自编辑记忆块和工具调用能力，并给出在 Windows 上本地部署的方式。README 以一位后端工程师的实践为主线，说明如何配置记忆后端、观察记忆压力、控制记忆块容量以及导出交接，适合想搭建带长期记忆的客服或工单类 Agent 的开发者参考。",
+ "tagline": "面向 Windows 的有状态 LLM Agent 框架，支持持久记忆"
+}

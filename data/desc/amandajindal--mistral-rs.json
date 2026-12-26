@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 10/11 上本地运行量化大模型、并通过本地端点接入编辑器或内部工具的开发者。",
+ "date": "2026-12-26",
+ "features": [
+  "通过 `mistralrs-server` 在 Windows 本地启动模型服务",
+  "提供 OpenAI 兼容端点，供编辑器或内部工具访问 localhost",
+  "支持 GGUF 等量化权重与 TOML 配置",
+  "提供 `mistralrs-cli` 的 `chat` 子命令做快速测试",
+  "支持端口、模型 ID、最大序列长度等启动参数",
+  "讨论 GPU offload、量化等级与流式输出等实践"
+ ],
+ "intro": "Mistral Rs 是一个面向 Windows 10/11 开发者的本地大模型推理与服务项目，围绕 Rust 推理引擎、本地模型服务和量化权重展开。README 以一位后端工程师的使用访谈形式，介绍了在 Windows 工作站上运行量化 Mistral 模型的日常流程。\n\n使用方式上，项目提供 `mistralrs-server` 启动本地服务，并通过 OpenAI 兼容端点让编辑器或内部工具访问 `localhost`；`mistralrs-cli` 的 `chat` 子命令可用于快速验证模型。文档还提到 `--port`、`--model-id`、`--max-seqlength`、`--list-models` 等参数，以及 GGUF 权重、TOML 配置、GPU offload 和量化等级选择等实践。\n\n需要注意的是，README 主要是参考性访谈内容，并非完整的安装与 API 文档；具体行为与参数可能随版本变化，使用前应核对对应版本的仓库说明。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备量化模型权重（如 GGUF 文件）和对应的 TOML 配置",
+  "使用 `mistralrs-server` 启动服务，并指定 `--port` 与 `--model-id`",
+  "访问健康检查端点确认服务可用",
+  "通过 `mistralrs-cli` 的 `chat` 子命令快速验证模型响应",
+  "将编辑器或内部工具指向本地 OpenAI 兼容端点"
+ ],
+ "summary": "这个项目面向 Windows 10/11 用户，介绍如何用 Rust 推理引擎在本地运行量化 Mistral 模型并提供服务。README 以访谈形式说明启动 `mistralrs-server`、通过 OpenAI 兼容端点接入编辑器或内部工具、用 `mistralrs-cli` 做快速测试，以及量化等级、GPU offload 和序列长度等实践，适合想在本机部署模型并做文档检索或编码辅助的场景。",
+ "tagline": "面向 Windows 的本地 LLM 推理与量化模型服务"
+}

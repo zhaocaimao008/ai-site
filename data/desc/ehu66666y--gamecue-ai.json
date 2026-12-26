@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Godot、Unity 或 .NET 项目中集成角色 AI 的开发者，以及研究具身智能、有限感知与端侧推理的研究人员。",
+ "date": "2026-12-26",
+ "features": [
+  "Godot 插件与 Unity 包，支持在引擎内接入角色 AI",
+  "端侧推理，支持本地 GGUF 模型与可选远程模型复核",
+  "区分视觉、声音和记忆的有限感知机制",
+  "手势与动作可由事件驱动，减少逐帧模型调用",
+  "宿主保留观测、权限与最终执行控制，玩家可随时接管",
+  "提供离线示例场景、基准数据与部署检查工具"
+ ],
+ "intro": "GameCue AI 是一个用 C# 编写的端侧 AI 框架，面向游戏和具身智能仿真场景。它让角色在只能看到部分信息的情况下快速做出反应，必要时向更强的模型请求复核，并在玩家接管时立即停止。观测、权限和最终执行效果都由宿主程序掌握。\n\n项目提供 Godot 插件、Unity 包和 .NET 接口，支持本地 GGUF 模型、私有服务器或兼容的托管 API 进行可选复核。感知层区分视觉、声音和记忆，手势可由事件驱动而无需每帧调用语言模型。README 还给出了离线 Windows 播放器、教学示例场景和基准测试数据，用于验证部署效果。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载并解压 Windows 播放器，运行 GameCueStudio.exe，按 F2 打开 mixer 体验示例",
+  "Godot 4.8：启用 add-on，用 F6 运行 addons/gamecue_ai/examples/first_scene/first_scene.tscn",
+  "Unity 2022.3：安装本地 tarball，在空测试项目中选择 Tools → GameCue AI → Studio → Open Rain Shelter 并点击 Play",
+  ".NET 或模拟器：注册一个 verb 并传入两个允许的对象，参考 examples/inspection 运行仓库巡检示例"
+ ],
+ "summary": "GameCue AI 解决的是游戏角色和具身智能体在端侧快速响应的问题：角色只能看到部分场景信息，需要在不依赖云端的情况下做出动作建议，并在玩家接管时立刻停止。它提供 Godot、Unity 和 .NET 接入方式，支持本地 GGUF 模型推理与可选的模型复核，适合想给 NPC 或仿真角色加入可控 AI 行为的开发者。",
+ "tagline": "面向游戏与具身智能的端侧 AI 推理框架"
+}

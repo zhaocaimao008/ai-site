@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想在本地或免费云 GPU 上自托管开源模型、并让 Claude Code、Cursor 等 AI 工具接入的开发者与个人用户。",
+ "date": "2026-12-26",
+ "features": [
+  "统一管理免费云 GPU、本地 GPU、Apple Silicon 与 SSH 服务器算力",
+  "支持 llama.cpp、Strata、vLLM 等多引擎一键部署开源模型",
+  "提供 OpenAI/Anthropic/Responses 兼容的本地 /v1 网关",
+  "内置本地 MCP server，供 AI Agent 管理 GPU 与模型",
+  "支持桌面应用、Web UI 与无头 CLI 多种运行方式",
+  "提供云端 GPU 免浏览器登录的命令行认证方式"
+ ],
+ "intro": "AetherHub 是一个跨平台的 AI 算力编排工具，把免费云 GPU（ModelScope、Radeon Cloud、Kaggle、Colab 等）、本地 NVIDIA/AMD GPU、Apple Silicon Mac 和 SSH 服务器统一到一个池子里，用于部署开源模型。\n\n它支持 llama.cpp、Strata、vLLM 等推理引擎，可以选内置预设、粘贴 Hugging Face 或 ModelScope 链接，或使用本地 .gguf 文件，并自动推荐量化方式、上下文长度和可用的免费 GPU。\n\n部署完成后，AetherHub 在本地暴露统一的 http://127.0.0.1:18090/v1 网关（兼容 OpenAI、Anthropic、Responses 以及 Embeddings/Images/Audio），并提供本地 MCP server（aetherhub-mcp），让 Claude Code、Codex CLI、Cursor、Cherry Studio 等工具直接接入。它可以作为桌面应用、Web UI 或无头 CLI 运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "uvx aetherhub（或 pip install aetherhub 后运行 aetherhub up）启动 AetherHub",
+  "在 Compute Nodes 中连接本地 GPU，或用 aetherhub auth modelscope --token-stdin 等方式登录免费云 GPU",
+  "在 Deploy Model 中选择预设或粘贴 Hugging Face / ModelScope 链接并部署",
+  "在 Keys & Routing 复制 API key 与模型 ID，填入 Claude Code、Codex CLI 或 Cursor 等工具",
+  "可选：运行 claude mcp add aetherhub -- aetherhub-mcp --url \"http://127.0.0.1:18090\" 接入 MCP"
+ ],
+ "summary": "AetherHub 面向需要自托管开源模型的开发者：它把免费云 GPU、本地显卡、Mac 和 SSH 服务器整合成一个算力池，用 llama.cpp、Strata、vLLM 等引擎部署模型，再通过本地统一的 /v1 网关和 MCP server 接入 Claude Code、Cursor 等 AI 工具，省去逐台机器配置推理服务的麻烦。",
+ "tagline": "跨平台 AI 算力编排与多引擎模型部署网关"
+}

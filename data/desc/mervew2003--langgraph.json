@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合正在 Windows 上使用或评估 LangGraph 搭建 LLM agent 流水线的开发者，以及想了解其状态管理与调试思路的读者。",
+ "date": "2026-12-26",
+ "features": [
+  "以访谈形式介绍 LangGraph 在 Windows 上的实际使用流程",
+  "讨论 StateGraph 与 TypedDict 状态定义及 reducer 的写法",
+  "说明 checkpointed persistence 如何用于查看线程状态和断点续跑",
+  "介绍条件边、打印节点等调试分支与状态差异的方法",
+  "提及 interrupt 人工介入点与交付时的 CLI、JSON 输入契约",
+  "给出关于 checkpointing、图嵌套、循环等主题的经验性观点"
+ ],
+ "intro": "这个仓库是一份面向 Windows 10/11 用户的 LangGraph 参考页面，内容以一位独立自动化工程师的使用访谈为主，记录了他用 LangGraph 搭建 LLM agent 流水线的日常做法。\n\n访谈围绕几个具体环节展开：如何用 StateGraph 和带类型的 state 字典起步、如何借助 checkpointed persistence 查看线程状态并从失败节点恢复、如何用条件边和打印节点调试分支，以及如何把编译后的图封装成 CLI 和 JSON 输入契约交付给客户。\n\n页面还给出了若干经验性观点，例如尽早学习 checkpointing、认真定义 state schema、谨慎使用图嵌套等。仓库本身是独立撰写的说明，并非 LangChain 官方项目。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份面向 Windows 用户的 LangGraph 使用参考，通过一位独立工程师的访谈，讲清楚如何用 StateGraph 和带类型的 state 起步，如何借助 checkpoint 查看线程状态并从失败节点恢复，以及如何调试分支、设置人工介入点并把图封装后交付。适合想了解 LangGraph 实际工作方式、尤其是状态管理与断点续跑思路的开发者阅读。",
+ "tagline": "面向 Windows 的 LangGraph 多智能体工作流参考页"
+}

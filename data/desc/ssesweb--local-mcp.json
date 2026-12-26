@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望让云端 AI 客户端安全访问本机文件、命令和本地 AI 工具的开发者，以及需要从手机远程操作电脑的用户。",
+ "date": "2026-12-26",
+ "features": [
+  "零服务器本地 MCP 运行时，启动后生成连接 URL 供云端 AI 客户端接入",
+  "支持 Gemini、ChatGPT、Muse、Grok Bot 等客户端通过自定义 MCP 连接本机",
+  "本地 agent mesh：Claude Code、Codex、Cursor、Gemini CLI 等 60+ 本地 AI 可互相通信与委派",
+  "通过浏览器或 Android 应用从手机远程访问本机",
+  "支持 Cloudflare、Tailscale Funnel、FRP 等方式配置固定域名",
+  "文件夹白名单与 secret-key 链接重置，关闭窗口后隧道在系统托盘继续运行"
+ ],
+ "intro": "LocalMCP 是一个本地 MCP 运行时，把本机的文件、命令和本地 AI 工具以标准 MCP 的形式暴露给云端 AI 客户端。它不需要登录，启动后会生成一个连接 URL，把它粘贴到 Gemini、ChatGPT、Muse、Grok Bot 等支持自定义 MCP 的客户端里，就可以在对话中让 AI 检查状态、搜索文件、编辑代码或执行命令。\n\n除了单个 AI 连接本机，它还提供本地 agent mesh：Claude Code、Codex、Cursor、Gemini CLI 等本地 AI 之间可以互相发消息、委派任务和协作。项目支持通过浏览器或 Android 应用从手机远程访问，也支持用 Cloudflare、Tailscale Funnel 或 FRP 配置固定域名。\n\n安全方面，README 提到连接 URL 中的 secret-key 用于解锁授权文件夹，可以随时点击 Random 重置旧链接；关闭窗口后隧道会在系统托盘中继续运行。项目提供 Windows、macOS 安装包和 Android 预览版，也提供 npx 命令行方式。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台安装包（Windows x64、macOS Apple Silicon、Android 预览版），或使用 npx localmcp-cli",
+  "启动 LocalMCP，点击中心圆环后选择 Copy Connector URL 复制连接 URL",
+  "在 Gemini（Customize）、ChatGPT（Custom MCP）、Muse 或 Grok Bot 中粘贴该 URL",
+  "在对话中输入 @LocalMCP，即可检查状态、搜索文件、编辑代码或运行命令",
+  "如需手机访问，在 Workbench 中扫描二维码，或安装 Android 应用后点击 Scan QR to Connect PC"
+ ],
+ "summary": "LocalMCP 解决的是云端 AI 无法直接操作本机的问题：它在本机运行一个 MCP 运行时，生成连接 URL，让 Gemini、ChatGPT 等客户端通过自定义 MCP 访问本地文件、命令和本地 AI 工具。它还支持本地多个 AI agent 互相协作，并可从手机远程连接，适合想把云端对话与本机工作流打通的开发者。",
+ "tagline": "零服务器本地 MCP 运行时，让云端 AI 连接本机"
+}

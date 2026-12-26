@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在个人电脑上本地运行大模型、又不想折腾命令行和引擎配置的开发者与普通用户。",
+ "date": "2026-12-26",
+ "features": [
+  "下载前根据显存、内存和磁盘判断模型能否运行",
+  "支持 llama.cpp、Strata、PolyStrata、Basalt 四种推理引擎",
+  "提供 OpenAI 与 Anthropic 兼容 API，切换模型时地址不变",
+  "下载文件经 SHA-256 校验，支持断点续传与 Hugging Face 镜像",
+  "可导入已有模型文件夹，支持上下文长度、GPU 层数等参数配置",
+  "内置实时监控与基准测试，可对比不同引擎在本机的表现"
+ ],
+ "intro": "Plinth 是一个面向 Windows 和 Linux 的本地大模型运行工具。它读取模型文件头部的信息，与显卡显存、内存和磁盘空间对比，在下载前就告诉你这个模型能否运行、该选哪个版本，避免下载几十 GB 后才发现跑不动。\n\n选定模型后，Plinth 会自动下载、启动并连接你的应用。它支持 llama.cpp、Strata、PolyStrata 和 Basalt 四种引擎，会根据显卡给出建议，你也可以自行选择；更换引擎时已下载的模型保持不变。应用连接的是 Plinth 而不是某个模型，因此切换模型时地址不变，无需修改配置。\n\n服务同时提供 OpenAI 和 Anthropic 兼容接口，可对接 Cherry Studio、Open WebUI、Chatbox、Cline、Claude Code 等工具。模型在本机运行，无需账号，也不收集遥测数据。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Windows 上运行安装程序（无需管理员权限），Linux 上安装 .deb 或运行 AppImage",
+  "搜索 Hugging Face 模型或导入已有文件，查看运行判断后确认下载",
+  "用建议设置启动模型并发送第一条消息",
+  "在支持 OpenAI 兼容服务的应用中填入 Base URL: http://127.0.0.1:17870/v1 和 API key: plinth"
+ ],
+ "summary": "Plinth 解决的是本地跑大模型时“先下载、后才发现跑不动”的问题：它只读取模型文件头部，结合显存、内存和磁盘给出能否运行的判断，再自动下载并启动。它把 llama.cpp 等多种引擎统一到一个界面，对外提供 OpenAI 和 Anthropic 兼容接口，切换模型时应用无需改配置，适合想在个人电脑上稳定使用本地模型的用户。",
+ "tagline": "在 Windows 和 Linux 上一键运行本地大模型"
+}

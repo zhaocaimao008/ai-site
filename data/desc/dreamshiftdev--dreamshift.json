@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望让 AI 代理在后台长时间执行任务、并能在手机或桌面端随时介入的开发者与自托管用户。",
+ "date": "2026-12-26",
+ "features": [
+  "后台代理会话：代理持续运行，关闭电脑也不中断",
+  "编排器决定继续、自行回答或向你提问",
+  "统一收件箱 Needs you，以卡片形式在 Web、桌面、手机和 WhatsApp 推送",
+  "支持 Claude Code、Codex、Antigravity、OpenRouter 或本地模型",
+  "自托管部署，支持桌面应用、服务器安装脚本和 cloud-init",
+  "服务器自带私有网络，Web UI 不暴露公网"
+ ],
+ "intro": "Dreamshift 是一个自托管的 AI 代理运行平台。它把每次对话当作一个真正的后台代理会话，在你自己电脑或服务器上运行 Claude Code、Codex、Antigravity 或你选择的模型。代理在后台持续工作，遇到停顿由编排器判断是继续、自行回答还是询问你，最终只把需要你处理的事项以带按钮的卡片形式推送到 Web、桌面端、手机和 WhatsApp。\n\n项目提供 macOS、Linux、Windows 桌面应用，以及 iOS、Android 手机应用和浏览器访问。桌面端可连接已有服务器，也可在 Hetzner、DigitalOcean、Vultr 或 Akamai 上租用并自动安装所需组件。服务器端自带私有网络，Web UI 不暴露在公网，通过邀请链接连接设备。\n\nREADME 提醒：代理会使用你的真实登录、文件和资金，建议先在可承受损失的机器和账号上试用，并先阅读安全模型文档。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载并打开桌面应用（macOS、Linux、Windows），或按 README 在 Ubuntu 24.04 服务器上以 root 执行：curl -fsSL https://dreamshift.dev/install.sh | sudo bash",
+  "在欢迎引导中连接模型账号（Claude、Codex、Antigravity、OpenRouter 或服务器上的本地模型）",
+  "按设置聊天逐步完成配置，并通过邀请链接连接桌面端或手机端",
+  "在 Needs you 列表中处理代理发来的卡片，其余工作由代理在后台继续"
+ ],
+ "summary": "Dreamshift 让 AI 代理在后台持续执行任务，而不是停在终端里等你确认。它把每次对话作为独立代理会话运行在自托管服务器上，支持 Claude Code、Codex 等模型，遇到停顿由编排器决定继续、自行回答或询问你，只把需要你处理的事项推送到 Web、桌面、手机或 WhatsApp。适合希望代理长时间工作、又能随时从手机或电脑介入的用户。",
+ "tagline": "自托管的 AI 后台代理，跨 Web、桌面与手机端运行"
+}

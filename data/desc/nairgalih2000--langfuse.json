@@ -1,0 +1,17 @@
+{
+ "ai_related": true,
+ "audience": "想了解 Langfuse 在实际排障中如何使用的开发者,尤其是使用 Windows 的团队。",
+ "date": "2026-12-26",
+ "features": [
+  "以访谈形式介绍 Langfuse 的日常排查流程",
+  "说明 Traces 视图中 prompt、上下文、响应与延迟的查看方式",
+  "介绍 prompt 版本与数据集测试的使用场景",
+  "介绍用 score、评论和筛选 URL 交接排查结果",
+  "面向 Windows 10/11 的参考页面入口"
+ ],
+ "intro": "这个仓库是一个关于 Langfuse 的独立参考页面,面向 Windows 10/11 用户,内容以一篇平台工程师的访谈为主。访谈者在一家十二人的 AI 初创公司负责客服助手,使用 Langfuse 约一年,主要用来排查助手在某些时段给出错误回答的原因。\n\n访谈围绕日常使用流程展开:从 Traces 视图按最近一小时的生产流量筛选,查看具体 prompt、检索到的上下文、模型响应和延迟,逐层展开 span 定位问题;在 Prompts 区域打开 prompt 版本,针对保存的数据集测试改动;最后用 score 和评论收尾,并通过带筛选条件的 trace URL 把发现交给同事。\n\nREADME 明确说明该页面是独立撰写,与 Langfuse 项目方无关,也未获其认可。页面本身不包含安装命令或代码示例。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个围绕 Langfuse 的独立参考页面,以访谈形式记录一位平台工程师如何用 Langfuse 排查客服助手的错误回答:从生产流量的 trace 列表筛选,展开 span 对比 prompt 与模板,再针对数据集测试 prompt 改动,最后用 score 和带筛选的链接交接结论。适合想了解 LLM 可观测性工具实际工作方式的读者,页面本身不含安装步骤。",
+ "tagline": "面向 Windows 的 Langfuse 参考页面与使用访谈"
+}

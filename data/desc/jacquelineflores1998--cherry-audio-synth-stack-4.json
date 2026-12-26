@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Cherry Audio Synth Stack 4 实际工作流程的声音设计师和合成器用户。",
+ "date": "2026-12-26",
+ "features": [
+  "以访谈形式介绍 Synth Stack 4 的日常使用流程",
+  "说明分层 stack、per-layer mixer 与预设浏览的配合方式",
+  "介绍 MIDI 映射面板在长时间会话中的用法",
+  "给出保存 stack 预设与导出干湿分轨的交接建议",
+  "提供 Windows 10/11 参考页面入口"
+ ],
+ "intro": "这是一个面向 Windows 10/11 的 Cherry Audio Synth Stack 4 参考页面，内容以一位声音设计师的访谈形式呈现，介绍其在模块化合成器模拟、分层音色、预设浏览和 MIDI 映射方面的工作流程。\n\n页面围绕日常使用展开：从空 stack 开始搭建、用 per-layer mixer 混合多个模块化声部、按标签筛选预设、把 mod wheel 和推子映射到 cutoff、decay 与层混合等参数，以及保存完整 stack 预设并导出干湿分轨。\n\n页面声明与厂商无关，产品行为和可用模块取决于实际运行的版本。仓库本身是网页资料，不是可安装的软件。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个关于 Cherry Audio Synth Stack 4 的独立参考页面，用声音设计师访谈的方式说明如何搭建分层模块化音色、浏览预设、设置 MIDI 映射并保存 stack。它更适合想了解实际工作流程的人阅读，而不是直接下载安装的软件项目。",
+ "tagline": "Cherry Audio Synth Stack 4 的独立参考页面"
+}

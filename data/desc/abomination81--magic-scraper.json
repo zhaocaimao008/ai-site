@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在终端中做数据采集的开发者，以及希望通过 MCP 让 AI 助手读取网页数据的用户。",
+ "date": "2026-12-26",
+ "features": [
+  "将网页、API 和文档提取为 JSON 与 CSV",
+  "字段级来源追踪与证据校验和",
+  "支持中断后恢复收集与分页抓取",
+  "通过 MCP 接入本地 AI 助手",
+  "提供离线示例，无需网络即可验证",
+  "支持 --strict 严格模式与人工复核"
+ ],
+ "intro": "Magic Scraper 是一个本地运行的 Python 抓取工具，可以把网页、API 和文档转换成 JSON 或 CSV。它既能在终端里通过命令行使用，也能作为 MCP 服务器接入 AI 助手，让助手调用抓取能力。\n\n项目强调可追溯与可恢复：每个字段会记录来源（如 open_graph、visible、microdata），并保存证据校验和；抓取结果包含 stop、coverage、warnings 等状态信息，支持中断后继续收集，也支持用 --strict 把不确定的行留待人工复核。\n\nREADME 提供了离线示例，读取本地保存的商品页面，无需浏览器、API key 或网络；也给出了抓取分页列表、导出 JSON/CSV、离线读取已保存记录的命令示例。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Abomination81/magic-scraper.git",
+  "cd magic-scraper",
+  "python3 -m venv .venv && source .venv/bin/activate",
+  "python -m pip install .",
+  "python -m examples.offline_demo"
+ ],
+ "summary": "Magic Scraper 是一个本地运行的 Python 抓取工具，用于把网页、API 和文档整理成 JSON 或 CSV。它记录每个字段的来源与证据校验和，支持分页收集、中断后继续运行，以及把不确定结果留待复核。既可在终端直接使用，也能通过 MCP 接入 AI 助手，适合需要可追溯数据采集的开发者。",
+ "tagline": "本地 Python 网页抓取工具，输出 JSON 与 CSV"
+}

@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合想了解 Cherry Audio Voltage Modular Core 在 Windows 上实际使用流程的模块化合成器爱好者与声音设计初学者。",
+ "date": "2026-12-26",
+ "features": [
+  "以问答形式记录 Voltage Modular Core 的日常搭建与连接流程",
+  "介绍从空白机架添加 VCO、包络、VCA 等模块的起步方式",
+  "说明虚拟跳线连接调制信号与 Variations 标签页的用法",
+  "给出保存机架预设、录制 WAV 和观察 CPU 表等操作习惯",
+  "提供面向新手的建议，如每次改动后保存预设、提前设定缓冲区大小"
+ ],
+ "intro": "这是一个面向 Windows 10/11 用户的参考页面，围绕 Cherry Audio Voltage Modular Core 这款虚拟模块化合成器软件，介绍在机架中搭建和连接模块的日常流程。内容以一位使用该软件约三年的声音设计师的问答形式呈现，涉及从空白机架开始添加 VCO、包络和 VCA，用虚拟跳线连接调制信号，以及在 Variations 标签页之间切换保存不同版本等做法。\n\n页面还记录了作者的工作习惯：从已保存的机架预设起步、边搭建边观察 CPU 表、把整个机架保存为预设以便交付，以及直接录制 WAV 后再做后期整理。文末附有几条关于预设、跳线、Variation 数量和随机调制的个人看法，并明确说明这是独立用户记录，与 Cherry Audio 无关。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这个页面以一位声音设计师的问答记录，介绍在 Windows 上使用 Cherry Audio Voltage Modular Core 搭建虚拟模块化机架的过程：从空白机架添加振荡器、包络和 VCA，用虚拟跳线连接调制，切换 Variations 保存不同版本，并保存预设、录制 WAV。适合想了解该软件实际工作流程的合成器爱好者参考。",
+ "tagline": "Windows 上使用 Cherry Audio Voltage Modular Core 搭建模块化合成器机架的参考页面"
+}

@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "适合正在了解或使用 Cherry Audio Six Voice Poly 的 Windows 音乐制作人，以及想参考实际工作流的新手。",
+ "date": "2026-12-26",
+ "features": [
+  "以访谈形式记录插件在配乐工作流中的实际用法",
+  "介绍 per-voice modulation routing 的调制矩阵使用方式",
+  "说明六复音限制下的和弦与节奏型写作取舍",
+  "给出预设、内置效果器与叠层的使用建议",
+  "提供 Windows 10/11 参考页面入口"
+ ],
+ "intro": "这个仓库是一个面向 Windows 10/11 用户的参考页面，内容围绕 Cherry Audio Six Voice Poly 这款模拟复音合成器插件展开。README 以一位作曲者的访谈形式，记录了他在配乐工作中使用该插件的日常流程，包括如何从预设出发清理调制矩阵、如何利用 per-voice modulation routing 让和弦不显得平板，以及如何在 DAW 中渲染分轨。\n\n页面还给出了关于 voice count、预设、内置效果器和叠层的简短看法，并建议新手先设置 voice mode 与 unison，再保存自己的 init patch。仓库本身没有提供可安装的软件包或代码，主要价值在于整理使用经验与操作建议。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一个围绕 Cherry Audio Six Voice Poly 的 Windows 参考页面，用访谈形式记录作曲者在配乐中如何使用这款六复音模拟合成器插件。内容集中在调制矩阵、复音分配、预设与内置效果器的实际操作建议，适合想了解该插件工作流或寻找上手思路的音乐制作人参考。",
+ "tagline": "Cherry Audio Six Voice Poly 的 Windows 参考页面"
+}

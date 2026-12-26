@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在个人电脑上本地运行大参数 MoE 模型、且显存或内存不足以完整容纳模型的开发者与用户。",
+ "date": "2026-12-26",
+ "features": [
+  "将 MoE 模型的路由专家从 NVMe SSD 流式加载到内存",
+  "通过预测性预取提前加载即将使用的专家",
+  "提供 autotuner 测量本机并输出推荐启动参数",
+  "通过 llama-server 提供 OpenAI 兼容 API 与本地聊天页面",
+  "支持 CUDA、ROCm、Vulkan 等后端，并列出多款适配模型"
+ ],
+ "intro": "TokenWing 是一个基于 llama.cpp 的本地推理引擎，主要面向 Mixture-of-Experts（MoE）模型。它把模型中被路由到的专家从 NVMe SSD 流式读入内存，通过预测性预取在专家被使用前将其加载，从而让体积远大于本机内存的模型也能以可用速度运行。\n\nREADME 说明，内存容量不再是硬性限制，但 CPU 和 GPU 仍需从 RAM 或 VRAM 读取每个专家，因此内存带宽、SSD 读取速度、每 token 激活参数量以及预取器的准确度都会影响实际表现。项目提供 autotuner 测量本机并给出推荐参数，随后可用 llama-server 启动兼容 OpenAI API 的服务，在浏览器中对话或接入其他应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载对应 GPU 的 TokenWing 并解压",
+  "从 README 的模型列表下载模型全部文件到 SSD 上的同一文件夹",
+  "运行 ./autotuner --file MODEL.gguf 获取 recommended_args",
+  "运行 ./llama-server -m MODEL.gguf -c 65536 --moe-stream model，并把 recommended_args 加到命令末尾",
+  "打开 http://localhost:8080 聊天，或通过 OpenAI 兼容 API 接入其他应用"
+ ],
+ "summary": "TokenWing 是一个本地推理引擎，针对 MoE 模型把路由专家从 SSD 流式读入内存，并用预测性预取提前加载，使模型体积可以超过本机内存。它适合显存和内存有限、但希望在自己的电脑上运行大参数 MoE 模型的场景；实际速度仍取决于 SSD 读取、内存带宽和预取准确度。",
+ "tagline": "在个人电脑上运行超出内存容量的 MoE 大模型"
+}
