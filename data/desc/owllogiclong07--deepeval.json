@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要为 LLM 功能建立回归测试、在 prompt 或模型变更后评估输出质量的 AI/ML 工程师。",
+ "date": "2026-12-27",
+ "features": [
+  "用 `LLMTestCase` 组织输入、实际输出与期望输出",
+  "支持 `GEval` 等带自定义评分步骤的指标",
+  "`evaluate()` 批量评估并输出逐用例通过/失败报告",
+  "可在 pytest 中用 `assert_test` 做单用例快速验证",
+  "可导出评估结果 dataframe，便于筛选失败用例和分享"
+ ],
+ "intro": "Deepeval 是一个面向 AI 工程师的 Python 库，用于评估 LLM 的输出质量。它通过测试用例和评分标准（grading rubrics）对模型响应打分，帮助团队在修改 prompt 或切换模型后判断效果是否达标。\n\nREADME 以一位文档自动化创业公司 ML 工程师的日常为例，说明了典型用法：用 `LLMTestCase` 记录输入、实际输出和期望输出，配合 `GEval` 等带自定义评分步骤的指标，通过 `evaluate()` 批量运行并得到逐用例的通过/失败报告；在迭代 prompt 时，也可以用 `assert_test` 在 pytest 中单独运行，让失败信息直接出现在测试输出里。\n\n项目还提到，可以把 `evaluate()` 的结果导出为 dataframe，筛选失败用例后附在 PR 中，并保留 `GEval` 的 `evaluation_steps` 以便审阅者看到评分依据。README 建议先以自然语言写好评分步骤，再写代码，并指出人工复核无法完全自动化。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "编写 `LLMTestCase`，填入 input、actual output 和 expected output",
+  "为指标定义评分步骤，例如 `GEval` 的 `evaluation_steps`",
+  "用 `evaluate()` 批量运行测试用例并查看通过/失败报告",
+  "迭代 prompt 时，可在 pytest 中用 `assert_test` 单独运行用例",
+  "导出结果 dataframe，筛选失败用例用于复核或附在 PR 中"
+ ],
+ "summary": "Deepeval 面向需要评估 LLM 输出质量的开发者，用测试用例和评分标准给模型响应打分。它适合在修改 prompt、切换模型或发布前做回归检查：既能批量评估并生成逐用例的通过/失败报告，也能在 pytest 中单独运行断言，快速定位问题。README 还建议先写好评分步骤再写代码，并保留人工复核环节。",
+ "tagline": "用测试用例和评分标准评估 LLM 输出的 Python 库"
+}

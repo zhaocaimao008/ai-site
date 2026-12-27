@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Apple Silicon Mac 或 NVIDIA GPU Linux 机器上运行本地 LLM、需要多 agent 共享长 prompt 或接入 OpenAI/Anthropic SDK 的开发者。",
+ "date": "2026-12-27",
+ "features": [
+  "用 Blood 0.0.22 从零实现推理，含自研 Metal 与 CUDA kernel",
+  "直接读取未修改的 GGUF 文件，支持 Llama 3.2、Llama 3.1、Qwen3 及 Q4_0、Q4_K、Q8_0、F16、BF16 等权重",
+  "共享前缀解码：最多 16 个 agent 共用一份长 prompt 的 KV cache",
+  "提供 OpenAI 与 Anthropic 兼容的本地 API 服务端",
+  "CLI 不含网络代码，二进制体积小",
+  "支持 --kv-cache-dir 将 prompt 缓存到 SSD，重启后更快出首 token"
+ ],
+ "intro": "llama.blood 是一个用 Blood 0.0.22 从零编写的 LLM 推理引擎，自带 Metal 与 CUDA kernel，可直接读取 Hugging Face 上未经修改的 GGUF 文件，支持 Llama 3.2、Llama 3.1 和 Qwen3 等模型及多种量化格式。\n\n它的重点是多 agent 共享长 prompt 的场景：一个 GPU 线程组同时处理最多 8 个 agent 的 query 行，因此 1 到 8 个 agent 每步只读一次共享 KV cache，9 到 16 个 agent 读两次。项目提供两个小体积二进制：无网络代码的 CLI 和提供 OpenAI、Anthropic API 的服务端，并支持把 KV cache 存到 SSD 以加快重启后的首 token。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Heman10x-NGU/llama.blood && cd llama.blood",
+  "mkdir -p models && curl -L -o models/l32-3b-q4_0.gguf https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_0.gguf",
+  "bash tools/build_cuda.sh（仅 Linux）",
+  "blood pkg fetch && blood build bcpp.main --release -o blood_cpp && blood build llama_blood_server.main --release -o llama-blood-server",
+  "./blood_cpp generate models/l32-3b-q4_0.gguf --chat --prompt \"Name three rivers.\" -n 200"
+ ],
+ "summary": "llama.blood 是一个用 Blood 语言从零实现的本地 LLM 推理引擎，面向 Apple Silicon 的 Metal 和 NVIDIA 的 CUDA。它直接加载 GGUF 模型，提供无网络代码的 CLI 和兼容 OpenAI、Anthropic 的本地 API 服务端，并针对多个 agent 共享同一长 prompt 的场景优化 KV cache 读取，适合在本地跑多 agent 或接入现有 SDK 的开发者。",
+ "tagline": "用 Blood 语言从零实现的本地 LLM 推理引擎"
+}

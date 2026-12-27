@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "拥有闲置 PC 或 mini PC、希望让 AI agent 长期在独立机器上运行并减少权限与环境问题的开发者。",
+ "date": "2026-12-27",
+ "features": [
+  "基于 Ubuntu 26.04 Server 预装 Claude Code、Codex、T3 Code",
+  "为 agent 提供免密码 sudo 与完整系统控制权限",
+  "系统保持常亮，崩溃后自动重启",
+  "仅允许 SSH 密钥登录，防火墙默认拒绝外部新连接",
+  "提供 agent 引导的自动安装流程与手动安装文档",
+  "更新需用户确认，并保留被修改文件的副本"
+ ],
+ "intro": "t3os 是一个面向 AI agent 的无头操作系统镜像，作者明确表示它不适合人日常使用，而是让闲置电脑专门为 agent 服务。它并非新的 Linux 发行版，而是在 Ubuntu 26.04 Server 上预装 Claude Code、Codex、T3 Code 以及 agent 所需的配置，并放开权限、保持常亮、崩溃后自动重启。\n\n安装过程会擦除目标 PC 的磁盘，通过 USB 启动盘完成部署，之后可通过 SSH 使用密钥登录。项目目前处于早期 alpha 阶段，存在无回滚、无备份、无磁盘加密、不支持 ARM 等限制，README 也列出了已知的 Wi-Fi 和显卡问题。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "准备一台 64 位 Intel/AMD、8 GB 内存、128 GB 磁盘的闲置 PC，以及 8 GB 以上 USB 盘",
+  "在另一台 Mac 或 Linux 电脑上打开 T3 Code、Claude Code 或 Codex",
+  "让 agent 执行：curl -fsSL -o ~/t3os.tar.gz https://github.com/pingdotgg/t3os/releases/latest/download/t3os.tar.gz && mkdir ~/t3os && tar xzf ~/t3os.tar.gz -C ~ && rm ~/t3os.tar.gz",
+  "按 agent 给出的计划确认后，由它制作启动盘并引导完成 PC 安装",
+  "安装完成后通过 SSH 连接，按 docs/daily-use.md 给 agent 分配工作"
+ ],
+ "summary": "t3os 把一台闲置电脑变成专门给 AI agent 使用的无头机器：在 Ubuntu 26.04 Server 上预装 Claude Code、Codex 等工具，放开权限并保持常亮，减少 agent 因环境缺失、权限报错和并行冲突而失败的情况。适合有备用 PC 或 mini PC、愿意接受早期 alpha 风险的用户，不适合把该机器当日常电脑使用。",
+ "tagline": "为 AI agent 打造的无头 Ubuntu 系统镜像"
+}

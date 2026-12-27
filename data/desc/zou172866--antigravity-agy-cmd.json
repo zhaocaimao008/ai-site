@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "使用 Google Antigravity Desktop / IDE 进行 AI 辅助编码的开发者，尤其是希望约束智能体行为、避免测试未过就结束任务的用户。",
+ "date": "2026-12-27",
+ "features": [
+  "按任务范围自动路由内置指令与多智能体，小改动直接执行，较大改动先出计划",
+  "Stop 钩子自动重试：测试或构建失败时阻止提前停止，直到通过或达到重试上限",
+  "防捷径完整性校验：拦截假绿测试、削弱断言、可执行桩和零改动假完成",
+  "卡壳恢复：重复失败时切换为只读诊断，Pro / Ultra 可派工 Boost 子智能体",
+  "只读 Plan Mode 下强制内联计划，阻止绕过审批",
+  "右侧 agy-cmd Auto-Router 控制面板，可设置重试次数、账号档位和更新方式"
+ ],
+ "intro": "agy-cmd 是面向 Google Antigravity Desktop / IDE 的插件，主要解决编码智能体在测试失败时提前宣称完成、用 `|| true` 或削弱断言掩盖失败、在只读 Plan Mode 下绕过审批、同一问题反复盲改，以及免费账号误用付费指令等问题。\n\n插件在后台提供按任务范围的路由、Stop 钩子自动重试、防绕过完整性校验、卡壳时的只读换视角排查，以及右侧控制面板。默认开启免费层保护、3 次自动重试和零额外配额的防捷径校验；Pro / Ultra 账号可切换档位，在疑难排查时自动派工 Boost 子智能体。\n\n安装支持 Windows、macOS、Linux 的一行脚本，也支持离线 ZIP、Git clone 和仅规则模式；更新可在面板内完成，或重新运行安装命令。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows (PowerShell)：irm https://raw.githubusercontent.com/zou172866/Antigravity-agy-cmd/v3.0.0/install.ps1 | iex",
+  "macOS / Linux：curl -fsSL https://raw.githubusercontent.com/zou172866/Antigravity-agy-cmd/v3.0.0/install.sh | sh",
+  "安装后重启 Antigravity",
+  "打开右侧 agy-cmd Auto-Router 面板，确认自动重试次数与账号档位"
+ ],
+ "summary": "agy-cmd 是 Google Antigravity 桌面端与 IDE 的插件，用来约束编码智能体的行为：测试失败时不允许提前结束，拦截用 `|| true` 或削弱断言制造的假通过，只读模式下阻止绕过审批，并在反复失败时切换为只读排查。它适合希望让 AI 编码流程更可控、减少“假完成”的开发者，免费账号也有默认保护。",
+ "tagline": "Google Antigravity 桌面端/IDE 的护栏与自动路由插件"
+}

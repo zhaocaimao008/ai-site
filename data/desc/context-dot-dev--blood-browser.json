@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要网页抓取、浏览器自动化或为 AI 代理提供浏览能力的开发者，也适合希望用更轻量方案替代 Chromium 的团队。",
+ "date": "2026-12-27",
+ "features": [
+  "单文件 26 MB，无需下载 Chrome 或额外驱动",
+  "执行页面 JavaScript 后获取 HTML、Markdown、链接或自定义提取结果",
+  "支持截图、PDF 生成和页面内 JavaScript 求值",
+  "通过 CDP 兼容 Playwright 与 Puppeteer，通过 WebDriver 兼容 Selenium",
+  "内置 MCP 服务器，可供 Claude Code、Codex、Cursor 等 AI 工具调用",
+  "提供 HTTP 服务接口，便于其他语言调用"
+ ],
+ "intro": "Blood Browser 是一个用 Blood 语言从零实现的无头浏览器，整个浏览器打包在一个 26 MB 的文件中，不依赖 Chromium。它面向网页抓取和浏览器自动化，能够执行页面 JavaScript 后返回 HTML、文本、链接或 JSON，也支持 Markdown 转换、截图、PDF 生成和页面内 JavaScript 求值。\n\n项目提供命令行工具，并可通过 CDP 或 WebDriver 协议接入 Playwright、Puppeteer 和 Selenium，现有脚本通常只需修改连接地址即可使用。它还内置 MCP 服务器，可供 Claude Code、Codex、Cursor 等工具调用，用于让 AI 代理浏览网页。README 给出的基准测试显示，在抓取 933 个页面时，其内存占用和耗时低于对比的 headless Chromium，但作者也说明在重型网站上差距会缩小。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux 和 macOS 安装：curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
+  "Windows x64 下载并运行最新 release 中的 install.ps1，例如 .\\install.ps1 -AddToPath",
+  "获取页面 HTML：blood-browser html example.com",
+  "截图：blood-browser screenshot example.com -o page.png",
+  "使用 Node 时可直接运行：npx -y @context-dot-dev/blood-browser html example.com"
+ ],
+ "summary": "Blood Browser 是一个从零编写的无头浏览器，把 HTML 渲染、Markdown 转换、截图、PDF 和自动化协议集成在一个 26 MB 的文件里，不依赖 Chromium。它适合网页抓取、批量爬取、截图以及让 AI 代理浏览网页，也能通过 CDP 或 WebDriver 接入 Playwright、Puppeteer 和 Selenium 的现有脚本。",
+ "tagline": "用 Blood 从零编写的单文件无头浏览器，面向抓取与自动化"
+}

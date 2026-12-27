@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望在本地用原生工具运行编码智能体、关注沙箱隔离与多模型接入的开发者，以及需要桌面与终端一致体验的用户。",
+ "date": "2026-12-27",
+ "features": [
+  "单一守护进程 + SQLite 事件日志，CLI、TUI、桌面端与 ACP 客户端共享会话状态",
+  "基于 LINE#HASH 锚点的文件编辑与自动检查点，改动漂移时失败关闭",
+  "Landlock / Seatbelt / AppContainer 系统级 shell 沙箱",
+  "自动发现本地模型服务，并通过 /connect 目录接入多家云端 provider",
+  "内置 /swarm 多智能体编排，含规划、跨模型评审与 git worktree 工作进程",
+  "内置 6 个免凭据 MCP 预设，并支持 stdio、Streamable HTTP、SSE 外部 MCP 客户端"
+ ],
+ "intro": "fcode 是一个用 Rust 编写的编码智能体（coding-agent）运行框架，把 CLI、Ratatui TUI 和 Tauri v2 桌面应用放在同一个工作区里。它由一个守护进程维护只追加的 SQLite 日志，各界面和 ACP 编辑器客户端、MCP 服务都基于这份日志保持同步，不需要 Python、Node 或 Electron。\n\n在安全方面，文件写入使用 LINE#HASH 锚点，改动前自动打检查点；允许列表内的 shell 命令通过 Landlock（Linux）、Seatbelt（macOS）和 AppContainer（Windows）运行在系统沙箱中，沙箱辅助程序缺失时直接失败。模型接入支持环境变量中的密钥和本地服务（Ollama、LM Studio、llama.cpp、vLLM），也可通过 /connect 目录连接 OpenAI、Anthropic、Google Gemini、Vertex AI、OpenRouter 等网关。\n\n项目还内置 /swarm 多智能体协作，由编排者、规划者、跨模型评审和 git worktree 工作进程组成；提供 6 个免凭据的内置 MCP 预设和外部 MCP 客户端，并支持 WSL/SSH 会话、多模态图片粘贴、多窗口与自动更新。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux/macOS 安装：curl -fsSL https://raw.githubusercontent.com/ftooling/fcode/main/scripts/install.sh | bash",
+  "Windows 安装：irm https://raw.githubusercontent.com/ftooling/fcode/main/scripts/install.ps1 | iex",
+  "检查环境：fcode doctor",
+  "在当前工作区启动交互式 TUI：fcode",
+  "单次无界面运行：fcode run \"...\""
+ ],
+ "summary": "fcode 是一个用 Rust 实现的编码智能体运行框架，把命令行、终端界面和桌面应用统一到同一个守护进程与 SQLite 日志上，避免多套界面各自维护历史。它适合在本地使用 AI 编程助手的开发者：文件编辑带锚点校验和检查点，shell 命令跑在系统沙箱里，模型既可用本地服务也可接多家云端网关，还支持多智能体协作与 MCP 扩展。",
+ "tagline": "原生 Rust 编码智能体套件，CLI、TUI 与桌面端共用同一引擎"
+}

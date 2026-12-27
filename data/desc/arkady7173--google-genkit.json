@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "想了解 Google Genkit 在 Windows 上实际工作流程的 TypeScript 开发者，以及准备上手 Genkit 的初学者。",
+ "date": "2026-12-27",
+ "features": [
+  "记录 `genkit start` 与本地开发者 UI 的日常使用方式",
+  "介绍 `genkit init` 初始化项目与插件注册流程",
+  "说明 trace 查看器在调试 prompt 和工具调用中的作用",
+  "提及 Dotprompt 模板与 Zod schema 校验 flow 输入输出",
+  "包含关于插件、追踪、Go SDK 和本地 UI 的个人观点表格"
+ ],
+ "intro": "这个仓库是一份面向 Windows 10/11 的 Google Genkit 参考页面，用问答形式记录一位 TypeScript 工程师日常使用 Genkit 的流程：用 `genkit start` 启动本地开发者 UI，运行 flow 并查看每个 prompt 与工具调用的 trace，反复修改 prompt 文件后重跑。\n\n内容还涉及项目初始化、插件选择、Dotprompt 模板、Zod schema 校验以及 flow 导出为可调用函数等环节，并给出关于插件、追踪和 Go SDK 的个人看法。README 说明 Google Genkit 由 Google 维护，Windows 是 TypeScript 与 Go SDK 支持的开发环境。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行 `genkit init` 初始化项目",
+  "选择并注册插件，例如 Google AI 或 OpenAI provider",
+  "运行 `genkit start` 启动本地开发者 UI",
+  "在 UI 中运行 flow 并查看 trace，修改 prompt 文件后重跑"
+ ],
+ "summary": "这是一份面向 Windows 的 Google Genkit 使用参考页，以问答形式描述一位 TypeScript 工程师如何用 Genkit 搭建内部工具：从初始化项目、注册模型插件，到在本地开发者 UI 中运行 flow、查看 trace、调整 prompt 并导出可调用函数。适合想了解 Genkit 实际开发流程的读者，但内容偏个人经验记录，并非完整教程。",
+ "tagline": "Google Genkit 开源 AI 应用框架的 Windows 参考页"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合做 Android / iOS 应用安全审计、协议分析与逆向研究的开发者，以及希望把 AI 助手接入真机调试流程的安全研究人员。",
+ "date": "2026-12-27",
+ "features": [
+  "Android / iOS 真机 60FPS 同屏与多机群控，支持越狱 iOS 免 Frida 原生砸壳",
+  "自研 MuProxy 抓包内核，覆盖 HTTPS MITM、HTTP2、WebSocket、gRPC、SOCKS5 等协议",
+  "18 款 AI 客户端配置中枢，支持仅软件内运行与全局终端无损切换",
+  "20 项 MCP 工具总线与 10 个移动逆向 Skills，供 AI 调用真机与抓包能力",
+  "三栏编解码工作台，含 85 种编解码/加解密/哈希算子与 Auto Bake",
+  "curl 转 21 种语言代码，并可在 15 秒沙箱中试跑或直接重放请求"
+ ],
+ "intro": "MuProbe Agent 是一个面向 Android / iOS 移动应用安全审计与协议分析的桌面工作台，把真机同屏、抓包改包、编解码和 AI 助手整合进同一个客户端。它支持多台 Android 真机与越狱 iOS 设备的 60FPS 同屏控制，并内置自研抓包内核 MuProxy，可处理 HTTP/HTTPS MITM、HTTP2、WebSocket、gRPC、SOCKS5 等协议，提供规则过滤、断点改包、A/B 差分与多视图解码。\n\n在 AI 侧，项目提供 18 款命令行与桌面端 AI 客户端的统一配置中枢，支持仅软件内运行与全局终端切换，并通过 MCP 总线把真机与抓包能力暴露给 AI；同时附带 10 个移动逆向 Skills、三栏编解码工作台，以及可运行的 curl 转 21 种语言代码沙箱。\n\n项目基于 Rust + Tauri v2、Go 与 C/SDL2 构建，配置与会话使用本地 SQLite 持久化，支持 macOS、Windows 和 Linux。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS / Linux 执行：curl -fsSL https://muprobe.com/install.sh | bash",
+  "Windows PowerShell 执行：irm https://muprobe.com/install.ps1 | iex",
+  "也可从 GitHub Releases 下载对应平台安装包；macOS 若提示无法验证开发者，执行 xattr -cr /Applications/MuProbeAgent.app",
+  "连接 Android 真机并开启 USB 调试，在「设备管理」点击「投屏」；越狱 iOS 可在 Sileo / Zebra 添加 https://apt.muprobe.com/ 安装 muprobe_agent",
+  "切换到「抓包分析」，MuProxy 默认监听 :8999，点击「绑代理+证书」后开始抓包"
+ ],
+ "summary": "MuProbe Agent 把移动逆向中分散的投屏、抓包、编解码和 AI 对话整合到一个桌面客户端里。它支持 Android 与越狱 iOS 真机同屏控制，内置抓包内核处理 HTTPS、WebSocket、gRPC 等协议，并提供规则改包、A/B 差分和多视图解码。AI 侧可统一管理多款命令行客户端，把真机与抓包能力通过 MCP 交给 AI 调用，适合做移动应用安全审计和协议分析的研究者。",
+ "tagline": "AI 真机同屏移动逆向工作台，集成抓包、编解码与 AI 协同"
+}

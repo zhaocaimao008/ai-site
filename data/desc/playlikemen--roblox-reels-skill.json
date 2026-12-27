@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想用 Claude 和代码批量制作竖屏故事短视频的开发者、内容创作者，以及需要可控、可复现视频流程的用户。",
+ "date": "2026-12-27",
+ "features": [
+  "roblox-reels：生成 30–60 秒旁白短片，含脚本、配音、分镜、3D 场景、字幕与质检",
+  "three.js + Remotion 本地渲染，无需 Roblox Studio 或 AI 视频生成器",
+  "captions：输出按词同步的绿幕或 alpha 字幕层",
+  "cartoon-3d-short：55–70 秒卡通故事短片，含表演预设与混音",
+  "minecraft-shorts / minecraft-story：生成 Minecraft 短片脚本与镜头清单",
+  "growkaz-cutout-tales：用 Python + pycairo 制作 2D 剪纸故事视频"
+ ],
+ "intro": "这是一个面向 Claude 的 skills 集合，用来在本地用代码制作竖屏故事短视频。主技能 roblox-reels 可以生成 30–60 秒的 \"In this town\" 风格旁白短片，包含脚本、本地 AI 配音、按词同步的分镜、卡通 3D 场景、贴纸、音乐音效、字幕和质检，并输出一个 reels 页面。\n\n画面由 three.js 在 Remotion 中渲染，不需要 Roblox Studio，也不依赖 AI 视频生成器。项目还提供卡通 3D 短片、2D 剪纸故事、独立字幕层、Minecraft 脚本等技能，其中 Minecraft 相关技能只产出脚本和镜头清单，需要自行录制与配音。\n\n安装方式包括 Claude Code 插件市场、安装脚本或手动复制到 ~/.claude/skills，也可以在 Claude 应用中上传 ZIP。运行需要 Node 20+、ffmpeg 和 Python 3.10+，不需要 GPU。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Claude Code 中执行 /plugin marketplace add playlikemen/roblox-reels-skill",
+  "执行 /plugin install roblox-reels@roblox-reels 安装技能",
+  "准备 Node 20+、ffmpeg、Python 3.10+，并执行 pip install kokoro faster-whisper soundfile numpy scipy pillow",
+  "在 Claude Code 中调用 roblox-reels 技能开始生成短片"
+ ],
+ "summary": "这个项目把竖屏故事短视频的制作流程写成 Claude skills，让用户通过对话和代码在本地生成视频，而不是调用 AI 视频生成器。主技能覆盖脚本、本地配音、按词同步分镜、three.js 3D 场景、字幕与质检，适合想稳定产出 Roblox 风格或卡通风格短片的创作者；另有字幕层、Minecraft 脚本和 2D 剪纸故事等技能可选。",
+ "tagline": "用代码和 Claude skills 生成竖屏故事短视频"
+}

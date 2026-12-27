@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Apple Silicon Mac 上本地部署和调用大模型的开发者，以及希望通过 OpenAI/Anthropic 兼容接口接入 agent CLI 的用户。",
+ "date": "2026-12-27",
+ "features": [
+  "原生 Rust + Metal 推理引擎，无需 Python、MLX 运行时或 llama.cpp",
+  "支持 MLX SafeTensors、.rax 预打包检查点和 Hugging Face 仓库直接加载",
+  "提供 OpenAI / Anthropic 兼容的本地服务接口",
+  "有界 SLRU GPU slab 专家缓存，README 称可在约 23 GiB 内存运行 95B-A7B MoE",
+  "支持 MXFP4、INT8 KV cache、DFlash2/MTP 投机解码等优化",
+  "支持 Qwen4、Qwen3.5 视觉模型的图像输入与多轮对话"
+ ],
+ "intro": "Inferrax 是一个用 Rust 和 Metal 编写的原生 LLM 推理引擎与服务端，面向 Apple Silicon macOS。它可以直接读取 MLX SafeTensors、预打包的 .rax 检查点和 Hugging Face 仓库，不依赖 Python、MLX 运行时或 llama.cpp，并提供 OpenAI 与 Anthropic 兼容接口。\n\n项目重点解决大模型在统一内存中的占用问题：通过只读 mmap、按路由选择专家、有界 SLRU GPU slab 缓存和 Metal 4.1 融合算子，README 称可在约 23 GiB 内存中运行 95B-A7B MoE 检查点，并避免 macOS swap。它还支持 MXFP4 等量化、INT8 KV cache、DFlash2/MTP 投机解码，以及 Qwen4、Qwen3.5 视觉模型的图像输入。\n\n此外，Inferrax 提供 .rax 打包、校验、Hugging Face Hub 读写，以及面向 claude、codex、hermes、opencode 等 agent CLI 的启动器。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "cargo build --release --locked",
+  "直接拉取 Hugging Face 模型并启动服务：./target/release/inferrax --model erfanzar/Qwen4-rax --harness xerxes --cc 4 --max-model-len 131k --quant mxfp4",
+  "启动 claude：./target/release/inferrax launch claude --model lmstudio-community/Qwen4-35B-A3B-MLX-4bit --max-model-len 131k --kv-cache int8",
+  "打包本地模型为 .rax：./target/release/inferrax pack /path/to/model --out ./model-mxfp4.rax --quant mxfp4",
+  "启动服务：./target/release/inferrax serve --model /path/to/Mistral-Large-5-95B-A7B --quant mxfp4 --expert-cap 19g --max-model-len 131k --cc 4 --port 8085"
+ ],
+ "summary": "Inferrax 是一个面向 Apple Silicon 的原生 Rust + Metal 推理与服务引擎，可直接读取 MLX SafeTensors、.rax 检查点和 Hugging Face 仓库，并提供 OpenAI/Anthropic 兼容接口。它通过按需加载专家和有界 GPU 缓存控制内存占用，适合在 Mac 上本地运行大模型并接入 agent CLI。",
+ "tagline": "面向 Apple Silicon 的 Rust + Metal LLM 推理与服务引擎"
+}

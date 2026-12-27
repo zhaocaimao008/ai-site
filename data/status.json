@@ -1,12 +1,12 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "errors": [
-  "ftooling/fcode: JSONDecodeError Extra data: line 1 column 577 (char 576)"
+  "unrealm-ai/kikonow: JSONDecodeError Extra data: line 1 column 421 (char 420)"
  ],
- "generated": 22,
+ "generated": 17,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1473,
+ "repos": 1472,
  "skipped": [],
- "todo": 23
+ "todo": 18
 }

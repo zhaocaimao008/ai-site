@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在国产 Android 手机上用电源键或音量键快速唤起 Google 语音、Gemini、ChatGPT 等 AI 助手的用户，以及愿意使用 Shizuku 或 Root 做系统层定制的进阶玩家。",
+ "date": "2026-12-27",
+ "features": [
+  "多 AI 快捷唤起：支持 Google 语音 / Gemini、圈选搜索、ChatGPT 悬浮语音球及 Muse、Claude、DeepSeek 等扩展 AI",
+  "官方语音助手拦截：识别本机唤醒词与助手包名，弹出瞬间退窗并转接首选 AI",
+  "实体音量键手势：5 组手势触发，点按原生放行，触发后自动还原 150 级音量",
+  "Root 系统层模式：可选修改电源键策略、写入默认助理、可逆冻结官方助手并支持一键还原",
+  "后台保活：最近任务隐身、specialUse 前台服务与无障碍掉线自动拉回",
+  "内置更新与诊断：GitHub Releases 双通道检查更新，设置页提供实时诊断日志"
+ ],
+ "intro": "GVoice Air 是一个面向 Android 8.0–17 的轻量工具，安装包约 261 KB，用纯 Java 原生自绘界面实现。它主要解决国产 ROM 上长按电源键被锁死在厂商语音助手、难以唤起 Google 语音 / Gemini、圈选搜索或 ChatGPT 的问题。\n\n它提供免 Root、免 Root + Shizuku 和 Root 三种通道：免 Root 下可拦截官方语音助手弹出并转接首选 AI，用音量键手势触发；授权 Shizuku 后可一键写入默认数字助理、自动开启无障碍；Root 模式下可直接修改系统层电源键策略，并支持可逆冻结官方助手。此外还包含后台隐身卡片、前台保活与无障碍掉线自动拉回。\n\n项目已适配 OriginOS、HyperOS、ColorOS、HarmonyOS、MagicOS 等主流 ROM，并内置 GitHub Releases 更新检查。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载最新 GVoice-Air-x.x.x.apk 安装（需 Android 8.0 / API 26 及以上）",
+  "免 Root 推荐配置：启动 Shizuku（无线调试），在应用「设置」中授权 Shizuku，再点击「Shizuku 设默认助理」与「一键开启无障碍」",
+  "Android 13–17 若无法开启无障碍，点击「解锁受限设置」进入应用信息页，点右上角 ⋮ 允许受限制的设置后再开启",
+  "在「设置 → 后台隐身与无障碍保活」开启后台隐藏卡片、前台常驻保活服务与无障碍掉线自动守护，并在电池设置中允许后台无限制运行",
+  "已 Root 设备可在首页开启「Root 模式（系统层直改）」，修改前会自动备份原值，可随时一键还原"
+ ],
+ "summary": "国产 Android 手机的长按电源键通常被绑定到厂商自带语音助手，想用 Google 语音、Gemini 或 ChatGPT 并不方便。GVoice Air 通过无障碍、Shizuku 或 Root 三种通道，把电源键、音量键手势和官方助手弹窗转接到用户选择的 AI 助手，并附带后台保活与无障碍自动恢复，适合想统一 AI 唤起入口的国产机用户。",
+ "tagline": "免 Root 也能把国产手机电源键改成多 AI 语音唤起"
+}
