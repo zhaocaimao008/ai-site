@@ -1,12 +1,10 @@
 {
- "date": "2026-12-27",
- "errors": [
-  "unrealm-ai/kikonow: JSONDecodeError Extra data: line 1 column 421 (char 420)"
- ],
- "generated": 17,
+ "date": "2026-12-28",
+ "errors": [],
+ "generated": 12,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1472,
+ "repos": 1470,
  "skipped": [],
- "todo": 18
+ "todo": 12
 }

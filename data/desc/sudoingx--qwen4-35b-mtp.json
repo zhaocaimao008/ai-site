@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "在本地用 llama.cpp 运行 Qwen4-35B-A3B、希望提升解码速度的开发者，以及愿意提交自己显卡测试数据的贡献者。",
+ "date": "2026-12-28",
+ "features": [
+  "用两个 llama.cpp 参数开启 GGUF 内置的 MTP 头，无需额外模型",
+  "`serve.sh` 一键按实测配置启动 llama-server 并检查引擎、模型与显存",
+  "`probe.py` 与 `depth.py` 分别测量单轮对话和长上下文深处的 MTP 开关对比",
+  "覆盖 CUDA、Vulkan、ROCm 等后端，并记录 Strix Halo、RTX 3060 补丁分支的配置",
+  "社区速度表汇总 NVIDIA、AMD、Apple Silicon 等显卡的配对 A/B 数据"
+ ],
+ "intro": "这个项目围绕 Qwen4-35B-A3B 的 GGUF 模型展开。该模型已内置 multi-token-prediction（MTP）头，只需在 llama.cpp 中加上 `--spec-type draft-mtp --spec-draft-n-max 2` 两个参数即可启用，无需额外模型文件。README 给出了在 RTX 5090 笔记本、RTX 3090 和 AMD Strix Halo 上的配对 A/B 实测数据，单轮对话解码速度提升约 1.45–1.71 倍，在长上下文深处提升更明显。\n\n仓库提供三个脚本：`serve.sh` 按实测配置启动服务并在启动前后检查引擎、模型和显存；`probe.py` 对比 MTP 开关下的速度；`depth.py` 在窗口深处做同样的对比。README 还记录了在打过补丁的 llama.cpp 分支上，Strix Halo 与 12GB RTX 3060 的额外收益，以及新版 llama.cpp 的 `-bs` 参数与 MTP 叠加的效果。\n\n项目维护一张速度表，收录不同显卡的配对测试结果，并欢迎贡献者提交自己显卡的数据。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认 llama.cpp 版本为 b12969 或更新，并准备好 unsloth 的 Qwen4-35B-A3B GGUF",
+  "使用 `./serve.sh` 按实测配置启动服务（可加 `--n-max 3` 尝试不同取值）",
+  "运行 `probe.py` 对比 MTP 关闭与开启时的解码速度",
+  "运行 `depth.py` 测量长上下文深处的速度变化"
+ ],
+ "summary": "该项目说明如何在 llama.cpp 中启用 Qwen4-35B-A3B GGUF 自带的 MTP 头，用两个参数提升本地解码速度，并给出 RTX 5090、RTX 3090、Strix Halo 等硬件的配对实测数据。仓库附带启动、探测和长上下文测试脚本，适合在本地运行该模型并想验证或复现加速效果的开发者。",
+ "tagline": "在 llama.cpp 中开启 Qwen4-35B-A3B 的 MTP 投机解码"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code、Codex、Cursor 等编码代理，并需要多模型路由、协议兼容或本地调试的开发者。",
+ "date": "2026-12-28",
+ "features": [
+  "统一本地入口，支持 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini 四种协议",
+  "本地修复工具 schema 与参数大小写，处理不兼容的 tool call",
+  "有界 SSE 流保护，流中断时停止并展示回执，避免盲目重放",
+  "可选的视觉中继，让文本模型处理图片轮次",
+  "一键接管 Claude Code、Codex 等客户端配置，支持快照回滚",
+  "实时请求检查器，记录延迟、token 用量与每日预算"
+ ],
+ "intro": "Agent Dispatch 是一个本地优先的 AI 模型网关和协议兼容层，运行在 127.0.0.1:18765，为 Claude Code、Codex、Cursor 等编码代理提供统一入口。它支持 OpenAI Chat、OpenAI Responses、Anthropic Messages 和 Google Gemini 四种协议，可在本地完成协议转换与角色路由。\n\n针对代理调用中常见的问题，它会在本地修复不兼容的工具 schema 与参数大小写，限制异常 SSE 行长度并延长推理等待时间；在流式输出开始后遇到模糊错误时停止而非盲目重放，避免重复计费。它还提供可选的视觉中继，让纯文本模型通过已验证的视觉模型处理图片轮次。\n\n项目包含桌面工作台和 CLI，可一键接管客户端配置并支持字节级快照回滚，同时记录每次请求的延迟、token 用量和每日预算。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 Providers → Add provider，选择协议（OpenAI / Responses / Anthropic / Gemini）并填写 API key",
+  "在 Model orchestration 中创建 Slot，绑定单个模型或多角色组",
+  "在 Clients 中开启接管，或将任意 CLI 指向 127.0.0.1:18765 并使用生成的本地 key",
+  "发送一条提示，在 Usage & logs 中查看上游跳转、修复记录与 token 明细"
+ ],
+ "summary": "Agent Dispatch 解决编码代理在调用不同模型服务时遇到的协议不兼容、工具 schema 报错和 SSE 流异常问题。它在本地 127.0.0.1 提供统一网关，支持 OpenAI、Anthropic、Gemini 等协议，可在请求发出前修复参数与 schema，并在流中断时停止而非重复请求。适合需要多模型切换、本地调试和用量监控的开发者。",
+ "tagline": "本地 AI 模型网关与协议兼容层，修复工具调用与 SSE 流"
+}

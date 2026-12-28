@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要观看外语视频、直播或会议内容，并希望获得实时字幕的 Windows 和 macOS 用户，以及关注本地语音识别与翻译方案的开发者。",
+ "date": "2026-12-28",
+ "features": [
+  "实时转写并翻译电脑播放的音频，以悬浮字幕显示",
+  "默认本地处理，也可为识别和翻译分别配置 OpenAI 兼容云端 API",
+  "支持系统音频与麦克风输入，Windows 可只翻译指定应用的音频",
+  "首次运行自动检测硬件并选择模型档位，模型下载支持断点续传与 SHA-256 校验",
+  "提供可选的速度基准测试，无法实时时自动降档",
+  "支持热键、托盘、设置持久化与 SRT 导出"
+ ],
+ "intro": "OverlaySubs 是一个桌面应用，可以实时转写并翻译电脑上正在播放的任意音频，并把结果以字幕悬浮窗的形式显示在其他应用之上。默认情况下，音频和文本都在本地处理；也可以分别为语音识别和翻译选择 OpenAI 兼容的云端 API，并单独配置端点、密钥和模型 ID。\n\n处理流程为：通过 WASAPI loopback（Windows）、ScreenCaptureKit 系统音频（macOS）或麦克风采集音频，经 Silero VAD 端点检测后交给 whisper.cpp 识别，再由基于 llama.cpp 的 PLaMo 3 Translate 翻译，最后输出到字幕悬浮窗。应用基于 Tauri 构建，界面使用 React 19、TypeScript 和 Tailwind CSS。\n\n首次运行时会检测硬件并选择模型档位，自动从 Hugging Face 下载模型，支持断点续传和 SHA-256 校验。支持 Windows 10/11 x64 与 macOS 13+ Apple Silicon，建议使用支持 Vulkan 的 GPU 以获得实时速度。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应安装包：Windows 使用 overlaysubs-windows-x64-setup.exe，macOS 使用 overlaysubs-macos-arm64.dmg",
+  "安装并首次启动，接受 OverlaySubs Terms of Use",
+  "在设置中运行 Check this PC 检测硬件并选择模型档位，等待模型自动下载完成",
+  "选择音频输入（系统音频或麦克风）与语言，按需配置翻译参数和热键",
+  "开始播放音频，字幕悬浮窗会显示转写与翻译结果"
+ ],
+ "summary": "OverlaySubs 面向需要实时字幕的场景：它采集电脑正在播放的系统音频或麦克风声音，在本地完成语音识别与翻译，再把字幕叠加显示在其他窗口之上。默认全部本地处理，也可按需接入 OpenAI 兼容的云端 API。适合观看外语视频、直播或会议时使用，支持 Windows 与 Apple Silicon Mac。",
+ "tagline": "实时转写并翻译电脑音频，以字幕悬浮窗显示"
+}

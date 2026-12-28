@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望使用开源、无账号限制 IDE 的开发者，以及想把 AI 编码代理接入 IDE 操作而非 shell 的团队；当前更适合在 macOS Apple Silicon 上处理 Python、JS/TS、Java 或 SQL 项目。",
+ "date": "2026-12-28",
+ "features": [
+  "Rust 原生桌面 IDE，集成编辑器、调试器、Git、HTTP 客户端与终端",
+  "内置 SQL 客户端，支持 PostgreSQL、MySQL、SQLite，并可修改 MongoDB、Redis 数据",
+  "提供 MCP 服务器，让 AI 编码代理通过 IDE 执行重命名、断点调试、运行 SQL 等操作",
+  "对会修改内容的 MCP 工具进行权限检查，由用户授予权限",
+  "支持 Python、JavaScript、TypeScript、Java、Kotlin、SQL、Go、Rust、C/C++、PHP、Ruby、HTML、CSS 的补全、检查、快速修复与跨文件重构",
+  "提供浏览器内试用页面，可在页面中编辑示例项目并在 SQLite 上运行 SQL"
+ ],
+ "intro": "Ferris IDEA 是一个用 Rust 编写的桌面 IDE，把编辑器、代码洞察、重构、调试器、Git、数据库工具、HTTP 客户端和终端放在同一个原生窗口里。它没有价格、账号或许可证校验，目标是对标 IntelliJ IDEA Ultimate 的功能范围。\n\n项目同时提供 MCP 服务器，Claude Code 等 AI 编码代理可以通过 IDE 执行重命名符号、在断点处暂停或运行 SQL 等操作，而不是通过 shell 操作；每个会修改内容的工具都会检查用户授予的权限。内置 SQL 客户端支持 PostgreSQL、MySQL 和 SQLite，新版本还加入了 MongoDB 与 Redis 的值修改和命令控制台。\n\nREADME 明确说明目前只有两类工作流相对稳定：Python、JavaScript、TypeScript、Java 或 SQL 项目，以及 PostgreSQL/MySQL 上的 SQL；窗口仅在 macOS Apple Silicon 上验证过，代码几乎全部由 AI 代理编写且未经外部安全审查。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS Apple Silicon 可通过 Homebrew 安装：brew install --cask damiendrash/tap/ferris-idea",
+  "其他系统可从 latest release 下载对应安装包，或使用浏览器试用页面",
+  "在无窗口容器中启动 MCP 服务器：docker run -i --rm -v \"$PWD:/workspace\" ghcr.io/damiendrash/ferris-idea",
+  "按文档安装缺失的语言服务器与调试适配器，然后连接 AI 编码代理"
+ ],
+ "summary": "Ferris IDEA 是一个用 Rust 编写的开源桌面 IDE，把代码编辑、调试、Git、数据库工具和终端整合在一个原生窗口里，并内置 SQL 客户端。它通过 MCP 服务器让 AI 编码代理直接调用 IDE 的重命名、断点调试和 SQL 执行等能力，且修改类操作需要用户授权。适合希望在单一窗口中同时处理代码与数据库、并让 AI 代理在受控权限下参与开发的开发者。",
+ "tagline": "Rust 编写的开源 IDE，内置 SQL 客户端与 MCP 服务器"
+}

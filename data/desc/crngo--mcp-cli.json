@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Windows 上接入、调试和验证 MCP 服务器的开发者，以及为客户集成 MCP 服务的工程师。",
+ "date": "2026-12-28",
+ "features": [
+  "内置服务器检查器，列出服务器声明的 tools、resources 和 prompts",
+  "内置 JSON 配置编辑器，支持注册服务器、复制条目并实时校验",
+  "通过 `mcp call` 传入工具名与 JSON 参数调用工具并查看原始响应",
+  "verbose 输出模式，可对照查看请求与响应",
+  "配置文件和工具列表可作为项目文档纳入版本管理"
+ ],
+ "intro": "Mcp Cli 是一个面向 Windows 10/11 的命令行客户端，用于连接和调试 Model Context Protocol（MCP）服务器。它提供内置的服务器检查器，可以列出服务器对外声明的 tools、resources 和 prompts，让你在接入客户端代码前先看清接口约定。\n\n项目还内置 JSON 配置编辑器，用于注册服务器、复制已有条目并修改 command 与 args，编辑时会实时校验。日常调试主要依靠 `mcp call` 传入工具名和 JSON 参数，读取原始响应；遇到异常时可开启 verbose 输出，对照查看请求与响应。\n\nREADME 中的使用场景是：用 `mcp inspect` 检查服务器、在配置编辑器中登记服务器、用 `mcp call` 反复试调用，交付前再导出工具列表作为文档。项目为独立客户端，与 Model Context Protocol 背后的厂商无关。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开项目参考页面 https://crngo.github.io/mcp-cli/ 查看安装与启动说明",
+  "在配置编辑器中注册 MCP 服务器，填写 command 与 args",
+  "运行 `mcp inspect` 查看服务器声明的 tools、resources 和 prompts",
+  "运行 `mcp call` 传入工具名和 JSON 参数进行调用，必要时开启 verbose 输出"
+ ],
+ "summary": "Mcp Cli 是 Windows 上的 MCP 服务器命令行客户端，解决接入 Model Context Protocol 服务器时难以快速确认接口和试调用的问题。它内置检查器，可列出服务器声明的 tools、resources 和 prompts；内置 JSON 配置编辑器用于登记服务器并实时校验；还支持用 `mcp call` 传入 JSON 参数反复调试。适合需要把 MCP 服务器接入项目、并在交付前验证行为的开发者。",
+ "tagline": "Windows 上的 MCP 服务器命令行客户端与检查工具"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要同时跟踪加密资产与代币化股票/RWA 的交易者、研究者，以及希望通过 MCP 让 AI agent 读取市场雷达数据的开发者。",
+ "date": "2026-12-28",
+ "features": [
+  "20 个市场雷达，覆盖筛选、异动、资金流、解锁、鲸鱼和社交关注等主题",
+  "Stocks & RWA 表格，对比代币/永续合约与真实股价，并支持 IPO 与 pre-IPO 市场",
+  "部分雷达支持股票、ETF、指数和大宗商品视图",
+  "SD Score 从流动性、年龄、供应、关注度、支撑和合约安全等维度给出 1 到 100 的评分",
+  "Telegram 雷达提醒，可按用户设置的过滤条件推送",
+  "只读 MCP server，提供 5 个 MCP 工具和 3 个实时 WebSocket 通道供 AI agent 使用"
+ ],
+ "intro": "Superdesk 是一个面向代币化股票、RWA、pre-IPO 和加密资产的分析台与混合终端，把筛选器、实时图表和 20 个市场雷达放在同一个界面里。它强调把价格、成交量、期货持仓、鲸鱼动向、解锁和社交讨论并排展示，让用户先看什么在动、再查背后原因和潜在风险。\n\n项目提供 Stocks & RWA 表格，把同一家公司的代币、永续合约与真实股价并列，显示价差和交易场所；部分雷达还支持股票、ETF、指数和大宗商品。它可在浏览器、Telegram 和 AI agent 中使用，无需安装。\n\n对 AI 方面，项目提供只读 MCP server，包含 5 个 MCP 工具和 3 个实时 WebSocket 通道，供 Claude、Cursor、Codex 等读取雷达数据；雷达提醒可发送到 Telegram。README 说明当前为闭测阶段，Pro 需邀请且测试期免费。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "打开 https://superdesk.one 使用浏览器访问，无需安装",
+  "在 Screener 或 Spikes 雷达中筛选异动币种",
+  "查看 Open Interest、Funding Stress、Toxicity 等雷达核对资金与风险信号",
+  "打开图表、设置 Telegram 提醒，或通过 MCP server 让 AI agent 比较多个币种"
+ ],
+ "summary": "Superdesk 把代币化股票、RWA、pre-IPO 与加密资产的价格、成交量、持仓、资金流、解锁和社交讨论集中到一个分析台，并提供 20 个按问题组织的市场雷达。它适合想快速判断异动来源和风险的交易者与研究者，也通过只读 MCP server 让 AI agent 读取同一批数据。",
+ "tagline": "面向代币化股票、RWA 与加密资产的 AI 分析台和混合终端"
+}

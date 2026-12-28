@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望用自然语言或语音控制桌面自动化的 Windows/macOS 用户，以及关注 Rust 桌面智能体实现的开发者。",
+ "date": "2026-12-28",
+ "features": [
+  "语音驱动桌面操作，支持边说边执行和中途改口",
+  "本地命令路由、Windows UI Automation 与语义等待",
+  "基于 96×54 像素采样的本地视觉变化检测",
+  "任务可被新指令打断，处理后再恢复原任务",
+  "可复用已有 CLI 登录或接入兼容 API",
+  "长会话后台预压缩，减少上下文切换等待"
+ ],
+ "intro": "BUA Dive 是一个用 Rust 编写的桌面操作智能体，面向 Windows 和 macOS。它通过语音或配套应用接收指令，在桌面上执行打开应用、点击控件、等待界面变化、绘制图形等任务，并显示每一步动作。\n\n项目强调本地执行与模型分工：本地命令路由、Windows UI Automation、语义等待和基于像素的视觉变化检测都在本机完成，模型主要负责选择目标和规划工具序列。语音识别在本地运行，支持边说边执行、任务中途改口，以及暂停当前任务处理新指令后再恢复。\n\n它不额外收取订阅费，可连接已有的 Codex、Claude Code、Antigravity、Cursor、OpenCode、Grok、Kiro、Pi 等 CLI 登录，也支持 OpenAI、Anthropic、Gemini 兼容 API；模型配额和费用仍由对应服务商计算。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Windows x64 或 macOS 上按 README 的安装说明安装 BUA Dive",
+  "打开 Settings → Providers，选择已有 CLI 登录或添加 API 连接",
+  "按 Alt+Shift+Space 开始语音输入，或在配套应用中输入指令",
+  "任务运行中可继续说话修改需求，按 Esc 或点击刘海上的方块停止"
+ ],
+ "summary": "BUA Dive 是一个面向 Windows 和 macOS 的桌面操作智能体，用户可以用语音或文字下达指令，让它打开应用、点击控件、等待界面变化或绘制图形。它把本地命令路由、UI Automation、语义等待和像素级变化检测放在本机执行，模型只负责规划与选择目标，因此适合需要快速响应、可中途改口和可打断恢复的桌面自动化场景。",
+ "tagline": "用 Rust 编写的 Windows/macOS 桌面操作智能体，支持语音打断"
+}

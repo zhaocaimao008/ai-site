@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "需要自托管文档协作、重视数据自主权的团队，以及希望在文档审阅流程中引入 AI 代理的开发者。",
+ "date": "2026-12-28",
+ "features": [
+  "实时协同编辑，支持光标、在线状态和协同撤销",
+  "富文本与 Markdown 源码双模式编辑同一文档",
+  "Suggesting 模式跟踪修改，配合边栏评论、审批与版本历史",
+  "内置 MCP 服务器，AI 代理以建议形式参与修改",
+  "个人与团队空间、嵌套文件夹、标签、全文搜索和 wiki 链接",
+  "OIDC 登录、Prometheus 指标、审计日志与备份恢复"
+ ],
+ "intro": "Paraph 是一个自托管的 Markdown 协作文档服务，目标是提供类似 Google Docs 的多人编辑体验。它用 Rust 写成单个二进制文件，内置 Web 应用，数据可存放在 SQLite 或 PostgreSQL 上，适合希望自己掌控文档数据的团队。\n\n编辑方面支持实时协同、光标与在线状态，富文本（Tiptap）和 Markdown 源码（CodeMirror 6）两种模式编辑同一份文档，切换时评论和未处理的建议会保留。审阅方面提供 Suggesting 模式，每处修改以插入、删除或格式变更的形式呈现，并支持边栏评论、@ 提及、审批和版本历史；文档被改动后，旧审批会被标记为过期并给出差异。\n\n项目内置 MCP 服务器，Claude、Cursor 等 MCP 客户端可以接入，代理通过带 Suggest 权限的令牌只能提出建议，不能直接改正文或批准文档。此外还支持 OIDC 登录、全文搜索、wiki 链接、导出 Markdown/CriticMarkup、Prometheus 指标和备份恢复。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/mr-karan/paraph && cd paraph",
+  "(umask 077; cat > deploy/.env) <<EOF\nPARAPH__APP__PUBLIC_URL=https://docs.example.com\nPARAPH__AUTH__LOCAL_ADMIN_EMAIL=admin@example.com\nPARAPH__AUTH__LOCAL_ADMIN_PASSWORD=$(head -c 24 /dev/urandom | base64)\nEOF",
+  "docker compose --env-file deploy/.env -f deploy/docker-compose.sqlite.yml up -d",
+  "在 deploy/.env 中查看生成的管理员密码，并在 127.0.0.1:8080 前配置 TLS 反向代理"
+ ],
+ "summary": "Paraph 是一个可自托管的 Markdown 协作文档服务，用单个 Rust 二进制同时提供后端和网页端。它面向需要多人共同撰写和审阅文档的团队：支持实时协同、建议修改模式、边栏评论、审批和版本历史，富文本与 Markdown 源码可在同一文档中切换。内置 MCP 服务器让 AI 代理以建议形式参与修改，由人决定是否采纳。",
+ "tagline": "自托管的 Markdown 实时协作文档，支持 AI 代理建议修改"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合在 Apple silicon Mac 上自托管大模型、需要兼容 OpenAI 接口并关注并发吞吐的开发者；也适合想体验 Rust 推理引擎实现的人。",
+ "date": "2026-12-28",
+ "features": [
+  "兼容 OpenAI API 的服务端，支持 chat、completions、embeddings、流式输出与 JSON schema",
+  "多请求并发与 prompt cache，Metal 上默认启用 MTP 草稿",
+  "从 Hugging Face、Ollama 或 URL 拉取模型，支持 GGUF 与 safetensors",
+  "支持 LoRA 微调",
+  "模型、格式与采样器以插件形式扩展，新架构可从 YAML 文件开始",
+  "提供 macOS 安装脚本与源码构建方式"
+ ],
+ "intro": "konyok 是一个用 Rust 编写的本地大模型推理引擎，目前只支持 Apple silicon 上的 macOS 15 及以上系统。它提供兼容 OpenAI API 的服务端，支持 chat、completions、embeddings、流式输出和 JSON schema，并可从 Hugging Face、Ollama 或 URL 拉取模型，读取 GGUF 与 safetensors 格式。\n\n项目重点在于并发请求场景：README 给出的基准显示，在 M5 Ultra 上同时处理 64 个请求时，吞吐高于 llama.cpp 1.2.0；它使用连续批处理、prompt cache 和默认开启的 MTP 草稿。项目也支持 LoRA 微调，模型、格式和采样器以插件形式组织。\n\n需要留意的是，项目仍处于早期，参数和配置键会变化；小尺寸稠密模型和 Vulkan 目前比 llama.cpp 慢，CUDA 与 Windows/Linux 构建属于实验性，工具调用仅部分模型可用，图片支持也是实验性的。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确认使用 Apple silicon Mac 且系统为 macOS 15 或更新版本",
+  "运行安装脚本：curl -fsSL https://oy-ai.dev/install.sh | sh",
+  "启动服务并下载模型：~/.local/bin/konyok serve hf:Qwen/Qwen3-0.6B-GGUF:Q8_0",
+  "在另一个终端调用接口：curl -s http://127.0.0.1:8080/v1/chat/completions -H 'content-type: application/json' -d '{\"messages\":[{\"role\":\"user\",\"content\":\"Write a haiku about Rust.\"}],\"stream\":false}'",
+  "如需自行构建：安装 Xcode command-line tools 与 Rust，克隆仓库后执行 cargo build --release -p konyok --features metal-native"
+ ],
+ "summary": "konyok 是一个面向 Apple silicon Mac 的本地大模型推理引擎，用 Rust 实现，提供兼容 OpenAI 的接口，可从 Hugging Face 等来源拉取 GGUF 模型并直接启动服务。它针对多请求并发做了优化，使用连续批处理、prompt cache 和 MTP 草稿，适合在 Mac 上自托管模型、接入编码工具或做本地 API 服务。项目仍处早期，平台与功能支持范围有限。",
+ "tagline": "面向 Apple silicon Mac 的 Rust 本地 LLM 推理引擎"
+}

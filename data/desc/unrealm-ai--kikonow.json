@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望在企业内部自托管 AI 员工、并把 AI 能力接入现有 IM 与业务系统的团队和开发者。",
+ "date": "2026-12-28",
+ "features": [
+  "云端沙箱 harness 隔离执行，无需个人工作站，可 24/7 运行",
+  "内置 Pi、Codex、Claude Code、AGY、WorkBuddy 等多种 harness 引擎",
+  "基于 Task Card 的主动式长时任务交付，支持人工审批与跟进",
+  "通过长连接接入飞书、钉钉、企业微信等企业 IM，支持私聊、群聊与跨群协作",
+  "按私聊、群聊、触发面分别配置权限与工具边界，支持轨迹回放",
+  "提供业务运营、内容、销售、工程交付、电商等角色模板"
+ ],
+ "intro": "KIKONOW 是一个开源、可自托管的企业级 AI 员工平台，后端用 Go 编写，前端为 Vue 3，支持 macOS、Linux 和 Docker 部署。它把 AI 员工放在云端沙箱 harness 中隔离运行，无需占用个人工作站，可 24/7 持续工作。\n\n平台内置 Pi、Codex、Claude Code、AGY、WorkBuddy 等多种 harness 引擎，并通过 Task Card 交接与跟进机制驱动跨天、跨人、跨系统的长时任务，支持 human-in-the-loop 审批。它通过长连接接入飞书、钉钉、企业微信等企业 IM，支持私聊、群聊与跨群协作，并提供按私聊、群聊、触发面分别配置的权限与工具边界，以及完整的轨迹回放。\n\n此外还提供业务运营、内容、销售跟进、工程交付、电商等角色模板，以及 ERP、CRM 等系统的一键集成能力。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/unrealm-ai/kikonow.git",
+  "cd kikonow",
+  "./start.sh",
+  "服务器部署可执行 ./start.sh --host"
+ ],
+ "summary": "KIKONOW 面向需要把 AI 员工落到企业日常协作中的团队：它把 AI 运行在云端沙箱 harness 里，用任务卡片机制推进跨天、跨系统的长时任务，并接入飞书、钉钉、企业微信等 IM 渠道。适合想自托管、按场景控制权限并接入 ERP、CRM 等系统的企业。",
+ "tagline": "开源可自托管的企业级 AI 员工平台"
+}

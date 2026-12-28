@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地显卡上使用开源图像模型进行生成和编辑的创作者，以及需要通过 MCP 或本地 API 自动化图像工作流的开发者。",
+ "date": "2026-12-28",
+ "features": [
+  "本地 GPU 生成：内置 stable-diffusion.cpp，支持 CUDA、Vulkan、Metal 和 CPU",
+  "画布编辑：绘制蒙版或选择对象，进行替换、细节优化和背景扩展，并支持图层",
+  "图库管理：变体堆栈、按文字或颜色搜索、双图滑块对比和多种格式导出",
+  "模型与 LoRA 目录：在应用内浏览 Civitai、Hugging Face 等来源并下载",
+  "MCP 与本地 HTTP API：供 Claude Code、Cursor 等代理或其他程序调用",
+  "首次运行检测显卡并推荐模型，下载支持断点续传和 SHA-256 校验"
+ ],
+ "intro": "Art Studio 是一个在本地显卡上运行开源图像模型的桌面应用，支持 FLUX.3 Image Klein、Qwen-Image 2.1、Krea 2 Turbo、Ideogram 4.0、Fibo 2.0 和 MiniMax H3-Image 等模型。它由 Rust 服务和 Tauri 窗口构成，内置 stable-diffusion.cpp 引擎，支持 CUDA、Vulkan、Metal 和 CPU，不需要 Python 环境。\n\n应用提供首次运行时的显卡检测和模型推荐、带实时预览的生成、画布上的蒙版绘制与对象选择编辑、图层、变体堆栈、按文字或颜色检索图库，以及多轴对比网格。模型和 LoRA 可在应用内从 Civitai、Hugging Face 等目录浏览和下载，并支持通过 MCP 或本地 HTTP API 供 AI 代理和其他程序调用。\n\n项目目前处于 Beta 阶段，训练、场景、插件和动画仍是预览页面；界面提供包括中文在内的六种语言。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "启动 Art Studio，首次运行会检测显卡并推荐模型集",
+  "按提示下载缺失的模型和引擎文件",
+  "在生成页输入提示词、选择模型和尺寸后开始生成",
+  "在画布中绘制蒙版或选择对象进行局部编辑",
+  "如需代理调用，运行：claude mcp add --transport http art-studio http://127.0.0.1:8798/mcp"
+ ],
+ "summary": "Art Studio 把开源图像模型的生成与编辑放进一个本地桌面应用：在显卡上运行模型，完成文生图、变体、蒙版局部重绘和图层编辑，并管理图库与模型下载。它适合不想依赖云端服务、希望在本地反复试验不同模型和 LoRA 的用户，也提供 MCP 和本地 HTTP 接口，方便代理或其他程序接入。",
+ "tagline": "在本机 GPU 上生成和编辑 AI 图像的桌面工作室"
+}
