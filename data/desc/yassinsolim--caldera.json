@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "拥有 AMD Radeon 显卡、希望在本地运行大语言模型并需要 OpenAI 兼容接口的开发者；也适合显存或内存有限、想尝试 MoE 模型的用户。",
+ "date": "2026-12-29",
+ "features": [
+  "原生 AMD ROCm/HIP 后端，覆盖 RDNA 2/3/3.5/4 多个 gfx 目标",
+  "单二进制、零依赖，内置 OpenAI 兼容服务端与网页聊天 UI",
+  "针对各代 RDNA 调优的 HIP/WMMA 内核与 FlashAttention 实现",
+  "支持 NVFP4 和 sub-4-bit STQ 量化包，降低显存与主机内存占用",
+  "提供 basalt-bench 等基准测试工具及多组 GPU 实测数据",
+  "支持 Linux 与 Windows 构建，提供 CMake 预设和安装脚本"
+ ],
+ "intro": "Caldera 是一个从 Basalt 分叉而来的单二进制、零依赖本地大模型推理引擎，通过原生 HIP/ROCm 后端支持 AMD Radeon 的 RDNA 2、RDNA 3、RDNA 3.5 和 RDNA 4 架构，可在 Linux 与 Windows 上运行。它内置 OpenAI 兼容服务端和网页聊天界面，并提供针对不同 RDNA 代际调优的 HIP/WMMA 内核。\n\n项目重点在于让 16 GB 显存及内存有限的机器也能运行较大的 MoE 模型：README 提到通过 NVFP4 与 sub-4-bit STQ 量化包，Qwen4-35B-A3B 的 3-bit 包可完整放入 16 GB 显存，并显著降低主机 DRAM 占用；同时支持 Qwen3.8-Flash-Next 这类 122B MoE 的 GPU+DRAM 混合推理。仓库还提供基准测试工具与多组对比数据。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/yassinsolim/caldera.git && cd caldera",
+  "./scripts/install.sh",
+  "cmake --workflow --preset hip-rdna4",
+  "./build/bin/basalt serve models/Qwen4-35B-A3B-STQ-3.000bpw-16GB.caldera --port 8080",
+  "在浏览器打开 http://127.0.0.1:8080"
+ ],
+ "summary": "Caldera 是一个面向 AMD Radeon 显卡的本地大模型推理引擎，通过原生 HIP/ROCm 支持 RDNA 2 到 RDNA 4 多代架构，并附带 OpenAI 兼容服务端和网页聊天界面。它主要解决在 16 GB 显存或内存有限的机器上运行较大 MoE 模型的问题，通过低比特量化包降低显存与主机内存占用，适合想在 AMD 显卡上本地部署模型的开发者。",
+ "tagline": "面向 AMD Radeon 的本地大模型推理引擎与 OpenAI 兼容服务"
+}

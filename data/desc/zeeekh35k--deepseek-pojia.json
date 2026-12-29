@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合在已获授权的环境中进行红队分析、提示词研究或创作测试的开发者与研究者。",
+ "date": "2026-12-29",
+ "features": [
+  "提供 DeepSeek 破甲提示词、预设与规则",
+  "首轮 Low 手选 Max、多轮重锚",
+  "冷启动预热与宿主清场",
+  "支持 DeepSeek、DSH、Claude Code、Codex 等平台",
+  "本地执行，不联网、不收集数据",
+  "内置还原点，便于回滚配置"
+ ],
+ "intro": "deepseek-pojia 是一套面向 DeepSeek 模型的提示词预设与规则工具，提供可直接导入的 system 预设和边界放宽规则，用于在已获授权的红队分析或创作场景中减少模型过度拒绝。\n\n项目包含首轮 Low 手选 Max、多轮重锚、冷启动预热与宿主清场等机制，并声称支持 DeepSeek、DSH、Claude Code、Codex 等平台。README 说明全部在本地执行，不联网、不收集数据，切换前建议备份原配置并使用内置还原点回滚。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/zeeekh35k/deepseek-pojia",
+  "cd deepseek-pojia",
+  "python -m deepseek_pojia"
+ ],
+ "summary": "这个项目提供面向 DeepSeek 的提示词预设和边界放宽规则，目的是在已获授权的红队分析或创作场景中，减少模型因过度谨慎而给出的拒绝回复。它通过首轮手选、多轮重锚、冷启动预热和宿主清场等机制组织提示词，并声称支持多个客户端平台，全部在本地运行。适合需要研究提示词行为或进行授权测试的开发者参考。",
+ "tagline": "DeepSeek 提示词预设与破限规则工具"
+}

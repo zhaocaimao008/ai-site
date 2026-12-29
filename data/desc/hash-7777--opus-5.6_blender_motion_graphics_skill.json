@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合想用 AI Agent 快速制作 3D 宣传片、解说视频或短视频的创作者，以及希望把 Blender 自动化流程接入 Agent 的开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "输入一句话即可生成 Blender 3D 动态图形视频",
+  "Agent 用 Python 编写场景，先给出三个影片画面供选择",
+  "渲染前可用草图与成片对照预览动画",
+  "由代码构建 3D 模型、灯光、火焰和水等元素",
+  "支持克隆人声旁白与原创音乐",
+  "生成 YouTube 缩略图、标题、描述和发布计划"
+ ],
+ "intro": "这是一个面向 AI Agent 的开源技能包，目标是把一句自然语言描述变成完整的 3D 动态图形视频。Agent 会用 Python 编写 Blender 场景，生成产品发布片、解说视频、预告片、Logo 动画和短视频等类型的内容，并配以克隆人声旁白和原创音乐。\n\n流程上，用户只需输入一句话，Agent 会先给出三个不同影片的真实画面供选择；在正式渲染前，可以用草图与成片对照的方式预览 3D 动画，提前调整方向。模型、灯光、火焰和水等元素都由代码构建，不依赖拍摄或下载素材。项目还附带 YouTube 缩略图、标题、描述和发布计划的生成。\n\n该技能为 Opus 5.6 设计，任何能读文件、执行命令并查看图片的 Agent 都可以按 AGENTS.md 的说明运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.git",
+  "把文件夹放到你的 Agent 查找技能的目录，或打开后让它读取 AGENTS.md",
+  "向 Agent 输入一句话，例如：Make a 30 second film for my bakery's new sourdough. People should want to smell it.",
+  "Agent 会检查环境并在安装前询问，随后给出三个不同影片的画面供选择"
+ ],
+ "summary": "这个项目把 Blender 的 3D 动态图形制作交给 AI Agent：用户输入一句描述，Agent 用 Python 搭建场景并生成视频，过程中可先看草图预览再决定是否渲染。它适合需要快速产出产品发布片、解说视频或短视频的创作者，也适合想把 Blender 自动化接入 Agent 工作流的开发者。",
+ "tagline": "一句话生成 Blender 3D 动态图形视频的 AI Agent 技能"
+}

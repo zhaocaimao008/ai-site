@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要让 AI 编码代理跨会话保留项目上下文的开发者，以及希望把会议记录、设计文档和排障经验整理成可复用知识库的团队。",
+ "date": "2026-12-29",
+ "features": [
+  "将幻灯片、PDF、Office 文档、网页和会话编译为本地 Markdown 知识库",
+  "遵循 OKF v0.3 开放知识格式，笔记以纯文本保存，便于迁移和版本管理",
+  "内置 3D WebGL 图谱查看器，可交互浏览笔记之间的关联",
+  "提供 10 个 agent skills 与 vault-lint、vault-query、vault-correct、vault-extract、vault-graph 等 CLI 工具",
+  "支持 Antigravity、Gemini CLI、Claude Code、Cursor、Copilot、Codex、OpenCode 等代理及 Obsidian",
+  "可选 MCP server，并包含图谱基准测试与离线验证说明"
+ ],
+ "intro": "Knowledge Compiler 是一个面向 AI 编码代理的本地知识编译工具。它把幻灯片、PDF、Office 文档、网页和长会话整理成相互链接的 Markdown 笔记库，遵循 OKF v0.3 格式，并附带 3D WebGL 图谱查看器，方便浏览笔记之间的关联。\n\n项目强调本地优先：所有内容以纯文本 Markdown 保存在本机，不依赖云端后端，也不需要 API key。它提供 10 个可移植的 agent skills 和 CLI 工具，可用于导入资料、提炼会话、查询知识库和检查格式；同时支持 Antigravity、Gemini CLI、Claude Code、Cursor、GitHub Copilot、Codex、OpenCode 等代理，以及 Obsidian。\n\nREADME 还提到可选的 MCP server、图谱基准测试和离线验证，适合希望让 AI 助手跨会话保留项目上下文、并复用团队经验的开发者。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Antigravity 中安装插件：agy plugin install https://github.com/GoogleCloudPlatform/knowledge-compiler",
+  "或为 Gemini CLI 安装扩展：gemini extensions install https://github.com/GoogleCloudPlatform/knowledge-compiler",
+  "或为 Cursor、Copilot、Codex、OpenCode 安装 skills：npx skills add GoogleCloudPlatform/knowledge-compiler -g",
+  "需要独立 CLI 时克隆仓库并安装：git clone https://github.com/GoogleCloudPlatform/knowledge-compiler.git && cd knowledge-compiler && python3 -m pip install -e \".[extract]\"",
+  "安装后可使用 /ingest、/distill-session、/vault-query、/vault-lint 等技能，或打开 Vault WebGL Graph 侧边栏查看知识图谱"
+ ],
+ "summary": "这个项目把幻灯片、PDF、Office 文档、网页和长会话整理成本地 Markdown 知识库，让 AI 编码代理在新会话中仍能读取项目上下文。它采用 OKF v0.3 格式，提供 3D WebGL 图谱查看器、多个 agent skills 和 CLI 工具，适合需要跨会话保留资料、复用排障与设计经验的开发者。",
+ "tagline": "把文档和会话编译成本地 Markdown 知识库，给 AI 编码代理持久记忆"
+}

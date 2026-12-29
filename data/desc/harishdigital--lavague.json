@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要自动化浏览器操作、表单填写和回归测试的 QA 与自动化开发者，也适合想用自然语言构建 Web Agent 的开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "用自然语言指令定义浏览器任务，任务以 YAML 文件描述",
+  "支持 OpenAI 或本地模型后端",
+  "提供 headed 与 headless 两种运行模式",
+  "通过 action log 和 DOM 快照排查选择器问题",
+  "支持用 `--task` 参数单独重跑某个任务",
+  "可在 CI 中针对 staging URL 运行整套任务并生成 HTML 报告"
+ ],
+ "intro": "Lavague 是一个开源框架，目标是让开发者构建能在浏览器中导航并完成任务的 Web Agent。README 以一位 QA 自动化负责人的使用经历为例，说明它可用于填写内部理赔表单、从旧系统门户抓取保单数据，以及在夜间对面向客户的 Web 应用执行回归检查。\n\n工作方式围绕 YAML 任务定义展开：用 `lavague init` 初始化项目并选择 OpenAI 或本地模型后端，在 YAML 中编写自然语言指令，再通过 headed 或 headless 模式运行任务。调试主要依赖 action log 和记录的 DOM 快照，定位选择器失效的步骤后修改指令并重跑。\n\n交付时把 YAML 任务和固定版本的依赖文件打包进团队仓库，在 CI 中针对 staging URL 运行整套任务并查看 HTML 报告。README 也提到，任务 YAML 值得尽早学习，本地模型在表单填写场景下并不占优。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "运行 `lavague init` 初始化项目，并选择 OpenAI 或本地模型后端",
+  "编辑脚手架生成的 YAML 任务文件，用自然语言编写第一条任务指令",
+  "先在 headed 模式下运行一次，观察浏览器并确认选择器能正确解析",
+  "查看 action log 与 DOM 快照，调整指令后用 `--task` 参数重跑该任务"
+ ],
+ "summary": "Lavague 是一个开源框架，让开发者用自然语言描述任务，由 Agent 在浏览器中执行导航和操作。它适合需要自动填写表单、从门户抓取数据或做夜间回归检查的场景。任务写在 YAML 里，可切换 headed 与 headless 模式运行，并借助 action log 和 DOM 快照定位选择器问题，最终可打包进仓库在 CI 中执行。",
+ "tagline": "用自然语言驱动浏览器的开源 Web Agent 框架"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让 AI Agent 处理屏幕录制内容的工具开发者、录制器作者，以及需要校验 AREC 文档的生产方。",
+ "date": "2026-12-29",
+ "features": [
+  "基于 Markdown 的开放格式，媒体类型为 text/markdown，扩展名为 .arec",
+  "将口述意图与带时间戳的视觉证据关联，便于 Agent 追溯结论",
+  "提供规范文档、JSON Schema 与一致性测试样例",
+  "校验器支持宽松读取与 --strict 严格生产检查",
+  "读取时自动移除诊断信息中的 headers、cookies、tokens 及 URL 查询参数值",
+  "支持 recording 与 imported-context 两种 profile"
+ ],
+ "intro": "AREC（Agent Recording）是一种开放的、基于 Markdown 的屏幕录制格式，目标是让 AI Agent 能够直接阅读并理解录屏内容。文件本身是 Markdown 文本，媒体类型为 `text/markdown`，`.arec` 扩展名只用于标识语义，而不是专有二进制容器。\n\n一份符合规范的文档会把口述意图与带时间戳的视觉证据关联起来，使 Agent 无需解码视频就能理解请求，并能把每个结论追溯到对应证据。项目提供规范、JSON Schema、测试样例和校验器；读取端采用宽松策略，遇到不认识的版本或结构会忽略并给出警告，同时会移除诊断信息中的敏感字段和 URL 查询参数值。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx -y --allow-git=root github:arecformat/arec recording.arec",
+  "node bin/arec-validate.mjs recording.arec",
+  "node bin/arec-validate.mjs --strict recording.arec",
+  "node bin/arec-validate.mjs --strict fixtures/valid/*.arec"
+ ],
+ "summary": "AREC 定义了一种基于 Markdown 的屏幕录制格式，让 AI Agent 不必解码视频就能理解录屏中的操作意图，并把结论对应到带时间戳的视觉证据。项目提供规范、JSON Schema、测试样例和校验器，读取端宽松兼容旧版本并自动清理敏感诊断信息，适合录制工具与 Agent 集成场景。",
+ "tagline": "让 AI Agent 读懂屏幕录制的 Markdown 格式"
+}

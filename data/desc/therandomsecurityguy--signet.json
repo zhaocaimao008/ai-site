@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要管理大量 agent 与 skill 产物、关注来源可信和审计证据的团队，以及希望以程序方式加载和验证产物的开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "agent 与 skill 的注册、版本快照和完整生命周期状态管理",
+  "W3C SHACL 与双本体校验，支持策略门禁和 dry-run 模拟",
+  "发布信封规范化签名，支持 ML-DSA-65 等算法与密钥轮换",
+  "只追加 Merkle 治理日志与 Tessera 透明日志、检查点和见证",
+  "PROV-O 溯源、DSSE/in-toto 证明与验证报告",
+  "提供 API、MCP 服务、Web 界面和 registry-cli 客户端"
+ ],
+ "intro": "Signet 是一个用 TypeScript 编写的、以图为核心的语义治理系统，面向自主 agent 和计算型 skill。它把逻辑身份（AGENT / SKILL）与不可变版本快照分开管理，并定义 draft → validated → published → certified 等生命周期状态，让团队能知道有哪些产物、哪些是当前可信版本、依据是什么。\n\n在验证与信任方面，它结合 W3C SHACL 图校验、双本体校验、可选的 LLM 辅助分析和人工评审，产出机器可读证据；发布信封经 JCS 与 RDFC-1.0 规范化后签名，支持 ML-DSA-65 等算法，并把生命周期事件写入只追加的 Merkle 日志，配合 Tessera 透明日志、检查点与见证机制。PROV-O 溯源记录可回放，便于审计。\n\n项目提供 API、MCP 服务、Web 管理界面和 CLI，本地可用 SQLite、JSON 图和文件系统存储快速跑起演示。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 24+",
+  "for d in service/api service/mcp service/webapp/knowledge-manager client/registry-cli; do (cd \"$d\" && npm ci); done",
+  "scripts/demo-local.sh demo",
+  "curl -s http://localhost:3000/healthz",
+  "curl -s http://localhost:3100/healthz"
+ ],
+ "summary": "当团队里的 agent 文件、skill 和流程知识越来越多时，往往说不清有哪些产物、哪个版本可信、依据是什么。Signet 用图结构把这些产物纳入统一治理：区分逻辑身份与不可变版本，按生命周期推进，并用 SHACL 校验、签名发布信封、透明日志和溯源记录留下可验证证据，适合需要审计和供应链安全的 agent 场景。",
+ "tagline": "面向 AI agent 与 skill 的语义治理注册中心"
+}

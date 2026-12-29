@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合做 AI 搜索可见度监测的 SEO/GEO 从业者、品牌营销团队，以及希望把 AI 引用诊断接入 CI 或自有系统的开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "CLI 与流式 GEO Agent，可在终端和 CI 中查看 AI 推荐率、竞品压力与引用缺口",
+  "TypeScript SDK、GitHub Action 与 MCP Server，便于集成到现有开发流程",
+  "内置 19 个真实品牌审计案例的静态工作台，支持 en / zh-CN / pt-BR 与报告导出",
+  "Find Your Customers 线索发现、Excel/CSV 导出与 1v1 外联",
+  "覆盖 ChatGPT、Perplexity、Claude、Gemini 及多个亚洲 AI 搜索平台",
+  "提供多架构 Docker 镜像与单文件安装脚本"
+ ],
+ "intro": "NiubiGEO 是一个面向生成式引擎优化（GEO）的开源工具集，包含命令行工具、TypeScript SDK、GitHub Action 和 MCP Server，用于查看品牌在 ChatGPT、Perplexity、Claude、Gemini 以及 DeepSeek、豆包、Kimi、通义千问、腾讯元宝等 AI 搜索中的推荐表现。\n\n项目强调保留原始引用证据：可以查看 AI 回答中推荐了哪些竞品、追踪驱动竞品排名的第三方 URL，并定位引用缺口。除诊断外，还提供 Find Your Customers 线索发现与 1v1 外联功能，以及基于真实设备的全球测试能力。\n\nREADME 同时提供 NiubiGEO Cloud 团队工作区与 Platform API，开源部分以 Apache-2.0 发布，支持单文件安装、Docker 镜像和本地静态工作台。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS / Linux 安装：curl -fsSL https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.sh | sh",
+  "Windows PowerShell 安装：irm https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.ps1 | iex",
+  "或使用 Docker：docker run --rm -p 8787:8787 herche/niubigeo-cli ui --host 0.0.0.0 --port 8787 --no-open",
+  "启动本地工作台：niubigeo ui，然后访问 http://127.0.0.1:8787 查看内置品牌审计案例"
+ ],
+ "summary": "NiubiGEO 关注品牌在 AI 搜索回答中的可见度问题：当用户向 ChatGPT、Perplexity、Claude、Gemini 或豆包、Kimi 等提问时，品牌是否被推荐、竞品靠哪些第三方页面获得引用。项目以开源 CLI、SDK 和 GitHub Action 的形式提供诊断能力，并附带线索发现与本地工作台，适合需要持续监测 AI 搜索表现并定位引用缺口的团队。",
+ "tagline": "开源 GEO 与 AI 可见度诊断工具，追踪 AI 搜索引用证据"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 VLC 中观看外语直播或视频、需要实时翻译字幕,同时在意隐私和离线使用的普通用户与开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "在 VLC 内生成实时、帧同步的多语言字幕,最多同时 3 种翻译语言",
+  "完全离线运行,支持 Whisper 语音识别与 NLLB-200、TranslateGemma-4B 两种翻译引擎",
+  "字幕直接注入 VLC 原生 Subtitle Track 菜单,可随时切换语言",
+  "提供 macOS、Windows、Linux 的一键安装包与脚本",
+  "模型下载带进度显示,并按固定版本和 SHA-256 校验",
+  "服务仅监听本机地址,播放结束后自动卸载模型"
+ ],
+ "intro": "vlc-live-subs 是一个跨平台 VLC 扩展,在 macOS、Windows 和 Linux 上为任意直播流或视频生成实时、与画面同步的多语言字幕,并直接注入 VLC 的 Subtitle Track 菜单。所有语音识别和翻译都在本机完成,音频不会离开电脑。\n\n项目使用 Whisper 做语音识别,配合 Silero VAD 切分语句,翻译可选 NLLB-200 INT8(CPU)或 TranslateGemma-4B(GPU,基于 wgpu)。最多可同时输出原始字幕加 3 种语言,观看时可在 VLC 原生字幕菜单中切换。安装后无需终端窗口或虚拟音频线,模型按需下载并校验。\n\n服务仅监听 127.0.0.1:8787,限制并发流数量,播放结束后会卸载模型以降低资源占用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载对应平台的安装包并安装,或运行 README 中的安装脚本",
+  "打开或重启 VLC Media Player,播放任意直播流或视频",
+  "在 VLC 菜单中打开扩展:macOS 为 VLC → Extensions → Live AI Subtitles,Windows/Linux 为 View → Live AI Subtitles",
+  "选择字幕轨道(如 orig,en,tr,es)和翻译引擎,点击 Start Live Subtitles!",
+  "在 VLC 的 Subtitles → Subtitle Track 菜单中随时切换字幕语言"
+ ],
+ "summary": "这个项目把实时语音识别和机器翻译做成了 VLC 扩展,让用户在播放直播流或本地视频时直接看到多语言字幕。它在本机运行 Whisper 和 NLLB-200 或 TranslateGemma-4B,音频不上传,字幕会出现在 VLC 原生字幕轨道菜单里,最多可同时显示三种翻译语言。适合需要离线翻译字幕、又不希望额外配置虚拟音频线或终端环境的用户。",
+ "tagline": "在 VLC 中离线生成多语言实时翻译字幕"
+}

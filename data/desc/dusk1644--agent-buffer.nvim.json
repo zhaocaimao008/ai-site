@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Neovim 中直接使用各类 CLI Agent、并偏好原生缓冲区与窗口管理的开发者；也适合需要多个 Agent 协作的场景。",
+ "date": "2026-12-29",
+ "features": [
+  "把任意 CLI Agent 作为普通终端缓冲区运行，缓冲区、窗口和标签页由 Neovim 原生管理",
+  "内置 pi、claude、opencode、codex、copilot、agy 等 profile，支持按操作系统解析命令和自定义 profile",
+  "支持将当前行或 Visual 选区发送给 Agent，并可打开 Agent 时传入当前文件路径",
+  "Agent 之间可通过 Neovim 发送消息、广播、读取输出、发送按键、等待或启动其他 Agent",
+  "支持滚动转发、智能 <Esc>、文件变更自动重载和退出通知",
+  "零外部依赖，不设置全局键位映射，提供 Lua API、<Plug> 映射和 :checkhealth 检查"
+ ],
+ "intro": "agent-buffer.nvim 是一个轻量级 Neovim 插件，把任意 CLI Agent 当作普通终端进程运行在 Neovim 缓冲区里。它不提供聊天界面或 Agent 管理器，缓冲区、窗口和标签页仍由 Neovim 原生机制管理，因此可以直接使用 :ls、:split、:tab、:bdelete! 等命令。\n\n插件内置 pi、claude、opencode、codex、copilot、agy 等 profile，并按操作系统解析命令；支持把当前行或 Visual 选区发送给 Agent，也支持打开 Agent 时传入当前文件路径。Agent 之间可以通过 Neovim 互相通信，包括发送消息、广播、读取输出、发送按键、等待以及启动其他 Agent，不需要额外进程或 MCP。\n\n此外还提供滚动转发、智能 <Esc>、文件变更自动重载、退出通知和 :checkhealth 检查等功能，且没有外部依赖，也不设置全局键位映射。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "确保使用 Neovim 0.13+，插件无外部依赖",
+  "使用 lazy.nvim 安装：{\"dusk1644/agent-buffer.nvim\", config = function() require(\"agent-buffer\").setup({ default_profile = \"claude\" }) end}",
+  "通过 :AgentBuffer 或 :AgentBufferNew 打开 Agent 终端缓冲区",
+  "使用 :AgentBufferSend[!] 发送当前行或 Visual 选区，使用 :AgentBufferRestart 或 :AgentBufferKill 管理进程",
+  "运行 :checkhealth agent-buffer 检查配置与运行环境"
+ ],
+ "summary": "这个插件把任意 CLI Agent 当作 Neovim 里的普通终端缓冲区来运行，不引入聊天界面或 Agent 管理器，缓冲区、窗口和标签页仍由 Neovim 自己管理。它适合已经在 Neovim 中工作、希望直接调用 claude、codex 等命令行 Agent，并让多个 Agent 通过编辑器互相传递消息和输出的开发者。",
+ "tagline": "在 Neovim 终端缓冲区中运行任意 CLI Agent，并支持 Agent 间通信"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Seedance、即梦等视频生成平台做动作迁移、白模母版制作或二创转绘的创作者与开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "将真人、群舞或卡通视频转为标准白模或多人红白模动作母版",
+  "自动探测视频时长并向上取整，避免生成被截断",
+  "锁定性别、身材曲线，并复刻睁眼眼神与微表情",
+  "多人场景区分 C 位与配角，输出红白模并附带防串人转绘提示词",
+  "默认静音生成，再用 FFmpeg 无损合回原音轨",
+  "提供阶段 1 白模提示词与阶段 2 二创转绘提示词模板"
+ ],
+ "intro": "video-to-mannequin 是一个 AI Agent Skill，用于把真人、多人舞蹈或卡通参考视频拆解并重渲染为 3D 标准白模或多人红白模动作母版视频，同时生成阶段 2 的二创换人换背景转绘提示词。它适配 Seedance 2.0/2.5/2.5 Flash、MAGI-2、即梦、Renoise、ChatCut 等视频生成与参考编辑平台。\n\n项目内置多项实测经验：自动探测浮点时长并向上取整，避免成片被截断；锁定人物性别与原片身材曲线；用正向描述复刻睁眼眼神与微表情；采用合身着装策略降低审核拦截；多人场景默认输出 C 位纯红、配角纯白的红白模；默认静音生成后用 FFmpeg 无损合回原音轨。\n\n仓库包含 SKILL.md 流程指令、视频探测与接触表脚本、音轨合回脚本，以及阶段 1/阶段 2 提示词模板、避坑手册和两个实战案例。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装本地依赖：ffmpeg、ffprobe 与 python3",
+  "克隆到 Agent Skills 目录，例如：git clone https://github.com/gnipbao/video-to-mannequin.git ~/.claude/skills/video-to-mannequin",
+  "在对话中调用 Skill，例如：用 video-to-mannequin 把 ./dance.mp4 转成标准绿幕白模视频，多人有 C 位就做红白模，保留眼神和原音轨。",
+  "可选：运行 python3 scripts/inspect_video.py input.mp4 --out ./inspect_out 探测时长并生成接触表",
+  "可选：运行 bash scripts/mux_original_audio.sh mannequin_silent.mp4 input.mp4 mannequin_with_audio.mp4 合回原音轨"
+ ],
+ "summary": "这个项目是一个面向视频生成平台的 Agent Skill，用来把真人、群舞或卡通参考视频转成 3D 白模或红白模动作母版，并配套生成二创转绘提示词。它针对时长被截断、眼神呆滞、审核拦截、多人串脸和音轨丢失等常见问题给出了具体处理方式，适合需要做动作迁移、白模母版或换人换背景二创的创作者。",
+ "tagline": "把真人、群舞或卡通视频转成 3D 白模动作母版"
+}

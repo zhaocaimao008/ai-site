@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合拥有 MI50、MI60、Radeon VII 或 Radeon Pro VII 显卡、希望在本地运行大模型并接入现有 API 生态的开发者与自建服务用户。",
+ "date": "2026-12-29",
+ "features": [
+  "为 gfx906 显卡提供自研 GPU kernel 的 LLM 推理",
+  "支持 Qwen、Muse Glimmer、NemoChonk、Nemotron Cascade、Inkling 等 GGUF 模型",
+  "通过独立 MTP head 或 drafter 进行投机解码以提升速度",
+  "兼容 OpenAI、Ollama、Anthropic、Gemini API",
+  "支持图像与视频输入、多会话并发、模型切换和 Web 控制台",
+  "以单个 Docker 镜像分发，支持 ruby update 更新"
+ ],
+ "intro": "Ruby 是一个针对 AMD Instinct MI50、MI60、Radeon VII 和 Radeon Pro VII（gfx906）的 LLM 推理引擎。它使用自研 GPU kernel 运行 Qwen、Muse Glimmer、NemoChonk、Nemotron Cascade、Inkling 等 GGUF 模型，并以 Docker 镜像形式发布，提供 OpenAI、Ollama、Anthropic 和 Gemini 兼容 API。\n\nREADME 给出了单张 MI50 32 GB 上的实测数据，例如 Qwen4-35B-A3B 在 UD-Q4_K_XL 量化下解码 139 tok/s，配合独立 MTP head 可达 257 tok/s；也支持图像、视频输入、多会话并发和模型切换，并带有 Web 控制台。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 获取最新版本或拉取项目提供的 Docker 镜像",
+  "按 README 的 Quickstart 章节启动服务，并确认 ROCm 7.14 环境",
+  "在 Models 章节选择模型与量化版本，下载对应 GGUF 文件",
+  "通过 OpenAI、Ollama、Anthropic 或 Gemini 兼容接口调用服务"
+ ],
+ "summary": "Ruby 面向仍在使用 AMD MI50、MI60、Radeon VII 等 gfx906 显卡的用户，提供一套本地大模型推理方案。它用自研 GPU kernel 运行多种 GGUF 模型，支持投机解码、图像与视频输入、多会话并发，并通过 Docker 镜像暴露 OpenAI 等兼容 API，方便把旧卡接入现有工具链。",
+ "tagline": "面向 AMD gfx906 显卡的本地 LLM 推理引擎"
+}

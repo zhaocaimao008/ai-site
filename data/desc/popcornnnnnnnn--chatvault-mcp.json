@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望让 AI 助手检索自己本地聊天记录、整理群聊和待办的开发者与普通用户，尤其是 macOS 上的 Claude、Codex、Cursor 使用者。",
+ "date": "2026-12-29",
+ "features": [
+  "跨私聊和群聊的全局搜索，支持按会话、时间、发送人和消息类型筛选",
+  "上下文与回复串查看、未读整理、时间线回顾和未完成事项整理",
+  "图片解密与 OCR、语音转文字、PDF/Office 文件正文提取",
+  "朋友圈、收藏、群成员、通话记录和联系人见面前简报",
+  "默认只读的 MCP 服务，支持 stdio、HTTP 和 SSE，可按工具集裁剪",
+  "隐藏名单、脱敏、防提示词注入和多账号隔离等隐私控制"
+ ],
+ "intro": "ChatVault MCP 是一个非官方开源项目，为桌面聊天客户端 4.x 的本地历史记录建立索引，并通过 MCP 让 Claude、Codex、Cursor 等 AI 客户端查询聊天内容。它使用本机已有的密钥或自备密钥读取本地 SQLCipher 4 副本，索引和搜索都在本地完成，没有遥测。\n\n默认安装为只读模式，不修改客户端和原始数据，也不注入或拦截网络流量；发送消息、语义搜索、防撤回等功能需要显式开启。除文本搜索外，还支持上下文与回复串、未读整理、时间线、图片 OCR、语音转文字、文件正文提取、朋友圈与收藏查询、联系人简报和未完成事项整理等。\n\n主要支持 macOS，Windows 和 Linux 处于测试阶段。项目提供 CLI、MCP 服务、REST API 和可选的桌面工作台，并支持多账号、隐藏名单和脱敏等隐私控制。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 uv 后运行演示检查：chatvault-mcp demo --check",
+  "或通过 Homebrew 安装：brew install Popcornnnnnnnn/tap/chatvault-mcp",
+  "运行交互式配置向导：chatvault-mcp setup --interactive",
+  "在 MCP 客户端中配置 chatvault 服务，先启用 --read-only --toolsets triage",
+  "运行 chatvault-mcp doctor 检查权限、数据可用性与桥接状态"
+ ],
+ "summary": "ChatVault MCP 面向希望用 AI 检索本地聊天记录的用户。它读取桌面聊天客户端 4.x 的本地 SQLCipher 数据库，在电脑上建立索引，再通过 MCP 让 Claude、Codex、Cursor 等客户端搜索原话、整理未读和群聊、列出待办。默认只读，不修改原始数据，适合需要在本机处理私密聊天内容的场景。",
+ "tagline": "把本地聊天记录接入 AI 的 MCP 检索工具"
+}

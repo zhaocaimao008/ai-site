@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "拥有 soundcore Work（D3200）录音笔、希望在 Mac 上本地管理和转写录音的用户，以及需要将录音数据接入 agent 的开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "通过 Bluetooth LE 和 Wi‑Fi 同步 soundcore Work 录音，并在本地解密",
+  "离线语音转写，支持点击跳转播放、静音片段折叠、搜索和 Markdown 笔记",
+  "Voice Typing：按下录音笔按钮或快捷键即可在任意应用中输入文字",
+  "Hardware Studio：显示电量、剩余录音时长、健康检查、实时字幕和查找录音笔",
+  "只读 MCP server，供 Claude Code、Claude Desktop、Cursor 等 agent 读取数据",
+  "支持 Spotlight AppIntents 和 Shortcuts 自动化"
+ ],
+ "intro": "OpenBean 是一个开源的 macOS 应用和本地驱动，用于连接 soundcore Work（D3200）夹式录音笔。它通过 Bluetooth LE 和 Wi‑Fi 与录音笔通信，在 Mac 上解密录音并离线转写，不依赖厂商 App 或云端。项目与 Anker 无关联。\n\n应用提供 Today 全天记录视图、录音列表与阅读视图、语音输入（Voice Typing）以及 Hardware Studio 硬件状态页。语音识别在 Mac 本地运行：实时预览使用 Apple 设备端听写，最终文本使用 SenseVoice-Small。摘要、日记和语音输入清理可选接入 OpenAI 兼容的 LLM 服务，音频不会离开本机。\n\n此外还提供只读 MCP server 供 Claude Code、Claude Desktop、Cursor 等 agent 使用，并支持 Spotlight 与 Shortcuts。项目另有 iPhone 端配套应用，但语音输入和 MCP 仅限 Mac，且 iPhone 与 Mac 的录音库目前相互独立。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 Releases 下载已签名和公证的 OpenBean-<version>.dmg，打开后拖入 Applications",
+  "按设置助手提示连接录音笔、下载语音模型，并授予 Bluetooth 和 Accessibility 权限",
+  "在菜单栏点击图标打开快速控制面板，进入 Today、Recordings、Voice typing 或 Recorder 页面使用",
+  "如需接入 agent，在 Settings → For agents (MCP) 复制配置，或运行：claude mcp add --transport stdio --scope user openbean -- /Applications/OpenBean.app/Contents/Helpers/openbean-mcp"
+ ],
+ "summary": "OpenBean 面向拥有 soundcore Work（D3200）录音笔的 Mac 用户，解决厂商 App 和云端依赖带来的限制。它通过蓝牙和 Wi‑Fi 连接录音笔，在本地解密录音并离线转写，还提供语音输入、硬件状态查看和只读 MCP 接口，适合希望在本机管理录音、并把转写结果接入 agent 或自动化流程的场景。",
+ "tagline": "在 Mac 上本地驱动 soundcore Work 录音笔的开源应用"
+}

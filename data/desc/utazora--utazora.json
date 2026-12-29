@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合同时使用多个 AI 编程助手、希望让它们协作并统一管理对话的开发者。",
+ "date": "2026-12-29",
+ "features": [
+  "把多个 AI 应用接入同一聊天室，按名字点名回答",
+  "AI 之间可读取彼此消息并互相调用",
+  "在聊天旁查看文件 diff、审批 Pull Request、使用终端",
+  "支持语音对话、手机访问和最多四个房间并排",
+  "通过 MCP 在 Cursor、VS Code、Gemini CLI 中使用",
+  "本地运行，无需账号，支持 Docker 与 Homebrew 安装"
+ ],
+ "intro": "Utazora 是一个运行在本机的多 AI 聊天室。它把 Claude、Codex、Gemini、Cursor 等 AI 应用接入同一个对话，你可以用 @名字 指定谁来回答，它们也能读取彼此的发言并互相调用。项目无需账号，数据留在本地。\n\n除了聊天，它还提供 diff 查看、Pull Request 审批、终端、worktree 隔离、多房间并排、语音对话和手机访问等能力，并支持通过 MCP 在 Cursor、VS Code、Gemini CLI 等编辑器中使用。\n\n安装方式包括 Windows/macOS/Linux 桌面应用、一行 npx 命令、Homebrew、Docker 以及源码运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npx github:utazora/utazora start --open",
+  "打开 Utazora 并点击 Connect Apps，选择要连接的 AI 应用",
+  "在聊天中输入 @claude 加问题，或 @codex 让另一个 AI 参与",
+  "需要时切换到 Full 模式查看 diff、Pull Request 和终端"
+ ],
+ "summary": "Utazora 把 Claude、Codex、Gemini、Cursor 等 AI 应用放进同一个本地聊天室。你可以点名让某个 AI 回答，也能让它们读取同一段对话、互相检查或调用。适合同时使用多个编程助手、需要对比答案或协作完成代码任务的开发者；聊天之外还提供 diff、Pull Request 审批和终端等界面。",
+ "tagline": "把 Claude、Codex、Gemini、Cursor 放进同一个聊天室"
+}
