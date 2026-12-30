@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合需要把游戏引擎或智能体输出的结构视频转成成品画面的开发者，以及想在 ComfyUI 中做可控视频生成的用户。",
+ "date": "2026-12-30",
+ "features": [
+  "无 VAE 的流式渲染：结构编码器与 readout 直接输出像素，每次生成 12 帧",
+  "支持灰盒、语义图、深度、线稿、点云、骨架、人体网格等多种结构输入",
+  "首帧控制角色体型，块状或棍状结构可驱动不同角色动作",
+  "推理时可通过一个参数调节对细节边缘的遵循强度",
+  "提供 `--fast` 快速预设、`--variant offline` 离线模型和 `--upscale` 4K 输出",
+  "支持脚本、ComfyUI 节点和 Python 流式接口三种使用方式"
+ ],
+ "intro": "PixRenderer 是一个基于 Wan2.2-TI2V-5B 的 5B 生成式渲染模型，目标是把任意结构视频（灰盒、语义图、深度、线稿、点云、骨架或人体网格）实时转换成成品视频，同时结构仍在输入。提示词和可选的首帧决定画面风格。\n\n模型在推理端不使用 VAE：一个 5.5M 编码器读取结构，一个 26.7M readout 把隐藏状态转成像素。流式模式下每次输出 12 帧，内存占用不随视频长度增长；官方称相比同模型配 3D VAE，流式速度提升 2.1 倍、内存减少 46%。此外提供离线模型 PixRenderer-Bi、`--fast` 预设和 `--upscale` 4K 二次处理。\n\n项目提供脚本、ComfyUI 节点、Python 流式接口和 Hugging Face Demo，并附有推理、流式、提示词与训练文档。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Enderfga/PixRenderer && cd PixRenderer",
+  "pip install -e .",
+  "python scripts/render.py --structure examples/coast/structure.mp4 --first-frame examples/coast/morning.jpg --prompt examples/coast/morning.txt --seed 13 --out render.mp4",
+  "python scripts/render.py --structure examples/walk/structure.mp4 --first-frame examples/walk/bear.jpg --prompt examples/walk/bear.txt --seed 2 --out walk.mp4"
+ ],
+ "summary": "PixRenderer 解决的是把结构视频边生成边渲染成成品画面的问题：输入灰盒、语义图、线稿、点云、骨架等结构，配合提示词和首帧决定风格，模型在结构仍在到达时逐块输出成品帧。它基于 Wan2.2-TI2V-5B，推理端不使用 VAE，流式模式下内存占用固定，适合游戏引擎、智能体驱动的实时视频生成，以及需要可控角色动作的创作场景。",
+ "tagline": "无 VAE 的流式生成式参考渲染模型"
+}

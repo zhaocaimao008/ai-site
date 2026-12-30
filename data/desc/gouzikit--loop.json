@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Windows 上同时管理多个 AI 编程账号、并行处理多个改动任务并审阅 Diff 的开发者；也适合希望出门后用手机查看和批准任务的用户。",
+ "date": "2026-12-30",
+ "features": [
+  "多账号与多引擎调度：接入 Claude Code、Codex、Antigravity 或自带 API Key，按剩余额度自动挑号",
+  "多账号独立出口与隔离登录：支持独立代理、SSH 专线与出口异常阻断",
+  "免 Git 存底与副本审阅：任意文件夹开聊，改动前自动存底，支持按轮或按文件撤回",
+  "Flow 并行派单：每单独立副本并发运行，支持逐行批注打回与批准合并",
+  "音视频固定配方与右侧实时预览：内置降噪、拼接、改尺寸、加字幕四套 ffmpeg 流程",
+  "手机端到端加密接力：扫码配对后在手机浏览器或安卓 App 查看进度、审阅与批准"
+ ],
+ "intro": "回环（Loop）是一个面向 Windows 10/11 的本地 AI 编程与文档工作台。它调用本机已安装的 Claude Code、Codex、Antigravity，也可以填入 DeepSeek、GLM、Kimi 或任意 OpenAI 兼容接口的 API Key，选定任意文件夹即可开始对话，不要求 Git 仓库。\n\n改动前会自动存底，支持按轮或按文件撤回；Flow 模式下每单在独立副本中并行运行，完成后停在审阅态，可逐行批注打回、批准合并。多账号可绑定独立出口代理或 SSH 专线，按剩余额度自动挑号。\n\n此外还提供音视频 ffmpeg 固定流程、右侧实时预览，以及通过扫码配对、AES-256-GCM 端到端加密的手机接力，可在手机浏览器或安卓 App 上查看进度、审阅改动与批准操作。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "到 Releases 下载 Loop-Setup-<版本>.exe 并运行，安装到当前用户目录，无需管理员权限",
+  "打开左下角「AI 账号」，登录本机 Claude Code / Codex / Antigravity，或在「按量 API / 自带 Key」填入 API Key",
+  "选一个日常文件夹，或点「先拿练习文件夹试试」，直接输入需求",
+  "从源码运行需 Node.js 22.12+ 与 Git for Windows：git clone https://github.com/gouzikit/loop.git && cd loop",
+  "设置独立数据目录后启动：$env:VPSC_DATA = \"$env:TEMP\\loop-dev\"; node local/server.js --loop --open"
+ ],
+ "summary": "回环是一个运行在 Windows 本机的 AI 编程工作台，把 Claude Code、Codex、Antigravity 等本机工具或自带 API Key 统一到一个界面里。它解决多账号切换、并行任务互相踩文件、改动难以审阅的问题：改动前自动存底，Flow 模式在独立副本中并发运行，完成后可逐行批注打回或批准合并。还支持多账号独立出口、音视频 ffmpeg 固定流程，以及扫码配对后的手机端加密接力。",
+ "tagline": "本机优先的 Windows AI 编程工作台，支持多账号调度与手机接力"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合已经在使用 Claude Code、希望获得可视化界面和更清晰变更审查体验的开发者，也适合需要同时管理多个 agent 任务的用户。",
+ "date": "2026-12-30",
+ "features": [
+  "逐步展示 Claude Code 的读取、编辑、命令输出与任务进度",
+  "支持多个 agent 与 subagent 并行运行，聊天在后台继续",
+  "内置项目运行、构建、测试等脚本入口，覆盖多种语言与框架",
+  "在聊天旁打开图片、PDF、网页和 Markdown，并支持保存生成文件",
+  "按文件选择提交，提供 commit、push、pull 等 Git 操作",
+  "支持 SSH 远程执行、视频抽帧发送给 Claude 等辅助功能"
+ ],
+ "intro": "Claudus 是一个面向 Claude Code 的桌面应用，提供图形界面和代码编辑器，支持 macOS、Windows 和 Linux。它直接调用你本机已安装的 Claude Code，把每一步读取、编辑和命令输出展示出来，并支持同时运行多个 agent 与 subagent。\n\n在界面上，你可以查看任务进度、上下文占用和用量限制，用按钮回答 Claude 的提问，在聊天旁打开图片、PDF 和网页，并选择性地提交文件变更。它还内置了常见语言与框架的运行、构建和测试脚本入口，以及 SSH 远程执行、视频转图片帧等辅助功能。\n\n项目目前处于早期版本 0.1，是独立开源项目，与 Anthropic 无隶属或背书关系。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 git 和 Claude Code（Windows 需使用原生安装的 claude.exe）",
+  "从 GitHub Releases 下载对应系统的安装包：Mac 用 .dmg，Windows 用 setup.exe，Linux 用 .deb 或 .AppImage",
+  "首次打开时按系统提示允许运行（Mac 选择 Open，Windows 选择 More info 后 Run anyway）",
+  "按首次启动的引导完成 Claude Code 登录、外观、浏览器和项目目录等设置",
+  "打开项目文件夹，在聊天中输入 / 调用命令、@ 引用文件，开始使用"
+ ],
+ "summary": "Claudus 为 Claude Code 提供一个桌面图形界面，让开发者能直观看到 Claude 每一步读取、修改和运行了什么，并同时运行多个 agent 与 subagent。它适合希望审查每次变更、在聊天旁查看图片和文档、并快速运行项目脚本的用户，支持 macOS、Windows 和 Linux。",
+ "tagline": "Claude Code 的免费开源桌面图形界面与代码编辑器"
+}

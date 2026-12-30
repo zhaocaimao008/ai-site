@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在 Windows 上把多个 Google Flow 账号接入 AI Agent 工作流、批量生成图像和视频的开发者与创作者。",
+ "date": "2026-12-30",
+ "features": [
+  "通过 MCP 或 REST 接口让 Claude、ChatGPT、Cursor 等 Agent 提交图像/视频生成任务",
+  "支持文生图、文生视频、首尾帧视频、素材图视频及视频延长、编辑、高清化等后续操作",
+  "持久化任务队列，支持批量提示、跨 profile 轮转、暂停、取消和重试",
+  "多 profile 隔离：每个账号使用独立 Chrome 数据目录和可选代理，并可在应用内查看浏览器画面",
+  "发送前额度估算、读取 Flow 价格并设置单任务/每日上限",
+  "本地保存角色肖像与声音选择，可选移除下载文件中的 Gemini 标志"
+ ],
+ "intro": "GFlow4AI 是一个面向 Windows 10/11 x64 的开源桌面应用，把用户自己的 Google Flow 账号变成一个可被调用的创作工作室。它提供提示词输入、可跨重启保留的任务队列和本地素材库，并支持 Claude、ChatGPT、Cursor 等 MCP 或 REST Agent 通过本地接口提交图像和视频生成任务。\n\n每个 profile 对应一个 Google 账号和独立的 Chrome 数据目录，可选配 HTTP、HTTPS 或 SOCKS5 代理；任务由空闲 profile 执行，完成后文件下载到本机。应用还提供批量提示、队列暂停/取消/重试、额度预估与上限、角色与声音管理、浏览器实时画面查看，以及可选的 Gemini 标志移除。\n\n项目没有自建账号体系或中间服务器，数据保存在本机 %APPDATA%\\Flow Studio；它独立于 Google，不提供 Flow 访问权限或额度，使用自动化可能受 Google 条款限制。当前为 public beta，界面支持英文和越南语。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从下载页运行 Windows 安装程序（需已安装 Google Chrome），未签名时选择 More info → Run anyway 并核对 SHA-256",
+  "打开 Profiles → Add profile，填写名称并按需配置代理",
+  "点击 Sign in to Google，在打开的 Chrome 窗口中登录后点击 Done",
+  "在 Studio 输入提示词，选择 Image 或 Video 及模型并发送",
+  "如需 Agent 调用，在 Settings → API & agent 开启服务并创建 fsk_ 密钥，将 MCP 地址配置为 http://127.0.0.1:47831/mcp"
+ ],
+ "summary": "GFlow4AI 把本机上的 Google Flow 账号包装成一个可被 AI Agent 调用的创作工作室：用户或 Claude、ChatGPT、Cursor 等 Agent 通过本地 MCP/REST 接口提交提示词，应用用对应账号的 Chrome 在 Google Flow 中生成图像或视频，并把结果下载到本地队列和素材库。它适合需要多账号管理、批量生成和自动化工作流的 Windows 用户，数据与账号配置都留在本机。",
+ "tagline": "让 AI Agent 通过 MCP/REST 驱动你的 Google Flow 账号生成图像和视频"
+}

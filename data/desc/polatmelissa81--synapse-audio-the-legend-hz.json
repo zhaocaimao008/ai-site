@@ -1,0 +1,17 @@
+{
+ "ai_related": false,
+ "audience": "想了解该合成器插件使用方式与调音习惯的音乐制作人、声音设计师,以及寻找相关参考资料的读者。",
+ "date": "2026-12-30",
+ "features": [
+  "以访谈形式介绍 The Legend Hz 的实际使用流程",
+  "讨论 ladder filter、双振荡器与 modulation routing 的调音思路",
+  "给出预设库、共振、Sync 等话题的主观建议",
+  "提供指向独立参考页面的入口链接",
+  "声明与厂商无关联,仅作独立说明"
+ ],
+ "intro": "这个仓库是一份关于 Synapse Audio The Legend Hz 的独立参考页面,内容以一位自由声音设计师的使用访谈为主,讨论该插件在合成器贝斯、pad 和 lead 音色制作中的实际工作流程。\n\n页面围绕日常使用展开:从单个振荡器加 ladder filter 起步、手动扫截止频率、在 modulation routing 面板中把 mod wheel 和力度映射到参数,以及导出干声进入混音等做法。文末还给出若干主观看法,例如优先学习 ladder filter、把预设库当作起点、共振不宜开过一半。\n\n仓库本身没有提供插件安装包或可运行代码,README 中明确说明该页面与 Synapse Audio 无关联,产品行为可能随版本变化。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "这是一份围绕 Synapse Audio The Legend Hz 的独立说明页面,用访谈形式记录声音设计师如何用双振荡器和 ladder filter 制作贝斯、pad 与 lead 音色,包括从零重建音色、手动扫截止频率、配置调制路由和导出干声等做法。适合想了解该插件实际工作流程与调音习惯的音乐制作人参考,页面本身不提供插件下载或可运行代码。",
+ "tagline": "Windows 上复古模拟合成器插件 The Legend Hz 的参考介绍页"
+}

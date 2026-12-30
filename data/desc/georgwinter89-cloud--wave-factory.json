@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "在 Linux 上使用 Claude Code、维护 git 仓库中 Rust 项目的开发者,尤其是希望把较大块工作交给多个 agent 并行完成、同时保留合并决定权的人。",
+ "date": "2026-12-30",
+ "features": [
+  "把需求拆成互不干扰的 lane,多个 agent 并行构建并互相审查",
+  "`wave-factory` 负责检查、测试与合并,合并前要求测试通过",
+  "`wave-viewer` 在浏览器中实时展示 wave,支持回放与点击决策",
+  "计划、决策与规则以纯文本文件保存在 git 仓库中,跨会话延续",
+  "发布流程包含 dry run、密钥扫描、版本号同步与 GitHub release",
+  "`wave-factory doctor` 检查环境缺失项,统一管理构建内存与编译队列"
+ ],
+ "intro": "Wave Factory 是一个 Claude Code 插件,面向 git 仓库中的 Rust 项目。你在一个 Claude Code 会话里描述需求,它先读代码、把工作切成互不干扰的 lane,然后启动一个 wave:多个 agent 并行实现各自的部分,互相检查、修复发现的问题,最后由 integrator 合并。\n\n项目包含两个小程序:`wave-factory` 负责检查、测试与合并,`wave-viewer` 在浏览器里实时展示 wave 的运行情况,包括每个 agent 的步骤、消息、文件改动和测试结果,并支持回放。启动 wave、合并和发布版本都需要你确认,合并要求对应提交的测试全部通过。\n\n它依赖 Linux 与 Claude Code,需要付费计划或 API 访问;README 明确说明不适合其他语言、macOS/Windows,也不适合订阅额度紧张或只改几行代码的场景。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Claude Code 中打开你的 Rust 项目",
+  "依次输入 `/plugin marketplace add georgwinter89-cloud/wave-factory`",
+  "输入 `/plugin install wave-factory@wave-factory`",
+  "输入 `/reload-plugins`",
+  "按 README 后续步骤完成剩余配置"
+ ],
+ "summary": "Wave Factory 解决的是让多个 Claude Code agent 同时推进一个 Rust 项目时的分工与把关问题:它把需求切成互不干扰的 lane,并行实现、交叉检查并合并,同时在浏览器里实时展示过程。适合在 Linux 上用 Claude Code 维护 git 仓库中 Rust 项目、希望把较大块工作交给 agent 但保留合并决定权的开发者。",
+ "tagline": "用多智能体波次并行构建 Rust 项目的 Claude Code 插件"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望在本地 NVIDIA GPU 上运行 GGUF 大模型的开发者，以及需要本地推理服务的 Windows/Linux 用户。",
+ "date": "2026-12-30",
+ "features": [
+  "基于 C++ 的本地 LLM 推理引擎，支持 GGUF 量化模型",
+  "内置 AutoTune，自动检测 GPU、CPU 与可用内存",
+  "Auto Pack 在首次使用时准备模型文件",
+  "提供 OpenAI 兼容接口，README 亦提及 Anthropic API",
+  "Windows 桌面端与 Linux 服务端两种使用方式",
+  "支持多种量化档位，可按显存与内存选择模型"
+ ],
+ "intro": "Wizza Engine 是一个用 C++ 编写的本地 LLM 推理引擎，目标是在本地硬件上尽可能发挥性能。它支持 GGUF 量化模型，内置 Auto Pack 与 AutoTune，会在首次使用时准备模型，并检测 GPU、CPU 与可用内存情况。\n\n项目提供 Windows 桌面端与 Linux 服务端两种形态：Windows 上通过 Wizza Desktop 选择模型并启动引擎；Linux 上可用脚本启动服务，然后打开本地 Studio 页面，或把 OpenAI 兼容客户端指向本地接口。README 同时提到 Anthropic API 兼容。\n\nREADME 列出了四个示例模型（Qwen4 35B A3B、Qwen3.8 Flash Next、Muse Glimmer 1.5 30B、NemoChonk Nano 95B A7B），每个模型都有多种 GGUF 量化版本，可按显存和内存选择。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载对应平台的压缩包（Windows 为 .7z.001/.002 分卷，Linux 为 .tar.gz.001/.002 分卷）并解压",
+  "单独下载目标 GGUF 模型，保持所有分片文件名不变并放在同一目录",
+  "Windows：打开 Wizza Desktop.exe，选择模型后点击 Start engine；已有模型文件时可用 WIZZA.cmd 选择目录",
+  "Linux：在解压目录执行 bash start-wizza-linux.sh models/qwen4-35b-a3b-iq4-xs-atomic --mode focus（替换为你的模型目录）",
+  "打开 http://127.0.0.1:8090/ 使用 Studio，或将 OpenAI 兼容客户端指向 http://127.0.0.1:8090/v1"
+ ],
+ "summary": "Wizza Engine 是一个本地大模型推理引擎，面向有 NVIDIA GPU 的用户，用 GGUF 量化模型在本地运行推理。它内置硬件检测与自动调优，首次使用时会准备模型文件，并提供桌面端和 Linux 服务端两种形态，同时暴露 OpenAI 兼容接口，方便接入现有客户端。适合想在本地部署模型、又不想手动调参的开发者。",
+ "tagline": "面向 NVIDIA GPU 的本地大模型推理引擎"
+}

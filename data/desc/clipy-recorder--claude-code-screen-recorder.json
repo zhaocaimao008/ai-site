@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "使用 Claude Code 的开发者，尤其是需要描述复现步骤、界面问题或演示流程的场景；也适合希望用视频而非文字向 AI 说明需求的普通用户。",
+ "date": "2026-12-30",
+ "features": [
+  "在 Claude Code 提示框上方提供 Record with Clipy 录制按钮",
+  "提供 `/record` 命令，录制屏幕与语音并作为下一条提示发送给 Claude",
+  "提供 `/watch` 命令，让 Claude 观看 YouTube、Loom 或本地视频",
+  "将语音转写为文字，并附带关键时刻的截图与点击信息",
+  "支持 Clipy Local 本地模式，无需账号且在本机转写",
+  "提供 macOS/Linux/WSL 与 Windows 的一键安装脚本及手动插件市场安装方式"
+ ],
+ "intro": "这是一个为 Claude Code 准备的屏幕录制安装套件。安装后会在 Claude Code 提示框上方增加一个「● Record with Clipy」按钮，并提供 `/record` 和 `/watch` 两个命令。录制时你边操作屏幕边说话，Clipy 会把录音转成文字，并截取关键时刻的画面，Claude Code 就能同时拿到你说的话、点击的位置和截图，然后开始处理任务。\n\n它支持 Claude Code 终端、桌面应用和 VS Code，运行在 macOS 与 Windows 上。录制内容可以保存在本机（Clipy Local，开源桌面应用，在本机转写），也可以上传到 Clipy 云端库。`/watch` 还能让 Claude 观看 YouTube、Loom 链接或本地视频文件。\n\n本仓库本身是安装脚本、文档和测试，插件实际位于 Clipy 仓库中。安装脚本会检查 Node.js 18.17+ 和 Claude Code，再调用 `npx @clipy/cli setup claude` 完成登录、安装 skill、注册 MCP server 和安装插件。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS/Linux/WSL 执行：curl -fsSL https://raw.githubusercontent.com/clipy-recorder/claude-code-screen-recorder/main/install.sh | bash",
+  "Windows PowerShell 执行：irm https://raw.githubusercontent.com/clipy-recorder/claude-code-screen-recorder/main/install.ps1 | iex",
+  "重启 Claude Code，并确保本机已打开 Clipy 桌面应用",
+  "在提示框点击 Record with Clipy 录制，或输入 /record fix the bug I'm about to show you 后演示并输入 stop",
+  "用 /watch https://www.youtube.com/watch?v=<id> what are the setup steps? 让 Claude 观看视频"
+ ],
+ "summary": "这个项目解决的是「有些问题打字说不清」的场景：比如需要多次点击才能复现的 bug、界面间距不对、或想照搬别的应用里的流程。安装后，你可以直接录屏并口头讲解，Claude Code 会拿到转写文字、点击位置和关键截图，再据此动手修改。适合在 Claude Code 里用演示代替长篇文字描述需求的开发者。",
+ "tagline": "让 Claude Code 直接看你的屏幕和讲解来理解需求"
+}

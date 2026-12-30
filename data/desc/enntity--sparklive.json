@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合拥有 NVIDIA DGX Spark 或 RTX Spark 硬件、希望在本地部署实时数字人语音助手的开发者与研究者。",
+ "date": "2026-12-30",
+ "features": [
+  "实时语音对话与 25 fps 口型同步视频，支持打断和逐句播报",
+  "本地语音识别（Nemotron ASR，40 种语言）与语音合成（Drama 3，44.1 kHz）",
+  "网页 Avatar Studio 创建数字人，支持从文字或照片生成",
+  "可接入本机模型、云端模型、Claude Code/Codex 等 agent 或自定义 WebSocket",
+  "提供 Web SDK、Python SDK 和 macOS SwiftUI 参考客户端",
+  "数字人可控制画布展示笔记、图片、代码等内容"
+ ],
+ "intro": "SparkLive 是一套开源实时数字人技术栈，基于 Glitter 引擎，在一台 NVIDIA DGX Spark（GB10）上完成语音识别、语音合成、口型同步视频生成与 WebRTC 通话。用户可以在网页工作室中创建数字人（选择面孔、声音和“大脑”），然后通过浏览器直接与它对话。\n\n项目包含引擎、WebRTC 网关、语音通话桥接、画布和多种客户端。数字人支持随时打断、逐句播报、表情与语气切换，并可通过摄像头“看到”用户；其“大脑”可以是本机模型、云端模型、自己的 agent 或 Enntity Runtime 实体。\n\n需要注意，网关和引擎没有访问控制，默认监听所有网络接口，应部署在可信网络中或自行加认证代理；模型以 pack 形式安装，部分视频与肖像模型仅限研究用途。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/Enntity/sparklive.git && cd sparklive",
+  "docker build -f deploy/Dockerfile.glitter -t sparklive-glitter:sm121 deploy/",
+  "./bin/sparklive install",
+  "启动后通过浏览器访问网关页面，在 Avatar Studio 中创建或选择数字人并开始通话"
+ ],
+ "summary": "SparkLive 把语音识别、语音合成、口型同步视频和 WebRTC 通话整合到一台 NVIDIA DGX Spark 上，让 AI 拥有可被浏览器呼叫的数字人形象。它适合在本地运行实时语音助手、虚拟客服或研究性数字人交互，并允许接入本机模型、云端模型或自定义 agent 作为对话大脑。",
+ "tagline": "在单台 DGX Spark 上本地运行实时语音与 25 fps 口型同步数字人"
+}

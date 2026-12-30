@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合研究具身智能、第一人称视频生成与世界模型的研究者，以及需要在 NVIDIA 或摩尔线程硬件上部署长时记忆视频生成推理的开发者。",
+ "date": "2026-12-30",
+ "features": [
+  "以 6DoF 头部位姿与双手 21 关节骨架作为条件，无需文本提示",
+  "FlowDelta 线性注意力与路由块稀疏注意力混合的 30 层 DiT 架构",
+  "Step-0 记忆缓存，记忆状态与稀疏路由在首个去噪步计算后复用",
+  "两级有界槽位分页内存，支持流式推理中的长时记忆",
+  "3-NFE 蒸馏的 Streaming 5B 模型，支持实时闭环流式生成",
+  "统一 CUDA 与摩尔线程 MUSA 推理运行时，含离线与流式 CLI"
+ ],
+ "intro": "PhyStory 是一个 5B 参数的第一人称（egocentric）世界模型，输入为 6DoF 头部位姿和双手 21 关节骨架，不使用文本提示，CFG 固定为 1.0。它面向“操作会改变世界状态”的场景：物体离开视野后，模型仍需记住此前手部动作对状态的影响，并在分钟级时间跨度上保持因果一致性。\n\n模型由 30 个 DiT 块组成（23 层 FlowDelta 线性注意力 + 7 层路由稀疏注意力），没有稠密全局注意力；训练阶段使用未裁剪的时间记忆，流式服务阶段才启用两级分页内存。仓库提供仅推理版本，包含 CUDA 与摩尔线程 MUSA 前向算子、Step-0 记忆缓存、Wan2.2 VAE 流式封装，以及离线长时 rollout 和实时流式 rollout 两个脚本。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/EvoPhys-AI/PhyStory.git && cd PhyStory && pip install -e \".[dev]\"",
+  "从 Wan-AI/Wan2.2-TI2V-5B 下载 Wan2.2_VAE.pth",
+  "运行离线长时 rollout：python scripts/infer_base.py --checkpoint EvoPhys-AI/PhyStory --subfolder PhyStory-Base-5B --vae-path /path/to/Wan2.2_VAE.pth --init-image /path/to/frame0.png --poses /path/to/c2ws.npy --steps 25 --memory-bin 512 --output rollout_base.mp4",
+  "运行实时流式 rollout：python scripts/infer_streaming.py --checkpoint EvoPhys-AI/PhyStory --subfolder PhyStory-Streaming-5B --vae-path /path/to/Wan2.2_VAE.pth --init-image /path/to/frame0.png --poses /path/to/c2ws.npy --memory-slots 160 --output rollout_streaming.mp4"
+ ],
+ "summary": "PhyStory 是一个第一人称视角的世界模型，用头部位姿和双手骨架驱动视频生成，重点解决手部操作改变物体状态后、物体离开视野仍要记住结果的问题。它采用线性注意力与稀疏注意力混合的 DiT 结构，并配有记忆缓存和分页内存，提供离线长时生成与实时流式生成两种推理方式，适合具身智能与视频世界模型方向的研究和部署。",
+ "tagline": "以第一人称视角和手部动作驱动的实时世界模型"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "想复现或调优鲸鱼娘中文音色的开发者，以及需要中文多情绪 TTS 参考实现的爱好者。",
+ "date": "2026-12-30",
+ "features": [
+  "基于 Breeze TTS 2 的长句版，支持 10 秒参考母带锁音色与中文内联发声事件",
+  "内置 tease、natural、happy、shy、cling、sad 等多种情绪风格",
+  "提供 Qwen3-TTS 清晰版，侧重日常聊天咬字与音色稳定",
+  "保留 IndexTTS 2 原版及 r4/r8 实验适配器用于情绪对照",
+  "附带 GPT-SoVITS、Kokoro 等旧版音色参数归档",
+  "提供 12GB+ 显卡、8GB 显卡/AMD/CPU 量化版等多种运行方式"
+ ],
+ "intro": "这是一个中文合成语音二创项目，目标是让鲸鱼娘（deepseek娘）保留明亮、甜美、略带慵懒和“屑感”的姐姐音，并在开心、害羞、撒娇、带哭腔等情绪下仍听得出是同一角色。项目与 DeepSeek 官方无关。\n\n仓库提供短参考音、10 秒多句拼接参考母带、推理代码、增量权重和旧版音色参数，基础模型需从各自上游下载。推荐先试三版：Breeze TTS 2 慵懒屑感长句版、千问清晰版 Qwen3-TTS 和 IndexTTS 2 原版，分别侧重长句活人感、咬字稳定性和情绪对照。\n\n作者最想解决的问题是情绪加强后音色漂移、长句容易赶、轻声咬字发糊，欢迎只改一个参数或提交前后对比来参与调优。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "python speak.py breeze \"[笑] 哟，这不是某位大忙人嘛，怎么，终于想起我来啦？\" --style tease --out tease.wav",
+  "python speak.py breeze \"哎呀，你可算忙完啦？先歇一会儿，慢慢听你说。\" --ref daily --style natural --out daily.wav",
+  "python -m pip install torch==2.8.0 torchaudio==2.8.0 qwen-tts==0.1.1 transformers==4.57.3 scipy soundfile",
+  "hf download Qwen/Qwen3-TTS-12Hz-1.7B-Base --local-dir models/qwen",
+  "python speak.py qwen \"你说的是真的吗？\" --model models/qwen --style natural --out clear.wav"
+ ],
+ "summary": "这个项目围绕鲸鱼娘（deepseek娘）这一二创角色，整理了一套中文语音合成方案，重点解决情绪一加强音色就变、长句容易赶、轻声咬字发糊的问题。仓库提供参考音、10 秒拼接母带、推理脚本和增量权重，并给出 Breeze TTS 2、Qwen3-TTS、IndexTTS 2 三套可对比的跑法，适合想复现该角色音色或参与调优的开发者。",
+ "tagline": "鲸鱼娘中文语音模型，含多套 TTS 推理与调优方案"
+}

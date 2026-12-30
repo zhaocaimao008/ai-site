@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在同一台电脑上同时调试 Android 和 iOS 应用的移动开发者，以及希望让 AI agent 自动测试移动应用的团队。",
+ "date": "2026-12-30",
+ "features": [
+  "在浏览器 Studio 中并排查看并操作 Android 与 iPhone 模拟器",
+  "通过 CLI 或 AI agent 测试同一批设备，支持 52 个 MCP 工具",
+  "按设备组批量启动模拟器，启动前检查内存并重试失败设备",
+  "一次上传构建包并选择安装到指定设备",
+  "支持在 Studio 中启动 x86Sim 的 Apple 模拟器",
+  "用户可接管控制，暂停 agent 在单台设备上的输入"
+ ],
+ "intro": "Mobile Runner 是一个用 Rust 编写的移动端模拟器管理工具，目标是在同一台电脑上并排运行 Android 模拟器和 iPhone 模拟器。它提供浏览器中的 Studio 界面，可以实时查看设备画面，直接点击、滑动或输入，也能通过 CLI 或 AI agent 操作同一批设备。\n\n项目支持按设备组批量启动模拟器，启动前会检查内存，失败时只重试未启动成功的设备；还可以一次上传构建包并选择安装到哪些设备。v0.2.0 起可在 Studio 中打开 x86Sim 的 Apple 模拟器，并提供 52 个 MCP 工具供 AI agent 连接，其中 42 个返回结构化结果，agent 在点击前可以检查会话和可见控件。\n\n不同宿主平台的运行方式不同：Windows 使用 WHPX，Linux 使用 KVM，macOS 使用 Apple HVF；iPhone 侧在 macOS 上使用 Xcode Simulator，在 Windows/Linux 上可通过 x86Sim 或 vphone 运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载对应平台的 ZIP 并解压，在解压目录打开终端",
+  "Windows 运行 .\\windows-x64\\mobile-runner.exe studio；Linux 运行 ./linux-x64/mobile-runner studio；macOS 运行 ./mobile-runner studio",
+  "安装 JDK 17 或更高版本并启用硬件加速，运行 mobile-runner setup android",
+  "运行 mobile-runner studio，在浏览器中选择 Pixel 设备并点击 Start",
+  "如需示例，运行 mobile-runner run examples/android-settings.json"
+ ],
+ "summary": "Mobile Runner 解决的是在同一台电脑上同时运行和操作 Android 与 iPhone 模拟器的问题。它把设备画面放进浏览器，用户可以直接点击、滑动和输入，也可以让 AI agent 通过 MCP 工具接管测试。适合需要跨平台对比调试、批量启动多台模拟器，或让 agent 自动验证移动应用的开发者。",
+ "tagline": "在一台电脑上并排运行 Android 与 iPhone 模拟器"
+}

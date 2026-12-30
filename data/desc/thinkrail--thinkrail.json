@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "希望用 AI 代理辅助编码、需要并行处理多个任务并管理 PR 的开发者；也适合想尝试规格驱动开发流程的团队。",
+ "date": "2026-12-30",
+ "features": [
+  "基于 `git worktree` 的隔离工作区，支持代理并行工作",
+  "Spec-Driven Development 支持，通过 spec graph 与 skills 积累项目知识",
+  "围绕 `pi` 编码代理的 IDE 界面：Monaco 编辑器、git 文件树、终端",
+  "分支与 GitHub PR 状态、CI 检查、评审决策展示",
+  "支持扩展，代理可按工作方式创建所需工具",
+  "提供桌面安装包与 `thinkrail` CLI 两种安装形式"
+ ],
+ "intro": "ThinkRail 是一个 agentic IDE，围绕 `pi` 编码代理构建了较完整的界面，并支持 Spec-Driven Development。它会在你工作的过程中学习项目，通过 spec graph 和可复用的 skills 为代理提供持久的项目知识，并支持扩展，让代理按你的工作方式创建所需工具。\n\n项目以 git 仓库为单位，用 `git worktree` 创建相互隔离的工作区，每个工作区有独立分支和目录，代理可以并行工作而不影响原始代码库。IDE 部分包含 Monaco 编辑器标签、与 git 集成的文件树、终端和文档支持，并展示分支与 PR 状态、CI 检查等信息。\n\nThinkRail 提供原生桌面安装包和自包含的 `thinkrail` CLI 两种形式，可从官网安装页或 Releases 页面获取。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从官网安装页 https://thinkrail.ai/#install 下载原生桌面安装包或 `thinkrail` CLI",
+  "如需最新版本，可从 GitHub Releases 页面获取",
+  "打开任意 git 仓库作为项目，创建 `git worktree` 工作区",
+  "在工作区中与代理对话，完成后合并需要保留的结果"
+ ],
+ "summary": "ThinkRail 是一个面向 AI 编码的 agentic IDE，核心是把 `pi` 编码代理放进带隔离工作区的开发环境里。它用 `git worktree` 让多个代理任务并行推进而不干扰原代码库，并通过 spec graph 和可复用 skills 让代理逐步积累对项目的理解。适合希望用代理处理编码任务、同时管理分支与 PR 的开发者。",
+ "tagline": "围绕 pi 编码代理构建的 agentic IDE，支持规格驱动开发"
+}

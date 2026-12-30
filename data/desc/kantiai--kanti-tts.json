@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在资源受限设备上离线合成英文语音的嵌入式开发者，以及希望用 C 或脚本快速生成英文语音的开发者。",
+ "date": "2026-12-30",
+ "features": [
+  "纯 C99 实现，语音权重、引擎、词典和规则合计 254 KB",
+  "无内存分配、无外部模型文件，输出 24 kHz 单声道音频",
+  "内置词典与规则，可朗读数字、价格、时间、日期和度量单位",
+  "提供 `kt_init()` / `kt_say()` 接口，通过回调逐块输出 PCM 样本",
+  "附带命令行示例与 50 条句子的逐样本校验测试",
+  "提供 Python、npm 包及 Android 应用示例"
+ ],
+ "intro": "Kanti Tiny 是一个用纯 C99 编写的英文文本转语音引擎，语音权重、引擎代码、词典和规则合计 254 KB（259,878 字节），输出 24 kHz 音频，采用 Apache-2.0 协议。它不做内存分配，也不需要 Python、外部模型文件或操作系统调用，能直接读取数字、价格、时间、日期和 `5 km` 这类度量单位并读成英文。\n\n引擎通过内置词典和规则把单词转成声音，不依赖 espeak-ng 或 ONNX Runtime。工作内存约 0.5 MB，面向 ESP32-S3 等嵌入式板卡；README 说明它已在 ESP32-C3 和 ESP32-P4 实机上运行，其他板卡的速度为估算值。权重同时以 32 位浮点形式存放在 `weights/kanti-tiny.safetensors` 中，便于查看或继续训练。\n\n项目提供命令行示例 `kanti`，可把一句话渲染成 WAV，并用 50 条句子做逐样本校验；另有 Python 包 `kanti-tts`、npm 包 `kanti-tts` 以及 Android 应用 Kanti Voice。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/kantiai/kanti-tts",
+  "cd kanti-tts",
+  "make kanti",
+  "./kanti \"Your coffee is ready.\" kanti.wav",
+  "make test"
+ ],
+ "summary": "Kanti Tiny 是一个体积很小的英文文本转语音引擎，把语音权重、引擎代码、词典和规则都打包在 254 KB 内，用纯 C99 实现且不做内存分配，输出 24 kHz 音频。它不依赖外部模型或运行时，能直接朗读数字、时间、日期和度量单位，适合在 ESP32 等内存有限的嵌入式设备上离线合成语音，也可通过命令行或 Python、npm 包在桌面环境试用。",
+ "tagline": "254 KB 的纯 C99 英文语音合成引擎"
+}

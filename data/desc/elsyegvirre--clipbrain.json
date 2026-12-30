@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合注重隐私、希望剪贴板内容不离开本机的 Windows 用户，以及经常处理文本、代码片段和表格数据的开发者。",
+ "date": "2026-12-30",
+ "features": [
+  "Ctrl + Shift + V 打开剪贴板历史弹窗，搜索文本、代码、链接和图片",
+  "内置本地 micro-LLM，离线执行总结、语法修正、翻译和格式转换",
+  "自动去除 URL 跟踪参数，粘贴时移除富文本样式",
+  "复制的密码、密钥等敏感数据在 60 秒后自动从历史中清除",
+  "提供 Windows MSI 安装包与 PowerShell 一键安装脚本"
+ ],
+ "intro": "ClipBrain 是一款完全在本地运行的剪贴板管理器。按下 Ctrl + Shift + V 即可打开历史记录弹窗，搜索你复制过的文本、代码片段、链接和图片，并支持去除富文本格式、清理 URL 中的跟踪参数等操作。\n\n它内置本地 micro-LLM，可离线完成总结、语法修正、翻译，以及把杂乱表格转换为 Markdown 或 JSON 等文本处理任务，数据不会发送到云端。对于复制的密码和密钥等敏感内容，历史记录会在 60 秒后自动清除。\n\n目前提供 Windows 安装包（MSI）和 PowerShell 脚本两种安装方式，默认快捷键还包括 Ctrl + Alt + V 以纯文本粘贴。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Windows 上运行 PowerShell 一键安装：irm https://github.com | iex",
+  "或下载并安装 ClipBrain-Setup-x64.msi",
+  "按 Ctrl + Shift + V 打开剪贴板历史与 AI 操作菜单",
+  "按 Ctrl + Alt + V 以纯文本方式粘贴"
+ ],
+ "summary": "ClipBrain 把系统剪贴板升级为可搜索的历史记录，并加入本地 AI 文本处理能力。它适合需要频繁复制粘贴文本、代码或表格的用户：按快捷键即可找回历史内容、清理格式和 URL 跟踪参数，还能离线完成总结、纠错、翻译与 Markdown/JSON 转换，敏感内容会自动清除。",
+ "tagline": "本地运行的 AI 剪贴板历史与文本处理工具"
+}
