@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要查找、复用 AI 图像提示词的创作者、设计师和开发者，也适合希望直接使用结构化提示词数据做检索或统计的研究者。",
+ "date": "2026-12-31",
+ "features": [
+  "收录 27,036 条 AI 图像提示词，按 14 大类、100 小类整理",
+  "支持按 ChatGPT、Nano Banana Pro、SeeDream、Grok 等适用模型筛选",
+  "中英同义词检索、一键复制提示词、本地收藏与相似推荐",
+  "静态站点配合本地缓存，支持瀑布流浏览与触底自动续载",
+  "提供 JSON、CSV 等开放数据及原图 Release 归档",
+  "内置 32 种 AI 视频画风图鉴，含关键词与色板"
+ ],
+ "intro": "Prompt Gallery 是一个静态 AI 图像提示词画廊，收录 27,036 条带真实预览图的提示词，按 14 个内容大类和 100 个小类整理，覆盖人像写真、海报设计、插画艺术、动漫二次元、产品电商等主题。页面支持按适用模型筛选、中英同义词搜索、一键复制提示词、本地收藏与相似推荐，无需登录即可浏览。\n\n项目同时提供开放数据：仓库内有结构化 JSON、CSV 目录清单和按 ID 拆分的单条提示词文件，完整原图通过 GitHub Release 归档。站点本身是纯静态实现，可克隆仓库后用 Python 本地 HTTP 服务运行，也可用 Node 脚本重建站点或校验数据。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/lukaizj/prompt-gallery.git",
+  "cd prompt-gallery",
+  "python3 -m http.server 8000",
+  "浏览器访问 http://localhost:8000/site/ 本地浏览",
+  "可选：运行 node scripts/build-site.js 重建站点，或 node scripts/verify.js 校验数据"
+ ],
+ "summary": "这个项目把大量 AI 图像提示词连同真实预览图整理成一个可直接浏览的静态画廊，按主题分类并支持按模型筛选、搜索和复制，方便在生成图像前找参考、复用提示词。仓库还公开了结构化数据与原图归档，适合做检索、统计或二次开发。",
+ "tagline": "收录 27,036 条 AI 图像提示词的在线画廊与开放数据"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合制作 H5/小游戏并希望一次发布到多个平台的独立开发者，以及希望通过 AI Agent 或可视化界面完成上架的普通用户。",
+ "date": "2026-12-31",
+ "features": [
+  "以 Skill 形式接入 AI Agent，用自然语言触发识别、体检、打包与发布",
+  "本地可视化工作台：浏览 400+ OpenGame 模板、零代码改皮试玩、可选 AI 二创",
+  "覆盖 17 个国内外平台，内置 9 组发布预设",
+  "官方 CLI/API 自动直发，网页平台自动打合规 ZIP 并生成 launchpad.html",
+  "先预览上传、人工确认后再正式提审的二次确认门禁",
+  "零第三方 npm 依赖，仅需 Node.js 18+，凭证保存在本地"
+ ],
+ "intro": "拍片哥EasyGame 是一个面向 AI 小游戏的多平台发布工具，以 Skill 形式安装到 Antigravity、Claude Code、Codex、Cursor 等 AI Agent 中，让 Agent 识别 H5、Canvas、Three.js、抖音工程、Roblox、Meta APK 等项目并完成打包与发布编排。\n\n项目自带本地可视化工作台，可浏览 36 个精选 OpenGame 模板并动态拉取 400+ 模板目录，支持零代码改名称、简介、配色和封面转换，右侧实时试玩；配置任意 OpenAI 兼容大模型后，还可用一句话进行二创改玩法。\n\n发布覆盖 17 个平台：8 个平台通过官方 CLI/API 自动直发，6 个平台自动打合规 ZIP 并生成上传台，3 个平台生成云端工作台交接包。流程先上传预览或草稿，经人工确认后才正式提审，避免静默误发。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Windows (PowerShell)：irm https://raw.githubusercontent.com/paipiange2/easygame/main/install.ps1 | iex",
+  "macOS / Linux：curl -fsSL https://raw.githubusercontent.com/paipiange2/easygame/main/install.sh | bash",
+  "安装后自动打开可视化工作台 http://127.0.0.1:4173，选择模板并试玩",
+  "勾选目标平台，扫码或填写 Key 登录后点击一键打包与上传预览",
+  "确认无误后点击正式上架提交"
+ ],
+ "summary": "这个项目把 AI 小游戏的多平台发布流程做成可被 AI Agent 调用的 Skill，并附带本地可视化工作台。它解决的是同一款小游戏需要分别适配、打包并上传到多个平台的问题：工作台可挑选 OpenGame 模板、零代码改名称与封面并实时试玩，配置大模型后还能一句话二创；发布环节覆盖 17 个平台，先预览上传、确认后再提审。适合独立开发者和小白用户快速完成多端上架。",
+ "tagline": "AI 小游戏多平台一键发布与可视化工作台"
+}

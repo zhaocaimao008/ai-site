@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "同时使用多个编码 Agent 或订阅、希望统一调度并验证结果的开发者与工程团队。",
+ "date": "2026-12-31",
+ "features": [
+  "统一调度 Claude Code、Codex、Gemini、Grok、Devin、Copilot 等多个编码 Agent",
+  "Balancer 按订阅额度和自有模型分配任务，并说明选择原因",
+  "Router 从历史结果中学习不同模型与任务类型的匹配",
+  "Proof 以测试验证结果，修复需要有不通过该修复就会失败的测试",
+  "Map 记录账户、模型、计算机、Agent 和任务之间的关系与遥测",
+  "Inbox 与 leader 汇总需要人工决定的事项，并提供整体状态视图"
+ ],
+ "intro": "Spool 是一个用 Rust 编写的开源软件工厂，目标是把 Claude Code、Codex、Gemini、Grok、Devin、Copilot 等编码 Agent，以及你已有的订阅和本地/云端算力，统一到同一个工作循环中。它负责把任务分发给可用的 Agent、模型和计算机，并只保留经过测试验证的结果。\n\n项目提供 Balancer、Router、Proof、Inbox、Map 和 Loop 等组件：Balancer 按订阅额度和自有模型分配任务，Router 根据历史结果学习哪个模型更适合哪类工作，Proof 以测试而非 Agent 自述为准，Map 记录账户、模型、计算机、Agent 与任务之间的关系。\n\nSpool 支持 macOS、Linux 和 Windows，提供命令行与桌面应用，安装后可用 `spool up spool-demo` 体验演示流程。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "curl -fsSL https://spoolsf.com/install.sh | sh",
+  "spool up spool-demo",
+  "macOS/Linux 也可使用 Homebrew：brew tap ashlrai/spool https://github.com/ashlrai/spool && brew install ashlrai/spool/spool",
+  "Windows 使用：irm https://spoolsf.com/install.ps1 | iex"
+ ],
+ "summary": "Spool 面向同时使用多个编码 Agent 和订阅的开发者，把这些工具、模型与本地或云端算力纳入同一个任务循环。它负责分发工作、记录账户与算力关系，并以测试结果作为验收依据，适合希望减少手工切换、让多个 Agent 协同完成工程任务的场景。",
+ "tagline": "把多个编码 Agent 统一到一个循环里的开源软件工厂"
+}

@@ -1,0 +1,26 @@
+{
+ "ai_related": true,
+ "audience": "适合制作像素风游戏的开发者、像素画师，以及希望在 Claude Code 或 Codex 中借助 AI agent 处理像素素材的团队。",
+ "date": "2026-12-31",
+ "features": [
+  "AI agent skill：在 Claude Code 或 Codex 中通过 `/pixel`、`$pixel` 调用像素画工具",
+  "Python 工具包与 `pixel` 命令行：导入、编辑、检查并导出精灵表",
+  "支持 PNG、JSON、WebP 导出，并生成帧数据与枢轴信息",
+  "可导入 ZIP 或 Aseprite 导出素材，读取艺术家设定的帧时序",
+  "在 Godot 中支持实时 3D 光照、天气与昼夜变化",
+  "像素可追溯到原始图层，便于定位和修正错误颜色"
+ ],
+ "intro": "Wet Pixels 是一个面向像素画创作的 AI agent skill 和 Python 工具包。它把画布上的像素当作游戏引擎里的智能对象：同一套像素既能用于绘制和动画，也能在引擎中参与光照、阴影和天气效果。\n\n项目提供 `pixel` 命令行工具和 Python API，支持导入精灵表或 ZIP 素材包、编辑图层与枢轴、检查动画、导出 PNG/JSON/WebP 精灵表及帧数据。绘制、动画和导出不依赖 Godot；在 Godot 中可进一步控制实时 3D 光照、天气和昼夜变化。\n\nREADME 还介绍了通过 Claude Code 的 `/pixel` 或 Codex 的 `$pixel` 调用该技能，让 agent 使用同一套本地工具完成像素画相关任务。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "python3 -m venv .venv",
+  ". .venv/bin/activate",
+  "python -m pip install .",
+  "pixel doctor",
+  "pixel import skills/pixel/scripts/wet_pixels/screen/ghost.png --clip ghost -o build/ghost",
+  "pixel proof build/ghost --scale 3 -o build/proof.png",
+  "pixel export build/ghost --no-godot -o build/sheets"
+ ],
+ "summary": "Wet Pixels 把像素画制作和游戏引擎中的动态表现连在一起：画布上的像素同时作为引擎里的智能对象，可参与光照、阴影和天气效果。它提供 AI agent skill 与 Python 工具包，支持导入精灵表或 ZIP 素材、编辑图层与枢轴、检查动画并导出精灵表和帧数据；在 Godot 中还能控制实时 3D 光照、天气和昼夜变化。适合制作像素风游戏的开发者和画师使用。",
+ "tagline": "带动态光照的像素画 AI 技能与 Python 工具包"
+}

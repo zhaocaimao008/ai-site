@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合使用 Claude Code 或 Codex 的团队与开发者，希望在 AI 编码流程中加入独立评审、项目检查和可追溯记录。",
+ "date": "2026-12-31",
+ "features": [
+  "独立评审：由未编写改动的代理审查变更，并运行项目检查",
+  "任务流程：覆盖 groom、build、review、integrate、verify、accept 等阶段",
+  "记录留在 Git：任务、审批、评审和验收写入仓库的 `hb/backlog` 分支",
+  "`hb ui` 只读页面：查看待处理事项、代理工作、任务阶段、运行和成本",
+  "模型与预算控制：可为每个步骤选择模型，并设置每次运行、步骤和每日花费上限",
+  "辅助命令：`hb metrics`、`hb profile`、`hb brief`、`hb watch`、`hb doctor` 和 `hb run hornbook-retro`"
+ ],
+ "intro": "Hornbook 是一个面向 Claude Code 和 Codex 的开源工具，用来把团队工作交给 AI 编码代理，同时要求改动在进入项目前经过独立评审和项目自身的检查。一个没有参与编写的代理会审查变更，项目已有的测试和检查决定它能否合入。\n\n任务、审批、评审和验收记录都保存在你自己的 Git 仓库中，包括 `hb/backlog` 分支，方便下一位代理和同事查看。你可以决定由人还是代理批准计划、验收结果。\n\n项目提供 `hb` 命令、`hb ui` 只读页面，以及 `hb metrics`、`hb profile`、`hb brief`、`hb watch`、`hb doctor` 等命令，用于查看任务、运行、成本、指标和配置状态。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在项目文件夹中打开可执行命令的编码聊天，例如 Claude Code 或 Codex CLI/IDE 扩展",
+  "把 README 中的设置提示词粘贴到聊天中，让代理克隆 Hornbook 并按其 `docs/readme-reference.md` 的 “Start here” 执行",
+  "按代理提示确认需要你决定的事项，并在首次 AI 运行和产生费用前确认",
+  "设置完成后可用 `hb ui` 打开只读页面查看任务和运行状态"
+ ],
+ "summary": "Hornbook 面向使用 Claude Code 或 Codex 的团队，把编码任务交给 AI 代理后，要求由未参与编写的代理独立评审，并让项目自身的测试和检查决定改动能否合入。任务、审批、评审和验收都记录在仓库的 Git 分支中，便于后续代理和同事追溯。适合希望在 AI 编码流程中加入评审、检查和人工决策环节的场景。",
+ "tagline": "让 AI 编码代理的改动先过独立评审和项目检查"
+}

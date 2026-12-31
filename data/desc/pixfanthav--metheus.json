@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在安卓手机上本地运行图像或音乐生成模型、并愿意使用 Snapdragon 等受支持机型的开发者和高级用户。",
+ "date": "2026-12-31",
+ "features": [
+  "在 Snapdragon NPU 上运行 Krea 2、Anima、SDXL、FLUX.2 Klein、MOSS-Image、Z-Image 等图像模型",
+  "支持 fp16、INT8、Q4 权重切换，以及 LoRA（含 LoKr、DoRA）运行时加载",
+  "提供 txt2img、img2img、inpainting、outpainting、×2 放大和参考图编辑",
+  "支持 YuE2 生成带人声的歌曲",
+  "本地图片 API（127.0.0.1:8081），可供 SillyTavern 等手机应用调用",
+  "模型下载后可离线使用，提示词和图片不离开手机"
+ ],
+ "intro": "Metheus 是一款 Android 应用，把图像生成模型直接跑在手机 NPU 上，目前主要支持 Snapdragon 机型，另有面向 MediaTek Dimensity 和部分 Galaxy 手机的独立版本。它使用自研的 Kengine 引擎，不依赖芯片厂商的 AI 运行时或 SDK。\n\n应用默认使用原始 fp16 权重，也可切换到 INT8 或 Q4 以减小体积、提升速度。支持 Krea 2、Anima、SDXL、FLUX.2 Klein、MOSS-Image、Z-Image 等图像模型，以及 YuE2 音乐生成；提供 txt2img、img2img、inpainting、outpainting、×2 放大和参考图编辑等功能，并支持 LoRA、提示词模板与本地图片 API。\n\n模型下载完成后可完全离线使用，提示词和生成图片不会离开手机。当前 0.13.2 为 beta 版本，仅在少量机型上验证过。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 APK 并安装",
+  "打开应用，选择语言并同意模型许可",
+  "选择要下载的模型（每个模型数 GB 到数十 GB，建议连接 Wi-Fi 并插电）",
+  "输入提示词并点击 Generate"
+ ],
+ "summary": "Metheus 把图像和音乐生成模型放到安卓手机 NPU 上本地运行，主要面向 Snapdragon 机型，另有 Dimensity 和部分 Galaxy 手机的独立版本。它支持多种主流图像模型、LoRA、局部重绘与参考图编辑，模型下载后可离线使用，提示词和生成结果不出手机。适合想在手机上离线生成图片或歌曲、并愿意使用受支持芯片的用户。",
+ "tagline": "在安卓手机 NPU 上本地运行图像与音乐生成模型"
+}

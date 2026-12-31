@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "使用 Apple Silicon Mac、希望在本地离线完成语音转文字的开发者或普通用户。",
+ "date": "2026-12-31",
+ "features": [
+  "在 Apple Silicon Mac 的 Metal GPU 上本地运行 TinyASR 语音模型",
+  "支持录音文件离线转写,可用 Silero VAD 在静音处切分",
+  "支持麦克风实时转写,逐句输出识别结果",
+  "提供按 20 秒固定切分的快速模式",
+  "无需 API key,无按分钟计费",
+  "可从源码使用 Blood 构建"
+ ],
+ "intro": "tinyasr.blood 把 TinyASR 的语音识别模型移植到 Mac 的 Metal GPU 上运行,无需 API key,也没有按分钟计费。它主要重写了耗时最多的编码器部分,用 Blood 语言和手写 Metal kernel 实现,在 Apple Silicon Mac 上处理 10 分钟音频约需 3 秒。\n\n工具支持两种用法:对已有录音文件做离线转写,或通过麦克风实时转写,说话时逐句输出结果。转写时可用 Silero VAD 在静音处切分,也可按固定 20 秒切分以换取速度。模型本身未重新训练,仅支持 macOS 15 及以上的 Apple Silicon 设备。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "hf download mahimairaja/tinyasr.blood --local-dir tinyasr.blood && cd tinyasr.blood",
+  "chmod +x tinyasr-blood && xattr -c tinyasr-blood && gunzip -k en-es-it-pt.tzf.gz",
+  "ffmpeg -i your-audio.m4a -ar 16000 -ac 1 -c:a pcm_s16le your-audio.wav",
+  "./tinyasr-blood transcribe en-es-it-pt.tzf your-audio.wav --vad silero_vad.onnx",
+  "./tinyasr-blood live en-es-it-pt.tzf --vad silero_vad.onnx --mic"
+ ],
+ "summary": "这个项目把 TinyASR 语音识别模型搬到 Mac 的 Metal GPU 上,让 Apple Silicon 设备可以本地完成语音转文字,不需要联网调用接口,也不产生按分钟计费。适合在 Mac 上批量转写录音,或通过麦克风做实时转写;模型未重新训练,仅支持 macOS 15 及以上的 Apple Silicon 设备。",
+ "tagline": "在 Mac GPU 上本地运行 TinyASR 语音转文字"
+}

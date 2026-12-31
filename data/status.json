@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "errors": [
-  "FlippySun/GameVoiceTranslator: JSONDecodeError Extra data: line 2 column 1 (char 403)"
+  "corpdock-ai/tencent-fde-tccp-prep: JSONDecodeError Extra data: line 2 column 1 (char 502)"
  ],
- "generated": 20,
+ "generated": 12,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1456,
+ "repos": 1455,
  "skipped": [],
- "todo": 21
+ "todo": 13
 }

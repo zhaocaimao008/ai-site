@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "使用 DJI Mic 并希望在 macOS 上做语音编程或日常听写的开发者与用户，尤其是配合 Codex 等 AI 编码客户端的人。",
+ "date": "2026-12-31",
+ "features": [
+  "用 DJI Mic 配对按钮触发听写、发送、撤销三个动作",
+  "可自定义动作顺序，或开启仅听写的 Dictation Only 模式",
+  "提供 Practice 练习与蓝牙按键时序校准，不发送真实输入",
+  "虚拟麦克风供客户端读取音频，应用不保存或上传录音",
+  "支持与 ChatGPT 桌面端 Codex 全局听写配合使用",
+  "通过 Homebrew cask 安装，并支持每日检查更新"
+ ],
+ "intro": "dji-vibe-mic 是一个 macOS 原生应用，把 DJI Mic 的配对按钮改造成跨应用的语音输入遥控器。按一下按钮即可弹出动作选择器，默认依次对应听写（⌃⌥D）、发送（↩）和撤销（⌘Z），也可以自定义顺序，或开启只做听写的 Dictation Only 模式。\n\n应用通过虚拟麦克风把音频交给客户端处理，自身不保存或上传音频，也不读取文本或切换系统默认输入。README 给出了与 ChatGPT 桌面端 Codex 听写配合的配置步骤：把麦克风选为 dji-vibe-mic (Virtual)，并将全局听写快捷键设为 ⌃⌥D。\n\n目前仅支持 Apple silicon 与 macOS 26+，Mic Mini 是参考机型，Mini 2 为实验性蓝牙支持，其他型号仍需硬件测试；Windows 版本由社区 fork 探索中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "brew install --cask misakago/tap/dji-vibe-mic",
+  "在 Device 中授予 Accessibility 权限，并用 Practice 试按按钮",
+  "Mic Mini 蓝牙连接：长按配对键 2 秒，在 macOS 蓝牙设置中连接，并完成 Practice → Calibrate 的六步校准",
+  "接收器连接：将发射器与接收器配对后把接收器插入 Mac，授予 Input Monitoring 与 Microphone 权限",
+  "在 Device → Set Up Codex 中按提示把 ChatGPT 麦克风设为 dji-vibe-mic (Virtual)，并将全局听写快捷键设为 ⌃⌥D"
+ ],
+ "summary": "这个项目把 DJI Mic 的配对按钮变成 macOS 上的语音输入遥控器：按一下弹出选择器，可依次触发听写、发送和撤销，动作顺序可自行调整。它通过虚拟麦克风把音频交给客户端，适合在 Codex 等 AI 编码工具或日常文档中做语音输入，应用本身不保存录音。目前仅支持 macOS，Mic Mini 为参考机型，其他型号和 Windows 支持仍在社区测试中。",
+ "tagline": "把 DJI Mic 变成一键语音输入遥控器"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合对语音合成、物理建模、WebAssembly 和浏览器端 AI 推理感兴趣的开发者，以及想体验非神经声码器语音合成的用户。",
+ "date": "2026-12-31",
+ "features": [
+  "3D 解剖声道物理仿真，支持 48 kHz 全频带音频",
+  "肌肉驱动的神经运动控制，模型约 3.5M 参数",
+  "纯浏览器本地运行，基于 Rust + WebAssembly",
+  "支持 56 符号 /IPA/ 发音控制与英文文本输入",
+  "提供 Fast、Pure 3D、Studio 等多种合成模式",
+  "包含开声门耳语、唇舌颤音等物理发声效果"
+ ],
+ "intro": "Glassvoice 是一个用 Rust 和 WebAssembly 实现的 3D 人体声道物理仿真项目。它不依赖神经声码器，而是通过模拟肺部、声带、83 条解剖肌肉和 32 站 3D MRI 声道，让每个 48 kHz 音频采样由物理模型实时产生，并支持开声门耳语、唇舌颤音等发声现象。\n\n项目提供多个浏览器内运行模式：Fast 3.2 MB 模式使用 3.5M 参数神经运动网络驱动物理仿真，Pure 3D 模式完全由 3D 声道 PDE 生成声音，另有可选的 Studio 频谱锐化模块。神经控制器只预测 100 Hz 的肌肉轨迹，因此模型体积较小，权重和 WASM 二进制已放在仓库中，可本地直接运行。\n\nREADME 还给出了 UTMOS、WER、PhonBench 等评测数据，以及 Hugging Face 上的 FP32 权重和演示资源。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/nicholaslocascio/glassvoice.git",
+  "cd glassvoice/web",
+  "python3 -m http.server 8000",
+  "在 Chrome、Safari 或 Firefox 中打开 http://localhost:8000"
+ ],
+ "summary": "Glassvoice 用 3D 人体声道物理仿真生成语音，通过肌肉轨迹控制肺部、声带和声道，而不是用神经声码器直接合成波形。它适合研究语音物理建模、浏览器端实时语音合成，以及希望本地运行、无需 GPU 的开发者。项目提供多种模式，权重和 WASM 文件随仓库提供，可在浏览器中直接体验。",
+ "tagline": "用肌肉驱动 3D 声道物理仿真，在浏览器本地合成语音"
+}
