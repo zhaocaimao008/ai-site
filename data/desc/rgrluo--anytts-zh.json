@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在资源受限设备、浏览器离线环境或嵌入式 MCU 上部署中文语音合成的开发者，以及希望研究或微调小型 TTS 模型的工程师。",
+ "date": "2027-01-01",
+ "features": [
+  "完整部署体积最小 351 KB，裸 WASM 压缩后约 273 KB",
+  "零 malloc，峰值 RSS 低至 2.41 MiB，提供 LOWRAM 模式适配 MCU",
+  "纯 C99 中文 G2P，含 4,448 条多音字词表与数字、单位、变调规则",
+  "ARM64、x86-64、WASM SIMD128 跨平台逐采样点一致",
+  "开源训练、GAN、QAT 量化与 30 分钟音色微调流水线",
+  "浏览器离线 WASM Demo 与单文件离线 HTML 构建"
+ ],
+ "intro": "anytts-zh 是一个用纯 C99 实现的中文神经语音合成引擎，完整单文件（引擎、中文 G2P 与压缩权重）最小仅 351 KB，裸 WASM 压缩后约 273 KB。全程不使用 malloc/free，只链接 -lm，输出 24 kHz 单声道 PCM16，并支持在 ARM64、x86-64 与浏览器 WASM SIMD128 上逐采样点一致。\n\n中文前端采用纯规则加 4,448 条多音字词表，内置数字、年份、小数、百分比、存储单位读法与变调处理。仓库同时开源 PyTorch 训练、DDSP 声码器、GAN、3/4/8-bit QAT 量化、微调脚本与 WASM 交互式 Demo 源码，并提供 tiny/s/m 三档模型预设。\n\n预训练女声权重基于 BZNSYP 语料，仅限非商业科研使用；如需商用，需用仓库训练脚本在合规语料上自行训练。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/rgrluo/anytts-zh.git && cd anytts-zh",
+  "make && make test",
+  "./anytts-zh \"不要4.85GB，不要327MB，只要351KB！\" out.wav",
+  "make wasm SQ3_WEIGHTS=weights/kt_s_q3.h",
+  "node web/test_wasm.mjs --model tiny"
+ ],
+ "summary": "anytts-zh 是一个面向资源受限场景的中文神经语音合成引擎，用纯 C99 实现，最小单文件仅 351 KB，且全程不动态分配内存。它自带中文文本前端，可在 ARM64、x86-64 和浏览器 WASM 上运行并保持输出逐采样点一致，适合离线浏览器、嵌入式设备或 MCU 等部署环境，也提供训练与微调脚本供自行定制音色。",
+ "tagline": "351 KB 起的纯 C99 中文神经语音合成引擎"
+}

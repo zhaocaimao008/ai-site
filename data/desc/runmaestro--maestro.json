@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "需要同时处理多个项目、习惯键盘操作并希望并行调度多个编码 AI 代理的开发者。",
+ "date": "2027-01-01",
+ "features": [
+  "并行运行多个编码代理，每个代理在独立工作区或 git worktree 中工作",
+  "Auto Run 与 Playbooks：按 markdown 清单或目标文本批量执行任务，每个任务使用独立会话",
+  "Group Chat 与跨代理 @ 提及，支持多代理协作与单轮咨询",
+  "内置 Web 服务器与二维码访问，可从手机监控和控制代理",
+  "maestro-cli 命令行接口，支持无头运行和脚本化输出",
+  "代理容错与消息队列，在提供方报错或配额耗尽时自动重试"
+ ],
+ "intro": "Maestro 是一个开源的 agentic development environment（ADE）和代理编排指挥中心，支持 macOS、Windows 与 Linux。它让你在同一个应用里并排运行 Claude Code、OpenAI Codex、OpenCode、Factory Droid 等编码代理，每个代理拥有独立工作区或 git worktree，使用你已有的订阅。\n\nMaestro 本身是到 AI 提供方的直通层：你在 Claude Code、Codex、OpenCode 中配置的 MCP 工具、skills、权限和认证在 Maestro 里同样生效，区别在于任务以非交互方式执行。它还提供 Auto Run 与 Playbooks，可按 markdown 清单或自由文本目标批量执行任务，每个任务使用全新会话以保持上下文干净。\n\n此外，项目包含 Group Chat、跨代理 @ 提及、移动端远程控制、命令行接口、消息队列、代理容错，以及文件浏览器、Git 集成和多种数据文件预览等开发辅助功能。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Maestro 面向同时管理多个项目、习惯键盘操作的开发者，把 Claude Code、Codex、OpenCode 等编码代理集中到一个桌面应用里并行运行。每个代理有独立工作区和 git worktree，可避免互相干扰；Auto Run 与 Playbooks 能把任务清单交给代理批量执行，每个任务使用干净上下文。它还提供移动端远程控制、命令行接口和代理容错，适合需要长时间无人值守运行编码代理的场景。",
+ "tagline": "在一个键盘优先的应用里并行调度多个编码 AI 代理"
+}

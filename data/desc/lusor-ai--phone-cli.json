@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合希望让编码 Agent 操作真实手机或模拟器的开发者，以及需要自动化移动端测试、界面检查和设备操作的团队。",
+ "date": "2027-01-01",
+ "features": [
+  "通过 CLI 或 MCP 控制真实 iPhone、Android 手机、模拟器与云手机",
+  "提供 stdio 和本地回环 Streamable HTTP 两种 MCP 传输方式",
+  "支持 daemon 常驻会话、设备租约与多 Agent 并发访问",
+  "内置纯 Rust Direct ADB、嵌入式 usbmuxd 与 Android Helper DEX",
+  "可选本地 OCR/UI 检测模型及 Set-of-Mark 截图标注",
+  "支持 macOS 桌面应用控制"
+ ],
+ "intro": "phone-cli 是一个用 Rust 编写的命令行工具和 MCP 服务器，让编码 Agent 能够控制真实 iPhone、Android 手机、模拟器以及可选的云手机。它同时提供 CLI 和 MCP 接口，支持 stdio 与本地回环 Streamable HTTP，方便 Claude Code、Cursor、Codex 等 Agent 接入。\n\n本地模式直接在本机运行，不需要 Lusor 账号、模型 API key 或遥测。项目还提供常驻 daemon、设备租约、Android Helper DEX、纯 Rust Direct ADB 与嵌入式 usbmuxd 等机制，用于减少外部依赖并提升重复调用的响应速度。\n\n此外，phone-cli 支持可选的本地视觉模型与 Set-of-Mark 截图标注，并可在 macOS 上通过系统 API 控制桌面应用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "npm install -g phone-cli",
+  "phone devices",
+  "phone doctor",
+  "phone snapshot"
+ ],
+ "summary": "phone-cli 面向需要让编码 Agent 操作真实手机的场景，提供统一的命令行工具和 MCP 服务器，可连接 iPhone、Android 手机、模拟器及云手机。它支持本地运行，并针对重复调用提供 daemon、设备租约和多种传输方式，适合移动端自动化、界面检查与 Agent 工具集成。",
+ "tagline": "用命令行或 MCP 控制真实 iPhone 与 Android 手机"
+}

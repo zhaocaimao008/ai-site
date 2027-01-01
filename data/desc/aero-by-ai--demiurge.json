@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合想在本地 CPU 上运行大模型、或希望用 agent 对模型内部做可解释性实验的开发者与研究者。",
+ "date": "2027-01-01",
+ "features": [
+  "C++20 无依赖推理引擎，直接从磁盘读取 GGUF，无需 GPU",
+  "通过 MCP 向 agent 暴露 trace_read、trace_word、trace_test、trace_status 工具",
+  "可定位并关闭单个注意力头或专家，重跑决策并做随机对照",
+  "支持手动关闭部件、调整强度、注入 Pulse Core 电路并按位还原",
+  "面向 Qwen4-35B-A3B 混合专家模型，含 Gated DeltaNet 与全注意力层"
+ ],
+ "intro": "Demiurge 是一个用 C++20 从零编写的推理引擎，面向 Qwen4-35B-A3B 这类混合专家模型，直接从 SSD 读取 GGUF 文件，不需要 GPU，也不需要 llama.cpp 或 gufo。它把每个注意力头和每个专家都当作可寻址的部件，让 AI agent 通过 MCP 观察模型下一步会选哪些词、哪些部件在推动某个词胜出，再把这些部件关掉重跑，并与随机抽取的部件做对照。\n\n除了 agent 调用，也可以手动在对话中途关闭某个部件、调整其强度，或注入用 Pulse Core 编写的电路，之后可以按位还原权重。项目状态标注为 experimental，README 说明其数值结果与 gufo 的 CPU 参考实现在同一编译条件下逐位一致，但部分对比尚未完成。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "cd answer_trace",
+  "g++ -std=c++20 -O3 -ffp-contract=off -DDQ_FAST_MATVEC -fopenmp -mavx2 -mfma -mf16c -mavx512f -mavx512bw -mavx512dq -mavx512vl -mavx512vnni tools/dq_serve.cpp -o dq_serve",
+  "python3 /path/demiurge/answer_trace/mcp/server.py /path/demiurge/answer_trace/dq_serve /path/MODEL.gguf",
+  "在支持 MCP 的 agent 中注册该 server，例如 Claude Code 使用 claude mcp add answer-trace -- 加上述命令"
+ ],
+ "summary": "Demiurge 是一个面向 Qwen4-35B-A3B 的 C++ 推理引擎，直接从磁盘读取 GGUF 权重，不依赖 GPU。它把注意力头和专家做成可寻址部件，并通过 MCP 让 agent 观察模型候选词、定位影响某个词胜出的部件、关闭后重跑并与随机部件对照。适合在显存不足的机器上本地运行模型，或对模型内部做可解释性实验。",
+ "tagline": "用 C++ 从磁盘直接运行并调试 Qwen4 35B 的推理引擎"
+}

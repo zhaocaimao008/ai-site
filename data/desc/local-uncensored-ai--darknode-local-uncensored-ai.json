@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合注重隐私、希望完全离线使用 AI 的个人用户，以及需要无过滤文本、图像或短视频生成的创作者。",
+ "date": "2027-01-01",
+ "features": [
+  "100% 本地推理，无云端请求，可离线运行",
+  "基于 Llama-3-8B-Uncensored（GGUF Q4_K_M），无 RLHF 对齐与拒绝触发",
+  "聊天与角色扮演终端，历史记录存储在本地 SQLite",
+  "集成 Stable Diffusion 管线的图像生成，默认关闭 NSFW 安全检查",
+  "本地时序扩散模型生成短视频片段",
+  "自主 Agent 与 RAG：执行代码、浏览文件、索引本地 PDF/代码"
+ ],
+ "intro": "DarkNode 是一个完全在个人电脑上运行的本地 AI 智能体，基于 Llama-3-8B-Uncensored 模型（GGUF Q4_K_M 量化），不依赖云端服务，也不做内容过滤。它把文本对话、图像生成和短视频生成整合到同一个本地界面中，支持 Windows 与 Linux。\n\n项目包含聊天与角色扮演终端、图像生成工作室、短视频渲染以及自主 Agent 与 RAG 模块。聊天记录保存在本地 SQLite，图像管线默认关闭 NSFW 安全检查，Agent 可以执行代码、浏览文件并对本地 PDF 或代码建立向量索引。README 称其解压后约 4.2 GB，上下文窗口为 128k tokens。\n\n需要说明的是，README 中的部分能力描述（如 Pro 版本分辨率、视频时长）来自项目自述，实际可用性需以发布版本为准。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 darknode.click 下载最新版本，或克隆仓库",
+  "打开 config.yaml，设置 GPU/CPU 偏好",
+  "启动本地服务器",
+  "在浏览器访问 http://localhost:8080 开始生成内容"
+ ],
+ "summary": "DarkNode 把文本对话、图像生成和短视频生成打包成一个本地运行的 AI 智能体，模型基于 Llama-3-8B-Uncensored，不经过云端也不做内容过滤。它适合希望数据不出本机、需要离线使用 AI 的个人用户，以及有 NSFW 内容生成需求的创作者。项目还提供可执行代码、浏览文件并索引本地文档的 Agent 与 RAG 模块，整体面向 Windows 和 Linux 桌面环境。",
+ "tagline": "本地运行的无审查 AI 智能体，支持文本、图像与视频生成"
+}

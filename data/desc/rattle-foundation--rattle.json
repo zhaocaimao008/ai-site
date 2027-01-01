@@ -1,0 +1,23 @@
+{
+ "ai_related": false,
+ "audience": "适合对形式化验证、依赖类型和系统编程语言感兴趣的开发者，以及想尝试在类 Rust 代码中写证明的人。",
+ "date": "2027-01-01",
+ "features": [
+  "类 Rust 语法，可在函数上声明保证并由工具证明",
+  "内置证明助手 AnTT，可单独检查证明",
+  "编译器与证明工具链，提供 cargo-rattle 命令",
+  "提供 Linux、Windows 安装脚本及 Homebrew、Docker 等方式",
+  "公开威胁模型，列出可信部分与已知缺口"
+ ],
+ "intro": "Rattle 是一门类 Rust 语法的编程语言，目标是让代码“说到做到”。你像写 Rust 一样写函数，在函数上方声明它保证的性质，Rattle 会针对函数接受的所有输入证明该保证成立，或者在证明失败时指出问题所在。\n\n项目包含编译器和一个名为 AnTT 的证明助手。README 说明，从源码到 MIR 的部分被视为可信，从 MIR 到机器码的部分经过证明，从机器码到处理器和 Linux 的部分则通过测试覆盖；威胁模型文档列出了可信部分和已知缺口。项目由志愿者组成，并非注册基金会，与 Anthropic 无关。\n\n目前提供 Linux 和 Windows 的下载，macOS 上 AnTT 可在 Apple silicon 运行，编译器尚无原生安装包。README 提示这是早期预览版本，尚未经过审计，只应在可信代码上使用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在 Linux x86-64（AVX2）且 Python 3.11+ 环境下运行：curl -fsSL https://rattlefoundation.org/install.sh | sh",
+  "加载环境：. ~/.rattle/env",
+  "创建并运行示例：cargo-rattle new hello && cd hello && cargo-rattle run",
+  "运行证明：cargo-rattle prove",
+  "Windows 可在 PowerShell 中运行：irm https://rattlefoundation.org/install.ps1 | iex"
+ ],
+ "summary": "Rattle 是一门类 Rust 语法的编程语言，重点在于让代码的承诺可被证明：在函数上方写明它保证的性质，工具会针对所有可接受的输入验证该性质，或在失败时定位问题。项目附带编译器与证明助手 AnTT，提供 Linux 和 Windows 的安装方式，适合想了解形式化验证、依赖类型和系统编程语言实践的开发者。",
+ "tagline": "类 Rust 语法的编程语言，用证明助手验证代码承诺"
+}

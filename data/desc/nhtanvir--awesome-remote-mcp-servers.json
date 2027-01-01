@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "想为 AI 客户端接入远程 MCP 服务的开发者，以及需要查找可用托管 MCP 端点的普通用户。",
+ "date": "2027-01-01",
+ "features": [
+  "按类别整理的托管远程 MCP 服务器清单，含 endpoint、传输方式与认证方式",
+  "每条记录标注运营方、是否官方以及 MCP 协议代际",
+  "每周按 MCP 规范探测各端点并统计正常响应数量",
+  "通过 entries/<slug>.toml 提交条目，CI 校验后由流程生成 README 与 servers.json",
+  "提供指南与限制说明章节"
+ ],
+ "intro": "这是一个托管远程 MCP 服务器的精选列表。远程 MCP 服务器运行在厂商侧，用户只需把地址加入 AI 客户端，按需登录，无需本地安装任何东西。每条记录都给出精确的 endpoint、登录方式、运营方以及所支持的 MCP 协议代际。\n\n目录按代码与仓库、文档、云与数据库、监控与事故、项目协作、文件与消息、设计、销售与支付、搜索与研究、面向 AI Agent 等类别组织，并附有指南与限制说明。README 说明每个端点每周都会按 MCP 规范探测一次，并给出最近一次探测中正常响应的数量。\n\n项目本身是资料合集，不提供服务器实现；贡献者通过提交 entries/<slug>.toml 文件的方式新增条目，README.md 与 servers.json 由流程自动生成。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Fork 仓库并从 develop 分支创建新分支",
+  "复制 AGENTS.md 中的模板，新增一个 entries/<slug>.toml 文件",
+  "填写 name、vendor、endpoint、transport、auth、docs_url、category、blurb、official 等必填字段",
+  "不要直接修改 README.md 或 servers.json，它们由流程生成",
+  "向 develop 分支提交 PR，CI 会校验文件"
+ ],
+ "summary": "这个项目汇总了厂商托管的远程 MCP 服务器，用户无需本地安装，只要把地址填进 AI 客户端并按需登录即可使用。每条记录都标明 endpoint、认证方式、运营方和协议代际，并按代码、文档、云数据库、监控等场景分类，适合想为 AI 客户端接入外部工具或查找可用托管端点的开发者。",
+ "tagline": "托管远程 MCP 服务器精选目录，每周按规范探测端点"
+}

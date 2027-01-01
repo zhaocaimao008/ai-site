@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "希望在自有显卡上私有化运行大模型的开发者，以及需要兼容 OpenAI/Anthropic API 的本地推理服务的用户。",
+ "date": "2027-01-01",
+ "features": [
+  "在 NVIDIA、AMD、Intel Arc 及 Windows 上本地运行大模型",
+  "MoE 专家分层放置：GPU、内存与 NVMe SSD 之间按需调度",
+  "自动探测并调优 GPU、CPU、内存和 SSD 配置",
+  "OpenAI 与 Anthropic 兼容 API，支持工具调用",
+  "支持多请求并发处理",
+  "内置浏览器聊天界面、实时监控与模型管理页面"
+ ],
+ "intro": "MayaEngine 是一个用 C++ 编写的本地大语言模型推理引擎，目标是在用户已有的 NVIDIA、AMD、Intel Arc 显卡以及 Windows 机器上运行大规模模型。它基于统一的 maya-core 引擎，支持 GLM-5.3-Flash、DeepSeek-V4.1-Flash、Hy4.1-Flash、Mistral 5 Nano、Qwen4-35B-A3B、Inkling 2 Mini 等模型，并采用 MoE 分层放置策略：把对话常用的专家留在 GPU，其余放在内存和 NVMe SSD 上按需调度。\n\n引擎会测量 GPU、CPU、内存和 SSD 的情况并据此自动调优。它提供 OpenAI 与 Anthropic 兼容 API（含工具调用），可同时处理多个请求，并附带浏览器聊天界面、实时监控和模型下载管理页面。项目提供 Linux 与 Windows 安装包，也支持从源码安装。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从 GitHub Releases 下载并运行 Linux 安装脚本 maya-engine-2.0.0-linux-x86_64.sh 或 Windows 安装程序 MayaEngine-Setup-2.0.0-win-x64.exe",
+  "或从源码安装：git clone https://github.com/mw00/MayaEngine.git && cd MayaEngine",
+  "执行 ./setup.sh --from \"$BUNDLE\" --model glm53 --quant Maya-S --model-dir \"$MODEL_DIR\" 完成初始化",
+  "执行 ./maya.sh launch 启动引擎和 Web 面板",
+  "在浏览器打开 http://127.0.0.1:8080"
+ ],
+ "summary": "MayaEngine 是一个本地大模型推理引擎，让用户在自己已有的 NVIDIA、AMD、Intel 显卡或 Windows 机器上运行 GLM、DeepSeek、Qwen 等大模型。它通过把 MoE 专家分布在 GPU、内存和 SSD 之间并按需调度，并自动探测硬件进行调优，同时提供兼容 OpenAI 与 Anthropic 的 API 和浏览器界面，适合需要私有化部署本地推理服务的场景。",
+ "tagline": "在本地 NVIDIA、AMD、Intel 硬件上运行大模型的推理引擎"
+}

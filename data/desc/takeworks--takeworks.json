@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合想快速制作短视频、又希望在本机完成生成与剪辑的内容创作者，以及愿意接入自己的 agent 或素材的开发者。",
+ "date": "2027-01-01",
+ "features": [
+  "对话式生成：输入一句话，agent 自动完成找素材、写脚本、配音、绘制场景和混音",
+  "Studio 时间线：手动剪辑场景、旁白、音效与音乐，支持字幕、关键帧、变速和转场",
+  "Skill 系统：用 `#` 调用内置或自定义 skill，控制叙事方式、视觉风格和字幕样式",
+  "多种 agent 接入：支持 Codex、Claude Code、Antigravity 或 OpenRouter key",
+  "本地语音与素材：内置英文和越南文语音，可导入自己的录音、视频、图片和音乐",
+  "多画幅与导出：支持 9:16、16:9、1:1 等比例，导出 MP4 或剪辑软件工程包"
+ ],
+ "intro": "TakeWorks 是一款面向 Mac 和 Windows 的免费开源桌面应用，用 Rust 与 React 构建。它的核心思路是：你输入一句话，或提供自己的片段，由 agent 负责找素材、写脚本、录制旁白、绘制每个场景并混合声音，最终在本地磁盘上输出一个 MP4 文件。\n\n除了对话式生成，应用还提供 Studio 时间线界面，可以手动调整场景、旁白、音效和音乐，进行剪辑、分层、加字幕、关键帧、变速和转场等操作。你可以用 `#` 调用 skill 来指定叙事方式或视觉风格，也可以接入 Codex、Claude Code、Antigravity 或 OpenRouter key 作为 agent。\n\n视频、项目和设置都保存在本机，不需要账号。应用支持 9:16、16:9、1:1 等多种画幅，可导出 MP4 或 Premiere、Final Cut、CapCut 可用的工程包。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "从官网下载并安装 TakeWorks，打开后选择已登录的 agent（Codex、Claude Code、Antigravity 或 OpenRouter key）",
+  "在语音旁点击 Install 安装所需语音模型",
+  "输入一个想法，例如 `Why cats push things off tables`，然后点击 Start",
+  "查看结果后直接用自然语言提出修改，例如 `make the captions bigger`",
+  "点击 Export MP4 并选择保存位置"
+ ],
+ "summary": "TakeWorks 把“一句话生成视频”做成了本地桌面应用：agent 负责找素材、写脚本、配音、绘制场景和混音，输出 MP4；不满意可以直接用对话修改，也可以切到 Studio 时间线手动剪辑。它适合想快速产出短视频、又希望素材和项目留在本机的创作者，支持接入自己的 agent 和本地语音。",
+ "tagline": "输入一句话或素材，在本机生成完整视频的桌面应用"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在大量本地图片中按内容筛选的开发者、测试与数据整理人员，以及希望让 AI 编码代理高效处理图片目录的用户。",
+ "date": "2027-01-01",
+ "features": [
+  "按物体数量与空间布局检索图片，如 cat{2} on sofa -dog",
+  "用 text: 匹配图片中的 OCR 文字，并支持正则",
+  "支持 CLIP 语义搜索，可与物体、清晰度等条件组合",
+  "离线查找视觉相似或近似重复的图片，无需模型",
+  "可生成带标注的 contact sheet 拼图，便于人工或视觉模型复核",
+  "提供 Agent Skill 与 MCP Server，供 Claude Code、Gemini CLI 等代理调用"
+ ],
+ "intro": "picgrep 是一个用 Rust 编写的本地图片搜索工具，定位类似 ripgrep，但检索对象是图片。它通过物体检测、OCR、CLIP 语义检索和视觉相似度，在终端里按条件筛选图片，例如统计画面中的物体数量、检查空间布局、匹配图中文字，或排除某些内容。\n\n所有处理都在本地完成，可离线运行，只读不修改文件，也不上报遥测数据。README 说明它面向终端、CI 和 AI 编码代理：代理可以先在本地快速过滤图片，只返回匹配路径、JSON 或一张带标注的拼图，而不必逐张打开原图。项目同时提供 Agent Skill 和 MCP Server 两种接入方式。\n\n需要注意，计数是按单张图片统计的，连拍不会被合并；检测器也可能出错，README 建议用 --explain 查看置信度，或用 --contact-sheet 生成带框的预览图来核对结果。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "macOS / Linux 安装：curl -fsSL https://sunmodza.github.io/picgrep/install.sh | sh",
+  "Windows PowerShell 安装：irm https://sunmodza.github.io/picgrep/install.ps1 | iex",
+  "运行查询：picgrep -r \"cat{2} on sofa -dog\" ./photos",
+  "查看可用物体词表：picgrep vocab",
+  "接入代理：npx skills add sunmodza/picgrep"
+ ],
+ "summary": "picgrep 把 ripgrep 式的命令行检索用到本地图片上，可按画面中的物体、数量、位置、OCR 文字和 CLIP 语义来筛选文件，也能离线查找相似图片。它完全本地运行、只读且不联网，适合整理截图、发票、照片数据集，或让 AI 编码代理先用它过滤图片，再决定打开哪些原图。",
+ "tagline": "用命令行检索本地图片：按物体、布局、OCR 与 CLIP 搜索"
+}

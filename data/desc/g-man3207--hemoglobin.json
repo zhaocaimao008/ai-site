@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要让 AI agent 查看或操作真实网页的开发者，以及希望用轻量浏览器做网页读取和自动化测试的用户。",
+ "date": "2027-01-01",
+ "features": [
+  "从零实现的浏览器引擎，不依赖 Chromium、WebKit 或 Gecko",
+  "通过 `hemo mcp` 让 Claude Code、Codex 等 agent 接入当前标签页",
+  "无窗口模式供 agent 和脚本使用，可运行 Playwright/Puppeteer 套件",
+  "页面以简短文本返回，并报告每次点击或编辑带来的变化",
+  "agent 的隐藏标签页与用户标签页分离，可随时显示或放回后台",
+  "支持 Linux、macOS 和 Windows 安装"
+ ],
+ "intro": "Hemoglobin 是一个从零实现的浏览器，命令行名为 `hemo`。它的 HTML/CSS 引擎、布局、字体、绘制、JavaScript、WebAssembly、视频解码、网络和窗口都在同一个程序里自行实现，不依赖 Chromium、WebKit 或 Gecko。\n\n它面向 AI agent 场景：agent 可以进入你当前打开的标签页，看到你看到的页面并继续点击，同时你在旁边观察和操作；也可以在没有窗口的情况下供脚本和 agent 单独使用，用于测试 Web 应用、运行 Playwright/Puppeteer 套件或读取网页。页面以简短文本形式返回，每次点击或编辑都会说明改动了什么。\n\n项目目前较年轻，不少网站可用但也有一些不可用，且尚未经过安全审计，README 明确建议不要用于网银等敏感场景。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux/macOS 安装：`curl -fsSL https://raw.githubusercontent.com/G-man3207/Hemoglobin/main/install.sh | sh`",
+  "Windows PowerShell 安装：`irm https://raw.githubusercontent.com/G-man3207/Hemoglobin/main/install.ps1 | iex`",
+  "启动浏览器：`hemo` 或 `hemo news.ycombinator.com`",
+  "接入 Claude Code：`claude mcp add --scope user hemo -- hemo mcp`",
+  "接入 Codex CLI：`codex mcp add hemo -- hemo mcp`"
+ ],
+ "summary": "Hemoglobin 是一个从零实现的浏览器，目标是把浏览器变成人和 AI agent 可以共同使用的工具。你可以在自己打开的标签页里让 agent 查看页面、定位错误并继续点击，也可以让它在后台标签页中处理表单等任务；无窗口模式下还能供脚本和 agent 单独读取网页或运行自动化测试。项目仍较年轻，部分网站兼容性有限，也未经过安全审计。",
+ "tagline": "用 Blood 从零编写的浏览器，可与 AI agent 共享标签页"
+}

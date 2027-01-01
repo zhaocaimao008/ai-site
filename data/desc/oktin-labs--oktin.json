@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在本地或边缘设备上运行 LLM、需要轻量部署和隐私控制的 Rust 开发者、系统集成者及运维人员。",
+ "date": "2027-01-01",
+ "features": [
+  "直接读取 SafeTensors，无需 GGUF 转换，支持内存映射",
+  "纯 Rust 实现，提供 CPU SIMD、CUDA、ROCm、Vulkan、Metal 后端",
+  "支持 Qwen、Gemma、Phi、Mixtral、BitNet 等模型及多模态任务",
+  "提供 CLI、Rust SDK、C-ABI 和 OpenAI/Anthropic 兼容网关",
+  "默认隐私保护，支持 strict 零数据保留模式和内存保护选项",
+  "内置硬件检测、模型检查、基准测试和精度一致性验证命令"
+ ],
+ "intro": "Oktin 是一个用纯 Rust 编写的无头 AI 推理引擎，主打轻量、零转换和默认隐私。它可以直接内存映射 Hugging Face 的标准 SafeTensors 检查点，无需 GGUF 转换，也不依赖 Python、Docker 或 cuBLAS。项目提供 CPU SIMD、CUDA、ROCm/HIP、Vulkan 和 Metal 等多后端，并支持 Qwen、Gemma、Phi、Mixtral、BitNet 等模型架构，以及 embed、rerank、classify、Whisper 音频等能力。\n\n使用方式包括命令行、Rust SDK、C-ABI 和兼容 OpenAI/Anthropic 的本地网关 `oktin-edge`。默认提供 `--zdr-mode strict` 等隐私选项，并可通过 `oktin doctor`、`oktin inspect`、`oktin bench` 检查硬件、模型兼容性和性能。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "Linux / macOS 安装：curl -fsSL https://raw.githubusercontent.com/oktin-labs/oktin/main/install.sh | bash",
+  "Windows PowerShell 安装：irm https://raw.githubusercontent.com/oktin-labs/oktin/main/install.ps1 | iex",
+  "检查硬件：oktin doctor",
+  "运行模型：oktin run Qwen/Qwen3-1.7B \"Explain Rust ownership in two sentences.\"",
+  "启动本地网关：oktin serve --model qwen3-1.7b --device auto --quant q4"
+ ],
+ "summary": "Oktin 是一个纯 Rust 的无头 AI 推理引擎，目标是让开发者不经过格式转换、不依赖 Python 或 Docker，就能直接加载 Hugging Face 的 SafeTensors 模型并在本地运行。它覆盖 CPU 与多种 GPU 后端，提供命令行、SDK、C-ABI 和兼容 OpenAI/Anthropic 的网关，适合在个人电脑、边缘设备或需要严格隐私控制的场景中部署 LLM。",
+ "tagline": "纯 Rust 无头 AI 推理引擎，原生 GPU 内核，直接读取 SafeTensors"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "对形式化验证、依赖类型和证明辅助工具感兴趣的开发者，以及希望参与开源语言项目的贡献者和 AI agent。",
+ "date": "2027-01-01",
+ "features": [
+  "类 Rust 语言，程序附带机器可检查的证明",
+  "独立的证明检查器 AnTT 及其标准库",
+  "包含语言、编译器、标准库与 Web 应用栈的完整仓库结构",
+  "面向人类与 AI agent 的贡献流程和公开维护者笔记",
+  "提供多语言 README 与入门文档",
+  "支持 Linux 与 Apple silicon Mac 上构建 AnTT"
+ ],
+ "intro": "Open Rattle 是 Rattle 的开源社区分支。Rattle 是一种类 Rust 的编程语言，其程序附带机器可检查的证明。上游是研究预览版，不接受贡献；本分支则接受来自人类和 AI agent 的贡献。\n\n仓库包含三部分：rattle/ 是语言、编译器和标准库；antt/ 是证明检查器；stack/ 是 Web 应用栈。项目提供语言指南、AnTT 入门文档、贡献流程和路线图等文档，并公开维护者的笔记，供贡献者及其 AI 参考。\n\n项目声明与 Anthropic 无关联。提交 PR 前需运行检查脚本，并在 PR 描述中附上其输出，否则 CI 不会启动。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/openrattleorg/rattle",
+  "cd rattle/antt",
+  "cargo build --release -p antt -p antt-core",
+  "target/release/antt check lib"
+ ],
+ "summary": "Open Rattle 是 Rattle 的开源社区分支。Rattle 是一种类 Rust 语言，程序自带机器可检查的证明。项目包含语言与编译器、证明检查器 AnTT 以及 Web 应用栈，适合想了解形式化验证语言、或参与开源语言与证明工具开发的开发者。上游不接受贡献，本分支则接受人类和 AI agent 的提交，并公开贡献流程与维护者笔记。",
+ "tagline": "带机器可验证证明的类 Rust 编程语言开源分支"
+}

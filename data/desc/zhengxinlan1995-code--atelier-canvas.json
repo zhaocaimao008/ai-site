@@ -1,0 +1,18 @@
+{
+ "ai_related": true,
+ "audience": "适合视觉设计、分镜影视、游戏美术、UI/PSD 生产等需要多模态 AI 创作流程的创作者，以及希望通过 MCP 让 AI 客户端直接操作画布的开发者。",
+ "date": "2027-01-01",
+ "features": [
+  "无限节点画布：文本、绘画、视频、音乐、语音、3D、分镜、抠图、放大等节点与连线编排",
+  "创作与游戏工具箱：PhotoCraft 图像编辑、PSD 工坊、3D 地形编辑器、3D 导演台、像素与序列帧流水线、Spine 动画实验室",
+  "BYOK 多模型渠道：支持 OpenAI、Claude、Gemini、DeepSeek、Kimi、Qwen、Ollama 等对话模型，以及多家图像、视频、音频、3D 服务",
+  "通用 HTTP 自定义协议：粘贴服务商 cURL 或 JSON 响应即可声明式映射同步与异步轮询模型",
+  "内置 Canvas MCP Server：通过本机 HTTP Bridge + Stdio MCP 向 Codex、Claude、Cursor 等客户端开放画布与工具能力",
+  "本地优先存储：本地缓存目录与 SQLite 历史/项目持久化，可选配 OSS、Cloudinary、七牛云或 S3 兼容图床"
+ ],
+ "intro": "Atelier Canvas 是一款基于 Tauri 2、React 与 TypeScript 构建的跨平台桌面端创作工作室，把无限节点画布、图像与 3D 工具箱、多渠道 AI 模型网关和 MCP 编排能力整合在同一个工作台里。\n\n画布支持文本、AI 绘画、AI 视频、AI 音乐、语音合成、3D 生成、分镜表、智能抠图、高清放大等节点，可通过连线把参考素材组装成工作流；工具箱内置 PhotoCraft 图像编辑、PSD 图层工坊、PSD 转 Unity UI、3D 地形编辑器、3D 导演台、像素与序列帧流水线、Spine 动画实验室等专项工具。\n\n模型接入采用 BYOK 方式，用户自行配置官方 API Key、第三方聚合网关、本地 Ollama/llama.cpp 或通用 HTTP 自定义协议；数据以本地缓存与 SQLite 持久化为主，可选配 OSS、Cloudinary、七牛云或 S3 兼容图床。项目还提供 Canvas MCP Server，让 Codex、Claude、Cursor 等客户端读写画布状态、增删节点与连线。",
+ "model": "deepseek-flash",
+ "quickstart": [],
+ "summary": "Atelier Canvas 是一个桌面端多模态创作工作室，把无限节点画布、图像与 3D 工具箱、多渠道 AI 模型接入和 MCP 编排放在一起。用户可以用节点连线组织文本、绘画、视频、音乐、3D 等生成流程，并借助内置的 PSD、像素序列帧、地形与导演台工具完成后续生产。模型密钥由用户自行配置，数据以本地存储为主，适合视觉设计、分镜影视和游戏美术等场景。",
+ "tagline": "AI 驱动的多模态无限画布桌面创作工作室"
+}
