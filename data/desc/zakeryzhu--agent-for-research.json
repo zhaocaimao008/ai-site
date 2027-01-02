@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "需要在 Zotero 中阅读、检索和对比大量文献的研究人员与研究生，以及希望用本地 AI 客户端或自有模型 API 处理 PDF 的用户。",
+ "date": "2027-01-02",
+ "features": [
+  "在 Zotero 内检索文献库或 collection，返回论文、段落与页码",
+  "针对 PDF 提问，并将引用回溯到原文页面",
+  "连接 Codex、Claude Code、Antigravity、WorkBuddy、DeepSeek Harness 或自定义模型 API",
+  "API 模式下通过浏览器扩展搜索 Web of Science、CNKI 等数据库，或用 TinyFish 搜索公开网页",
+  "跨 collection 选择多篇论文，归纳共同主题并比较方法与结论",
+  "使用本地 RapidOCR 或云端 MinerU 处理扫描版 PDF，使其可检索、可引用",
+  "导入 SKILL.md 等 Markdown 文件，在对话中输入 / 调用"
+ ],
+ "intro": "Agent for Research 是一个集成到 Zotero 8–11 的开源 AI 研究助手插件。它可以在 Zotero 内直接检索已同步的文献库或某个 collection，定位论文、段落和页码，并针对 PDF 内容提问、追溯引用来源。\n\n插件支持连接 Codex、Claude Code、Antigravity、WorkBuddy、DeepSeek Harness 等本地客户端，也可以配置自己的模型 API。除库内检索外，API 模式下还可借助 Chrome 或 Edge 扩展搜索已登录的数据库（如 Web of Science、CNKI），或使用 TinyFish 搜索公开网页。\n\n此外，它支持跨 collection 选择多篇论文进行主题归纳与方法对比，可通过本地 RapidOCR 或云端 MinerU 处理扫描版 PDF，并支持导入 SKILL.md 等 Markdown 文件作为技能在对话中调用。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载 Zotero 插件（.xpi），在 Zotero 中打开 Tools → Plugins，点击齿轮选择 Install Plugin From File… 并选中该文件",
+  "保持 Zotero 打开，等待插件下载并校验本地运行时（预留约 2 GB 空间）",
+  "打开 Settings → Agent for Research → Model services，选择本地客户端或填写模型 API 配置并保存",
+  "在对话中选择已连接的客户端或模型，打开本地 PDF 并授予文档访问权限，将范围设为当前 PDF 后开始提问"
+ ],
+ "summary": "这个项目把 AI 对话直接放进 Zotero，让研究者不必离开文献管理工具就能检索自己的文献库、针对 PDF 提问并核对引用出处。它既能连接 Codex、Claude Code 等本地客户端，也能接入自有模型 API，还支持跨文献对比和扫描版 PDF 的 OCR 处理，适合需要频繁阅读、整理和比较论文的研究场景。",
+ "tagline": "集成在 Zotero 中的开源 AI 研究助手"
+}

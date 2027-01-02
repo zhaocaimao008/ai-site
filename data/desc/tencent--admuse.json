@@ -1,0 +1,21 @@
+{
+ "ai_related": true,
+ "audience": "适合希望借助 AI agent 快速产出广告素材的营销人员、创意设计者，以及想研究广告生成流程的开发者。",
+ "date": "2027-01-02",
+ "features": [
+  "AdMuse Video：从产品照片生成广告视频，支持逐镜头指导与剪辑",
+  "AdMuse Image：将单张产品图扩展为九宫格广告图组",
+  "AdMuse Playable：生成 HTML 可玩广告，支持从零制作或基于已有素材改造",
+  "以 agent skill 形式安装，通过自然语言 prompt 驱动生成",
+  "提供 Studio 工作区、视频素材库与 StePO prompt 优化工具"
+ ],
+ "intro": "AdMuse 是腾讯开源的一套广告素材生成 skill，面向 AI agent 使用。你只需在 agent 中附上一张产品照片，再用自然语言描述想要的画面，就能生成三种格式的广告素材：AdMuse Video 支持挑选样例、逐镜头指导并剪辑成片；AdMuse Image 把一张产品图扩展成九宫格故事图；AdMuse Playable 则根据 brief、视频片段、商店页面或已有可玩广告生成 HTML 交互广告。\n\n项目按格式拆分为三个独立 skill，可分别安装到 agent 中，仓库内还提供 Video Studio 与 Image & Playable Studio 工作区、视频素材库以及 StePO prompt 优化模块。README 中给出了针对旅行杯的示例 prompt，便于快速体验。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在仓库根目录安装所需格式的 skill：npx skills add ./admuse-video --skill admuse-video",
+  "或安装图片/可玩广告 skill：npx skills add ./admuse-image --skill admuse-image、npx skills add ./admuse-playable --skill admuse-playable",
+  "在 agent 中附上一张产品照片，并用自然语言描述想要的广告内容，例如让旅行杯出现在通勤场景中"
+ ],
+ "summary": "AdMuse 是一套面向 AI agent 的广告素材生成 skill，输入一张产品照片和一段自然语言描述，即可产出广告视频、九宫格图片或 HTML 可玩广告。它把视频分镜指导、图片故事板扩展和交互广告制作拆成三个可独立安装的模块，适合营销与创意团队在 agent 中快速试做广告素材。",
+ "tagline": "用 AI agent 把产品照片做成广告视频、图片和可玩广告"
+}

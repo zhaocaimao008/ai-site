@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "准备腾讯云 FDE（TCCP）认证的考生，以及希望自建本地刷题系统的开发者。",
+ "date": "2027-01-02",
+ "features": [
+  "615 道开源题库，含 200 道第 6～10 章高阶实战强化题",
+  "10 套固定模拟卷与随机标准卷，按官方考纲分值编排",
+  "15 道新版考点专项题，覆盖 WorkBuddy Code、Echo / Delta 交接、ADP 应用模式等",
+  "错题本支持设置连续答对次数后自动移出，模考记录可按整卷或错题回顾",
+  "10 章高频考点速记笔记，支持全文检索与考点跳转",
+  "支持 Web 端题库增删改查与 JSON 批量导入"
+ ],
+ "intro": "这是一个面向腾讯云人工智能前沿部署工程师（FDE / TCCP）认证的开源备考平台，包含 615 道练习题、10 套模拟卷、15 道新版考点专项题和 10 章速记笔记。题库与复习文档全部以 JSON 和 Markdown 形式开源，可自行二次加工。\n\n系统基于 Node.js 22、React 和 SQLite 构建，支持章节练习、整卷模考、错题复习、题库管理与 JSON 批量导入，提供浅色与夜间模式。可通过 Docker 单条命令部署，也支持 Docker Compose 或本地 Node.js 运行，数据保存在本地 SQLite 文件中。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "docker run -d --name tencent-fde-tccp-prep -p 3001:3001 -v fde_exam_data:/app/data --restart unless-stopped ghcr.io/corpdock-ai/tencent-fde-tccp-prep:latest",
+  "浏览器访问 http://localhost:3001",
+  "或克隆源码后执行 docker compose up -d --build",
+  "本地运行：npm run install:all && npm run build:client && npm start"
+ ],
+ "summary": "针对腾讯云人工智能前沿部署工程师（FDE / TCCP）认证备考资料分散、缺少刷题工具的问题，这个项目提供了一套可自托管的练习与模拟考试系统。它把考纲十个知识模块整理成题库、章节速记和整卷模考，并针对后五章的实战难点补充了高阶题，适合考生按章节补弱、限时模考和复盘错题。",
+ "tagline": "腾讯云 FDE（TCCP）认证开源刷题与模拟考试系统"
+}

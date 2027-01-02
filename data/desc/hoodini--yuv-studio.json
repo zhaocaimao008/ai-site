@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望用 AI agent 自动化剪辑流程的视频创作者，以及需要本地化、可自托管视频编辑能力的开发者。",
+ "date": "2027-01-02",
+ "features": [
+  "通过 MCP 工具与 REST API 让 AI agent 直接操作编辑器，支持 Claude Code、Codex、Cursor 等",
+  "自动去静音、按文字稿剪辑、一键删除希伯来语和英语填充词",
+  "本地或云端字幕转录，支持逐词高亮、多语言翻译和样式编辑",
+  "竖屏重构并跟随人脸、模糊背景填充、GPU 背景移除",
+  "内置 AI 聊天、TTS 配音、品牌套件和现成模板",
+  "本地运行于 127.0.0.1，无账号、无水印、无导出限制"
+ ],
+ "intro": "YUV.AI Studio 是一个运行在本机浏览器里的开源视频编辑器，所有编辑操作都同时暴露为 REST API 和 MCP 工具，因此 Claude Code、Codex、Cursor 等 agent 可以直接调用工具完成剪辑、加字幕、配音和导出，并在时间线上实时看到变化。\n\n它支持自动去静音、按文字稿剪辑、删除希伯来语和英语填充词、竖屏人脸跟随重构、背景移除、字幕翻译与 TTS 配音等。本地运行在 127.0.0.1，素材默认不离开电脑；需要 Node.js 22+、ffmpeg 和 Chrome/Edge。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Node.js 22+，并确保 ffmpeg 和 ffprobe 在 PATH 中，使用 Chrome 或 Edge",
+  "git clone https://github.com/hoodini/yuv-studio.git && cd yuv-studio",
+  "npm install && npm run build",
+  "npm start，然后打开 http://127.0.0.1:5177",
+  "连接 agent：claude mcp add --transport http --scope user yuv-studio http://127.0.0.1:5177/mcp"
+ ],
+ "summary": "YUV.AI Studio 把视频编辑器的每个操作都做成 API 和 MCP 工具，让 Claude、Codex、Cursor 等 agent 能在时间线上实时完成剪辑、字幕、配音和导出。它适合想用 AI 自动化视频制作、又希望素材留在本机的创作者和开发者，支持希伯来语与英语字幕、竖屏重构和背景移除。",
+ "tagline": "可在浏览器本地运行、由 AI agent 驱动的开源视频编辑器"
+}

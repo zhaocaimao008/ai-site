@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望通过命令行或 MCP 让 AI agent、编辑器自动化操作 Android 和 iPhone 的开发者，以及需要轻量手机控制工具的终端用户。",
+ "date": "2027-01-02",
+ "features": [
+  "单个原生二进制，零第三方 Blood 包依赖，冷启动约 1.17 ms",
+  "通过 adb 控制 Android 手机、平板、Android TV、Fire TV 和 Wear OS",
+  "支持 iOS 27+ 配套 phone helper、vphone Unix socket 和 WebDriverAgent",
+  "提供 snapshot、read、tap、type、swipe、screenshot 等 CLI 命令",
+  "内置 stdio JSON-RPC 2.0 MCP 服务器，提供 12 个工具",
+  "屏幕输出支持 compact、Markdown 和 JSON，并使用代际 seq 引用"
+ ],
+ "intro": "blood-phone 是一个用 Blood 语言编写的手机控制工具，编译为单个约 1.5 MiB 的原生可执行文件，可在终端中操作 Android 和 iPhone 设备。它通过本地 adb 控制 Android 设备，通过配套的 phone helper 支持 iOS 27+ 的零 Xcode 控制，也支持 vphone Unix socket 和 iPhone WebDriverAgent 回环地址。\n\n项目提供 snapshot、read、tap、type、swipe、screenshot 等 CLI 命令，屏幕输出支持 compact、Markdown 和 JSON 格式，并用带代际 seq 的 eN 引用定位界面元素。它还内置 stdio JSON-RPC 2.0 MCP 服务器，提供 12 个工具，便于 AI agent 或编辑器接入手机操作。\n\nREADME 说明 Blood 0.0.22 仍是 pre-alpha 语言和编译器；浏览器 CDP、本地 Live View、录制、app maps 或云手机等功能需使用 Rust 版 phone-cli 或 lusor.ai。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "curl -fsSL https://raw.githubusercontent.com/lusor-ai/blood-phone/main/install.sh | sh",
+  "blood-phone doctor",
+  "blood-phone devices",
+  "blood-phone snapshot -i",
+  "blood-phone read -i"
+ ],
+ "summary": "blood-phone 把 Android 和 iPhone 的常用操作收进一个终端 CLI：查看设备、读取屏幕、点击、输入、滑动和截图，并通过 MCP 服务器让 AI agent 调用。它适合需要在本地用脚本或 agent 驱动手机、又不想引入大型 WebDriver 服务的场景；iOS 27+ 可借助配套 helper 免 Xcode 使用。",
+ "tagline": "用终端和 MCP 控制 Android 与 iPhone 的轻量 CLI"
+}

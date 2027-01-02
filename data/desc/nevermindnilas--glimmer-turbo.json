@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在单张 24GB NVIDIA 显卡上本地部署 Muse Glimmer 1.5 30B、并愿意使用 llama.cpp 的开发者或高级用户。",
+ "date": "2027-01-02",
+ "features": [
+  "在单张 24GB 显卡上运行 Muse Glimmer 1.5 30B",
+  "提供 llama.cpp 补丁、安装脚本和可复现基准测试",
+  "使用 INT4 kernel 与 draft tree 加速生成，并降低显存占用",
+  "保留 llama.cpp 的网页 UI 与 OpenAI 兼容 API",
+  "支持 262144 上下文，并可通过环境变量调整上下文、端口和缓存等选项"
+ ],
+ "intro": "glimmer-turbo 是面向 llama.cpp 的补丁、安装脚本与基准测试工具，目标是在单张 24GB NVIDIA 显卡上运行 Muse Glimmer 1.5 30B，并比原版 llama.cpp 更快、占用更少显存。项目提供紧凑的 INT4 kernel、无损 draft tree 和 speculative decoding 相关优化，同时保持模型输出不变。\n\n安装后得到的是标准 llama.cpp server，包含网页聊天界面和 OpenAI 兼容 API。README 给出了 RTX 3090 上的基准结果，并说明代码、编辑、数学等可预测文本收益最大，故事和开放式建议类文本反而更慢。\n\n项目目前主要面向 Linux 与 NVIDIA 显卡，测试环境为 RTX 3090；Windows 和 Turing 显卡有非官方移植，但作者未验证。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/NevermindNilas/glimmer-turbo && cd glimmer-turbo",
+  "./install.sh",
+  "./run.sh",
+  "打开 http://127.0.0.1:8080 使用聊天页面，或通过 http://127.0.0.1:8080/v1 调用 OpenAI 兼容 API"
+ ],
+ "summary": "glimmer-turbo 解决的是在单张 24GB 显卡上运行 Muse Glimmer 1.5 30B 时的速度与显存问题。它通过补丁方式改造 llama.cpp，加入 INT4 kernel、draft tree 等优化，并附带安装脚本和基准测试。适合已有 NVIDIA 显卡、想本地部署该模型并继续使用 llama.cpp 网页界面或 OpenAI 兼容 API 的用户。",
+ "tagline": "在单张 24GB 显卡上加速 Muse Glimmer 1.5 30B 推理"
+}

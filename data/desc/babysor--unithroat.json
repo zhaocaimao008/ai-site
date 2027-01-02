@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合对语音合成、生物声学或物理建模感兴趣的开发者，以及希望本地部署 TTS 服务、为应用或 AI Agent 接入语音能力的用户。",
+ "date": "2027-01-02",
+ "features": [
+  "基于物理声道与 FDTD 气流模拟的实时语音合成，声音引擎不使用神经网络",
+  "约 0.7 秒动物叫声或 3 秒人声的零样本声音克隆",
+  "浏览器端 3D 声道可视化，展示舌头、下颌、嘴唇与声带运动",
+  "音高、语速、气息、声带张力可独立调节，支持唱歌与跨物种对唱",
+  "提供 Rust CLI、兼容 OpenAI 的本地 TTS API、Docker 镜像与 MCP Server",
+  "支持 Linux、macOS、Windows 预编译二进制，无需 GPU"
+ ],
+ "intro": "UniThroat 是一个用 Rust 编写的语音合成项目，核心思路是用物理声道模拟来生成声音：空气流动与声带振动在模拟的声道中产生波形，而不是依赖神经网络直接生成音频。README 明确说明声音引擎中没有神经网络，神经网络只用于分析录音和规划语音。\n\n项目可以从约 0.7 秒的猫叫声克隆宠物声音，也支持用 3 秒人声做零样本克隆，并让同一声音唱歌、说新句子或与其他动物对唱。浏览器端提供 3D 声道可视化（Voice X-Ray），可观察舌头、下颌、嘴唇和声带的运动，并分别调节音高、语速、气息和声带张力。\n\n除命令行工具外，还提供兼容 OpenAI 的本地 TTS API、Docker 镜像、MCP Server 以及 Node 示例，可在 CPU 上运行。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone --depth 1 https://github.com/babysor/UniThroat.git && cd UniThroat",
+  "(cd engine && cargo test --release && cargo build --release --bin ut-clean)",
+  "pip install -e brain",
+  "unithroat --mode tts --text \"I have been waiting for you.\" --voice en_01 --out tts.wav",
+  "docker run -p 8780:8780 ghcr.io/babysor/unithroat:latest"
+ ],
+ "summary": "UniThroat 用物理声道模拟来合成语音，而不是让神经网络直接生成波形：空气与声带振动在模拟声道中产生声音，神经网络只负责分析录音和规划语音。它可以从很短的动物叫声或几秒人声克隆音色，并让同一声音唱歌、说新句子或跨物种对唱，还提供浏览器 3D 声道可视化。适合想研究语音合成原理、或需要本地部署 TTS 服务的开发者。",
+ "tagline": "用物理声道模拟克隆人声与动物叫声的实时语音合成引擎"
+}

@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合希望在网页或应用中嵌入数字人、语音助手或虚拟主播的开发者，也适合想体验本地运行、注重隐私的普通用户。",
+ "date": "2027-01-02",
+ "features": [
+  "一张照片生成会说话、会倾听的数字人，支持头像、半身、全身及自定义背景",
+  "内置 38 个角色、41 种声音和 31 种语言，可混合声音或录制自己的声音",
+  "全部推理在浏览器本地完成，不上传照片和语音，支持离线使用",
+  "通过 createAvatar、speak、converse 等 API 或 <pocket-avatar> 标签嵌入网页",
+  "对话大脑可接入 Ollama、OpenAI 兼容服务或设备端模型，也可自定义函数",
+  "支持将说话内容导出为 MP4 视频"
+ ],
+ "intro": "Pocket Avatar 是一个在浏览器端运行的数字人项目：上传一张照片，就能生成会说话、会倾听并回答问题的虚拟形象。负责绘制面部的网络只有 2.1 MB，以 60 fps 渲染，所有处理都在本地完成，不上传照片或语音。\n\n它支持头像、半身和全身三种展示方式，可更换背景或抠出人物，内置 38 个角色、41 种声音和 31 种语言。对话的“大脑”由使用者自行选择：可以接入 Ollama、LM Studio 等本地模型，也可以调用兼容 OpenAI 格式的服务，或使用 onDevice() 在设备上下载模型离线运行。\n\n项目以 TypeScript 编写，提供 Web Component 和 JavaScript API，可嵌入网页，也支持导出 MP4 视频。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "在浏览器打开 https://darlow.me/avatar 体验，或克隆仓库后运行 npm install",
+  "运行 npm run dev 查看 examples/ 中的示例，npm run app 运行完整应用",
+  "在页面中引入 https://cdn.jsdelivr.net/gh/kerpopule/pocket-avatar@1/dist/pocket-avatar.js",
+  "使用 <pocket-avatar character=\"violet\"></pocket-avatar> 标签，或调用 createAvatar(element, { photo, voice }) 创建头像",
+  "调用 avatar.speak('Hello!') 让头像说话，或用 avatar.converse({ brain }) 开始对话"
+ ],
+ "summary": "Pocket Avatar 让一张普通照片在浏览器中变成会说话、能对话的数字人。它把面部渲染、语音和对话能力都放在本地运行，照片和语音不会上传，适合需要隐私保护的网页助手、虚拟主播或互动展示场景。开发者可以通过 Web Component 或 JavaScript API 将其嵌入自己的页面，并自行选择本地模型或兼容 OpenAI 的服务作为对话大脑。",
+ "tagline": "一张照片在浏览器里变成会说话、能对话的数字人"
+}

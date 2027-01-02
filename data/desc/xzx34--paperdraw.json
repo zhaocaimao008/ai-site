@@ -1,0 +1,22 @@
+{
+ "ai_related": true,
+ "audience": "需要为 LaTeX 论文制作示意图、实验图与表格的研究者，以及希望用 AI agent 自动化图表流程的开发者。",
+ "date": "2027-01-02",
+ "features": [
+  "主对话与绘图分离，每次调用只接收任务所需材料",
+  "四个 artist 并行独立绘制 Figure 1，作者挑选后统一规划其余图表",
+  "参考图用于传达版式密度与细节标准",
+  "内置审美偏好指南，可自定义配色、字体与信息密度",
+  "两模型加脚本校对事实与技术错误，再安装进 LaTeX 源码",
+  "支持 Claude Code 与 Codex 接口，可扩展其他模型"
+ ],
+ "intro": "PaperDraw 是一个面向研究论文的图表绘制 harness，由 Claude Code、Codex 等 agent 驱动，覆盖 LaTeX 论文的 Figure 1、解释性示意图、实验图、实验表格以及附录。\n\n它的核心思路是把主对话与绘图分离：主对话负责与作者沟通、分配任务和展示图片，规划、绘制、校对、安装则由上下文精简的独立调用完成。Figure 1 由四个 artist 并行独立绘制，作者并排查看后挑选一张，再据此统一规划正文其余图表，保证配色与字体一致。\n\n图表以网页、Python 脚本或 LaTeX 表格形式绘制，最终导出为嵌入字体的矢量 PDF。项目还提供作者积累的审美偏好指南，涵盖配色、字体、图标、信息密度等，用户可按自己的口味调整。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "git clone https://github.com/xzx34/PaperDraw",
+  "在 agent 中执行：Read INSTALL.md in PaperDraw and complete the installation.",
+  "在 agent 中执行：Use PaperDraw to draw Figure 1 for the paper in /path/to/paper"
+ ],
+ "summary": "写论文时，示意图和实验图往往要反复修改，配色、字体和版式也容易前后不统一。PaperDraw 把这件事交给 Claude Code、Codex 等 agent：先让多个模型并行画出 Figure 1，由作者挑选，再据此统一规划正文其余图表，最后校对并安装进 LaTeX 源码。适合需要为论文制作示意图、实验图和表格的研究者。",
+ "tagline": "用 AI agent 为 LaTeX 论文绘制图表的工作流框架"
+}

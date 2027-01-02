@@ -1,14 +1,13 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "errors": [
-  "maiyulao-collective/maiyulao-cad: JSONDecodeError Extra data: line 2 column 1 (char 501)",
-  "corpdock-ai/tencent-fde-tccp-prep: JSONDecodeError Extra data: line 1 column 463 (char 462)",
-  "pasevin/kurowire: JSONDecodeError Extra data: line 2 column 1 (char 552)"
+  "maiyulao-collective/maiyulao-cad: JSONDecodeError Extra data: line 2 column 1 (char 500)",
+  "adamczhang/Brilliance: JSONDecodeError Extra data: line 1 column 517 (char 516)"
  ],
- "generated": 19,
+ "generated": 15,
  "key_present": true,
  "model": "deepseek-chat",
- "repos": 1460,
+ "repos": 1464,
  "skipped": [],
- "todo": 22
+ "todo": 17
 }

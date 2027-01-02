@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合需要在浏览器中完成界面设计、图片处理和代码交付的设计师与前端开发者，也适合希望通过 MCP 让 AI agent 参与设计文件协作的团队。",
+ "date": "2027-01-02",
+ "features": [
+  "Design 模式：自动布局、CSS Grid、组件、变量模式、钢笔/弯曲/切割工具、实时布尔运算、渐变网格、图像描摹与 Morph 原型",
+  "Photo 模式：选区、蒙版、画笔、修复、液化、52 种非破坏性调整与滤镜、3D LUT、GPU 背景移除，以及曲线、色轮、透视和蒙版等 Develop 功能",
+  "Shaders 模式：14 种内置 GPU 填充，支持自定义 WGSL 并将参数显示为滑块",
+  "Code 模式：复制 CSS、HTML、Tailwind、React、SwiftUI、Blood 或 W3C DTCG tokens，也可将 HTML、CSS、Tailwind 转为可编辑图层",
+  "Agent 协作：通过 MCP 接入，支持权限控制、图层编号渲染、整轮撤销，以及 105 个文档工具、7 个项目工具和 623 个 RPC 命令",
+  "本地优先与分享：文件保存在本地，支持快照链接、一次性加密投递、端到端加密实时房间和直接连接；离线可用"
+ ],
+ "intro": "Bleed 是一个运行在浏览器中的设计工具，把布局设计、照片编辑、实时着色器和代码输出放在同一块画布上。它免费且无需账号，文件保存在浏览器存储、本地文件夹或 .bleed 文件中，也提供 macOS、Windows 和 Linux 的桌面版（alpha）。\n\n工具分为四种工作方式：Design 模式支持自动布局、CSS Grid、组件、钢笔与布尔运算等；Photo 模式提供选区、蒙版、修复、液化、非破坏性调整和 GPU 背景移除；Shaders 模式内置 GPU 填充并支持自定义 WGSL；Code 模式可复制 CSS、HTML、Tailwind、React、SwiftUI 等代码，也能把 HTML/CSS/Tailwind 转为可编辑图层。\n\nBleed 还支持通过 MCP 让 AI agent 接入当前文件，可设置只读、评论或编辑权限，并支持一键撤销整轮 agent 操作。项目主体用 Blood 编写，编译为 WebAssembly 供网页使用，也提供命令行工具用于创建、渲染和分享文件。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "直接打开 https://bleed.build/app 使用在线编辑器，无需注册账号",
+  "如需让 agent 接入，在 MCP 客户端中添加服务器：{\"mcpServers\":{\"bleed\":{\"type\":\"http\",\"url\":\"https://bleed.build/mcp\"}}}",
+  "在编辑器中选择 Agents → Connect agent，把 bdp_... 代码交给 agent，由它调用 project_connect 加入当前文件",
+  "如需命令行使用，先从源码构建 bleed 命令，然后运行 bleed new poster.bleed --sample showcase 创建示例文件",
+  "用 bleed --file poster.bleed render -o look.png 渲染为 PNG，或用 bleed share poster.bleed 生成分享链接"
+ ],
+ "summary": "Bleed 把界面布局、照片编辑、GPU 着色器和代码导出整合进同一个浏览器画布，文件默认保存在本地，无需账号。它适合想在一个工具里完成设计稿、修图和前端代码交付的人，也支持通过 MCP 让 AI agent 在授权范围内读写同一份设计文件，并提供命令行方式批量创建、渲染和分享文件。",
+ "tagline": "浏览器里的设计工具，布局、修图、着色器与代码共用一个画布。"
+}

@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合具备 NVIDIA H100 服务器资源、需要自建语音合成或语音识别服务的开发者与团队；普通用户可考虑 ZONOS3-Mini 或 Zyphra 托管 API。",
+ "date": "2027-01-02",
+ "features": [
+  "文本转语音：零样本声音克隆、按描述设计音色、流式输出与多说话人场景生成",
+  "自由格式表达标签：支持笑声、停顿、发音提示等内联标签与 43 种语言的文本规范化",
+  "增量文本 TTS：通过 WebSocket 或 Python 逐段输入文本，收到 3 个词后开始生成音频",
+  "语音识别与翻译：100 多种语言转写、说话人标签、长音频分窗，以及 195 种语言的语音翻译",
+  "音频理解（Omni）：多轮音文对话、音频问答、音频描述与结构化输出",
+  "OpenAI 兼容服务：`zonos3-serve` 提供 HTTP/WebSocket 接口，支持连续批处理与多种精度"
+ ],
+ "intro": "ZONOS3-Small 是 Zyphra 发布的开源权重混合专家（MoE）音频语言模型，总参数 61B、激活参数 3.9B。它基于 48 层 Gated DeltaNet 与全局注意力混合的 latent-MoE 骨干，配合 15 fps、10 码本的 ZAC 1 音频编解码器，在同一个模型中完成文本转语音、自动语音识别和通用音频理解。\n\n项目提供推理引擎、OpenAI 兼容的 HTTP/WebSocket 服务、Python 库和 Web 工作台。TTS 支持零样本声音克隆、按文字描述设计音色、流式输出、多说话人对话与 `[laughs]` 这类自然语言标签；ASR 覆盖 100 多种语言，支持说话人标注、停顿标记和自定义输出格式，并可做语音翻译。\n\n该模型定位为服务器级模型，需要 NVIDIA H100 80GB 显卡（q8 或 nvfp4 精度单卡，bf16 需双卡），面向浏览器和移动端另有 ZONOS3-Mini。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "uvx --python 3.12 --index https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match --from \"zonos3[server] @ git+https://github.com/Zyphra/ZONOS3-Small\" zonos3-serve",
+  "等待 GET /health 返回 {\"status\":\"ok\"}",
+  "curl -s http://localhost:8000/v1/audio/speech -H 'content-type: application/json' -d '{\"input\": \"The quick brown fox jumps over the lazy dog.\", \"response_format\": \"wav\"}' -o out.wav",
+  "或使用 OpenAI Python SDK，将 base_url 设为 http://localhost:8000/v1，调用 client.audio.speech.with_streaming_response.create"
+ ],
+ "summary": "ZONOS3-Small 是一个开源权重的混合专家音频语言模型，把文本转语音、语音识别和音频理解放在同一个模型里。它提供 OpenAI 兼容的推理服务和 Python 库，支持声音克隆、按描述设计音色、流式合成、多说话人对话以及带说话人标注的转写。适合有 H100 服务器资源、希望自建语音合成或识别服务的开发者；普通设备场景官方建议改用 ZONOS3-Mini。",
+ "tagline": "Zyphra 开源 MoE 音频语言模型，支持 TTS、ASR 与音频理解"
+}

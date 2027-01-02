@@ -1,0 +1,24 @@
+{
+ "ai_related": true,
+ "audience": "适合注重隐私、希望在本机完成语音输入和字幕转写的 Windows 用户，以及需要把语音转写接入 AI 代理工作流的开发者。",
+ "date": "2027-01-02",
+ "features": [
+  "完全离线语音输入，无账号、无云端上传",
+  "支持 73 种语言，模型在应用内下载，可混合语言识别",
+  "音频/视频转写为 .srt、.vtt、.txt、.lrc、.json 等格式",
+  "实时显示文字，支持自动标点、语言检测和口语标点命令",
+  "听写历史可回放、复制或保存音频，支持收藏",
+  "可作为 MCP 服务器连接 Claude、Codex、Cursor 等 AI 代理"
+ ],
+ "intro": "Dictagram 是一款面向 Windows 10/11 的离线语音输入工具，基于 Telegram 开源的 TinyASR 识别器，在本地电脑上完成语音转文字，不需要账号、不上传音频。按住 Right Ctrl 说话、松开即可把文字输入到当前光标位置。\n\n除实时听写外，它还能把音频和视频转写成 .srt、.vtt、.txt、.lrc、.json 等字幕或文本文件，并支持在界面中逐行修改字幕。项目用纯 Rust 编写，提供安装包和便携版，模型在应用内下载，空闲时会卸载。\n\n它支持 73 种语言，包含自动标点、语言检测、口语标点命令、听写历史回放，以及通过 MCP 连接 Claude、Codex、Cursor 等 AI 代理。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "下载并运行 Dictagram-Setup.exe，或解压 Dictagram-Portable.zip 后运行 Dictagram.exe",
+  "首次启动时按提示选择语言并下载对应模型",
+  "按住 Right Ctrl 说话，松开后文字会输入到当前光标位置",
+  "在 Languages 页面添加或移除语言模型",
+  "需要转写文件时，在应用中选择音频或视频并导出字幕格式"
+ ],
+ "summary": "Dictagram 把语音识别放在本地 Windows 电脑上运行，基于 Telegram 开源的 TinyASR，按住一个键说话即可把文字输入到当前应用，音频不会上传到服务器。它同时支持把音频和视频转写成字幕或文本文件，并提供 73 种语言模型、听写历史和口语标点命令。适合重视隐私、需要离线听写或制作字幕的用户，也提供 MCP 接口供 AI 代理调用。",
+ "tagline": "Windows 上的离线语音输入与字幕转写工具"
+}

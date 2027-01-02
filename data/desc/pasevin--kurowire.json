@@ -1,0 +1,23 @@
+{
+ "ai_related": true,
+ "audience": "适合在本地使用 Pi Roam 管理多个 AI coding agent、需要并行处理分支任务或可视化编排协作流程的开发者。",
+ "date": "2027-01-02",
+ "features": [
+  "无限网格画布：每个 agent 一张卡片，可自由摆放并用连线传递任务与答案",
+  "Sector：同一项目内的独立网格，可绑定 git worktree，合并前不影响当前检出",
+  "Cell：组内 agent 可互相交流，向组下达任务后由其中一个代表回复",
+  "Notes：Markdown 共享记忆，可按 linked、grid 或 global 范围对 agent 可见",
+  "Guardrails 与 kill switch：控制 operator 是否可派生 agent、数量及合并权限，可冻结网格或终止运行",
+  "Daemon 与八种内置 protocol：支持定时唤醒 agent，并提供可自定义的协作流程模板"
+ ],
+ "intro": "Kurowire 是 Pi Roam 的一个插件，把 AI agent 的会话从聊天线程搬到一块没有边界的网格上。每个 agent 是一张卡片，你可以把它放在相关工作旁边，用连线指定谁向谁传递任务和答案，并同时看到所有 agent 的任务与进展。\n\n项目提供 sector（独立分支与 git worktree）、cell（可互相交流的 agent 组）、notes（共享 Markdown 记忆）、guardrails（限制 agent 派生、合并等行为）和 daemon（定时唤醒 agent）等机制，并附带八种可修改的 protocol 作为协作思路。每个卡片仍是普通 Pi 会话，可以随时阅读和介入。",
+ "model": "deepseek-flash",
+ "quickstart": [
+  "安装 Pi Roam 1.10 或更新版本（macOS 或 Linux 上使用 sector 还需 git）",
+  "在 Pi 中打开 Plugins → Add plugin",
+  "粘贴 README 中的插件地址（以 git: 开头）并添加",
+  "在网格中放置 agent 卡片、连线并配置 notes、guardrails 等设置"
+ ],
+ "summary": "Kurowire 把 AI agent 的对话从一条条线程改成一张无限网格：每个 agent 是一张卡片，可以并排摆放、用连线传递任务和答案，也能同时看到所有 agent 的进展。它作为 Pi Roam 插件运行，提供独立 git worktree 的 sector、可协作的 cell、共享 notes 和权限护栏，适合需要并行推进多个分支任务、长期维护项目上下文的本地开发场景。",
+ "tagline": "面向 AI agent 的无限网格插件，用卡片和连线组织多智能体协作"
+}
